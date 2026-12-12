@@ -1,7 +1,8 @@
 import type { Metadata } from 'next'
-import { Mail, MapPin, Clock, Send, ArrowUpRight, Bot, Rocket, Sparkles, Check } from 'lucide-react'
+import { Mail, MapPin, Clock, ArrowUpRight, Bot, Rocket, Sparkles, Check } from 'lucide-react'
 import Link from 'next/link'
 import { Suspense } from 'react'
+import { contactServices, serviceAnchor } from '@/lib/contact-services'
 import { ContactForm } from '@/components/contact-form'
 import { GithubIcon } from '@/components/icons/github'
 import { LinkedinIcon } from '@/components/icons/linkedin'
@@ -50,99 +51,45 @@ export default function ContactPage() {
     <>
       <JsonLd data={structuredData} />
 
-      {/* ================================================================
-          BAND 1: FULL-BLEED ELECTRIC COBALT CONTACT HERO
-          ================================================================ */}
-      <section className="w-full bg-[#3A57FC] text-white pt-10 sm:pt-14 pb-16 md:pb-24 overflow-x-clip">
-        <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
-            <div className="lg:col-span-7">
-              <div className="inline-flex items-center gap-2 rounded-md bg-[#0B0C0E] border border-white/15 px-3.5 py-1.5 mb-6">
-                <span className="h-2 w-2 rounded-full bg-emerald-400 animate-pulse" />
-                <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-white">
-                  START A PROJECT · 24H DIRECT REPLY
-                </span>
-              </div>
-
-              <h1 className="font-display leading-[1.02] lg:text-[4rem] sm:text-5xl text-4xl font-bold text-white tracking-[-0.03em] mb-5">
-                Tell me what
-                <span className="block text-[#DBE4FF] font-semibold">you&apos;re building</span>
-              </h1>
-
-              <p className="text-base sm:text-xl text-white/90 max-w-2xl leading-relaxed">
-                Send a few lines about what you need. I read every request myself and reply within 24 hours
-                with questions or a plain answer on whether I&apos;m the right fit. English or Indonesian.
-              </p>
-            </div>
-
-            {/* Scoping Checklist Card */}
-            <div className="lg:col-span-5">
-              <div className="rounded-2xl border border-white/20 bg-[#0B0C0E]/35 backdrop-blur-md p-6 sm:p-7">
-                <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-[#FFB866] block mb-3">
-                  Helpful to include
-                </span>
-                <ul className="space-y-3 text-sm text-white/90 leading-relaxed">
-                  {scopingChecklist.map((item) => (
-                    <li key={item} className="flex items-start gap-2.5">
-                      <Check className="w-4 h-4 text-[#FFB866] shrink-0 mt-0.5" strokeWidth={2.5} />
-                      <span>{item}</span>
-                    </li>
-                  ))}
-                </ul>
-                <p className="mt-5 pt-4 border-t border-white/15 font-mono text-[11px] text-white/75">
-                  NDA ready · Direct reply from Aris in English or Bahasa Indonesia.
-                </p>
-              </div>
-            </div>
-          </div>
+      <section className="bg-[#3A57FC] text-white py-10 md:py-14">
+        <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10 grid lg:grid-cols-2 gap-5 lg:gap-14 items-center">
+          <h1 className="text-4xl sm:text-6xl font-bold tracking-tight leading-[1.04] text-balance">
+            Tell me what you&apos;re building
+          </h1>
+          <p className="text-lg leading-relaxed max-w-lg">
+            Send a few lines in English or Indonesian. I read every request and reply within
+            24 hours with questions or a straight answer about whether I can help.
+          </p>
         </div>
       </section>
 
-      {/* ================================================================
-          BAND 2: CONTACT FORM & DIRECT CHANNELS (WHITE)
-          ================================================================ */}
-      <section
-        id="contact-form"
-        className="w-full bg-white py-16 md:py-24 scroll-mt-20"
-      >
+      <section id="contact-form" className="relative bg-white py-12 md:py-16 scroll-mt-20">
+        {contactServices.map(({ id }) => (
+          <span key={id} id={serviceAnchor(id)} className="absolute top-0 scroll-mt-20" aria-hidden="true" />
+        ))}
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
-            {/* Contact Form Panel */}
-            <div className="lg:col-span-8">
-              <div className="rounded-2xl border border-[#E5E7EB] bg-white p-6 sm:p-8 shadow-xs">
-                <div className="flex items-center justify-between gap-4 pb-6 mb-6 border-b border-[#E5E7EB]">
-                  <div className="flex items-center gap-3.5">
-                    <div className="flex h-10 w-10 items-center justify-center rounded-lg border border-[#DDE4FF] bg-[#EEF2FF] text-[#3A57FC]">
-                      <Send className="w-4 h-4" />
-                    </div>
-                    <div>
-                      <h2 className="font-display text-xl font-bold text-[#0B0C0E] tracking-tight">
-                        Tell me about your project
-                      </h2>
-                      <p className="text-xs text-[#4B5563]">
-                        Takes about two minutes. Goes straight to Aris.
-                      </p>
-                    </div>
-                  </div>
-                  <span className="hidden sm:inline-flex rounded-md border border-[#DDE4FF] bg-[#EEF2FF] px-2.5 py-1 font-mono text-[11px] font-semibold text-[#2944E0]">
-                    EN · ID
-                  </span>
-                </div>
-
-                <Suspense
-                  fallback={
-                    <div className="h-[460px] animate-pulse rounded-xl bg-[#F8FAFC]" />
-                  }
-                >
-                  <ContactForm />
-                </Suspense>
-              </div>
+          <div className="grid lg:grid-cols-12 gap-12 lg:gap-20 items-start">
+            <div className="lg:col-span-7 min-w-0">
+              <h2 className="text-3xl tracking-tight font-bold mb-7">Project details</h2>
+              <Suspense fallback={<div className="h-[460px] bg-[#F8FAFC]" />}>
+                <ContactForm />
+              </Suspense>
             </div>
 
-            {/* Right Rail: What Happens Next + Direct Details + Public Profiles */}
-            <div className="lg:col-span-4 space-y-6">
+            <div className="lg:col-span-5 space-y-6">
+              <div className="border-t-2 border-[#3A57FC] py-5">
+                <h2 className="text-xl font-semibold mb-4">Helpful to include</h2>
+                <ul className="space-y-3 text-[#374151]">
+                  {scopingChecklist.map((item) => (
+                    <li key={item} className="flex items-start gap-3">
+                      <Check className="size-4 text-[#2944E0] shrink-0 mt-1" />
+                      {item}
+                    </li>
+                  ))}
+                </ul>
+              </div>
               {/* What Happens Next (Obsidian Card) */}
-              <div className="rounded-2xl border border-[#1F2433] bg-[#0B0C0E] text-white p-6 shadow-lg">
+              <div className="rounded-md bg-[#111830] text-white p-6">
                 <div className="flex items-center gap-2 mb-4">
                   <span className="h-2 w-2 rounded-full bg-[#FF8800]" />
                   <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-[#FFB866]">

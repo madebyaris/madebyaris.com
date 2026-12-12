@@ -49,7 +49,7 @@ const faqs: (FaqItem & { link?: { href: string; label: string } })[] = [
     question: 'What does an AI project cost, and how fast can we start?',
     answer:
       'Focused AI production sprints (taking an AI pilot live, shipping an agent, RAG pipeline, or MCP tool with evals and spend caps) start from $2,000 and run 2 to 4 weeks. Full AI SaaS or product builds run 4 to 12 weeks with fixed written milestones. After a 20-minute scoping call, you receive a written architecture plan and quote within 48 hours.',
-    link: { href: '/blog/custom-web-app-development-cost', label: 'Read what drives project cost' },
+    link: { href: '/services/saas-development#saas-cost', label: 'Compare SaaS build and running costs' },
   },
   {
     question: 'How do you keep AI features accurate, secure, and within API budget?',

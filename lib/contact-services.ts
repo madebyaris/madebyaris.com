@@ -1,5 +1,5 @@
 // Options for "What do you need?" on /contact. Pages deep-link with
-// `/contact?service=<id>#contact-form` so the form opens on the right request.
+// a fragment so every service points to the same crawlable contact page.
 export const contactServices = [
   { id: 'ai-implementation', label: 'Take an AI pilot to production or ship an AI system in our repo' },
   { id: 'ai', label: 'Add an AI feature, chatbot, or agent to my product' },
@@ -22,8 +22,12 @@ export const contactServices = [
 
 export type ContactServiceId = (typeof contactServices)[number]['id']
 
+export function serviceAnchor(service: ContactServiceId): string {
+  return `request-${service}`
+}
+
 export function contactHref(service: ContactServiceId): string {
-  return `/contact?service=${service}#contact-form`
+  return `/contact#${serviceAnchor(service)}`
 }
 
 export function contactServiceLabel(id: string | null | undefined): string | undefined {
