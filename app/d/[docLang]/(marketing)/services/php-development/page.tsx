@@ -224,8 +224,8 @@ export default function PhpDevelopmentPage() {
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           {services.map((service) => (
-            <Link key={service.title} href={service.href} className="group">
-              <div className="scope-entry h-full">
+            <Link key={service.title} href={service.href} className="group scope-entry h-full">
+              <div>
                 <div className="flex items-start gap-4 mb-4">
                   <div className="p-3 bg-[#EEF2FF] text-[#3A57FC] rounded-xl group-hover:bg-[#3A57FC] group-hover:text-white transition-colors shrink-0">
                     <service.icon className="w-5 h-5" />

@@ -170,16 +170,18 @@ h3,
   min-width: 0;
 }
 
-.scope-entry h3 {
-  font-size: 1.3rem;
-  line-height: 1.25;
-  letter-spacing: -.025em;
-  text-wrap: balance;
-}
+@layer components {
+  .scope-entry h3 {
+    font-size: 1.3rem;
+    line-height: 1.25;
+    letter-spacing: -.025em;
+    text-wrap: balance;
+  }
 
-.scope-entry p {
-  font-size: 1rem;
-  line-height: 1.65;
+  .scope-entry p {
+    font-size: 1rem;
+    line-height: 1.65;
+  }
 }
 
 a.scope-entry:hover,
@@ -198,11 +200,6 @@ a.scope-entry:focus-visible {
 
 main :is(h2, h3)[id] {
   scroll-margin-top: 8rem;
-}
-
-main :focus-visible {
-  outline: 3px solid currentColor;
-  outline-offset: 4px;
 }
 
 @media (min-width: 960px) {

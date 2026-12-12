@@ -27,7 +27,8 @@ export function ArticleIndex({ posts, heading: Heading = 'h2' }: {
                 <div className="relative aspect-video overflow-hidden rounded-md bg-slate-100">
                   <Image
                     src={image.source_url}
-                    alt={plain(image.alt_text || '')}
+                    alt={plain(image.alt_text?.trim() || post.title.rendered)}
+                    loading={Heading === 'h2' ? 'eager' : 'lazy'}
                     fill
                     sizes="(min-width: 1200px) 540px, (min-width: 768px) 46vw, 100vw"
                     className="object-cover"

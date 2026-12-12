@@ -30,13 +30,13 @@ export function CtaBand({
         <h2 className="text-3xl md:text-4xl font-bold leading-tight tracking-tight text-balance">{title}</h2>
         <p className="mt-4 max-w-xl leading-relaxed text-[#DEE4FC]">{body}</p>
       </div>
-      <div className="flex flex-col items-start gap-5 lg:max-w-xs">
-        <Link href={primary.href} className="inline-flex items-center gap-3 rounded-md px-5 py-3.5 bg-[#FF9B38] hover:bg-[#FFBB76] text-[#111830] font-bold">
+      <div className="flex min-w-0 flex-col items-start gap-5 lg:max-w-xs [overflow-wrap:anywhere]">
+        <Link href={primary.href} className="inline-flex max-w-full items-center gap-3 rounded-md px-5 py-3.5 bg-[#FF9B38] hover:bg-[#FFBB76] text-[#111830] font-bold">
           {primary.label}
           <ArrowUpRight aria-hidden="true" className="size-5 shrink-0" />
         </Link>
         {secondary && (
-          <Link href={secondary.href} className="inline-flex items-center gap-2 text-sm font-semibold hover:underline underline-offset-4">
+          <Link href={secondary.href} className="inline-flex max-w-full items-center gap-2 text-sm font-semibold hover:underline underline-offset-4">
             {secondary.label}
             <ArrowRight aria-hidden="true" className="size-4 shrink-0" />
           </Link>

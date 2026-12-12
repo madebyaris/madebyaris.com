@@ -255,7 +255,7 @@ export default function ClientProjectsPage() {
           <ul className="divide-y divide-slate-300 border-y border-slate-300">
             {filteredProjects.map(project => (
               <li key={project.id}>
-                <a href={project.link} target="_blank" rel="noopener noreferrer"
+                <a href={project.link} aria-label={`Visit site: ${project.title} (opens in a new tab)`} target="_blank" rel="noopener noreferrer"
                   className="group grid gap-5 sm:gap-8 grid-cols-[1fr_auto] sm:grid-cols-[9rem_1fr_auto] items-center py-7">
                   <div className="flex items-center sm:justify-center">
                     {project.logo ? (

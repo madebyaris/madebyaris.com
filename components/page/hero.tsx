@@ -45,7 +45,11 @@ export function PageHero({
           <div className="min-w-0">
             {eyebrow && (
               <div className="flex items-center gap-3 mb-5 text-sm font-medium">
-                <span className="w-7 h-0.5 bg-[#FFAC51] shrink-0" />
+                {eyebrow.icon && (!actions || visual) ? (
+                  <span aria-hidden="true" className="text-[#FFCA85]">{eyebrow.icon}</span>
+                ) : (
+                  <span className="w-7 h-0.5 bg-[#FFAC51] shrink-0" />
+                )}
                 {eyebrow.label}
               </div>
             )}

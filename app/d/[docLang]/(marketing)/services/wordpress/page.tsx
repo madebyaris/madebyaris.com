@@ -280,7 +280,7 @@ export default function WordPressServicesPage() {
                 key={service.title}
                 className="scope-entry h-full flex flex-col justify-between"
               >
-                <Link href={service.href} className="group block p-6 md:p-7 pb-3">
+                <Link href={service.href} className="group block pb-3">
                   <div className="flex items-start gap-4 mb-4">
                     <div className="p-3 bg-[#EEF2FF] text-[#3A57FC] rounded-xl group-hover:bg-[#3A57FC] group-hover:text-white transition-colors shrink-0">
                       <service.icon className="w-5 h-5" />
@@ -304,7 +304,7 @@ export default function WordPressServicesPage() {
                     ))}
                   </div>
                 </Link>
-                <p className="px-6 md:px-7 pb-6 md:pb-7 text-sm text-[#4B5563]">
+                <p className="text-sm text-[#4B5563]">
                   <Link href="/services/wordpress/jasa-woocommerce" className={linkClass}>
                     Jasa WooCommerce
                   </Link>{' '}
@@ -312,8 +312,8 @@ export default function WordPressServicesPage() {
                 </p>
               </div>
             ) : (
-              <Link key={service.title} href={service.href} className="group">
-                <div className="scope-entry h-full">
+              <Link key={service.title} href={service.href} className="group scope-entry h-full">
+                <div>
                   <div className="flex items-start gap-4 mb-4">
                     <div className="p-3 bg-[#EEF2FF] text-[#3A57FC] rounded-xl group-hover:bg-[#3A57FC] group-hover:text-white transition-colors shrink-0">
                       <service.icon className="w-5 h-5" />
