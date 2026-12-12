@@ -82,13 +82,14 @@ for (const file of files) {
   const title = decode(html.match(/<title>([^<]*)<\/title>/)?.[1] ?? '')
   const description = decode(html.match(/<meta name="description" content="([^"]*)"/)?.[1] ?? '')
   const canonical = html.match(/<link rel="canonical" href="([^"]*)"/)?.[1]
+  const canonicalUrl = canonical && URL.canParse(canonical) ? new URL(canonical) : null
   const h1Count = (html.match(/<h1[\s>]/g) ?? []).length
   const isErrorPage = /^\/d\/(en|id)\/blog\/not-found$/.test(route)
   const noindex = /noindex/i.test(html.match(/<meta name="robots" content="([^"]*)"/)?.[1] ?? '')
 
   for (const [, id] of html.matchAll(/href="\/contact#(request-[^"]+)"/g)) serviceLinks.add(id)
-  if (!isErrorPage && canonical) {
-    const path = new URL(canonical, PROD).pathname
+  if (!isErrorPage && canonicalUrl?.origin === PROD) {
+    const path = canonicalUrl.pathname
     destinations.set(path, new Set([...html.matchAll(/\sid="([^"]+)"/g)].map(match => match[1])))
     if (path === '/') {
       for (const [, href] of html.matchAll(/<a\b[^>]*\shref="(\/[^"]*)"/g)) homepageLinks.add(href)
@@ -101,7 +102,7 @@ for (const file of files) {
   else if (!isErrorPage && (description.length < 70 || description.length > 160))
     report(route, `description ${description.length} chars`)
   if (!canonical && !isErrorPage) report(route, 'missing canonical')
-  if (canonical && !canonical.startsWith(PROD)) report(route, `canonical not on production host: ${canonical}`)
+  if (canonical && canonicalUrl?.origin !== PROD) report(route, `canonical not on production host: ${canonical}`)
   if (h1Count !== 1) report(route, `${h1Count} <h1> elements`)
   if (isErrorPage !== noindex) report(route, isErrorPage ? 'missing noindex on error page' : 'noindex')
 
