@@ -183,7 +183,7 @@ function DesktopServices() {
           return (
             <div
               key={item.id}
-              className={`relative py-5 pl-5 transition-colors ${
+              className={`relative transition-colors ${
                 isActive ? 'bg-white' : 'hover:bg-[#F9FAFB]'
               }`}
             >
@@ -203,16 +203,16 @@ function DesktopServices() {
                   aria-expanded={isActive}
                   aria-disabled={isActive}
                   aria-controls={`summary-${item.id}`}
-                  onClick={() => setActiveId(item.id)}
-                  className={`w-full cursor-pointer text-left font-display text-lg sm:text-xl font-bold tracking-tight transition-colors ${
-                    isActive ? 'text-[#0B0C0E]' : 'text-[#6B7280] hover:text-[#0B0C0E]'
+                  onClick={isActive ? undefined : () => setActiveId(item.id)}
+                  className={`block w-full pl-5 pt-5 text-left font-display text-lg sm:text-xl font-bold tracking-tight transition-colors ${
+                    isActive ? 'cursor-default text-[#0B0C0E]' : 'cursor-pointer pb-5 text-[#6B7280] hover:text-[#0B0C0E]'
                   }`}
                 >
                   {item.title}
                 </button>
               </h3>
 
-              <div id={`summary-${item.id}`} hidden={!isActive}>
+              <div id={`summary-${item.id}`} hidden={!isActive} className="pl-5 pb-5">
                 <motion.div
                   initial={false}
                   animate={isActive || reduced ? { opacity: 1, y: 0 } : { opacity: 0, y: 4 }}
