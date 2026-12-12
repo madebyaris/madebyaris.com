@@ -10,7 +10,7 @@ import { contactHref } from "@/lib/contact-services"
 import { Menu, ArrowUpRight } from "lucide-react"
 import dynamic from "next/dynamic"
 import { HeaderNavDropdown } from "@/components/header-nav-dropdown"
-import { getRouteChrome } from "@/lib/chrome-routes"
+import { getRouteChrome, normalizePathname } from "@/lib/chrome-routes"
 import arisPortrait from "@/public/aris.png"
 import logoMark from "@/public/images/logo-mark.png"
 
@@ -47,7 +47,8 @@ const navigationItems: NavigationItem[] = [
 ]
 
 export function Header() {
-  const pathname = usePathname()
+  // Prerendering uses /d/{lang}/... while the browser sees the public path.
+  const pathname = normalizePathname(usePathname())
   const routeChrome = getRouteChrome(pathname)
   const [isOpen, setIsOpen] = useState(false)
   const [expandedItems, setExpandedItems] = useState<Record<string, boolean>>({})
@@ -109,8 +110,8 @@ export function Header() {
       : routeChrome === 'cobalt' && !scrolled
         ? 'bg-[#3A57FC] border-b border-white/10 text-white'
         : scrolled
-          ? 'bg-white/95 backdrop-blur-md border-b border-[#E5E7EB] shadow-[0_6px_24px_-16px_rgba(11,12,14,0.16)] text-[#0B0C0E]'
-          : 'bg-white/95 backdrop-blur-md border-b border-[#E5E7EB] text-[#0B0C0E]'
+          ? 'bg-white border-b border-[#E5E7EB] shadow-[0_6px_24px_-16px_rgba(11,12,14,0.16)] text-[#0B0C0E]'
+          : 'bg-white border-b border-[#E5E7EB] text-[#0B0C0E]'
 
   const brandMark = (
     <div className="flex items-center gap-2.5">
@@ -167,7 +168,7 @@ export function Header() {
                 className="object-cover object-top"
               />
             </div>
-            <p className="text-zinc-200 leading-snug truncate">
+            <p className="text-zinc-200 leading-snug text-balance">
               <span className="font-semibold text-white">
                 &ldquo;Production AI systems need real engineering, evals, and spend caps.&rdquo;
               </span>
@@ -209,7 +210,7 @@ export function Header() {
           >
             {navigationItems.map((item) => {
               const isActive =
-                pathname === item.href || pathname?.startsWith(item.href + '/')
+                pathname === item.href || pathname.startsWith(item.href + '/')
               return item.children ? (
                 <HeaderNavDropdown
                   key={item.href}

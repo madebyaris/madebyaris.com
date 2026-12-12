@@ -161,7 +161,7 @@ type HeaderNavDropdownProps = {
   href: string
   label: string
   items: HeaderNavChild[]
-  pathname: string | null
+  pathname: string
   isOpen: boolean
   onOpen: () => void
   onClose: () => void
@@ -199,7 +199,7 @@ export function HeaderNavDropdown({
 
   const isActive =
     pathname === href ||
-    (pathname?.startsWith(href + '/') ?? false) ||
+    pathname.startsWith(href + '/') ||
     pathname === '/ai-implementation' ||
     pathname === '/product-engineering' ||
     pathname === '/jasa-implementasi-ai' ||
