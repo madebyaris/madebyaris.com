@@ -1,10 +1,9 @@
 'use client'
 
 import { useMemo, useState } from 'react'
-import Link from 'next/link'
 import { motion } from 'framer-motion'
 import { Search, Globe, Filter } from 'lucide-react'
-import type { Post, Category } from '@/lib/types'
+import type { Post } from '@/lib/types'
 import { isIndonesianSlug } from '@/lib/seo'
 import { BlogPagination } from '@/components/blog-pagination'
 import { ArticleIndex } from '@/components/article-index'
@@ -18,6 +17,12 @@ interface BlogContentProps {
 type LanguageFilter = 'all' | 'en' | 'id'
 type CategoryFilter = 'all' | 'nextjs' | 'cursor' | 'ai' | 'wordpress'
 
+function hasTopic(post: Post, topic: string) {
+  return post.categories.some(category =>
+    typeof category === 'object' && category?.slug?.toLowerCase() === topic
+  )
+}
+
 export function BlogContent({ initialPosts, currentPage, totalPages }: BlogContentProps) {
   const [searchQuery, setSearchQuery] = useState('')
   const [selectedLang, setSelectedLang] = useState<LanguageFilter>('all')
@@ -29,14 +34,7 @@ export function BlogContent({ initialPosts, currentPage, totalPages }: BlogConte
       if (selectedLang === 'en' && isIndo) return false
       if (selectedLang === 'id' && !isIndo) return false
 
-      if (selectedCat !== 'all') {
-        const catSlugs = Array.isArray(post.categories)
-          ? (post.categories as unknown as Category[]).map((c) =>
-              typeof c === 'object' && c?.slug ? c.slug.toLowerCase() : String(c).toLowerCase()
-            )
-          : []
-        if (!catSlugs.includes(selectedCat)) return false
-      }
+      if (selectedCat !== 'all' && !hasTopic(post, selectedCat)) return false
 
       if (searchQuery.trim()) {
         const searchLower = searchQuery.toLowerCase()
@@ -83,7 +81,7 @@ export function BlogContent({ initialPosts, currentPage, totalPages }: BlogConte
                 { id: 'cursor' as CategoryFilter, label: 'Cursor' },
                 { id: 'ai' as CategoryFilter, label: 'AI' },
                 { id: 'wordpress' as CategoryFilter, label: 'WordPress' },
-              ].map((cat) => {
+              ].filter(cat => cat.id === 'all' || initialPosts.some(post => hasTopic(post, cat.id))).map((cat) => {
                 const active = selectedCat === cat.id
                 return (
                   <button

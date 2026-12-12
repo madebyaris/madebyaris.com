@@ -298,7 +298,7 @@ export default function ServicesPage() {
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <Reveal>
             <div className="max-w-2xl mb-10 md:mb-12">
-              <span className="font-mono text-[11px] uppercase tracking-[0.14em] text-[#FFB866] block mb-2.5">
+              <span className="font-mono text-xs uppercase tracking-[0.14em] text-[#FFB866] block mb-2.5">
                 02 / Level Up
               </span>
               <h2 className="font-display text-3xl md:text-4xl font-bold text-white tracking-tight mb-3">
@@ -338,7 +338,7 @@ export default function ServicesPage() {
                     {service.features.map((feature) => (
                       <span
                         key={feature}
-                        className="px-2.5 py-1 rounded-md border border-white/12 bg-white/[0.06] font-mono text-[11px] text-zinc-200"
+                        className="px-2.5 py-1 rounded-md border border-white/12 bg-white/[0.06] font-mono text-xs text-zinc-200"
                       >
                         {feature}
                       </span>
@@ -363,7 +363,7 @@ export default function ServicesPage() {
                   <div className="p-2.5 rounded-lg border border-white/15 bg-white/10 text-[#FFB866] group-hover:bg-[#FF8800] group-hover:text-white group-hover:border-[#FF8800] transition-colors">
                     <GraduationCap className="w-5 h-5" />
                   </div>
-                  <span className="font-mono text-[10px] uppercase tracking-[0.12em] text-zinc-400">
+                  <span className="font-mono text-xs uppercase tracking-[0.12em] text-zinc-400">
                     External
                   </span>
                 </div>
@@ -375,7 +375,7 @@ export default function ServicesPage() {
                   from 1:1 mentoring.
                 </p>
               </div>
-              <div className="mt-6 pt-4 border-t border-white/10 flex items-center justify-between font-mono text-[11px] font-semibold uppercase tracking-[0.08em] text-white">
+              <div className="mt-6 pt-4 border-t border-white/10 flex items-center justify-between font-mono text-xs font-semibold uppercase tracking-[0.08em] text-white">
                 <span className="group-hover:text-[#FFB866] transition-colors">Open bootcamp</span>
                 <ArrowUpRight className="w-4 h-4 text-zinc-400 group-hover:text-[#FF8800]" />
               </div>
@@ -435,7 +435,7 @@ export default function ServicesPage() {
                   {service.benefits.map((benefit) => (
                     <span
                       key={benefit}
-                      className="px-2 py-0.5 rounded bg-[#F8FAFC] border border-[#E5E7EB] font-mono text-[10px] text-[#4B5563]"
+                      className="px-2 py-0.5 rounded bg-[#F8FAFC] border border-[#E5E7EB] font-mono text-xs text-[#4B5563]"
                     >
                       {benefit}
                     </span>

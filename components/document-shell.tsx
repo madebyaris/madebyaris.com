@@ -27,6 +27,7 @@ export const jetbrainsMono = JetBrains_Mono({
   subsets: ['latin'],
   variable: '--font-jetbrains',
   display: 'swap',
+  preload: false,
   weight: ['400', '500', '600'],
 })
 
@@ -71,7 +72,7 @@ export function DocumentShell({
   children: React.ReactNode
 }) {
   return (
-    <html lang={docLang} suppressHydrationWarning>
+    <html lang={docLang} data-scroll-behavior="smooth" suppressHydrationWarning>
       <body suppressHydrationWarning className={documentBodyClassName()}>
         <SiteChrome>{children}</SiteChrome>
       </body>

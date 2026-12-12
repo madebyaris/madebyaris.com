@@ -410,7 +410,7 @@ export default function HomePage() {
           <Reveal>
             <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10 md:mb-12">
               <div className="max-w-2xl">
-                <span className="font-mono text-[11px] uppercase tracking-[0.14em] text-[#FFB866] block mb-2.5">
+                <span className="font-mono text-xs uppercase tracking-[0.14em] text-[#FFB866] block mb-2.5">
                   02 / Proven Delivery
                 </span>
                 <h2
@@ -443,7 +443,7 @@ export default function HomePage() {
                 >
                   <div>
                     <div className="flex items-center justify-between gap-2 mb-5">
-                      <span className="font-mono text-[10px] uppercase tracking-[0.14em] text-[#FFB866]">
+                      <span className="font-mono text-xs uppercase tracking-[0.14em] text-[#FFB866]">
                         {item.code} · {item.tag}
                       </span>
                       <ArrowUpRight className="h-4 w-4 text-zinc-400 group-hover:text-[#FF8800] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all" />
@@ -453,7 +453,7 @@ export default function HomePage() {
                       <p className="font-display text-3xl sm:text-4xl font-bold tracking-tight text-white tabular-nums">
                         {item.metric}
                       </p>
-                      <p className="font-mono text-[11px] text-zinc-400 mt-1">
+                      <p className="font-mono text-xs text-zinc-400 mt-1">
                         {item.metricNote}
                       </p>
                     </div>
@@ -470,7 +470,7 @@ export default function HomePage() {
                     {item.stack.map((tech) => (
                       <span
                         key={tech}
-                        className="px-2.5 py-0.5 rounded bg-white/10 font-mono text-[10px] text-zinc-200"
+                        className="px-2.5 py-0.5 rounded bg-white/10 font-mono text-xs text-zinc-200"
                       >
                         {tech}
                       </span>
@@ -489,7 +489,7 @@ export default function HomePage() {
                   {item.value}
                 </p>
                 <p className="text-xs font-semibold text-[#93A8FF] mb-1">{item.label}</p>
-                <p className="font-mono text-[11px] text-zinc-400">{item.note}</p>
+                <p className="font-mono text-xs text-zinc-400">{item.note}</p>
               </div>
             ))}
           </div>
@@ -590,7 +590,7 @@ export default function HomePage() {
                 className="pointer-events-none absolute -top-24 -right-24 h-72 w-72 rounded-full bg-[radial-gradient(circle,rgba(58,87,252,0.38)_0%,transparent_70%)] blur-2xl"
               />
               <div className="relative z-10 max-w-2xl">
-                <span className="font-mono text-[11px] uppercase tracking-[0.14em] text-[#FFB866] block mb-2.5">
+                <span className="font-mono text-xs uppercase tracking-[0.14em] text-[#FFB866] block mb-2.5">
                   04 / Team Enablement
                 </span>
                 <h2 className="font-display text-2xl sm:text-3xl font-bold text-white tracking-tight mb-3">

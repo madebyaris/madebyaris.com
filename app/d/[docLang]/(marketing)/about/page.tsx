@@ -438,7 +438,7 @@ export default function AboutPage() {
                     fill
                     sizes="(max-width: 1024px) 100vw, 40vw"
                     className="object-cover object-[50%_20%]"
-                    priority
+                    loading="eager"
                     placeholder="blur"
                   />
                 </div>
@@ -448,16 +448,16 @@ export default function AboutPage() {
                   <div className="flex items-center justify-between gap-3 pb-3.5 mb-3.5 border-b border-white/10">
                     <div>
                       <p className="font-display text-base font-bold text-white">Aris Setiawan</p>
-                      <p className="font-mono text-[11px] text-zinc-400">
+                      <p className="font-mono text-xs text-zinc-400">
                         Founder · MadeByAris (since 2015)
                       </p>
                     </div>
-                    <span className="inline-flex items-center gap-1.5 rounded-md bg-white/10 border border-white/15 px-2.5 py-1 font-mono text-[10px] uppercase tracking-[0.1em] text-emerald-400 shrink-0">
+                    <span className="inline-flex items-center gap-1.5 rounded-md bg-white/10 border border-white/15 px-2.5 py-1 font-mono text-xs uppercase tracking-[0.1em] text-emerald-400 shrink-0">
                       <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" />
                       Available
                     </span>
                   </div>
-                  <div className="flex flex-wrap gap-1.5 font-mono text-[10.5px] text-zinc-200">
+                  <div className="flex flex-wrap gap-1.5 font-mono text-xs text-zinc-200">
                     <span className="px-2.5 py-1 rounded bg-white/10">AI Agents</span>
                     <span className="px-2.5 py-1 rounded bg-white/10">MCP</span>
                     <span className="px-2.5 py-1 rounded bg-white/10">Rust</span>
@@ -474,7 +474,7 @@ export default function AboutPage() {
             aria-label="About page sections"
             className="mt-12 pt-6 border-t border-white/15 flex flex-wrap items-center justify-between gap-3"
           >
-            <span className="font-mono text-[11px] uppercase tracking-[0.14em] text-white/70">
+            <span className="font-mono text-xs uppercase tracking-[0.14em] text-white/70">
               On this page
             </span>
             <div className="flex flex-wrap gap-2">
@@ -504,7 +504,7 @@ export default function AboutPage() {
               <blockquote className="font-display text-2xl md:text-3xl font-semibold text-[#0B0C0E] italic leading-relaxed tracking-tight mb-3">
                 &ldquo;The greatest purpose&rdquo;
               </blockquote>
-              <p className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-[#3A57FC]">
+              <p className="font-mono text-xs font-semibold uppercase tracking-[0.14em] text-[#3A57FC]">
                 The line I work by
               </p>
             </div>
@@ -549,7 +549,7 @@ export default function AboutPage() {
                       {group.skills.map((skill) => (
                         <li
                           key={skill}
-                          className="px-2.5 py-1 rounded-md border border-[#E5E7EB] bg-[#F8FAFC] font-mono text-[11px] text-[#1F2937]"
+                          className="px-2.5 py-1 rounded-md border border-[#E5E7EB] bg-[#F8FAFC] font-mono text-xs text-[#1F2937]"
                         >
                           {skill}
                         </li>
@@ -591,7 +591,7 @@ export default function AboutPage() {
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <Reveal>
             <div className="max-w-2xl mb-10 md:mb-12">
-              <span className="font-mono text-[11px] uppercase tracking-[0.14em] text-[#FFB866] block mb-2.5">
+              <span className="font-mono text-xs uppercase tracking-[0.14em] text-[#FFB866] block mb-2.5">
                 03 / Operating Process
               </span>
               <h2

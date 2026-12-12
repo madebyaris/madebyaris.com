@@ -127,7 +127,7 @@ export default function ClientProjectsPage() {
           <div className="mt-12 grid grid-cols-1 md:grid-cols-3 rounded-2xl border border-[#E5E7EB] bg-white divide-y md:divide-y-0 md:divide-x divide-[#E5E7EB] overflow-hidden shadow-xs">
             {whatToCheck.map((item) => (
               <div key={item.title} className="p-6">
-                <span className="inline-block font-mono text-[11px] font-bold text-[#3A57FC] bg-[#EEF2FF] border border-[#DDE4FF] rounded px-2 py-0.5 mb-3">
+                <span className="inline-block font-mono text-xs font-bold text-[#3A57FC] bg-[#EEF2FF] border border-[#DDE4FF] rounded px-2 py-0.5 mb-3">
                   CHECK {item.code}
                 </span>
                 <h2 className="font-display text-base font-bold text-[#0B0C0E] mb-1.5">
@@ -150,7 +150,7 @@ export default function ClientProjectsPage() {
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <Reveal>
             <div className="max-w-2xl mb-10 md:mb-12">
-              <span className="font-mono text-[11px] uppercase tracking-[0.14em] text-[#FFB866] block mb-2.5">
+              <span className="font-mono text-xs uppercase tracking-[0.14em] text-[#FFB866] block mb-2.5">
                 02 / Client AI Architecture
               </span>
               <h2
@@ -176,7 +176,7 @@ export default function ClientProjectsPage() {
                     <span className="font-mono text-xs font-semibold text-[#FFB866]">
                       CASE {item.code}
                     </span>
-                    <span className="font-mono text-[10px] uppercase tracking-[0.12em] text-zinc-300 border border-white/15 bg-white/[0.06] rounded px-2 py-0.5">
+                    <span className="font-mono text-xs uppercase tracking-[0.12em] text-zinc-300 border border-white/15 bg-white/[0.06] rounded px-2 py-0.5">
                       NDA
                     </span>
                   </div>
@@ -185,13 +185,13 @@ export default function ClientProjectsPage() {
                   </h3>
                   <div className="space-y-4">
                     <div>
-                      <p className="font-mono text-[10px] uppercase tracking-[0.14em] text-zinc-400 mb-1">
+                      <p className="font-mono text-xs uppercase tracking-[0.14em] text-zinc-400 mb-1">
                         The problem
                       </p>
                       <p className="text-sm text-zinc-300 leading-relaxed">{item.problem}</p>
                     </div>
                     <div className="pt-4 border-t border-white/10">
-                      <p className="font-mono text-[10px] uppercase tracking-[0.14em] text-[#93A8FF] mb-1">
+                      <p className="font-mono text-xs uppercase tracking-[0.14em] text-[#93A8FF] mb-1">
                         What I built
                       </p>
                       <p className="text-sm text-zinc-200 leading-relaxed">{item.built}</p>

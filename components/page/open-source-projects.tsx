@@ -79,19 +79,19 @@ export function OpenSourceProjects({
                   <div className="flex items-start justify-between gap-4 mb-4">
                     <div className="min-w-0">
                       <div className="flex flex-wrap items-center gap-2 mb-1.5">
-                        <span className="font-mono text-[11px] font-bold text-[#3A57FC]">
+                        <span className="font-mono text-xs font-bold text-[#3A57FC]">
                           0{idx + 1}
                         </span>
-                        <span className="font-mono text-[11px] text-[#6B7280] truncate">
+                        <span className="font-mono text-xs text-[#6B7280] truncate">
                           {project.ownerLabel}/{project.repo}
                         </span>
                         {idx < 2 && (
-                          <span className="rounded bg-[#EEF2FF] border border-[#DDE4FF] px-1.5 py-0.5 font-mono text-[9.5px] font-semibold uppercase tracking-[0.08em] text-[#2944E0]">
+                          <span className="rounded bg-[#EEF2FF] border border-[#DDE4FF] px-1.5 py-0.5 font-mono text-xs font-semibold uppercase tracking-[0.08em] text-[#2944E0]">
                             Popular
                           </span>
                         )}
                         {project.repo === 'skills' && (
-                          <span className="rounded bg-[#FFF4E5] border border-[#FFD8A8] px-1.5 py-0.5 font-mono text-[9.5px] font-semibold uppercase tracking-[0.08em] text-[#B45309]">
+                          <span className="rounded bg-[#FFF4E5] border border-[#FFD8A8] px-1.5 py-0.5 font-mono text-xs font-semibold uppercase tracking-[0.08em] text-[#B45309]">
                             SEO · GEO · AEO
                           </span>
                         )}

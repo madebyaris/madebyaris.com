@@ -62,7 +62,7 @@ export function Footer() {
         {/* Top Row: Brand Identity + Live Studio Telemetry Card */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 pb-12 mb-12 border-b border-white/10 items-start">
           <div className="lg:col-span-7 flex flex-col gap-4">
-            <span className="font-mono text-[11px] uppercase tracking-[0.16em] text-[#FFB866]">
+            <span className="font-mono text-xs uppercase tracking-[0.16em] text-[#FFB866]">
               Founder-Led AI Development Agency · Indonesia (UTC+7)
             </span>
             <div className="flex items-center gap-4">
@@ -79,7 +79,7 @@ export function Footer() {
                 <h2 className="font-display text-3xl sm:text-4xl lg:text-[2.75rem] font-bold tracking-tighter text-white leading-none">
                   madebyaris
                 </h2>
-                <p className="font-mono text-[10.5px] uppercase tracking-[0.14em] text-[#93A8FF] mt-1">
+                <p className="font-mono text-xs uppercase tracking-[0.14em] text-[#93A8FF] mt-1">
                   Production AI · Full-Stack · GEO &amp; SEO
                 </p>
               </div>
@@ -93,23 +93,23 @@ export function Footer() {
           <div className="lg:col-span-5 lg:justify-self-end w-full lg:max-w-sm">
             <div className="rounded-2xl border border-white/10 bg-white/[0.03] p-5 sm:p-6 flex flex-col gap-4">
               <div className="flex items-center justify-between gap-3">
-                <span className="inline-flex items-center gap-2 rounded-full border border-emerald-400/25 bg-emerald-400/10 px-3 py-1 font-mono text-[11px] text-emerald-300">
+                <span className="inline-flex items-center gap-2 rounded-full border border-emerald-400/25 bg-emerald-400/10 px-3 py-1 font-mono text-xs text-emerald-300">
                   <span className="h-2 w-2 rounded-full bg-emerald-400 animate-pulse" />
                   Available for new builds
                 </span>
-                <span className="font-mono text-[10.5px] uppercase tracking-[0.12em] text-zinc-400">
+                <span className="font-mono text-xs uppercase tracking-[0.12em] text-zinc-400">
                   EU · UK · SG · ID
                 </span>
               </div>
 
               <div className="pt-3 border-t border-white/10 flex items-end justify-between gap-4">
                 <div>
-                  <p className="font-mono text-[10px] uppercase tracking-[0.14em] text-zinc-400 mb-1.5">
+                  <p className="font-mono text-xs uppercase tracking-[0.14em] text-zinc-400 mb-1.5">
                     Studio local time · WIB (UTC+7)
                   </p>
                   <LiveClock className="text-2xl sm:text-3xl text-white" />
                 </div>
-                <span className="font-mono text-[11px] text-[#FFB866] pb-0.5">
+                <span className="font-mono text-xs text-[#FFB866] pb-0.5">
                   24h reply
                 </span>
               </div>
@@ -120,7 +120,7 @@ export function Footer() {
         {/* Link Grid */}
         <div className="grid grid-cols-2 lg:grid-cols-12 gap-x-8 gap-y-10 pb-12">
           <div className="lg:col-span-2 flex flex-col gap-2.5">
-            <h3 className="font-mono text-[11px] font-semibold text-[#93A8FF] uppercase tracking-[0.14em] mb-1">
+            <h3 className="font-mono text-xs font-semibold text-[#93A8FF] uppercase tracking-[0.14em] mb-1">
               Navigation
             </h3>
             {navigationLinks.map((link) => (
@@ -135,7 +135,7 @@ export function Footer() {
           </div>
 
           <div className="lg:col-span-4 flex flex-col gap-2.5">
-            <h3 className="font-mono text-[11px] font-semibold text-[#93A8FF] uppercase tracking-[0.14em] mb-1">
+            <h3 className="font-mono text-xs font-semibold text-[#93A8FF] uppercase tracking-[0.14em] mb-1">
               Services
             </h3>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-2.5">
@@ -152,7 +152,7 @@ export function Footer() {
           </div>
 
           <div className="lg:col-span-2 flex flex-col gap-2.5">
-            <h3 className="font-mono text-[11px] font-semibold text-[#93A8FF] uppercase tracking-[0.14em] mb-1">
+            <h3 className="font-mono text-xs font-semibold text-[#93A8FF] uppercase tracking-[0.14em] mb-1">
               Profiles
             </h3>
             {socialLinks.map((link) => (
@@ -172,7 +172,7 @@ export function Footer() {
           <div className="col-span-2 lg:col-span-4">
             <div className="rounded-2xl border border-white/10 bg-white/[0.03] p-6 flex flex-col gap-4 h-full justify-between">
               <div>
-                <h3 className="font-mono text-[11px] font-semibold text-[#FFB866] uppercase tracking-[0.14em] mb-2">
+                <h3 className="font-mono text-xs font-semibold text-[#FFB866] uppercase tracking-[0.14em] mb-2">
                   Start a conversation
                 </h3>
                 <p className="text-sm text-zinc-300 leading-relaxed">

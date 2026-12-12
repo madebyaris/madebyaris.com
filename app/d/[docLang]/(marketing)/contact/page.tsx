@@ -92,7 +92,7 @@ export default function ContactPage() {
               <div className="rounded-md bg-[#111830] text-white p-6">
                 <div className="flex items-center gap-2 mb-4">
                   <span className="h-2 w-2 rounded-full bg-[#FF8800]" />
-                  <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-[#FFB866]">
+                  <span className="font-mono text-xs font-semibold uppercase tracking-[0.14em] text-[#FFB866]">
                     What happens next
                   </span>
                 </div>
@@ -110,14 +110,14 @@ export default function ContactPage() {
                     <span>You get a written plan with milestones before any code.</span>
                   </li>
                 </ol>
-                <p className="font-mono text-[11px] text-zinc-400 mt-5 pt-4 border-t border-white/10">
+                <p className="font-mono text-xs text-zinc-400 mt-5 pt-4 border-t border-white/10">
                   Urgent launch or outage? Mention it in your note.
                 </p>
               </div>
 
               {/* Direct Contact Details */}
               <div className="rounded-2xl border border-[#E5E7EB] bg-[#F8FAFC] p-6">
-                <h3 className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-[#4B5563] mb-5">
+                <h3 className="font-mono text-xs font-semibold uppercase tracking-[0.14em] text-[#4B5563] mb-5">
                   Other ways to reach me
                 </h3>
 
@@ -127,7 +127,7 @@ export default function ContactPage() {
                       <Mail className="w-4 h-4" />
                     </div>
                     <div>
-                      <p className="font-mono text-[10px] uppercase tracking-wider text-[#6B7280] mb-0.5">
+                      <p className="font-mono text-xs uppercase tracking-wider text-[#6B7280] mb-0.5">
                         Email
                       </p>
                       <Link
@@ -144,7 +144,7 @@ export default function ContactPage() {
                       <MapPin className="w-4 h-4" />
                     </div>
                     <div>
-                      <p className="font-mono text-[10px] uppercase tracking-wider text-[#6B7280] mb-0.5">
+                      <p className="font-mono text-xs uppercase tracking-wider text-[#6B7280] mb-0.5">
                         Base
                       </p>
                       <p className="text-sm text-[#0B0C0E] font-semibold">
@@ -158,7 +158,7 @@ export default function ContactPage() {
                       <Clock className="w-4 h-4" />
                     </div>
                     <div>
-                      <p className="font-mono text-[10px] uppercase tracking-wider text-[#6B7280] mb-0.5">
+                      <p className="font-mono text-xs uppercase tracking-wider text-[#6B7280] mb-0.5">
                         Working hours
                       </p>
                       <p className="text-sm text-[#0B0C0E] font-semibold">
@@ -171,7 +171,7 @@ export default function ContactPage() {
 
               {/* Public Profiles */}
               <div className="rounded-2xl border border-[#E5E7EB] bg-white p-6">
-                <h3 className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-[#4B5563] mb-4">
+                <h3 className="font-mono text-xs font-semibold uppercase tracking-[0.14em] text-[#4B5563] mb-4">
                   Check my background first
                 </h3>
                 <div className="flex flex-col gap-2">
@@ -217,7 +217,7 @@ export default function ContactPage() {
       <section className="w-full ahrefs-dark-band text-white py-16 md:py-24">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <div className="max-w-2xl mb-8">
-            <span className="font-mono text-[11px] uppercase tracking-[0.14em] text-[#FFB866] block mb-2">
+            <span className="font-mono text-xs uppercase tracking-[0.14em] text-[#FFB866] block mb-2">
               Timezone Overlap
             </span>
             <h2 className="font-display text-2xl sm:text-3xl font-bold text-white tracking-tight mb-2">
@@ -276,7 +276,7 @@ export default function ContactPage() {
               <Link
                 key={service.href}
                 href={service.href}
-                className="bg-white border border-[#E5E7EB] hover:border-[#3A57FC] hover:shadow-[0_20px_50px_-24px_rgba(58,87,252,0.22)] rounded-2xl p-6 md:p-7 transition-all group flex flex-col justify-between"
+                className="scope-entry group flex flex-col justify-between"
               >
                 <div>
                   <div className="flex items-center justify-between mb-5">
@@ -294,7 +294,7 @@ export default function ContactPage() {
                     {service.description}
                   </p>
                 </div>
-                <div className="mt-6 pt-4 border-t border-[#E5E7EB] flex items-center justify-between font-mono text-[11px] font-semibold uppercase tracking-[0.08em] text-[#0B0C0E]">
+                <div className="mt-6 pt-4 border-t border-[#E5E7EB] flex items-center justify-between font-mono text-xs font-semibold uppercase tracking-[0.08em] text-[#0B0C0E]">
                   <span className="group-hover:text-[#3A57FC] transition-colors">Read details</span>
                   <ArrowUpRight className="w-4 h-4 text-[#6B7280] group-hover:text-[#FF8800] transition-colors" />
                 </div>
