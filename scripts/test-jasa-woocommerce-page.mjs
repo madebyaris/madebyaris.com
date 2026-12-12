@@ -100,10 +100,10 @@ const jasaWpLang = jasaWp.match(/<html[^>]*\slang="([^"]+)"/)?.[1]
 if (jasaWpLang !== 'id') fail(`jasa-wordpress lang should stay id, got ${jasaWpLang}`)
 
 const sitemap = await fetch(`${BASE}/sitemap.xml`).then((r) => r.text())
-const urlCount = (sitemap.match(/<loc>/g) ?? []).length
-if (urlCount !== 113) fail(`sitemap should have 113 URLs, got ${urlCount}`)
-if (!sitemap.includes('<loc>https://madebyaris.com/services/wordpress/jasa-woocommerce</loc>')) {
-  fail('sitemap missing jasa-woocommerce loc')
+// Post count is dynamic; test:sitemap verifies the total against WordPress.
+for (const route of [ID_PATH, EN_PATH]) {
+  const loc = `<loc>https://madebyaris.com${route}</loc>`
+  if (sitemap.split(loc).length !== 2) fail(`expected exactly one sitemap entry for ${route}`)
 }
 if (!sitemap.includes('2026-10-26T03:00:00.000Z') && !sitemap.includes('2026-10-26T03:00:00Z')) {
   fail('sitemap missing jasa-woocommerce lastmod 2026-10-26T03:00:00Z')

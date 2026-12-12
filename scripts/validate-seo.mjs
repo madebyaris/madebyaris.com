@@ -70,6 +70,10 @@ const problems = []
 const report = (route, msg) => problems.push(`${route}: ${msg}`)
 
 const files = (await htmlFiles(appDir)).filter((f) => !/\/_(not-found|global-error)/.test(f))
+const routes = JSON.parse(await readFile(path.join(appDir, '../app-paths-manifest.json'), 'utf8'))
+const serviceLinks = new Set()
+const homepageLinks = new Set()
+const destinations = new Map()
 
 for (const file of files) {
   const route = routeOf(file)
@@ -79,17 +83,27 @@ for (const file of files) {
   const description = decode(html.match(/<meta name="description" content="([^"]*)"/)?.[1] ?? '')
   const canonical = html.match(/<link rel="canonical" href="([^"]*)"/)?.[1]
   const h1Count = (html.match(/<h1[\s>]/g) ?? []).length
+  const isErrorPage = /^\/d\/(en|id)\/blog\/not-found$/.test(route)
+  const noindex = /noindex/i.test(html.match(/<meta name="robots" content="([^"]*)"/)?.[1] ?? '')
+
+  for (const [, id] of html.matchAll(/href="\/contact#(request-[^"]+)"/g)) serviceLinks.add(id)
+  if (!isErrorPage && canonical) {
+    const path = new URL(canonical, PROD).pathname
+    destinations.set(path, new Set([...html.matchAll(/\sid="([^"]+)"/g)].map(match => match[1])))
+    if (path === '/') {
+      for (const [, href] of html.matchAll(/<a\b[^>]*\shref="(\/[^"]*)"/g)) homepageLinks.add(href)
+    }
+  }
 
   if (!title) report(route, 'missing <title>')
   else if (title.length > 60) report(route, `title ${title.length} chars: "${title}"`)
   if (!description) report(route, 'missing meta description')
-  else if (description.length < 70 || description.length > 160)
+  else if (!isErrorPage && (description.length < 70 || description.length > 160))
     report(route, `description ${description.length} chars`)
-  if (!canonical) report(route, 'missing canonical')
-  else if (!canonical.startsWith(PROD)) report(route, `canonical not on production host: ${canonical}`)
+  if (!canonical && !isErrorPage) report(route, 'missing canonical')
+  if (canonical && !canonical.startsWith(PROD)) report(route, `canonical not on production host: ${canonical}`)
   if (h1Count !== 1) report(route, `${h1Count} <h1> elements`)
-  if (/noindex/i.test(html.match(/<meta name="robots" content="([^"]*)"/)?.[1] ?? ''))
-    report(route, 'noindex')
+  if (isErrorPage !== noindex) report(route, isErrorPage ? 'missing noindex on error page' : 'noindex')
 
   const blocks = [...html.matchAll(/<script type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)].map((m) => m[1])
   if (!blocks.length) report(route, 'no JSON-LD')
@@ -138,7 +152,17 @@ for (const file of files) {
   for (const [id, n] of Object.entries(counts)) if (n > 1) report(route, `@id ${id} is defined ${n} times`)
 }
 
-console.log(`Checked ${files.length} prerendered pages`)
+for (const href of homepageLinks) {
+  const { pathname, hash } = new URL(href, PROD)
+  if (routes[`${pathname}/route`]) continue
+  const anchors = destinations.get(pathname)
+  if (!anchors) report('/', `no prerendered destination for ${href}`)
+  else if (hash && !anchors.has(hash.slice(1))) report('/', `missing anchor for ${href}`)
+}
+for (const id of serviceLinks) {
+  if (!destinations.get('/contact')?.has(id)) report('/contact', `missing service anchor #${id}`)
+}
+console.log(`Checked ${files.length} prerendered pages, ${homepageLinks.size} homepage links and ${serviceLinks.size} service links`)
 if (problems.length) {
   console.log(`\n${problems.length} problems:\n${problems.map((p) => `  - ${p}`).join('\n')}`)
   process.exit(1)
