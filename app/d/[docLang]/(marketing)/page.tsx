@@ -362,31 +362,31 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* ================================================================
-          BAND 2: AHREFS PITCH-BLACK FRAME + CRISP WHITE CAPABILITY SHEET
-          ================================================================ */}
       <section
-        className="w-full bg-[#050608] py-14 md:py-20"
+        className="w-full bg-white py-12 lg:bg-[#050608] lg:py-20"
         aria-labelledby="home-capabilities"
       >
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
-          <div className="rounded-2xl bg-white text-[#0B0C0E] p-6 sm:p-8 md:p-12 shadow-2xl">
+          <div className="bg-white text-[#0B0C0E] lg:rounded-2xl lg:p-12 lg:shadow-2xl">
             <Reveal>
-              <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10 md:mb-12 pb-8 border-b border-[#E5E7EB]">
+              <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 lg:mb-12 pb-6 lg:pb-8 border-b border-[#E5E7EB]">
                 <div className="max-w-2xl">
-                  <span className="section-index block mb-2">01 / Agency Capabilities</span>
+                  <span className="section-index hidden lg:block mb-2">01 / Agency Capabilities</span>
                   <h2
                     id="home-capabilities"
                     className="font-display text-3xl sm:text-4xl md:text-[2.75rem] font-bold leading-[1.08] tracking-tight text-[#0B0C0E]"
                   >
-                    Your AI engineering agency
-                    <br />
-                    built for production and search
+                    <span className="lg:hidden">What I can help with</span>
+                    <span className="hidden lg:block">
+                      Your AI engineering agency
+                      <br />
+                      built for production and search
+                    </span>
                   </h2>
                 </div>
                 <Link
                   href="/services"
-                  className="group inline-flex items-center gap-2 text-sm font-bold text-[#3A57FC] hover:text-[#FF8800] transition-colors shrink-0"
+                  className="group hidden lg:inline-flex items-center gap-2 text-sm font-bold text-[#3A57FC] hover:text-[#FF8800] transition-colors shrink-0"
                 >
                   <span>Compare all services</span>
                   <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
@@ -395,6 +395,9 @@ export default function HomePage() {
             </Reveal>
 
             <AgencyCapabilityShowcase />
+            <Link href="/services" className="mt-6 inline-flex min-h-11 items-center gap-2 font-semibold text-[#2944E0] lg:hidden">
+              Compare all services <ArrowRight aria-hidden="true" className="size-4" />
+            </Link>
           </div>
         </div>
       </section>

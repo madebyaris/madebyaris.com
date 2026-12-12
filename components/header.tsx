@@ -92,13 +92,17 @@ export function Header() {
   }
 
   useEffect(() => {
-    if (isOpen) {
-      document.body.style.overflow = 'hidden'
-    } else {
-      document.body.style.overflow = 'unset'
+    if (!isOpen) return
+    const previousOverflow = document.body.style.overflow
+    const desktop = window.matchMedia('(min-width: 64rem)')
+    const closeOnDesktop = () => {
+      if (desktop.matches) setIsOpen(false)
     }
+    desktop.addEventListener('change', closeOnDesktop)
+    document.body.style.overflow = 'hidden'
     return () => {
-      document.body.style.overflow = 'unset'
+      desktop.removeEventListener('change', closeOnDesktop)
+      document.body.style.overflow = previousOverflow
     }
   }, [isOpen])
 
@@ -204,7 +208,7 @@ export function Header() {
           <nav
             aria-label="Primary navigation"
             className={cn(
-              'hidden md:flex items-center gap-x-7 text-[13.5px] font-medium',
+              'hidden lg:flex items-center gap-x-7 text-[13.5px] font-medium',
               useCobaltChrome ? 'text-white/90' : 'text-[#4B5563]'
             )}
           >
@@ -256,7 +260,7 @@ export function Header() {
           </nav>
 
           {/* Right Action Area */}
-          <div className="hidden md:flex items-center gap-3.5 shrink-0">
+          <div className="hidden lg:flex items-center gap-3.5 shrink-0">
             <span
               className={cn(
                 'hidden lg:inline-flex items-center gap-2 font-mono text-[11px]',
@@ -283,7 +287,7 @@ export function Header() {
           {/* Mobile Menu Button */}
           <button
             className={cn(
-              'md:hidden p-2 rounded-md border transition-colors',
+              'lg:hidden p-2 rounded-md border transition-colors',
               useCobaltChrome
                 ? 'border-white/30 bg-white/10 text-white hover:bg-white/20'
                 : 'border-[#E5E7EB] bg-white text-[#0B0C0E] hover:bg-[#F8FAFC]'

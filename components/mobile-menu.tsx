@@ -33,7 +33,7 @@ export default function MobileMenu({
   return (
     <AnimatePresence>
       {isOpen && (
-        <div className="md:hidden fixed inset-0 min-h-screen w-screen z-50">
+        <div className="lg:hidden fixed inset-0 min-h-screen w-screen z-50">
           <motion.div
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
