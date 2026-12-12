@@ -368,6 +368,7 @@ export default function HomePage() {
       >
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <div className="bg-white text-[#0B0C0E] lg:rounded-2xl lg:p-12 lg:shadow-2xl">
+            <Reveal>
               <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 lg:mb-12 pb-6 lg:pb-8 border-b border-[#E5E7EB]">
                 <div className="max-w-2xl">
                   <span className="section-index hidden lg:block mb-2">01 / Agency Capabilities</span>
@@ -391,6 +392,7 @@ export default function HomePage() {
                   <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
                 </Link>
               </div>
+            </Reveal>
 
             <AgencyCapabilityShowcase />
             <Link href="/services" className="mt-6 inline-flex min-h-11 items-center gap-2 font-semibold text-[#2944E0] lg:hidden">

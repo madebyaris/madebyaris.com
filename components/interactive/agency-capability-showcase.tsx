@@ -183,10 +183,9 @@ function DesktopServices() {
           return (
             <div
               key={item.id}
-              className={`relative py-5 pl-5 transition-colors cursor-pointer ${
+              className={`relative py-5 pl-5 transition-colors ${
                 isActive ? 'bg-white' : 'hover:bg-[#F9FAFB]'
               }`}
-              onClick={() => setActiveId(item.id)}
             >
               {/* Signature Ahrefs Orange Active Vertical Left Bar */}
               {isActive && (
@@ -197,26 +196,26 @@ function DesktopServices() {
                 />
               )}
 
-              <button
-                type="button"
-                aria-expanded={isActive}
-                aria-controls="capability-panel"
-                onClick={() => setActiveId(item.id)}
-                className="w-full text-left focus-visible:outline-2 focus-visible:outline-[#3A57FC]"
-              >
-                <h3
-                  className={`font-display text-lg sm:text-xl font-bold tracking-tight transition-colors ${
+              <h3>
+                <button
+                  type="button"
+                  id={`service-${item.id}`}
+                  aria-expanded={isActive}
+                  aria-disabled={isActive}
+                  aria-controls={`summary-${item.id}`}
+                  onClick={() => setActiveId(item.id)}
+                  className={`w-full cursor-pointer text-left font-display text-lg sm:text-xl font-bold tracking-tight transition-colors ${
                     isActive ? 'text-[#0B0C0E]' : 'text-[#6B7280] hover:text-[#0B0C0E]'
                   }`}
                 >
                   {item.title}
-                </h3>
-              </button>
+                </button>
+              </h3>
 
-              {isActive && (
+              <div id={`summary-${item.id}`} hidden={!isActive}>
                 <motion.div
-                  initial={reduced ? false : { opacity: 0, y: 4 }}
-                  animate={{ opacity: 1, y: 0 }}
+                  initial={false}
+                  animate={isActive || reduced ? { opacity: 1, y: 0 } : { opacity: 0, y: 4 }}
                   transition={{ duration: 0.22 }}
                   className="mt-2.5"
                 >
@@ -240,14 +239,14 @@ function DesktopServices() {
                     </Link>
                   </div>
                 </motion.div>
-              )}
+              </div>
             </div>
           )
         })}
       </div>
 
       {/* Right 7 cols: Signature Ahrefs Gradient Showcase Stage */}
-      <div id="capability-panel" className="lg:col-span-7 flex">
+      <div role="region" aria-labelledby={`service-${active.id}`} className="lg:col-span-7 flex">
         <div className="w-full rounded-2xl p-5 sm:p-7 bg-gradient-to-br from-[#8B5CF6] via-[#5B6CFF] to-[#3A57FC] text-white flex flex-col justify-between shadow-xl">
           <div className="flex items-center justify-between gap-3 mb-4">
             <span className="font-mono text-[11px] uppercase tracking-[0.14em] text-white/90">
