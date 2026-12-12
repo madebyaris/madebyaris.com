@@ -1,9 +1,9 @@
 'use client'
 
-import { useRef, useState, useTransition } from 'react'
+import { useRef, useState, useSyncExternalStore, useTransition } from 'react'
 import { useSearchParams } from 'next/navigation'
 import { sendContactEmail } from '@/app/actions/contact'
-import { contactServices } from '@/lib/contact-services'
+import { contactServices, serviceAnchor } from '@/lib/contact-services'
 import {
   ArrowUpRight,
   CheckCircle2,
@@ -18,26 +18,26 @@ import {
 } from '@/components/reui/alert'
 
 const fieldClass =
-  'flex w-full rounded-lg border border-[#D1D5DB] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0B0C0E] placeholder:text-[#9CA3AF] transition-colors focus:border-[#3A57FC] focus:bg-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#3A57FC]/20 disabled:cursor-not-allowed disabled:opacity-50'
+  'flex w-full rounded-md border border-[#BAC1CE] bg-white px-4 py-3 text-base text-[#0B0C0E] placeholder:text-[#687183] transition-colors focus:border-[#3A57FC] focus:bg-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#3A57FC]/20 disabled:cursor-not-allowed disabled:opacity-50'
 const labelClass =
-  'block font-mono text-[11px] font-medium uppercase tracking-[0.12em] text-[#4B5563]'
+  'block text-sm font-semibold text-[#151A27]'
 
-const QUICK_PICKS = [
-  { id: 'ai-implementation', title: 'AI System / Pilot', hint: 'Agents, MCP, evals' },
-  { id: 'geo-aeo', title: 'GEO & AI Snapshot', hint: 'RankMySEO audit' },
-  { id: 'product', title: 'Product / SaaS Build', hint: 'Next.js, Rust, APIs' },
-  { id: 'cursor-mentoring', title: 'Cursor Mentoring', hint: 'Rules & PR review' },
-] as const
+function subscribeToFragment(notify: () => void) {
+  window.addEventListener('hashchange', notify)
+  return () => window.removeEventListener('hashchange', notify)
+}
 
 export function ContactForm() {
   const formRef = useRef<HTMLFormElement>(null)
   const searchParams = useSearchParams()
-  const requested = searchParams.get('service')
-  const initialService = contactServices.some((s) => s.id === requested)
-    ? requested!
-    : 'ai-implementation'
+  const hash = useSyncExternalStore(subscribeToFragment, () => window.location.hash, () => '')
+  // Keep published links with ?service= working.
+  const initialService = contactServices.find(s => `#${serviceAnchor(s.id)}` === hash)?.id
+    ?? contactServices.find(s => s.id === searchParams.get('service'))?.id
+    ?? 'ai-implementation'
 
-  const [selectedService, setSelectedService] = useState<string>(initialService)
+  const [choice, setChoice] = useState<{ from: string; value: string } | null>(null)
+  const selectedService = choice?.from === initialService ? choice.value : initialService
   const [error, setError] = useState<string | null>(null)
   const [success, setSuccess] = useState(false)
   const [isPending, startTransition] = useTransition()
@@ -56,51 +56,12 @@ export function ContactForm() {
 
       setSuccess(true)
       formRef.current?.reset()
-      setSelectedService(initialService)
+      setChoice(null)
     })
   }
 
   return (
     <form ref={formRef} action={handleSubmit} className="space-y-6">
-      {/* Quick-pick track chips */}
-      <div className="space-y-2.5">
-        <span className={labelClass}>Quick select track</span>
-        <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
-          {QUICK_PICKS.map((item) => {
-            const active = selectedService === item.id
-            return (
-              <button
-                key={item.id}
-                type="button"
-                onClick={() => setSelectedService(item.id)}
-                className={`text-left rounded-xl border px-3.5 py-3 transition-all cursor-pointer ${
-                  active
-                    ? 'border-[#3A57FC] bg-[#3A57FC] text-white shadow-[0_10px_24px_-12px_rgba(58,87,252,0.55)]'
-                    : 'border-[#E5E7EB] bg-[#F8FAFC] text-[#0B0C0E] hover:border-[#3A57FC]/50 hover:bg-white'
-                }`}
-              >
-                <div className="flex items-center justify-between gap-2">
-                  <span className="font-display text-sm font-semibold">{item.title}</span>
-                  <span
-                    className={`h-2 w-2 rounded-full ${
-                      active ? 'bg-[#FF8800]' : 'bg-[#D1D5DB]'
-                    }`}
-                  />
-                </div>
-                <p
-                  className={`mt-0.5 font-mono text-[11px] ${
-                    active ? 'text-white/80' : 'text-[#6B7280]'
-                  }`}
-                >
-                  {item.hint}
-                </p>
-              </button>
-            )
-          })}
-        </div>
-      </div>
-
-      {/* Full service selector (synced with quick picks + supports all 16 deep-linked IDs) */}
       <div className="space-y-2">
         <label htmlFor="service" className={labelClass}>
           What do you need?
@@ -110,9 +71,9 @@ export function ContactForm() {
             id="service"
             name="service"
             value={selectedService}
-            onChange={(e) => setSelectedService(e.target.value)}
+            onChange={(e) => setChoice({ from: initialService, value: e.target.value })}
             required
-            className={`${fieldClass} h-11 appearance-none pr-10 cursor-pointer`}
+            className={`${fieldClass} h-13 appearance-none pr-10 cursor-pointer`}
           >
             <option value="" disabled>
               Pick the closest one
@@ -194,7 +155,7 @@ export function ContactForm() {
         <button
           type="submit"
           disabled={isPending}
-          className="inline-flex items-center justify-center gap-2 rounded-md bg-[#FF8800] hover:bg-[#E67600] text-white font-bold px-6 py-3.5 text-sm shadow-[0_12px_28px_-10px_rgba(255,136,0,0.45)] transition-all hover:-translate-y-0.5 disabled:pointer-events-none disabled:opacity-50 cursor-pointer group"
+          className="inline-flex items-center justify-center gap-2 rounded-md bg-[#2944E0] hover:bg-[#142998] text-white font-bold px-6 py-3.5 text-sm transition-all hover:-translate-y-0.5 disabled:pointer-events-none disabled:opacity-50 cursor-pointer group"
         >
           {isPending ? (
             <>

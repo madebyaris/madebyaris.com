@@ -181,6 +181,7 @@ export default function JasaWooCommercePage() {
       </nav>
 
       <PageHero
+        visual={<HeroImage src="/images/services/wordpress.jpg" alt="Ilustrasi tata letak toko online WooCommerce yang sedang disiapkan, dengan ikon keranjang belanja dan checkout" />}
         eyebrow={{ icon: <ShoppingCart className="w-3.5 h-3.5" />, label: 'Jasa WooCommerce developer Indonesia' }}
         title="Jasa pembuatan website ecommerce dengan WooCommerce,"
         accent="dites di staging dulu"
@@ -211,12 +212,7 @@ export default function JasaWooCommercePage() {
         </p>
       </PageHero>
 
-      <HeroImage
-        src="/images/services/wordpress.jpg"
-        alt="Ilustrasi tata letak toko online WooCommerce yang sedang disiapkan, dengan ikon keranjang belanja dan checkout"
-      />
-
-      <section className="mb-16 max-w-3xl mx-auto">
+      <section className="mb-16 scope-intro">
         <h2 className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-4">
           Kapan toko online kamu butuh developer WooCommerce
         </h2>
@@ -242,7 +238,7 @@ export default function JasaWooCommercePage() {
           {workItems.map((item) => (
             <div
               key={item.title}
-              className="rounded-2xl border border-[#E5E7EB] bg-white hover:border-[#3A57FC] hover:shadow-[0_20px_50px_-24px_rgba(58,87,252,0.22)] transition-all p-6 md:p-7"
+              className="scope-entry"
             >
               <h3 className="font-display font-semibold text-[#0B0C0E] mb-2">{item.title}</h3>
               <div className="text-sm text-[#4B5563] leading-relaxed">{item.body}</div>
@@ -276,7 +272,7 @@ export default function JasaWooCommercePage() {
         </div>
       </section>
 
-      <section className="mb-16 max-w-3xl mx-auto" aria-labelledby="toko-lambat">
+      <section className="mb-16 scope-intro" aria-labelledby="toko-lambat">
         <h2 id="toko-lambat" className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-4">
           Toko WooCommerce lambat: yang saya cek dulu
         </h2>
@@ -319,7 +315,7 @@ export default function JasaWooCommercePage() {
         </div>
       </section>
 
-      <section className="mb-16 max-w-3xl mx-auto">
+      <section className="mb-16 scope-intro">
         <h2 className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-4">
           Contoh toko yang pernah saya kerjakan
         </h2>

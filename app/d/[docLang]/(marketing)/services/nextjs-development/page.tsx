@@ -247,7 +247,7 @@ export default function NextjsDevelopmentPage() {
         </p>
       </PageHero>
 
-      <section className="mb-16 max-w-3xl mx-auto">
+      <section className="mb-16 scope-intro">
         <span className="section-index block mb-2">Direct engineering</span>
         <h2 className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-4">
           What happens when you hire a Next.js developer like me
@@ -314,7 +314,7 @@ export default function NextjsDevelopmentPage() {
           {outcomes.map((item) => (
             <div
               key={item.title}
-              className="rounded-2xl border border-[#E5E7EB] bg-white hover:border-[#3A57FC] hover:shadow-[0_20px_50px_-24px_rgba(58,87,252,0.22)] transition-all p-6 md:p-7 group"
+              className="scope-entry group"
             >
               <div className="p-3 bg-[#EEF2FF] text-[#3A57FC] rounded-xl w-fit mb-4 group-hover:bg-[#3A57FC] group-hover:text-white transition-colors">
                 <item.icon className="w-5 h-5" />
@@ -340,7 +340,7 @@ export default function NextjsDevelopmentPage() {
           {processSteps.map((step, index) => (
             <div
               key={step.title}
-              className="rounded-2xl border border-[#E5E7EB] bg-[#F8FAFC] hover:bg-white hover:border-[#3A57FC] hover:shadow-[0_20px_50px_-24px_rgba(58,87,252,0.22)] transition-all p-6"
+              className="scope-entry"
             >
               <div className="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-[#0B0C0E] text-[#FFB866] font-mono text-xs font-bold mb-4">
                 {String(index + 1).padStart(2, '0')}
@@ -371,7 +371,7 @@ export default function NextjsDevelopmentPage() {
           {engagementOptions.map((option) => (
             <div
               key={option.title}
-              className="rounded-2xl border border-[#E5E7EB] bg-white hover:border-[#3A57FC] hover:shadow-[0_20px_50px_-24px_rgba(58,87,252,0.22)] transition-all p-6 md:p-7"
+              className="scope-entry"
             >
               <h3 className="font-display font-bold text-[#0B0C0E] mb-2">{option.title}</h3>
               <p className="text-sm text-[#4B5563] leading-relaxed">{option.description}</p>
@@ -413,7 +413,7 @@ export default function NextjsDevelopmentPage() {
             <Link
               key={service.title}
               href={service.href}
-              className="block rounded-2xl border border-[#E5E7EB] bg-white hover:border-[#3A57FC] hover:shadow-[0_20px_50px_-24px_rgba(58,87,252,0.22)] transition-all p-6 md:p-7 group h-full"
+              className="block scope-entry group h-full"
             >
               <div className="flex items-start gap-4">
                 <div className="p-3 bg-[#EEF2FF] text-[#3A57FC] rounded-xl group-hover:bg-[#3A57FC] group-hover:text-white transition-colors shrink-0">

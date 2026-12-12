@@ -67,40 +67,31 @@ export function OpenSourceProjects({
       {/* Symmetrical 3-col architectural bento: 6 public repos in 2 balanced rows */}
       <StaggerGroup className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
         {projects.map((project, idx) => {
-          const isFlagship = idx < 3
-
           return (
             <StaggerItem key={`${project.ownerLabel}/${project.repo}`} className="h-full">
               <Link
                 href={project.repoUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="group relative flex flex-col justify-between h-full rounded-2xl border border-[#E5E7EB] bg-white hover:border-[#3A57FC] hover:shadow-[0_20px_50px_-24px_rgba(58,87,252,0.28)] p-6 md:p-7 transition-all overflow-hidden"
+                className="group relative flex flex-col justify-between h-full scope-entry"
               >
-                {isFlagship && (
-                  <span
-                    aria-hidden="true"
-                    className="absolute inset-x-0 top-0 h-[3px] bg-gradient-to-r from-[#3A57FC] via-[#6366F1] to-[#FF8800]"
-                  />
-                )}
-
                 <div>
                   <div className="flex items-start justify-between gap-4 mb-4">
                     <div className="min-w-0">
                       <div className="flex flex-wrap items-center gap-2 mb-1.5">
-                        <span className="font-mono text-[11px] font-bold text-[#3A57FC]">
+                        <span className="font-mono text-xs font-bold text-[#3A57FC]">
                           0{idx + 1}
                         </span>
-                        <span className="font-mono text-[11px] text-[#6B7280] truncate">
+                        <span className="font-mono text-xs text-[#6B7280] truncate">
                           {project.ownerLabel}/{project.repo}
                         </span>
                         {idx < 2 && (
-                          <span className="rounded bg-[#EEF2FF] border border-[#DDE4FF] px-1.5 py-0.5 font-mono text-[9.5px] font-semibold uppercase tracking-[0.08em] text-[#2944E0]">
+                          <span className="rounded bg-[#EEF2FF] border border-[#DDE4FF] px-1.5 py-0.5 font-mono text-xs font-semibold uppercase tracking-[0.08em] text-[#2944E0]">
                             Popular
                           </span>
                         )}
                         {project.repo === 'skills' && (
-                          <span className="rounded bg-[#FFF4E5] border border-[#FFD8A8] px-1.5 py-0.5 font-mono text-[9.5px] font-semibold uppercase tracking-[0.08em] text-[#B45309]">
+                          <span className="rounded bg-[#FFF4E5] border border-[#FFD8A8] px-1.5 py-0.5 font-mono text-xs font-semibold uppercase tracking-[0.08em] text-[#B45309]">
                             SEO · GEO · AEO
                           </span>
                         )}
@@ -110,7 +101,7 @@ export function OpenSourceProjects({
                       </h3>
                     </div>
 
-                    <div className="flex h-9 w-9 items-center justify-center rounded-lg border border-[#E5E7EB] bg-[#F8FAFC] text-[#4B5563] shrink-0 group-hover:border-[#3A57FC] group-hover:bg-[#3A57FC] group-hover:text-white transition-all">
+                    <div className="flex h-9 w-9 items-center justify-center rounded-lg border border-[#E5E7EB] bg-white text-[#4B5563] shrink-0 group-hover:border-[#3A57FC] group-hover:bg-[#3A57FC] group-hover:text-white transition-all">
                       <ArrowUpRight className="w-4 h-4 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
                     </div>
                   </div>
@@ -121,7 +112,7 @@ export function OpenSourceProjects({
                 </div>
 
                 <div className="flex items-center justify-between gap-3 pt-4 border-t border-[#E5E7EB] font-mono text-xs">
-                  <span className="inline-flex items-center gap-2 px-2.5 py-1 rounded-md bg-[#F8FAFC] border border-[#E5E7EB] text-[#1F2937] font-medium">
+                  <span className="inline-flex items-center gap-2 px-2.5 py-1 rounded-md bg-white border border-[#E5E7EB] text-[#1F2937] font-medium">
                     <span
                       className={`h-2 w-2 rounded-full ${
                         STACK_DOT[project.stack] ?? 'bg-[#3A57FC]'

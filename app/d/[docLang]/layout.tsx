@@ -81,7 +81,7 @@ export default async function DocumentLangLayout({
   }
 
   return (
-    <html lang={docLang} suppressHydrationWarning>
+    <html lang={docLang} data-scroll-behavior="smooth" suppressHydrationWarning>
       <body suppressHydrationWarning className={documentBodyClassName()}>
         <SiteChrome>{children}</SiteChrome>
       </body>

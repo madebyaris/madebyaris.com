@@ -216,6 +216,7 @@ export default function WordPressMigrationPage() {
       </nav>
 
       <PageHero
+        visual={<HeroImage src="/images/services/wordpress.jpg" alt="Illustration of a WordPress hosting and domain migration with zero downtime and verified 301 redirects" />}
         eyebrow={{ icon: <Truck className="w-3.5 h-3.5" />, label: 'Moving a WordPress site' }}
         title="WordPress migration service"
         accent="planned around your SEO"
@@ -247,9 +248,7 @@ export default function WordPressMigrationPage() {
         </p>
       </PageHero>
 
-      <HeroImage src="/images/services/wordpress.jpg" alt="Illustration of a WordPress hosting and domain migration with zero downtime and verified 301 redirects" />
-
-      <section className="mb-16 max-w-3xl mx-auto">
+      <section className="mb-16 scope-intro">
         <h2 className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-4">
           What my WordPress migration service covers
         </h2>
@@ -279,7 +278,7 @@ export default function WordPressMigrationPage() {
           {migrationTypes.map((item) => (
             <div
               key={item.title}
-              className="rounded-2xl border border-[#E5E7EB] bg-white hover:border-[#3A57FC] hover:shadow-[0_20px_50px_-24px_rgba(58,87,252,0.22)] transition-all p-6 md:p-7 group"
+              className="scope-entry group"
             >
               <div className="p-3 bg-[#EEF2FF] text-[#3A57FC] rounded-xl w-fit mb-4 group-hover:bg-[#3A57FC] group-hover:text-white transition-colors">
                 <item.icon className="w-5 h-5" />
@@ -324,7 +323,7 @@ export default function WordPressMigrationPage() {
         </div>
       </section>
 
-      <section className="mb-16 max-w-3xl mx-auto" aria-labelledby="nextjs">
+      <section className="mb-16 scope-intro" aria-labelledby="nextjs">
         <h2 id="nextjs" className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-4">
           WordPress to Next.js migration
         </h2>
@@ -424,7 +423,7 @@ export default function WordPressMigrationPage() {
             <Link
               key={item.href}
               href={item.href}
-              className="block rounded-2xl border border-[#E5E7EB] bg-white hover:border-[#3A57FC] hover:shadow-[0_20px_50px_-24px_rgba(58,87,252,0.22)] transition-all p-6 md:p-7 group"
+              className="block scope-entry group"
             >
               <h3 className="font-display font-semibold text-[#0B0C0E] group-hover:text-[#3A57FC] transition-colors mb-1.5 flex items-center justify-between gap-3">
                 {item.title}

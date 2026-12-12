@@ -28,7 +28,7 @@ const INNER_COBALT_HERO_ROUTES = new Set([
   '/terms-of-service',
 ])
 
-function normalizePathname(pathname: string | null): string {
+export function normalizePathname(pathname: string | null): string {
   if (!pathname) return '/'
   // Strip internal /d/en or /d/id prefix if present in pathname
   const stripped = pathname.replace(/^\/d\/(en|id)(?=\/|$)/, '') || '/'

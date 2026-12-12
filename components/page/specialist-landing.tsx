@@ -151,12 +151,12 @@ export function SpecialistLanding(props: SpecialistLandingProps) {
               {props.signsTitle}
             </h2>
           </div>
-          <div className="lg:col-span-8 rounded-2xl border border-[#E5E7EB] bg-[#F8FAFC] p-6 md:p-8">
-            <ul className="space-y-3.5">
+          <div className="lg:col-span-8 border-t-2 border-[#111830]">
+            <ul className="divide-y divide-[#CED4E0]">
               {props.signs.map((item) => (
                 <li
                   key={item}
-                  className="flex items-start gap-3 text-sm sm:text-base text-[#1F2937] leading-relaxed"
+                  className="py-4 flex items-start gap-3 text-sm sm:text-base text-[#1F2937] leading-relaxed"
                 >
                   <span className="mt-1 flex h-5 w-5 shrink-0 items-center justify-center rounded-md bg-[#EEF2FF] text-[#3A57FC]">
                     <Check strokeWidth={2.5} className="w-3.5 h-3.5" />
@@ -184,7 +184,7 @@ export function SpecialistLanding(props: SpecialistLandingProps) {
           {props.offers.map((item, idx) => (
             <div
               key={item.title}
-              className="rounded-2xl border border-[#E5E7EB] bg-white hover:border-[#3A57FC] hover:shadow-[0_20px_50px_-24px_rgba(58,87,252,0.25)] transition-all p-6 md:p-7 flex flex-col justify-between"
+              className="scope-entry flex flex-col justify-between"
             >
               <div>
                 <span className="font-mono text-xs font-bold text-[#3A57FC] bg-[#EEF2FF] border border-[#DDE4FF] rounded-md px-2 py-0.5 inline-block mb-3">

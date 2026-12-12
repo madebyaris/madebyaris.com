@@ -1,3 +1,4 @@
+import { StackDrawing } from './stack-drawing'
 import type { ReactNode } from 'react'
 
 interface PageHeroProps {
@@ -5,6 +6,7 @@ interface PageHeroProps {
   title: ReactNode
   accent?: ReactNode
   children?: ReactNode
+  visual?: ReactNode
   actions?: ReactNode
   variant?: 'card' | 'cobalt' | 'obsidian'
   breadcrumb?: ReactNode
@@ -16,6 +18,7 @@ export function PageHero({
   title,
   accent,
   children,
+  visual,
   actions,
   variant = 'card',
   breadcrumb,
@@ -23,6 +26,8 @@ export function PageHero({
 }: PageHeroProps) {
   const isObsidian = variant === 'obsidian'
   const isRailBreakout = variant === 'card'
+
+  const artwork = visual ?? (actions && eyebrow?.icon && <StackDrawing icon={eyebrow.icon} />)
 
   return (
     <section
@@ -34,80 +39,38 @@ export function PageHero({
           : 'w-full'
       }`}
     >
-      {isObsidian ? (
-        <>
-          <div
-            aria-hidden="true"
-            className="pointer-events-none absolute -left-24 bottom-0 h-80 w-80 rounded-full bg-[radial-gradient(circle,rgba(255,136,0,0.22)_0%,transparent_70%)] blur-2xl"
-          />
-          <div
-            aria-hidden="true"
-            className="pointer-events-none absolute -right-24 -top-24 h-96 w-96 rounded-full bg-[radial-gradient(circle,rgba(58,87,252,0.32)_0%,transparent_70%)] blur-2xl"
-          />
-        </>
-      ) : (
-        <>
-          <div
-            aria-hidden="true"
-            className="pointer-events-none absolute -right-16 top-4 h-96 w-96 rounded-full bg-[radial-gradient(circle,rgba(255,136,0,0.20)_0%,transparent_70%)] blur-2xl"
-          />
-          <div
-            aria-hidden="true"
-            className="pointer-events-none absolute -left-24 bottom-0 h-72 w-72 rounded-full bg-[radial-gradient(circle,rgba(255,255,255,0.10)_0%,transparent_70%)] blur-2xl"
-          />
-        </>
-      )}
-
-      <div className="page-hero-inner relative z-10 max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10 pt-10 sm:pt-14 pb-14 md:pb-20">
-        {breadcrumb && <div className="mb-6">{breadcrumb}</div>}
-
-        {eyebrow && (
-          <div
-            className={`inline-flex items-center gap-2 rounded-md px-3.5 py-1.5 mb-6 ${
-              isObsidian ? 'bg-[#3A57FC] text-white' : 'bg-[#0B0C0E] text-white'
-            }`}
-          >
-            {eyebrow.icon && (
-              <span className="[&_svg]:text-[#FFB866] [&_svg]:w-3.5 [&_svg]:h-3.5 flex items-center">
-                {eyebrow.icon}
-              </span>
+      <div className="page-hero-inner max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10 pt-10 sm:pt-14 pb-12 md:pb-18">
+        {breadcrumb && <div className="mb-8">{breadcrumb}</div>}
+        <div className={artwork ? 'grid items-center gap-8 lg:grid-cols-[1.55fr_1fr] lg:gap-12' : 'max-w-4xl'}>
+          <div className="min-w-0">
+            {eyebrow && (
+              <div className="flex items-center gap-3 mb-5 text-sm font-medium">
+                {eyebrow.icon && (!actions || visual) ? (
+                  <span aria-hidden="true" className="text-[#FFCA85]">{eyebrow.icon}</span>
+                ) : (
+                  <span className="w-7 h-0.5 bg-[#FFAC51] shrink-0" />
+                )}
+                {eyebrow.label}
+              </div>
             )}
-            <span className="font-mono text-[11px] font-semibold tracking-[0.12em] uppercase text-white">
-              {eyebrow.label}
-            </span>
-          </div>
-        )}
-
-        <h1 className="font-display leading-[1.03] text-4xl sm:text-5xl lg:text-[4rem] font-bold text-white tracking-[-0.03em] mb-7 max-w-4xl">
-          {title}
-          {accent && (
-            <>
-              {' '}
-              <span
-                className={`block mt-1 ${
-                  isObsidian ? 'text-[#93A8FF]' : 'text-white/85'
-                }`}
-              >
-                {accent}
-              </span>
-            </>
-          )}
-        </h1>
-
-        {(children || actions) && (
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+            <h1 className="text-[clamp(2.125rem,4.6vw,3.8rem)] text-balance leading-[1.04] font-bold tracking-[-0.045em] [overflow-wrap:anywhere]">
+              {title}
+              {accent && (
+                <>
+                  {' '}
+                  <span className={isObsidian ? 'text-[#A6BCFF]' : 'text-[#E1E9FF]'}>{accent}</span>
+                </>
+              )}
+            </h1>
             {children && (
-              <div className="lg:col-span-7 text-base sm:text-lg text-white/90 leading-relaxed max-w-2xl [&_a]:text-white [&_a]:underline [&_a]:underline-offset-4 hover:[&_a]:text-[#FFB866] [&_strong]:text-white">
+              <div className="mt-6 max-w-2xl sm:text-lg leading-relaxed [&_a]:text-white [&_a]:underline [&_a]:underline-offset-4 [&_a:hover]:decoration-orange-300">
                 {children}
               </div>
             )}
-            {actions && (
-              <div className="lg:col-span-5 flex flex-wrap lg:justify-end items-center gap-3 [&_.btn-secondary]:bg-white/12! [&_.btn-secondary]:text-white! [&_.btn-secondary]:border-white/45! [&_.btn-secondary_span]:text-white! [&_.btn-secondary:hover]:bg-white/20! [&_.btn-secondary:hover]:border-white!">
-                {actions}
-              </div>
-            )}
+            {actions && <div className="mt-7 flex flex-wrap items-center gap-3">{actions}</div>}
           </div>
-        )}
+          {artwork}
+        </div>
       </div>
 
       {bottomStrip && (

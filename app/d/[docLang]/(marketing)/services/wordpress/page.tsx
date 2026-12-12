@@ -213,6 +213,7 @@ export default function WordPressServicesPage() {
       <JsonLd data={structuredData} />
 
       <PageHero
+        visual={<HeroImage src="/images/services/wordpress.jpg" alt="Illustration of a WordPress site layout being updated, with a security shield, maintenance tools, and a migration box" />}
         eyebrow={{ icon: <Layout className="w-3.5 h-3.5" />, label: 'WordPress developer' }}
         title="Hire a WordPress developer"
         accent="who ships"
@@ -243,10 +244,8 @@ export default function WordPressServicesPage() {
         </p>
       </PageHero>
 
-      <HeroImage src="/images/services/wordpress.jpg" alt="Illustration of a WordPress site layout being updated, with a security shield, maintenance tools, and a migration box" />
-
       {/* Answer first */}
-      <section className="mb-16 max-w-3xl mx-auto">
+      <section className="mb-16 scope-intro">
         <h2 className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-4">
           What you get when you hire a WordPress developer like me
         </h2>
@@ -279,9 +278,9 @@ export default function WordPressServicesPage() {
             service.href === '/services/wordpress/woocommerce' ? (
               <div
                 key={service.title}
-                className="rounded-2xl border border-[#E5E7EB] bg-white hover:border-[#3A57FC] hover:shadow-[0_20px_50px_-24px_rgba(58,87,252,0.22)] transition-all h-full flex flex-col justify-between"
+                className="scope-entry h-full flex flex-col justify-between"
               >
-                <Link href={service.href} className="group block p-6 md:p-7 pb-3">
+                <Link href={service.href} className="group block pb-3">
                   <div className="flex items-start gap-4 mb-4">
                     <div className="p-3 bg-[#EEF2FF] text-[#3A57FC] rounded-xl group-hover:bg-[#3A57FC] group-hover:text-white transition-colors shrink-0">
                       <service.icon className="w-5 h-5" />
@@ -305,7 +304,7 @@ export default function WordPressServicesPage() {
                     ))}
                   </div>
                 </Link>
-                <p className="px-6 md:px-7 pb-6 md:pb-7 text-sm text-[#4B5563]">
+                <p className="text-sm text-[#4B5563]">
                   <Link href="/services/wordpress/jasa-woocommerce" className={linkClass}>
                     Jasa WooCommerce
                   </Link>{' '}
@@ -313,8 +312,8 @@ export default function WordPressServicesPage() {
                 </p>
               </div>
             ) : (
-              <Link key={service.title} href={service.href} className="group">
-                <div className="rounded-2xl border border-[#E5E7EB] bg-white hover:border-[#3A57FC] hover:shadow-[0_20px_50px_-24px_rgba(58,87,252,0.22)] transition-all p-6 md:p-7 h-full">
+              <Link key={service.title} href={service.href} className="group scope-entry h-full">
+                <div>
                   <div className="flex items-start gap-4 mb-4">
                     <div className="p-3 bg-[#EEF2FF] text-[#3A57FC] rounded-xl group-hover:bg-[#3A57FC] group-hover:text-white transition-colors shrink-0">
                       <service.icon className="w-5 h-5" />
@@ -372,7 +371,7 @@ export default function WordPressServicesPage() {
           {proof.map((item) => (
             <div
               key={item.title}
-              className="rounded-2xl border border-[#E5E7EB] bg-white hover:border-[#3A57FC] hover:shadow-[0_20px_50px_-24px_rgba(58,87,252,0.22)] transition-all p-6 md:p-7 group"
+              className="scope-entry group"
             >
               <div className="p-3 bg-[#EEF2FF] text-[#3A57FC] rounded-xl w-fit mb-4 group-hover:bg-[#3A57FC] group-hover:text-white transition-colors">
                 <item.icon className="w-5 h-5" />

@@ -1,13 +1,13 @@
 'use client'
 
 import { useState } from 'react'
-import Link from 'next/link'
 import Image from 'next/image'
 import { motion } from 'framer-motion'
-import { ArrowRight, ArrowUpRight, Briefcase, ExternalLink } from 'lucide-react'
+import { ArrowRight, ArrowUpRight, Briefcase } from 'lucide-react'
 import { projects } from './server-page'
 import { OpenSourceProjects } from '@/components/page/open-source-projects'
 import { CtaBand } from '@/components/page/cta-band'
+import { PageHero } from '@/components/page/hero'
 import { contactHref } from '@/lib/contact-services'
 import { Reveal } from '@/components/motion/architectural-motion'
 
@@ -89,66 +89,31 @@ export default function ClientProjectsPage() {
 
   return (
     <>
-      {/* ================================================================
-          BAND 1: FULL-BLEED ELECTRIC COBALT PORTFOLIO HERO
-          ================================================================ */}
-      <section className="w-full bg-[#3A57FC] text-white pt-10 sm:pt-14 pb-16 md:pb-24 overflow-x-clip">
-        <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
-          <div className="max-w-3xl mb-12">
-            <div className="inline-flex items-center gap-2 rounded-md bg-[#0B0C0E] border border-white/15 px-3.5 py-1.5 mb-6">
-              <span className="h-2 w-2 rounded-full bg-[#FF8800]" />
-              <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-white">
-                PROOF OF WORK · PUBLIC CODE &amp; LIVE BUILDS
-              </span>
-            </div>
-
-            <h1 className="font-display leading-[1.02] lg:text-[4rem] sm:text-5xl text-4xl font-bold text-white tracking-[-0.03em] mb-6">
-              AI tools, open source
-              <span className="block text-[#DBE4FF] font-semibold">and live client work</span>
-            </h1>
-
-            <p className="text-base sm:text-xl text-white/90 max-w-2xl leading-relaxed mb-8">
-              My recent client AI work is under NDA, so this page starts with public open-source AI and
-              Rust code you can read today, followed by generalized AI architecture notes and {projects.length} live
-              web apps shipped over 13+ years.
-            </p>
-
-            <div className="flex flex-wrap items-center gap-3.5">
-              <Link
-                href={contactHref('ai-implementation')}
-                className="inline-flex items-center justify-center gap-2 rounded-md bg-[#FF8800] hover:bg-[#E67600] text-white font-bold text-sm px-6 py-3.5 shadow-[0_12px_28px_-10px_rgba(0,0,0,0.35)] transition-all hover:-translate-y-0.5 group"
-              >
-                <span>Send me your project</span>
-                <ArrowUpRight className="w-4 h-4 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
-              </Link>
-              <a
-                href="#live-work"
-                className="inline-flex items-center justify-center gap-2 rounded-md border border-white/50 hover:border-white bg-white/10 hover:bg-white/18 text-white font-semibold text-sm px-6 py-3.5 transition-all"
-              >
-                <span>Browse live client builds</span>
-                <ArrowRight className="w-4 h-4" />
-              </a>
-            </div>
-          </div>
-
-          {/* 4-Column Stat Proof Strip */}
-          <div className="grid grid-cols-2 lg:grid-cols-4 rounded-2xl border border-white/20 bg-white/10 backdrop-blur-sm divide-y lg:divide-y-0 divide-x divide-white/15 overflow-hidden">
-            {heroProofStats.map((stat) => (
-              <div key={stat.label} className="p-5 md:p-6">
-                <p className="font-display text-2xl sm:text-3xl font-bold tracking-tight text-white tabular-nums mb-1">
-                  {stat.value}
-                </p>
-                <p className="text-xs font-semibold text-[#FFB866] mb-1">{stat.label}</p>
-                <p className="font-mono text-[11px] text-white/75">{stat.note}</p>
+      <PageHero
+        variant="cobalt"
+        title="AI tools, open source and live client work"
+        visual={
+          <dl className="grid sm:grid-cols-2 gap-x-6 gap-y-5">
+            {heroProofStats.map(stat => (
+              <div key={stat.label} className="border-t border-white/40 pt-4">
+                <dt className="text-sm">{stat.label}</dt>
+                <dd className="text-2xl font-bold tracking-tight">{stat.value}</dd>
+                <dd className="text-sm text-white/90">{stat.note}</dd>
               </div>
             ))}
+          </dl>
+        }
+        actions={
+          <div className="flex flex-wrap gap-5">
+            <a href="#projects-open-source" className="inline-flex gap-2 items-center underline underline-offset-4">Browse the code <ArrowRight className="size-4" /></a>
+            <a href="#live-work" className="inline-flex gap-2 items-center underline underline-offset-4">See client sites <ArrowRight className="size-4" /></a>
           </div>
-        </div>
-      </section>
+        }
+      >
+        You can read my open-source AI and Rust code and visit {projects.length} client sites.
+        My recent client AI work is under NDA, so I describe the architecture without naming clients.
+      </PageHero>
 
-      {/* ================================================================
-          BAND 2: PUBLIC OPEN-SOURCE AI & SYSTEMS WORK (SLATE)
-          ================================================================ */}
       <section className="w-full bg-[#F8FAFC] border-b border-[#E5E7EB] py-16 md:py-24">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <OpenSourceProjects
@@ -162,7 +127,7 @@ export default function ClientProjectsPage() {
           <div className="mt-12 grid grid-cols-1 md:grid-cols-3 rounded-2xl border border-[#E5E7EB] bg-white divide-y md:divide-y-0 md:divide-x divide-[#E5E7EB] overflow-hidden shadow-xs">
             {whatToCheck.map((item) => (
               <div key={item.title} className="p-6">
-                <span className="inline-block font-mono text-[11px] font-bold text-[#3A57FC] bg-[#EEF2FF] border border-[#DDE4FF] rounded px-2 py-0.5 mb-3">
+                <span className="inline-block font-mono text-xs font-bold text-[#3A57FC] bg-[#EEF2FF] border border-[#DDE4FF] rounded px-2 py-0.5 mb-3">
                   CHECK {item.code}
                 </span>
                 <h2 className="font-display text-base font-bold text-[#0B0C0E] mb-1.5">
@@ -185,7 +150,7 @@ export default function ClientProjectsPage() {
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <Reveal>
             <div className="max-w-2xl mb-10 md:mb-12">
-              <span className="font-mono text-[11px] uppercase tracking-[0.14em] text-[#FFB866] block mb-2.5">
+              <span className="font-mono text-xs uppercase tracking-[0.14em] text-[#FFB866] block mb-2.5">
                 02 / Client AI Architecture
               </span>
               <h2
@@ -204,14 +169,14 @@ export default function ClientProjectsPage() {
             {aiProjectNotes.map((item) => (
               <div
                 key={item.title}
-                className="rounded-2xl border border-white/12 bg-white/[0.04] hover:bg-white/[0.07] hover:border-[#3A57FC]/70 p-6 md:p-7 flex flex-col justify-between transition-all"
+                className="border-t border-white/40 py-6 flex flex-col justify-between transition-all"
               >
                 <div>
                   <div className="flex items-center justify-between mb-4">
                     <span className="font-mono text-xs font-semibold text-[#FFB866]">
                       CASE {item.code}
                     </span>
-                    <span className="font-mono text-[10px] uppercase tracking-[0.12em] text-zinc-300 border border-white/15 bg-white/[0.06] rounded px-2 py-0.5">
+                    <span className="font-mono text-xs uppercase tracking-[0.12em] text-zinc-300 border border-white/15 bg-white/[0.06] rounded px-2 py-0.5">
                       NDA
                     </span>
                   </div>
@@ -220,13 +185,13 @@ export default function ClientProjectsPage() {
                   </h3>
                   <div className="space-y-4">
                     <div>
-                      <p className="font-mono text-[10px] uppercase tracking-[0.14em] text-zinc-400 mb-1">
+                      <p className="font-mono text-xs uppercase tracking-[0.14em] text-zinc-400 mb-1">
                         The problem
                       </p>
                       <p className="text-sm text-zinc-300 leading-relaxed">{item.problem}</p>
                     </div>
                     <div className="pt-4 border-t border-white/10">
-                      <p className="font-mono text-[10px] uppercase tracking-[0.14em] text-[#93A8FF] mb-1">
+                      <p className="font-mono text-xs uppercase tracking-[0.14em] text-[#93A8FF] mb-1">
                         What I built
                       </p>
                       <p className="text-sm text-zinc-200 leading-relaxed">{item.built}</p>
@@ -268,6 +233,7 @@ export default function ClientProjectsPage() {
                 <button
                   key={label}
                   type="button"
+                  aria-pressed={selectedCategory === category}
                   onClick={() => setSelectedCategory(category)}
                   className={`relative px-3.5 py-2 rounded-lg text-xs font-semibold transition-colors cursor-pointer ${
                     isActive ? 'text-white' : 'text-[#4B5563] hover:text-[#0B0C0E]'
@@ -286,80 +252,29 @@ export default function ClientProjectsPage() {
             })}
           </div>
 
-          {/* Projects Grid */}
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-            {filteredProjects.map((project) => (
-              <article
-                key={project.id}
-                className="h-full flex flex-col group rounded-2xl border border-[#E5E7EB] bg-white hover:border-[#3A57FC] hover:shadow-[0_20px_50px_-24px_rgba(58,87,252,0.22)] transition-all overflow-hidden"
-              >
-                {/* Logo Area */}
-                <div className="relative aspect-video overflow-hidden border-b border-[#E5E7EB] bg-[#F8FAFC] flex items-center justify-center p-8">
-                  {project.logo ? (
-                    <Image
-                      src={project.logo}
-                      alt={project.title}
-                      width={200}
-                      height={100}
-                      className="object-contain max-h-20 opacity-90 group-hover:opacity-100 group-hover:scale-105 transition-all duration-500"
-                    />
-                  ) : (
-                    <div className="w-14 h-14 rounded-lg border border-[#E5E7EB] bg-white flex items-center justify-center">
-                      <Briefcase className="w-6 h-6 text-[#6B7280]" />
-                    </div>
-                  )}
-
-                  <a
-                    href={project.link}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label={`Open the ${project.title} website`}
-                    className="absolute top-3.5 right-3.5 p-2 rounded-lg border border-[#E5E7EB] bg-white text-[#4B5563] hover:border-[#3A57FC] hover:text-[#3A57FC] transition-colors"
-                  >
-                    <ExternalLink className="w-3.5 h-3.5" />
-                  </a>
-                </div>
-
-                {/* Content */}
-                <div className="p-6 flex flex-col flex-grow">
-                  <div className="mb-3">
-                    <span className="inline-flex items-center px-2.5 py-0.5 rounded-md border border-[#DDE4FF] bg-[#EEF2FF] font-mono text-[10px] font-semibold uppercase tracking-[0.08em] text-[#2944E0]">
-                      {project.category}
-                    </span>
+          <ul className="divide-y divide-slate-300 border-y border-slate-300">
+            {filteredProjects.map(project => (
+              <li key={project.id}>
+                <a href={project.link} aria-label={`Visit site: ${project.title} (opens in a new tab)`} target="_blank" rel="noopener noreferrer"
+                  className="group grid gap-5 sm:gap-8 grid-cols-[1fr_auto] sm:grid-cols-[9rem_1fr_auto] items-center py-7">
+                  <div className="flex items-center sm:justify-center">
+                    {project.logo ? (
+                      <Image src={project.logo} alt="" width={144} height={80} className="object-contain max-h-16" />
+                    ) : <Briefcase aria-hidden="true" />}
                   </div>
-
-                  <h3 className="font-display text-lg font-bold text-[#0B0C0E] mb-2 tracking-tight group-hover:text-[#3A57FC] transition-colors">
-                    {project.title}
-                  </h3>
-
-                  <p className="text-sm text-[#4B5563] leading-relaxed mb-4 flex-grow">
-                    {project.description}
-                  </p>
-
-                  <div className="flex flex-wrap gap-1.5 mb-5">
-                    {project.tags.map((tag) => (
-                      <span
-                        key={tag}
-                        className="px-2 py-0.5 rounded bg-[#F8FAFC] border border-[#E5E7EB] font-mono text-[10.5px] text-[#374151]"
-                      >
-                        {tag}
-                      </span>
-                    ))}
+                  <div className="col-span-2 sm:col-span-1">
+                    <p className="text-sm text-[#2944E0]">{project.category}</p>
+                    <h3 className="text-2xl font-bold tracking-tight group-hover:underline">{project.title}</h3>
+                    <p className="text-[#41495B] max-w-2xl mt-1">{project.description}</p>
+                    <p className="text-sm mt-3 text-slate-600">{project.tags.join(' · ')}</p>
                   </div>
-
-                  <a
-                    href={project.link}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="mt-auto pt-4 border-t border-[#E5E7EB] flex items-center justify-between font-mono text-[11px] font-semibold uppercase tracking-[0.08em] text-[#0B0C0E] hover:text-[#3A57FC] transition-colors"
-                  >
-                    <span>Visit live site</span>
-                    <ArrowUpRight className="w-4 h-4 text-[#6B7280] group-hover:text-[#FF8800] transition-colors" />
-                  </a>
-                </div>
-              </article>
+                  <span className="col-start-2 row-start-1 sm:col-start-3 flex items-center gap-1 text-sm font-semibold text-[#2944E0]">
+                    Visit site <ArrowUpRight className="size-4" />
+                  </span>
+                </a>
+              </li>
             ))}
-          </div>
+          </ul>
         </div>
       </section>
 

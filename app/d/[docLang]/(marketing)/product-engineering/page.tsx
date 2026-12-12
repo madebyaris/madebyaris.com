@@ -229,7 +229,7 @@ export default function ProductEngineeringPage() {
             {builds.map((item) => (
               <div
                 key={item.title}
-                className="rounded-2xl border border-[#E5E7EB] bg-white hover:border-[#3A57FC] p-6 md:p-7 transition-all flex flex-col"
+                className="scope-entry flex flex-col"
               >
                 <div className="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-[#EEF2FF] border border-[#DDE4FF] text-[#3A57FC] mb-4">
                   <item.icon className="w-5 h-5" />
@@ -272,7 +272,7 @@ export default function ProductEngineeringPage() {
             {speedPoints.map((item, idx) => (
               <div
                 key={item.title}
-                className="rounded-2xl border border-white/12 bg-white/[0.04] hover:bg-white/[0.07] hover:border-[#3A57FC]/70 p-6 md:p-7 transition-all"
+                className="border-t border-white/40 py-6 transition-all"
               >
                 <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-[#FFB866] block mb-2.5">
                   {String(idx + 1).padStart(2, '0')}
@@ -345,7 +345,7 @@ export default function ProductEngineeringPage() {
               <Link
                 key={item.href}
                 href={item.href}
-                className="group rounded-2xl border border-[#E5E7EB] bg-white hover:border-[#3A57FC] p-6 md:p-7 transition-all flex flex-col justify-between"
+                className="group scope-entry flex flex-col justify-between"
               >
                 <div>
                   <div className="flex items-start justify-between gap-3 mb-2">

@@ -234,7 +234,7 @@ export default function DatabaseSolutionsPage() {
       </section>
 
       {/* What I need */}
-      <section className="mb-16 max-w-3xl mx-auto">
+      <section className="mb-16 scope-intro">
         <h2 className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-4">
           What I need from you
         </h2>
@@ -265,7 +265,7 @@ export default function DatabaseSolutionsPage() {
           {fixItems.map((item) => (
             <div
               key={item.title}
-              className="rounded-2xl border border-[#E5E7EB] bg-white hover:border-[#3A57FC] hover:shadow-[0_20px_50px_-24px_rgba(58,87,252,0.22)] transition-all p-6 md:p-7 group"
+              className="scope-entry group"
             >
               <div className="p-3 bg-[#EEF2FF] text-[#3A57FC] rounded-xl w-fit mb-4 group-hover:bg-[#3A57FC] group-hover:text-white transition-colors">
                 <item.icon className="w-5 h-5" />
@@ -288,7 +288,7 @@ export default function DatabaseSolutionsPage() {
       </section>
 
       {/* One example */}
-      <section className="mb-16 max-w-3xl mx-auto">
+      <section className="mb-16 scope-intro">
         <h2 className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-4">
           One example
         </h2>
@@ -298,7 +298,7 @@ export default function DatabaseSolutionsPage() {
       </section>
 
       {/* Databases and tools */}
-      <section className="mb-16 max-w-3xl mx-auto">
+      <section className="mb-16 scope-intro">
         <h2 className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-4">
           Databases and tools I use
         </h2>
@@ -332,7 +332,7 @@ export default function DatabaseSolutionsPage() {
       </section>
 
       {/* What you get */}
-      <section className="mb-16 max-w-3xl mx-auto">
+      <section className="mb-16 scope-intro">
         <h2 className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-4">
           What you get at the end
         </h2>

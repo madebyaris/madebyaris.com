@@ -249,7 +249,7 @@ export default function JasaImplementasiAiPage() {
             {offers.map((item) => (
               <div
                 key={item.title}
-                className="rounded-2xl border border-[#E5E7EB] bg-white hover:border-[#3A57FC] p-6 md:p-7 transition-all"
+                className="scope-entry"
               >
                 <div className="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-[#EEF2FF] border border-[#DDE4FF] text-[#3A57FC] mb-4">
                   <item.icon className="w-5 h-5" />
@@ -290,7 +290,7 @@ export default function JasaImplementasiAiPage() {
             {projectNotes.map((item, idx) => (
               <article
                 key={item.title}
-                className="rounded-2xl border border-white/12 bg-white/[0.04] hover:bg-white/[0.07] hover:border-[#3A57FC]/70 p-6 md:p-7 transition-all flex flex-col"
+                className="border-t border-white/40 py-6 transition-all flex flex-col"
               >
                 <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-[#FFB866] mb-3">
                   Catatan {String(idx + 1).padStart(2, '0')}
@@ -341,7 +341,7 @@ export default function JasaImplementasiAiPage() {
             {procurementAnswers.map((item, idx) => (
               <div
                 key={item.question}
-                className="rounded-2xl border border-[#E5E7EB] bg-white hover:border-[#3A57FC] p-6 md:p-7 transition-all"
+                className="scope-entry"
               >
                 <span className="font-mono text-xs font-bold text-[#3A57FC] block mb-2">
                   {String(idx + 1).padStart(2, '0')}

@@ -254,6 +254,7 @@ export default function WordPressRedesignPage() {
       </nav>
 
       <PageHero
+        visual={<HeroImage src="/images/services/wordpress.jpg" alt="Illustration of a WordPress site redesign preserving existing URLs, redirects, and search rankings" />}
         eyebrow={{ icon: <Palette className="w-3.5 h-3.5" />, label: 'WordPress redesign' }}
         title="WordPress website redesign services"
         accent="that protect your SEO"
@@ -285,9 +286,7 @@ export default function WordPressRedesignPage() {
         </p>
       </PageHero>
 
-      <HeroImage src="/images/services/wordpress.jpg" alt="Illustration of a WordPress site redesign preserving existing URLs, redirects, and search rankings" />
-
-      <section className="mb-16 max-w-3xl mx-auto">
+      <section className="mb-16 scope-intro">
         <h2 className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-4">
           What my WordPress website redesign services include
         </h2>
@@ -318,7 +317,7 @@ export default function WordPressRedesignPage() {
           {signs.map((item) => (
             <div
               key={item.title}
-              className="rounded-2xl border border-[#E5E7EB] bg-white hover:border-[#3A57FC] hover:shadow-[0_20px_50px_-24px_rgba(58,87,252,0.22)] transition-all p-6 md:p-7 group"
+              className="scope-entry group"
             >
               <div className="p-3 bg-[#EEF2FF] text-[#3A57FC] rounded-xl w-fit mb-4 group-hover:bg-[#3A57FC] group-hover:text-white transition-colors">
                 <item.icon className="w-5 h-5" />
@@ -382,7 +381,7 @@ export default function WordPressRedesignPage() {
           {deliverables.map((item) => (
             <div
               key={item.title}
-              className="rounded-2xl border border-[#E5E7EB] bg-white hover:border-[#3A57FC] hover:shadow-[0_20px_50px_-24px_rgba(58,87,252,0.22)] transition-all p-6 md:p-7 group"
+              className="scope-entry group"
             >
               <div className="p-3 bg-[#EEF2FF] text-[#3A57FC] rounded-xl w-fit mb-4 group-hover:bg-[#3A57FC] group-hover:text-white transition-colors">
                 <item.icon className="w-5 h-5" />
@@ -404,7 +403,7 @@ export default function WordPressRedesignPage() {
 
       <div className="w-full h-px bg-[#E5E7EB] mb-16" />
 
-      <section className="mb-16 max-w-3xl mx-auto" aria-labelledby="headless">
+      <section className="mb-16 scope-intro" aria-labelledby="headless">
         <h2 id="headless" className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-4">
           When a redesign should become a headless rebuild
         </h2>
@@ -496,7 +495,7 @@ export default function WordPressRedesignPage() {
             <Link
               key={item.href}
               href={item.href}
-              className="block rounded-2xl border border-[#E5E7EB] bg-white hover:border-[#3A57FC] hover:shadow-[0_20px_50px_-24px_rgba(58,87,252,0.22)] transition-all p-6 md:p-7 group"
+              className="block scope-entry group"
             >
               <h3 className="font-display font-semibold text-[#0B0C0E] group-hover:text-[#3A57FC] transition-colors mb-1.5 flex items-center justify-between gap-3">
                 {item.title}

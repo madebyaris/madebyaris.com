@@ -18,24 +18,24 @@ export function Faq({
   subtitle,
 }: FaqProps) {
   const accordion = (
-    <div className="border border-[#E5E7EB] rounded-2xl bg-white divide-y divide-[#E5E7EB] overflow-hidden shadow-xs">
+    <div className="border-t-2 border-[#111830] divide-y divide-[#CED4E0] border-b border-b-[#CED4E0]">
       {faqs.map((faq, index) => (
         <details
           key={faq.question}
-          className="group p-6 md:p-7 open:bg-[#F8FAFC] transition-colors"
+          className="faq-item py-5 md:py-6"
         >
-          <summary className="cursor-pointer list-none font-semibold text-[#0B0C0E] flex items-center justify-between gap-4">
+          <summary className="cursor-pointer list-none sm:text-lg font-semibold hover:text-[#2944E0] text-[#0B0C0E] flex items-center justify-between gap-4">
             <span className="flex items-baseline gap-3">
               <span className="font-mono text-xs font-bold text-[#3A57FC]">
                 {String(index + 1).padStart(2, '0')}
               </span>
               <span>{faq.question}</span>
             </span>
-            <span className="text-[#3A57FC] transition-transform duration-200 group-open:rotate-45 text-xl leading-none shrink-0">
+            <span aria-hidden="true" className="faq-toggle text-[#3A57FC] transition-transform duration-200 text-xl leading-none shrink-0">
               +
             </span>
           </summary>
-          <div className="mt-3 pl-7 text-sm text-[#4B5563] leading-relaxed">
+          <div className="mt-4 pl-7 max-w-prose text-base text-[#4B5563] leading-relaxed">
             {faq.answer}
           </div>
         </details>

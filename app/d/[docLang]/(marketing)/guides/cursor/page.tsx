@@ -213,7 +213,7 @@ export default async function CursorGuidePage() {
               <li key={item.step}>
                 <Link
                   href={item.href}
-                  className="group flex flex-col justify-between h-full rounded-2xl border border-[#E5E7EB] bg-white hover:border-[#3A57FC] p-6 md:p-7 transition-all"
+                  className="group flex flex-col justify-between h-full scope-entry"
                 >
                   <div>
                     <div className="flex items-center justify-between mb-4">
@@ -312,7 +312,7 @@ export default async function CursorGuidePage() {
             {cursorRules.map((rule) => (
               <article
                 key={rule.file}
-                className="flex flex-col rounded-2xl border border-[#E5E7EB] bg-white hover:border-[#3A57FC] p-6 md:p-7 transition-all"
+                className="flex flex-col scope-entry"
               >
                 <div className="flex items-center justify-between gap-3 mb-2">
                   <h3 className="font-display text-lg font-bold text-[#0B0C0E] tracking-tight">

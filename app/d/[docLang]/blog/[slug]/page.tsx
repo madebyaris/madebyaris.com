@@ -285,7 +285,7 @@ export default async function BlogPost({ params }: BlogPostPageProps) {
       <ScrollReadingProgress />
       <JsonLd data={articleStructuredData} />
 
-      <div className="mx-auto max-w-[860px] pt-2 pb-10">
+      <div className="mx-auto max-w-[760px] pt-2 pb-10">
         <nav className="mb-8 text-sm text-[#525660]" aria-label="Breadcrumb">
           <ol className="flex items-center flex-wrap gap-1">
             <li>
@@ -337,11 +337,11 @@ export default async function BlogPost({ params }: BlogPostPageProps) {
             </div>
 
             <h1
-              className="font-display text-3xl md:text-4xl lg:text-[2.85rem] font-bold text-[#0B0C0E] leading-[1.08] tracking-[-0.03em] mb-6"
+              className="font-display text-3xl md:text-4xl lg:text-[3.25rem] text-balance [overflow-wrap:anywhere] font-bold text-[#0B0C0E] leading-[1.08] tracking-[-0.03em] mb-6"
               dangerouslySetInnerHTML={{ __html: post.title.rendered }}
             />
 
-            <div className="flex flex-wrap items-center gap-x-5 gap-y-2.5 rounded-xl border border-[#E5E7EB] bg-[#F8FAFC] px-4 py-3 text-xs sm:text-sm text-[#525660]">
+            <div className="flex flex-wrap items-center gap-x-5 gap-y-2.5 border-y border-slate-300 py-4 text-sm text-[#525660]">
               <span>
                 By{' '}
                 <Link
@@ -371,7 +371,7 @@ export default async function BlogPost({ params }: BlogPostPageProps) {
               <Link
                 href={hub.path}
                 lang="en"
-                className="mt-6 flex items-center gap-3.5 rounded-2xl border border-[#DDE4FF] bg-[#F3F5FF] p-4 hover:border-[#3A57FC] hover:shadow-[0_14px_34px_-18px_rgba(58,87,252,0.35)] transition-all group"
+                className="mt-6 flex items-center gap-3.5 border-l-2 border-[#2944E0] pl-4 hover:underline group"
               >
                 <span className="p-2.5 bg-[#3A57FC] text-white rounded-xl shrink-0">
                   <Compass className="h-4 w-4" />

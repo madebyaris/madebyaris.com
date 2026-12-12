@@ -241,6 +241,7 @@ export default function JasaPembuatanAplikasiWebPage() {
       </nav>
 
       <PageHero
+        visual={<HeroImage src="/images/services/saas.jpg" alt="Ilustrasi dashboard aplikasi web di atas server kecil, dengan indikator pemakaian CPU yang rendah" />}
         eyebrow={{ icon: <Globe className="w-3.5 h-3.5" />, label: 'Jasa pembuatan aplikasi berbasis web' }}
         title="Jasa pembuatan aplikasi web"
         accent="yang hemat biaya server"
@@ -271,9 +272,7 @@ export default function JasaPembuatanAplikasiWebPage() {
         </p>
       </PageHero>
 
-      <HeroImage src="/images/services/saas.jpg" alt="Ilustrasi dashboard aplikasi web di atas server kecil, dengan indikator pemakaian CPU yang rendah" />
-
-      <section className="mb-16 max-w-3xl mx-auto">
+      <section className="mb-16 scope-intro">
         <span className="section-index block mb-2">Ringkasan</span>
         <h2 className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-4">
           Jasa pembuatan aplikasi web, dipimpin langsung oleh saya
@@ -304,7 +303,7 @@ export default function JasaPembuatanAplikasiWebPage() {
           {appTypes.map((item) => (
             <div
               key={item.title}
-              className="rounded-2xl border border-[#E5E7EB] bg-white hover:border-[#3A57FC] hover:shadow-[0_20px_50px_-24px_rgba(58,87,252,0.22)] transition-all p-6 md:p-7 group"
+              className="scope-entry group"
             >
               <div className="p-3 bg-[#EEF2FF] text-[#3A57FC] rounded-xl w-fit mb-4 group-hover:bg-[#3A57FC] group-hover:text-white transition-colors">
                 <item.icon className="w-5 h-5" />
@@ -333,7 +332,7 @@ export default function JasaPembuatanAplikasiWebPage() {
           {costAreas.map((item) => (
             <div
               key={item.title}
-              className="rounded-2xl border border-[#E5E7EB] bg-white hover:border-[#3A57FC] hover:shadow-[0_20px_50px_-24px_rgba(58,87,252,0.22)] transition-all p-6 md:p-7 group"
+              className="scope-entry group"
             >
               <div className="p-3 bg-[#EEF2FF] text-[#3A57FC] rounded-xl w-fit mb-4 group-hover:bg-[#3A57FC] group-hover:text-white transition-colors">
                 <item.icon className="w-5 h-5" />
@@ -352,7 +351,7 @@ export default function JasaPembuatanAplikasiWebPage() {
         </p>
       </section>
 
-      <section className="mb-16 max-w-3xl mx-auto" aria-labelledby="mulai-dari-nol">
+      <section className="mb-16 scope-intro" aria-labelledby="mulai-dari-nol">
         <span className="section-index block mb-2">Arsitektur hemat biaya</span>
         <h2 id="mulai-dari-nol" className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-4">
           Mulai dari nol pengguna, tanpa sewa server besar
@@ -393,7 +392,7 @@ export default function JasaPembuatanAplikasiWebPage() {
 
       <div className="w-full h-px bg-[#E5E7EB] mb-16" />
 
-      <section className="mb-16 max-w-3xl mx-auto" aria-labelledby="ai-hemat">
+      <section className="mb-16 scope-intro" aria-labelledby="ai-hemat">
         <span className="section-index block mb-2">Kontrol token AI</span>
         <h2 id="ai-hemat" className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-4">
           Aplikasi web dengan AI yang hemat token
@@ -413,7 +412,7 @@ export default function JasaPembuatanAplikasiWebPage() {
         </p>
       </section>
 
-      <section className="mb-16 max-w-3xl mx-auto" aria-labelledby="cursor">
+      <section className="mb-16 scope-intro" aria-labelledby="cursor">
         <span className="section-index block mb-2">Kualitas kode</span>
         <h2 id="cursor" className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-4">
           Dikerjakan dengan Cursor, direview manual
@@ -509,7 +508,7 @@ export default function JasaPembuatanAplikasiWebPage() {
           {processSteps.map((item) => (
             <div
               key={item.step}
-              className="rounded-2xl border border-[#E5E7EB] bg-[#F8FAFC] hover:bg-white hover:border-[#3A57FC] hover:shadow-[0_20px_50px_-24px_rgba(58,87,252,0.22)] transition-all p-6"
+              className="scope-entry"
             >
               <div className="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-[#0B0C0E] text-[#FFB866] font-mono text-xs font-bold mb-4">
                 {String(item.step).padStart(2, '0')}
@@ -534,7 +533,7 @@ export default function JasaPembuatanAplikasiWebPage() {
             <Link
               key={item.href}
               href={item.href}
-              className="block rounded-2xl border border-[#E5E7EB] bg-white hover:border-[#3A57FC] hover:shadow-[0_20px_50px_-24px_rgba(58,87,252,0.22)] transition-all p-6 group"
+              className="block scope-entry group"
             >
               <h3 className="font-display font-bold text-[#0B0C0E] group-hover:text-[#3A57FC] transition-colors mb-1.5 flex items-center justify-between gap-3">
                 <span>{item.title}</span>
