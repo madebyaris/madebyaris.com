@@ -320,13 +320,7 @@ export default function AboutPage() {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
             {/* Left Column: Founder Bio & Actions */}
             <div className="lg:col-span-7 flex flex-col">
-              <div className="inline-flex items-center gap-2 rounded-md bg-[#0B0C0E] border border-white/15 px-3.5 py-1.5 w-max mb-6">
-                <span className="h-2 w-2 rounded-full bg-[#FF8800]" />
-                <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-white">
-                  ABOUT ARIS · FOUNDER &amp; OWNER
-                </span>
-              </div>
-
+              <p className="text-sm font-medium mb-5">Founder of MadeByAris</p>
               <h1 className="font-display leading-[1.02] lg:text-[3.85rem] sm:text-5xl text-4xl font-bold text-white tracking-[-0.03em] mb-6">
                 Aris Setiawan
                 <span className="block text-[#DBE4FF] font-medium text-2xl sm:text-3xl lg:text-[2.1rem] mt-2 leading-tight">
@@ -335,17 +329,14 @@ export default function AboutPage() {
               </h1>
 
               <p className="text-base sm:text-lg text-white/95 max-w-xl mb-4 leading-relaxed">
-                I&apos;m Aris Setiawan, a senior AI software engineer and AI consultant in Indonesia with 13+ years
-                of shipping production software and my own practice since 2015. I join European (EU and UK)
-                and Indonesian engineering teams on AI and app projects, owning everything from the LLM
-                harness and agents to the web app, API, database, and hosting.
+                I&apos;ve spent 13+ years building software and have run my own practice since 2015.
+                From Indonesia, I work with teams in Europe and Indonesia on AI features,
+                web apps, and the APIs behind them.
               </p>
-              <p className="text-sm sm:text-base text-white/85 max-w-xl mb-4 leading-relaxed">
-                You can work with me in two ways.{' '}
-                <strong className="font-semibold text-white">Build</strong>: I lead and ship your
-                production AI system, agent workflow, Rust tool, or full-stack web product.{' '}
-                <strong className="font-semibold text-white">Level up</strong>: your engineers keep
-                writing the code, and I teach them a Cursor workflow and review habit that holds up.
+              <p className="text-base text-white max-w-xl mb-5 leading-relaxed">
+                You can <Link href="/services" className="underline underline-offset-4">hire me to build a product</Link> or
+                bring me in for <Link href="/services/vibe-code-friend" className="underline underline-offset-4">Cursor mentoring</Link>.
+                In mentoring sessions, we review code your team is about to ship.
               </p>
               <p className="text-sm text-white/80 max-w-xl mb-7 leading-relaxed">
                 I was the{' '}
@@ -439,7 +430,7 @@ export default function AboutPage() {
 
             {/* Right Column: Unobstructed Founder Portrait Card */}
             <div className="lg:col-span-5">
-              <div className="rounded-2xl overflow-hidden border border-white/20 bg-[#0B0C0E] shadow-[0_28px_70px_-24px_rgba(11,12,14,0.55)]">
+              <div className="overflow-hidden rounded-md bg-[#111830] shadow-[10px_12px_0_#2039B6]">
                 <div className="relative aspect-[4/4.6] w-full overflow-hidden bg-[#0B0C0E]">
                   <Image
                     src={arisPortrait}
@@ -539,7 +530,7 @@ export default function AboutPage() {
             <StaggerGroup className="grid grid-cols-1 md:grid-cols-2 gap-6">
               {skillGroups.map((group) => (
                 <StaggerItem key={group.title} className="h-full">
-                  <div className="h-full rounded-2xl border border-[#E5E7EB] bg-white p-6 md:p-7 hover:border-[#3A57FC] hover:shadow-[0_20px_50px_-24px_rgba(58,87,252,0.22)] transition-all flex flex-col">
+                  <div className="h-full scope-entry flex flex-col">
                     <div className="flex items-center justify-between mb-4">
                       <div className="flex items-center gap-3">
                         <div className="p-2.5 bg-[#EEF2FF] border border-[#DDE4FF] rounded-lg text-[#3A57FC]">

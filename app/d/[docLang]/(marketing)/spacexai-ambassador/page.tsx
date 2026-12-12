@@ -133,7 +133,7 @@ export default function SpaceXAIAmbassadorPage() {
           {highlights.map((item) => (
             <div
               key={item.title}
-              className="rounded-2xl border border-[#E5E7EB] bg-white hover:border-[#3A57FC] hover:shadow-[0_20px_50px_-24px_rgba(58,87,252,0.22)] transition-all p-6 md:p-7 group"
+              className="scope-entry group"
             >
               <div className="p-3 bg-[#EEF2FF] text-[#3A57FC] rounded-xl w-fit mb-4 group-hover:bg-[#3A57FC] group-hover:text-white transition-colors">
                 <item.icon className="w-5 h-5" />

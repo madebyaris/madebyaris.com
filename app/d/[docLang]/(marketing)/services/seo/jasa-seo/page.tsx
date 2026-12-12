@@ -261,6 +261,7 @@ export default function JasaSeoPage() {
       </nav>
 
       <PageHero
+        visual={<HeroImage src="/images/services/seo.jpg" alt="Ilustrasi halaman hasil pencarian dengan hasil teratas ditandai, kaca pembesar, dan grafik peringkat yang naik" />}
         eyebrow={{ icon: <LineChart className="w-3.5 h-3.5" />, label: 'Jasa SEO teknis dan riset keyword' }}
         title="Jasa SEO"
         accent="yang dikerjakan langsung oleh developer"
@@ -292,9 +293,7 @@ export default function JasaSeoPage() {
         </p>
       </PageHero>
 
-      <HeroImage src="/images/services/seo.jpg" alt="Ilustrasi halaman hasil pencarian dengan hasil teratas ditandai, kaca pembesar, dan grafik peringkat yang naik" />
-
-      <section className="mb-16 max-w-3xl mx-auto">
+      <section className="mb-16 scope-intro">
         <span className="section-index block mb-2">Ringkasan</span>
         <h2 className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-4">
           Apa yang kamu dapat dari jasa SEO ini
@@ -328,7 +327,7 @@ export default function JasaSeoPage() {
           {offers.map((item) => (
             <div
               key={item.title}
-              className="rounded-2xl border border-[#E5E7EB] bg-white hover:border-[#3A57FC] hover:shadow-[0_20px_50px_-24px_rgba(58,87,252,0.22)] transition-all p-6 md:p-7 group"
+              className="scope-entry group"
             >
               <div className="p-3 bg-[#EEF2FF] text-[#3A57FC] rounded-xl w-fit mb-4 group-hover:bg-[#3A57FC] group-hover:text-white transition-colors">
                 <item.icon className="w-5 h-5" />
@@ -484,7 +483,7 @@ export default function JasaSeoPage() {
           {processSteps.map((item) => (
             <div
               key={item.step}
-              className="rounded-2xl border border-[#E5E7EB] bg-[#F8FAFC] hover:bg-white hover:border-[#3A57FC] hover:shadow-[0_20px_50px_-24px_rgba(58,87,252,0.22)] transition-all p-6"
+              className="scope-entry"
             >
               <div className="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-[#0B0C0E] text-[#FFB866] font-mono text-xs font-bold mb-4">
                 {String(item.step).padStart(2, '0')}
@@ -530,7 +529,7 @@ export default function JasaSeoPage() {
               key={item.href}
               href={item.href}
               lang={item.lang}
-              className="block rounded-2xl border border-[#E5E7EB] bg-white hover:border-[#3A57FC] hover:shadow-[0_20px_50px_-24px_rgba(58,87,252,0.22)] transition-all p-6 group"
+              className="block scope-entry group"
             >
               <h3 className="font-display font-bold text-[#0B0C0E] group-hover:text-[#3A57FC] transition-colors mb-1.5 flex items-center justify-between gap-3">
                 <span>{item.title}</span>

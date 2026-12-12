@@ -282,7 +282,7 @@ export default function VibeCodeFriendPage() {
             {outcomes.map((item) => (
               <div
                 key={item.title}
-                className="rounded-2xl border border-[#E5E7EB] bg-white hover:border-[#3A57FC] p-6 md:p-7 transition-all"
+                className="scope-entry"
               >
                 <div className="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-[#EEF2FF] border border-[#DDE4FF] text-[#3A57FC] mb-4">
                   <item.icon className="w-5 h-5" />
@@ -349,7 +349,7 @@ export default function VibeCodeFriendPage() {
               <Link
                 key={format.title}
                 href={format.href}
-                className="group rounded-2xl border border-[#E5E7EB] bg-white hover:border-[#3A57FC] p-6 md:p-7 transition-all flex flex-col justify-between"
+                className="group scope-entry flex flex-col justify-between"
               >
                 <div>
                   <div className="flex items-start justify-between gap-4 mb-4">

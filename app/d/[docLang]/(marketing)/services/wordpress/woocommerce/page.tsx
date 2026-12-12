@@ -212,6 +212,7 @@ export default function WooCommerceDevelopmentPage() {
       <JsonLd data={structuredData} />
 
       <PageHero
+        visual={<HeroImage src="/images/services/wordpress.jpg" alt="Illustration of a custom WooCommerce storefront with product catalog, checkout flow, and staging safety checks" />}
         breadcrumb={
           <div className="flex flex-wrap items-center justify-between gap-4">
             <nav aria-label="Breadcrumb">
@@ -276,9 +277,7 @@ export default function WooCommerceDevelopmentPage() {
         </p>
       </PageHero>
 
-      <HeroImage src="/images/services/wordpress.jpg" alt="Illustration of a custom WooCommerce storefront with product catalog, checkout flow, and staging safety checks" />
-
-      <section className="mb-16 max-w-3xl mx-auto">
+      <section className="mb-16 scope-intro">
         <h2 className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-4">
           When to hire a WooCommerce developer
         </h2>
@@ -311,7 +310,7 @@ export default function WooCommerceDevelopmentPage() {
           {offers.map((item) => (
             <div
               key={item.title}
-              className="rounded-2xl border border-[#E5E7EB] bg-white hover:border-[#3A57FC] hover:shadow-[0_20px_50px_-24px_rgba(58,87,252,0.22)] transition-all p-6 md:p-7 group"
+              className="scope-entry group"
             >
               <div className="p-3 bg-[#EEF2FF] text-[#3A57FC] rounded-xl w-fit mb-4 group-hover:bg-[#3A57FC] group-hover:text-white transition-colors">
                 <item.icon className="w-5 h-5" />
@@ -325,7 +324,7 @@ export default function WooCommerceDevelopmentPage() {
 
       <div className="w-full h-px bg-[#E5E7EB] mb-16" />
 
-      <section className="mb-16 max-w-3xl mx-auto" aria-labelledby="speed">
+      <section className="mb-16 scope-intro" aria-labelledby="speed">
         <h2 id="speed" className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-4">
           Fixing a slow WooCommerce store
         </h2>
@@ -376,7 +375,7 @@ export default function WooCommerceDevelopmentPage() {
 
       <div className="w-full h-px bg-[#E5E7EB] mb-16" />
 
-      <section className="mb-16 max-w-3xl mx-auto" aria-labelledby="wrong-fit">
+      <section className="mb-16 scope-intro" aria-labelledby="wrong-fit">
         <h2 id="wrong-fit" className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-4">
           When to move off WooCommerce
         </h2>
@@ -470,7 +469,7 @@ export default function WooCommerceDevelopmentPage() {
             <Link
               key={item.href}
               href={item.href}
-              className="block rounded-2xl border border-[#E5E7EB] bg-white hover:border-[#3A57FC] hover:shadow-[0_20px_50px_-24px_rgba(58,87,252,0.22)] transition-all p-6 md:p-7 group"
+              className="block scope-entry group"
             >
               <h3 className="font-display font-semibold text-[#0B0C0E] group-hover:text-[#3A57FC] transition-colors mb-1.5 flex items-center justify-between gap-3">
                 {item.title}

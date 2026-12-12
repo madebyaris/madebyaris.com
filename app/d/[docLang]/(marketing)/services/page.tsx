@@ -19,7 +19,8 @@ import { buildPageGraph, buildPageMetadata } from '@/lib/seo'
 import { JsonLd } from '@/components/seo/json-ld'
 import { CtaBand } from '@/components/page/cta-band'
 import { Faq } from '@/components/page/faq'
-import { Reveal, StaggerGroup, StaggerItem } from '@/components/motion/architectural-motion'
+import { PageHero } from '@/components/page/hero'
+import { Reveal } from '@/components/motion/architectural-motion'
 
 export const revalidate = 86400
 
@@ -30,7 +31,6 @@ const buildServices = [
       'Take an AI pilot to production, or ship agents, chatbots, and MCP tools in your repo, with evals, logging, and spend caps.',
     icon: Sparkles,
     href: '/ai-implementation',
-    features: ['Pilot to production', 'Agents and MCP tools', 'Evals and spend caps', 'Retainer'],
   },
   {
     title: 'AI integration services',
@@ -38,7 +38,6 @@ const buildServices = [
       'Add search over your own docs, reply drafts, document extraction, or an in-app assistant to the product you already run.',
     icon: Plug,
     href: '/services/ai-development/ai-integration',
-    features: ['Docs Q&A', 'Support drafting', 'Data extraction', 'Existing codebase'],
   },
   {
     title: 'AI MVP development',
@@ -46,7 +45,6 @@ const buildServices = [
       'Turn an AI product idea into a launch-ready product with sign-up, payments, the core AI workflow tested on real inputs, and usage caps.',
     icon: Rocket,
     href: '/services/ai-development/ai-mvp',
-    features: ['Idea to launch', 'Auth and billing', 'Eval cases', 'Per-user caps'],
   },
   {
     title: 'Product engineering',
@@ -54,15 +52,13 @@ const buildServices = [
       'SaaS, mobile apps, Rust software, commerce, and go-to-market apps, led by me with AI agents and trusted partners on the build.',
     icon: Briefcase,
     href: '/product-engineering',
-    features: ['SaaS', 'Mobile apps', 'Rust and Tauri', 'Commerce and GTM'],
   },
   {
     title: 'Next.js development',
     description:
-      'New Next.js App Router products and WordPress-to-Next.js migrations that stay fast on mobile and keep their search rankings.',
+      'I build Next.js apps and move WordPress sites to Next.js, checking mobile speed, redirects, and search metadata.',
     icon: Code2,
     href: '/services/nextjs-development',
-    features: ['Product builds', 'Migrations', 'Performance and SEO', 'Headless CMS'],
   },
   {
     title: 'SaaS development',
@@ -70,15 +66,13 @@ const buildServices = [
       'A SaaS or web app built to cost little to run, starting on scale-from-zero hosting, with the expected monthly bill in the plan.',
     icon: Server,
     href: '/services/saas-development',
-    features: ['Custom SaaS', 'MVPs', 'Low running cost', 'AI features'],
   },
   {
     title: 'AI search (GEO & AEO)',
     description:
-      'Get cited in ChatGPT, Gemini, Perplexity, and Google AI Overviews with schema, llms.txt, and code fixes tracked in RankMySEO.',
+      'I check whether AI assistants cite your pages and fix problems that keep them from reading your content.',
     icon: Sparkles,
     href: '/services/ai-search-geo-aeo',
-    features: ['GEO & AEO', 'Free AI snapshot', 'Schema & llms.txt', 'RankMySEO'],
   },
   {
     title: 'Technical SEO',
@@ -86,7 +80,6 @@ const buildServices = [
       'An SEO audit, keyword and competitor research, and the fixes made directly in your code. Monthly SEO comes with rank tracking.',
     icon: Search,
     href: '/services/seo',
-    features: ['SEO audits', 'Keyword research', 'Fixes in code', 'Monthly SEO'],
   },
   {
     title: 'WordPress and headless WordPress',
@@ -94,7 +87,6 @@ const buildServices = [
       'Keep the WordPress editor your team knows, with custom themes, plugins, maintenance, or a headless Next.js front end.',
     icon: Layout,
     href: '/services/wordpress',
-    features: ['Custom themes', 'Maintenance', 'Migrations', 'WooCommerce'],
   },
   {
     title: 'PHP and legacy modernization',
@@ -102,8 +94,6 @@ const buildServices = [
       'Keep a legacy PHP app running, add a clean API or AI layer to it, or plan its migration to a newer stack.',
     icon: Server,
     href: '/services/php-development',
-    features: ['Custom apps', 'APIs', 'Database tuning', 'Migrations'],
-    secondary: true,
   },
 ]
 
@@ -232,81 +222,30 @@ export default function ServicesPage() {
     <>
       <JsonLd data={structuredData} />
 
-      {/* ================================================================
-          BAND 1: FULL-BLEED ELECTRIC COBALT SERVICES HERO
-          ================================================================ */}
-      <section className="w-full bg-[#3A57FC] text-white pt-10 sm:pt-14 pb-16 md:pb-24 overflow-x-clip">
-        <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
-          <div className="max-w-3xl">
-            <div className="inline-flex items-center gap-2 rounded-md bg-[#0B0C0E] border border-white/15 px-3.5 py-1.5 mb-6">
-              <span className="h-2 w-2 rounded-full bg-[#FF8800]" />
-              <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-white">
-                BUILD · LEVEL UP · REMOTE (EU · SG · ID)
-              </span>
-            </div>
-
-            <h1 className="font-display leading-[1.02] lg:text-[4rem] sm:text-5xl text-4xl font-bold text-white tracking-[-0.03em] mb-6">
-              AI engineering and
-              <span className="block text-[#DBE4FF] font-semibold">full-stack services</span>
-            </h1>
-
-            <p className="text-base sm:text-xl text-white/90 max-w-2xl mb-8 leading-relaxed">
-              Hire me to ship production AI systems, agents, MCP tools, and full-stack software across
-              TypeScript, Next.js, Rust, databases, and WordPress. Or bring me in to train your engineers
-              on Cursor so AI-written code passes review.
-            </p>
-
-            <div className="flex flex-wrap items-center gap-3.5">
-              <Link
-                href={contactHref('ai-implementation')}
-                className="inline-flex items-center justify-center gap-2 rounded-md bg-[#FF8800] hover:bg-[#E67600] text-white font-bold text-sm px-6 py-3.5 shadow-[0_12px_28px_-10px_rgba(0,0,0,0.35)] transition-all hover:-translate-y-0.5 group"
-              >
-                <span>Tell me what you need built</span>
-                <ArrowUpRight className="w-4 h-4 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
-              </Link>
-              <Link
-                href="#build"
-                className="inline-flex items-center justify-center gap-2 rounded-md border border-white/50 hover:border-white bg-white/10 hover:bg-white/18 text-white font-semibold text-sm px-6 py-3.5 transition-all"
-              >
-                <span>See what I build</span>
-                <ArrowRight className="w-4 h-4" />
-              </Link>
-              <Link
-                href="#level-up"
-                className="inline-flex items-center justify-center gap-2 rounded-md border border-white/30 hover:border-white bg-transparent hover:bg-white/10 text-white/95 font-semibold text-sm px-5 py-3.5 transition-all"
-              >
-                <span>See Cursor mentoring</span>
-              </Link>
-            </div>
-          </div>
-
-          {/* Bottom Hero Category Anchor Strip */}
-          <nav
-            aria-label="Service tracks"
-            className="mt-12 pt-6 border-t border-white/15 flex flex-wrap items-center justify-between gap-3"
-          >
-            <span className="font-mono text-[11px] uppercase tracking-[0.14em] text-white/70">
-              Jump to track
-            </span>
-            <div className="flex flex-wrap gap-2">
-              {serviceAnchors.map((item) => (
-                <a
-                  key={item.href}
-                  href={item.href}
-                  className="inline-flex items-center gap-2 rounded-md border border-white/20 bg-white/10 hover:bg-white hover:text-[#0B0C0E] px-3.5 py-1.5 font-mono text-xs text-white transition-colors"
-                >
-                  <span className="opacity-75">{item.code}</span>
-                  <span>{item.label}</span>
-                </a>
-              ))}
-            </div>
+      <PageHero
+        variant="cobalt"
+        title="AI engineering and full-stack services"
+        visual={
+          <nav aria-label="Service tracks" className="border-t border-white/50">
+            {serviceAnchors.map(item => (
+              <a key={item.href} href={item.href} className="flex items-center gap-5 border-b border-white/35 py-4 text-lg font-semibold hover:underline underline-offset-4">
+                <span className="font-mono text-sm text-white/85">{item.code}</span>
+                {item.label}
+                <ArrowRight aria-hidden="true" className="ml-auto size-5 rotate-45" />
+              </a>
+            ))}
           </nav>
-        </div>
-      </section>
+        }
+        actions={
+          <Link href={contactHref('ai-implementation')} className="btn-primary rounded-md inline-flex items-center gap-3 px-5 py-3">
+            Tell me what you need built <ArrowUpRight className="size-4" />
+          </Link>
+        }
+      >
+        I build AI features and web apps in your codebase. If your team already
+        uses Cursor, I can help you set rules and review the code it writes.
+      </PageHero>
 
-      {/* ================================================================
-          BAND 2: 01 / BUILD SERVICES (CRISP WHITE)
-          ================================================================ */}
       <section id="build" className="w-full bg-white py-16 md:py-24 scroll-mt-24">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <Reveal>
@@ -332,62 +271,20 @@ export default function ServicesPage() {
             </div>
           </Reveal>
 
-          <StaggerGroup className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-            {buildServices.map((service, idx) => {
-              const isFlagship = idx < 3
-              return (
-                <StaggerItem key={service.href} className="h-full">
-                  <Link
-                    href={service.href}
-                    className={`group relative flex flex-col justify-between h-full rounded-2xl border border-[#E5E7EB] bg-white hover:border-[#3A57FC] hover:shadow-[0_20px_50px_-24px_rgba(58,87,252,0.24)] p-6 md:p-7 transition-all overflow-hidden ${
-                      service.secondary ? 'bg-[#F8FAFC]/60' : ''
-                    }`}
-                  >
-                    {isFlagship && (
-                      <span
-                        aria-hidden="true"
-                        className="absolute inset-x-0 top-0 h-[3px] bg-gradient-to-r from-[#3A57FC] via-[#6366F1] to-[#FF8800]"
-                      />
-                    )}
-
-                    <div>
-                      <div className="flex items-center justify-between mb-5">
-                        <div className="p-2.5 rounded-lg border border-[#DDE4FF] bg-[#EEF2FF] text-[#3A57FC] group-hover:border-[#3A57FC] group-hover:bg-[#3A57FC] group-hover:text-white transition-all">
-                          <service.icon className="w-5 h-5" />
-                        </div>
-                        <span className="font-mono text-xs font-bold text-[#6B7280] group-hover:text-[#3A57FC] transition-colors">
-                          {String(idx + 1).padStart(2, '0')}
-                        </span>
-                      </div>
-                      <h3 className="font-display text-lg font-bold text-[#0B0C0E] mb-2 tracking-tight group-hover:text-[#3A57FC] transition-colors">
-                        {service.title}
-                      </h3>
-                      <p className="text-sm text-[#4B5563] leading-relaxed mb-5">
-                        {service.description}
-                      </p>
-                    </div>
-
-                    <div className="space-y-4">
-                      <div className="flex flex-wrap gap-1.5">
-                        {service.features.map((feature) => (
-                          <span
-                            key={feature}
-                            className="px-2.5 py-0.5 rounded-md bg-[#F8FAFC] border border-[#E5E7EB] font-mono text-[10.5px] text-[#374151]"
-                          >
-                            {feature}
-                          </span>
-                        ))}
-                      </div>
-                      <div className="flex items-center justify-between pt-3.5 border-t border-[#E5E7EB] font-mono text-[11px] font-semibold uppercase tracking-[0.08em] text-[#0B0C0E]">
-                        <span className="group-hover:text-[#3A57FC] transition-colors">Read scope</span>
-                        <ArrowUpRight className="w-4 h-4 text-[#6B7280] group-hover:text-[#FF8800] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all" />
-                      </div>
-                    </div>
-                  </Link>
-                </StaggerItem>
-              )
-            })}
-          </StaggerGroup>
+          <ul className="divide-y divide-slate-300 border-y border-slate-300">
+            {buildServices.map(service => (
+              <li key={service.href}>
+                <Link href={service.href} className="group grid grid-cols-[1fr_auto] md:grid-cols-[2fr_3fr_auto] gap-x-8 gap-y-3 py-6 md:py-8 items-start hover:text-[#2944E0]">
+                  <h3 className="flex gap-4 text-xl sm:text-2xl leading-tight tracking-tight font-semibold">
+                    <service.icon aria-hidden="true" className="mt-1 size-6 text-[#2944E0] shrink-0" />
+                    {service.title}
+                  </h3>
+                  <p className="col-span-2 md:col-span-1 text-[#41495B]">{service.description}</p>
+                  <ArrowUpRight aria-hidden="true" className="col-start-2 row-start-1 md:col-start-3 size-6 group-hover:text-[#2944E0]" />
+                </Link>
+              </li>
+            ))}
+          </ul>
         </div>
       </section>
 
@@ -521,7 +418,7 @@ export default function ServicesPage() {
               <Link
                 key={service.href}
                 href={service.href}
-                className="rounded-2xl border border-[#E5E7EB] bg-white hover:border-[#3A57FC] hover:shadow-[0_18px_40px_-24px_rgba(58,87,252,0.22)] p-6 transition-all group flex flex-col justify-between"
+                className="scope-entry group flex flex-col justify-between"
               >
                 <div>
                   <div className="flex items-start justify-between gap-2 mb-2.5">

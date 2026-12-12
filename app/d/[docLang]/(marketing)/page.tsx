@@ -13,6 +13,7 @@ import { buildPageGraph, buildPageMetadata, type FaqItem } from '@/lib/seo'
 import { JsonLd } from '@/components/seo/json-ld'
 import { HomeContent } from '@/components/home-content'
 import { OpenSourceProjects } from '@/components/page/open-source-projects'
+import { Faq } from '@/components/page/faq'
 import { CtaBand } from '@/components/page/cta-band'
 import { contactHref } from '@/lib/contact-services'
 import {
@@ -172,7 +173,6 @@ const caseOutcomes = [
 const engagementModels = [
   {
     code: '01',
-    badge: 'FASTEST START',
     name: 'AI Production Sprint',
     price: 'From $2,000',
     timeline: '2 to 4 weeks · Fixed scope',
@@ -186,11 +186,9 @@ const engagementModels = [
     ],
     ctaLabel: 'Scope an AI sprint',
     href: contactHref('ai-implementation'),
-    featured: false,
   },
   {
     code: '02',
-    badge: 'MOST POPULAR',
     name: 'Dedicated AI & Product Build',
     price: 'Custom milestone quote',
     timeline: '4 to 12 weeks · Founder-led',
@@ -204,11 +202,9 @@ const engagementModels = [
     ],
     ctaLabel: 'Start a product build',
     href: contactHref('product'),
-    featured: true,
   },
   {
     code: '03',
-    badge: 'FOR IN-HOUSE TEAMS',
     name: 'Embedded Partner & Cursor Enablement',
     price: 'Monthly retainer',
     timeline: 'Ongoing · EU / UK / SG / ID',
@@ -222,7 +218,6 @@ const engagementModels = [
     ],
     ctaLabel: 'Discuss a retainer',
     href: contactHref('cursor-mentoring'),
-    featured: false,
   },
 ]
 
@@ -422,11 +417,10 @@ export default function HomePage() {
                   id="home-outcomes"
                   className="font-display text-3xl sm:text-4xl md:text-5xl font-bold leading-[1.08] tracking-tight text-white mb-4"
                 >
-                  AI engineering that creates results
-                  <span className="block text-[#93A8FF]">under real production traffic</span>
+                  What changed after launch
                 </h2>
                 <p className="text-base text-zinc-300 leading-relaxed">
-                  Buyers hire MadeByAris because prototypes are easy and production reliability is hard. Inspect real metrics shipped under client traffic and public code.
+                  See the numbers behind the work and inspect the code for my public projects.
                 </p>
               </div>
               <Link
@@ -445,7 +439,7 @@ export default function HomePage() {
               <StaggerItem key={item.code} className="h-full">
                 <Link
                   href={item.href}
-                  className="group flex flex-col justify-between h-full rounded-2xl border border-white/12 bg-white/[0.04] hover:bg-white/[0.08] hover:border-[#3A57FC]/70 p-6 md:p-7 transition-all"
+                  className="group flex flex-col justify-between h-full border-t border-white/40 hover:border-[#FFB866] py-6"
                 >
                   <div>
                     <div className="flex items-center justify-between gap-2 mb-5">
@@ -522,107 +516,38 @@ export default function HomePage() {
                 id="home-engagement"
                 className="font-display text-3xl sm:text-4xl md:text-5xl font-bold text-[#0B0C0E] tracking-tight mb-3"
               >
-                Clear agency engagement models,{' '}
-                <span className="gradient-text">zero guesswork</span>
+                How much does a project cost?
               </h2>
               <p className="leading-relaxed text-base text-[#4B5563]">
-                Pick the track that matches your roadmap. Every engagement starts with a written architecture plan and fixed deliverables before any code is billed.
+                I send you a written plan with the scope and deliverables before I bill for code.
               </p>
             </div>
           </Reveal>
-
-          <StaggerGroup className="grid grid-cols-1 lg:grid-cols-3 gap-6 items-stretch mb-8">
-            {engagementModels.map((model) => (
-              <StaggerItem key={model.code} className="h-full">
-                <div
-                  className={`h-full rounded-2xl border p-6 md:p-7 flex flex-col justify-between transition-all ${
-                    model.featured
-                      ? 'bg-[#3A57FC] border-[#2944E0] text-white shadow-[0_24px_60px_-20px_rgba(58,87,252,0.45)]'
-                      : 'bg-white border-[#E5E7EB] text-[#0B0C0E] hover:border-[#3A57FC]'
-                  }`}
-                >
-                  <div>
-                    <div className="flex items-center justify-between gap-2 mb-5">
-                      <span
-                        className={`font-mono text-xs font-semibold ${
-                          model.featured ? 'text-[#FFB866]' : 'text-[#3A57FC]'
-                        }`}
-                      >
-                        TRACK {model.code}
-                      </span>
-                      <span
-                        className={`rounded-md px-2.5 py-0.5 font-mono text-[10px] font-semibold uppercase tracking-[0.1em] ${
-                          model.featured
-                            ? 'bg-white/15 text-white border border-white/25'
-                            : 'bg-[#F3F5FF] text-[#3A57FC] border border-[#DDE4FF]'
-                        }`}
-                      >
-                        {model.badge}
-                      </span>
-                    </div>
-
-                    <h3 className="font-display text-xl font-bold tracking-tight mb-1">
-                      {model.name}
-                    </h3>
-                    <p
-                      className={`font-display text-2xl sm:text-3xl font-bold tracking-tight mb-1 ${
-                        model.featured ? 'text-white' : 'text-[#0B0C0E]'
-                      }`}
-                    >
-                      {model.price}
-                    </p>
-                    <p
-                      className={`font-mono text-[11px] mb-5 ${
-                        model.featured ? 'text-white/75' : 'text-[#6B7280]'
-                      }`}
-                    >
-                      {model.timeline}
-                    </p>
-
-                    <p
-                      className={`text-sm leading-relaxed mb-6 ${
-                        model.featured ? 'text-white/90' : 'text-[#4B5563]'
-                      }`}
-                    >
-                      {model.summary}
-                    </p>
-
-                    <ul
-                      className={`space-y-2.5 pt-5 border-t mb-8 ${
-                        model.featured ? 'border-white/20' : 'border-[#E5E7EB]'
-                      }`}
-                    >
-                      {model.deliverables.map((item) => (
-                        <li key={item} className="flex items-start gap-2.5 text-xs sm:text-sm leading-relaxed">
-                          <Check
-                            strokeWidth={2.5}
-                            className={`h-4 w-4 shrink-0 mt-0.5 ${
-                              model.featured ? 'text-[#FFB866]' : 'text-[#3A57FC]'
-                            }`}
-                          />
-                          <span className={model.featured ? 'text-white/95' : 'text-[#1F2937]'}>
-                            {item}
-                          </span>
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
-
-                  <Link
-                    href={model.href}
-                    className={`inline-flex items-center justify-center gap-2 rounded-md px-5 py-3.5 text-sm font-bold transition-all group ${
-                      model.featured
-                        ? 'bg-[#FF8800] hover:bg-[#E67600] text-white shadow-lg shadow-black/15'
-                        : 'bg-[#0B0C0E] hover:bg-[#3A57FC] text-white'
-                    }`}
-                  >
-                    <span>{model.ctaLabel}</span>
-                    <ArrowUpRight className="w-4 h-4 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
+          <div className="divide-y divide-slate-300 border-t-2 border-slate-900 mb-8">
+            {engagementModels.map(model => (
+              <section key={model.code} className="grid gap-6 lg:grid-cols-[1fr_1.2fr_1fr] lg:gap-12 py-9">
+                <div>
+                  <h3 className="font-bold text-2xl leading-tight tracking-tight mb-3">{model.name}</h3>
+                  <p className="text-slate-600">{model.summary}</p>
+                </div>
+                <ul className="space-y-2">
+                  {model.deliverables.map(item => (
+                    <li key={item} className="flex gap-3">
+                      <Check aria-hidden="true" className="mt-1 size-4 shrink-0 text-[#2944E0]" />
+                      {item}
+                    </li>
+                  ))}
+                </ul>
+                <div>
+                  <p className="text-xl font-bold">{model.price}</p>
+                  <p className="text-slate-600 text-sm">{model.timeline}</p>
+                  <Link href={model.href} className="mt-4 inline-flex gap-2 items-center text-[#2944E0] font-semibold hover:underline">
+                    {model.ctaLabel} <ArrowUpRight className="size-4 shrink-0" />
                   </Link>
                 </div>
-              </StaggerItem>
+              </section>
             ))}
-          </StaggerGroup>
+          </div>
 
           {/* 4-Pillar Engineering Standard Bar */}
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 rounded-2xl border border-[#E5E7EB] bg-[#F8FAFC] divide-y sm:divide-y-0 sm:divide-x divide-[#E5E7EB] overflow-hidden">
@@ -702,66 +627,20 @@ export default function HomePage() {
       {/* ================================================================
           BAND 6: BUYER FAQ (12-COLUMN BALANCED LAYOUT)
           ================================================================ */}
-      <section className="w-full bg-white py-16 md:py-24" aria-labelledby="home-faq">
-        <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
-          <Reveal>
-            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
-              <div className="lg:col-span-4 lg:sticky lg:top-24">
-                <span className="section-index block mb-2">05 / Buyer FAQ</span>
-                <h2
-                  id="home-faq"
-                  className="font-display text-3xl sm:text-4xl font-bold text-[#0B0C0E] tracking-tight mb-4"
-                >
-                  Questions CTOs and founders ask before hiring
-                </h2>
-                <p className="text-sm sm:text-base text-[#4B5563] leading-relaxed mb-6">
-                  Clear answers on ownership, pricing, AI safety controls, and timezone collaboration before we jump on a call.
-                </p>
-                <Link
-                  href={contactHref('ai-implementation')}
-                  className="group inline-flex items-center gap-2 text-sm font-bold text-[#3A57FC] hover:text-[#FF8800] transition-colors"
-                >
-                  <span>Ask Aris directly</span>
-                  <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
-                </Link>
-              </div>
-
-              <div className="lg:col-span-8 rounded-2xl border border-[#E5E7EB] bg-white divide-y divide-[#E5E7EB] overflow-hidden shadow-xs">
-                {faqs.map((faq, index) => (
-                  <details
-                    key={faq.question}
-                    className="group p-6 md:p-7 open:bg-[#F8FAFC] transition-colors"
-                  >
-                    <summary className="cursor-pointer list-none font-semibold text-[#0B0C0E] flex items-center justify-between gap-4">
-                      <span className="flex items-baseline gap-3">
-                        <span className="font-mono text-xs font-bold text-[#3A57FC]">
-                          {String(index + 1).padStart(2, '0')}
-                        </span>
-                        <span>{faq.question}</span>
-                      </span>
-                      <span className="text-[#3A57FC] transition-transform duration-200 group-open:rotate-45 text-xl leading-none shrink-0">
-                        +
-                      </span>
-                    </summary>
-                    <p className="mt-3 pl-7 text-sm text-[#4B5563] leading-relaxed">
-                      {faq.answer}
-                    </p>
-                    {faq.link && (
-                      <Link
-                        href={faq.link.href}
-                        className="mt-3 pl-7 inline-flex items-center gap-1 text-sm font-semibold text-[#3A57FC] hover:text-[#FF8800] transition-colors"
-                      >
-                        {faq.link.label}
-                        <ArrowRight className="w-3.5 h-3.5" />
-                      </Link>
-                    )}
-                  </details>
-                ))}
-              </div>
-            </div>
-          </Reveal>
-        </div>
-      </section>
+      <Faq
+        id="home-faq"
+        title="Questions CTOs and founders ask before hiring"
+        className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10 py-16 md:py-24"
+        faqs={faqs.map(({ question, answer, link }) => ({
+          question,
+          answer: (
+            <>
+              <p>{answer}</p>
+              {link && <Link href={link.href} className="mt-3 inline-block text-[#2944E0] underline underline-offset-4">{link.label}</Link>}
+            </>
+          ),
+        }))}
+      />
 
       {/* ================================================================
           BAND 7: FINAL COBALT CTA BAND

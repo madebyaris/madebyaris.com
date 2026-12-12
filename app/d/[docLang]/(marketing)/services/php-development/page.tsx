@@ -196,7 +196,7 @@ export default function PhpDevelopmentPage() {
       </PageHero>
 
       {/* Answer first */}
-      <section className="mb-16 max-w-3xl mx-auto">
+      <section className="mb-16 scope-intro">
         <h2 className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-4">
           What my PHP development services cover
         </h2>
@@ -225,7 +225,7 @@ export default function PhpDevelopmentPage() {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           {services.map((service) => (
             <Link key={service.title} href={service.href} className="group">
-              <div className="rounded-2xl border border-[#E5E7EB] bg-white hover:border-[#3A57FC] hover:shadow-[0_20px_50px_-24px_rgba(58,87,252,0.22)] transition-all p-6 md:p-7 h-full">
+              <div className="scope-entry h-full">
                 <div className="flex items-start gap-4 mb-4">
                   <div className="p-3 bg-[#EEF2FF] text-[#3A57FC] rounded-xl group-hover:bg-[#3A57FC] group-hover:text-white transition-colors shrink-0">
                     <service.icon className="w-5 h-5" />
@@ -275,7 +275,7 @@ export default function PhpDevelopmentPage() {
           {history.map((item) => (
             <div
               key={item.year}
-              className="rounded-2xl border border-[#E5E7EB] bg-white hover:border-[#3A57FC] hover:shadow-[0_20px_50px_-24px_rgba(58,87,252,0.22)] transition-all p-6 md:p-7"
+              className="scope-entry"
             >
               <p className="font-mono text-xs font-bold uppercase tracking-[0.08em] text-[#3A57FC] mb-2">{item.year}</p>
               <p className="text-sm text-[#4B5563] leading-relaxed">{item.text}</p>

@@ -330,6 +330,7 @@ export default function JasaWordPressPage() {
       </nav>
 
       <PageHero
+        visual={<HeroImage src="/images/services/wordpress.jpg" alt="Ilustrasi tata letak website WordPress yang sedang diperbarui, dengan perisai keamanan, alat perawatan, dan kotak migrasi" />}
         eyebrow={{ icon: <Layout className="w-3.5 h-3.5" />, label: 'Jasa WordPress developer Indonesia' }}
         title="Jasa pembuatan website WordPress"
         accent="yang ringan dan mudah dikelola tim kamu"
@@ -363,9 +364,7 @@ export default function JasaWordPressPage() {
         </p>
       </PageHero>
 
-      <HeroImage src="/images/services/wordpress.jpg" alt="Ilustrasi tata letak website WordPress yang sedang diperbarui, dengan perisai keamanan, alat perawatan, dan kotak migrasi" />
-
-      <section className="mb-16 max-w-3xl mx-auto">
+      <section className="mb-16 scope-intro">
         <h2 className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-4">
           Apa yang kamu dapat dari jasa pembuatan website WordPress ini
         </h2>
@@ -395,7 +394,7 @@ export default function JasaWordPressPage() {
           {offers.map((item) => (
             <div
               key={item.title}
-              className="rounded-2xl border border-[#E5E7EB] bg-white hover:border-[#3A57FC] hover:shadow-[0_20px_50px_-24px_rgba(58,87,252,0.22)] transition-all p-6 md:p-7 group"
+              className="scope-entry group"
             >
               <div className="p-3 bg-[#EEF2FF] text-[#3A57FC] rounded-xl w-fit mb-4 group-hover:bg-[#3A57FC] group-hover:text-white transition-colors">
                 <item.icon className="w-5 h-5" />
@@ -432,7 +431,7 @@ export default function JasaWordPressPage() {
           {repairProblems.map((item) => (
             <div
               key={item.title}
-              className="rounded-2xl border border-[#E5E7EB] bg-white hover:border-[#3A57FC] hover:shadow-[0_20px_50px_-24px_rgba(58,87,252,0.22)] transition-all p-6 md:p-7 group"
+              className="scope-entry group"
             >
               <div className="p-3 bg-[#EEF2FF] text-[#3A57FC] rounded-xl w-fit mb-4 group-hover:bg-[#3A57FC] group-hover:text-white transition-colors">
                 <item.icon className="w-5 h-5" />
@@ -615,7 +614,7 @@ export default function JasaWordPressPage() {
             <Link
               key={item.href}
               href={item.href}
-              className="block rounded-2xl border border-[#E5E7EB] bg-white hover:border-[#3A57FC] hover:shadow-[0_20px_50px_-24px_rgba(58,87,252,0.22)] transition-all p-6 md:p-7 group"
+              className="block scope-entry group"
             >
               <span className="font-display font-semibold text-[#0B0C0E] group-hover:text-[#3A57FC] transition-colors mb-1.5 flex items-center justify-between gap-3">
                 {item.title}
@@ -632,7 +631,7 @@ export default function JasaWordPressPage() {
             <Link
               key={item.href}
               href={item.href}
-              className="block rounded-2xl border border-[#E5E7EB] bg-white hover:border-[#3A57FC] hover:shadow-[0_20px_50px_-24px_rgba(58,87,252,0.22)] transition-all p-6 md:p-7 group"
+              className="block scope-entry group"
             >
               <span className="font-display font-semibold text-[#0B0C0E] group-hover:text-[#3A57FC] transition-colors mb-1.5 flex items-center justify-between gap-3">
                 {item.title}

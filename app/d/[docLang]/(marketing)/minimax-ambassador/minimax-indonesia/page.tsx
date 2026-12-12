@@ -148,7 +148,7 @@ export default function MiniMaxIndonesiaPage() {
       </PageHero>
 
       {/* Answer first */}
-      <section className="mb-16 max-w-3xl mx-auto">
+      <section className="mb-16 scope-intro">
         <h2 className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-4">
           {faqItems[0].question}
         </h2>
@@ -177,7 +177,7 @@ export default function MiniMaxIndonesiaPage() {
           {whyPoints.map((point) => (
             <div
               key={point}
-              className="rounded-2xl border border-[#E5E7EB] bg-white hover:border-[#3A57FC] hover:shadow-[0_20px_50px_-24px_rgba(58,87,252,0.22)] transition-all p-6 md:p-7"
+              className="scope-entry"
             >
               <div className="flex items-start gap-3">
                 <CheckCircle className="w-5 h-5 text-[#3A57FC] mt-0.5 shrink-0" />
@@ -287,7 +287,7 @@ export default function MiniMaxIndonesiaPage() {
           ].map((step, index) => (
             <div
               key={step.title}
-              className="rounded-2xl border border-[#E5E7EB] bg-white hover:border-[#3A57FC] hover:shadow-[0_20px_50px_-24px_rgba(58,87,252,0.22)] transition-all p-6 md:p-7"
+              className="scope-entry"
             >
               <div className="w-9 h-9 rounded-xl bg-[#EEF2FF] border border-[#DDE4FF] text-[#3A57FC] font-mono font-bold text-sm flex items-center justify-center mb-4">
                 {String(index + 1).padStart(2, '0')}

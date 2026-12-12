@@ -343,7 +343,7 @@ export default function AiSearchGeoAeoPage() {
             {pillars.map((item) => (
               <div
                 key={item.title}
-                className="rounded-2xl border border-[#E5E7EB] bg-white hover:border-[#3A57FC] p-6 md:p-7 transition-all"
+                className="scope-entry"
               >
                 <div className="flex items-center justify-between mb-5">
                   <div className="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-[#EEF2FF] border border-[#DDE4FF] text-[#3A57FC]">
@@ -481,7 +481,7 @@ export default function AiSearchGeoAeoPage() {
             {deliverables.map((item) => (
               <div
                 key={item.title}
-                className="rounded-2xl border border-[#E5E7EB] bg-white hover:border-[#3A57FC] p-6 md:p-7 transition-all"
+                className="scope-entry"
               >
                 <div className="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-[#EEF2FF] border border-[#DDE4FF] text-[#3A57FC] mb-4">
                   <item.icon className="w-5 h-5" />
@@ -507,7 +507,7 @@ export default function AiSearchGeoAeoPage() {
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            <div className="rounded-2xl border border-[#E5E7EB] bg-white hover:border-[#3A57FC] p-6 md:p-7 transition-all">
+            <div className="scope-entry">
               <span className="font-mono text-xs font-bold text-[#3A57FC] block mb-2.5">01</span>
               <h3 className="font-display text-lg font-bold text-[#0B0C0E] tracking-tight mb-2">
                 RankMySEO: the platform I built
@@ -530,7 +530,7 @@ export default function AiSearchGeoAeoPage() {
               </p>
             </div>
 
-            <div className="rounded-2xl border border-[#E5E7EB] bg-white hover:border-[#3A57FC] p-6 md:p-7 transition-all">
+            <div className="scope-entry">
               <span className="font-mono text-xs font-bold text-[#3A57FC] block mb-2.5">02</span>
               <h3 className="font-display text-lg font-bold text-[#0B0C0E] tracking-tight mb-2">
                 Client search lift (anonymized under NDA)
@@ -542,7 +542,7 @@ export default function AiSearchGeoAeoPage() {
               </p>
             </div>
 
-            <div className="rounded-2xl border border-[#E5E7EB] bg-white hover:border-[#3A57FC] p-6 md:p-7 transition-all">
+            <div className="scope-entry">
               <span className="font-mono text-xs font-bold text-[#3A57FC] block mb-2.5">03</span>
               <h3 className="font-display text-lg font-bold text-[#0B0C0E] tracking-tight mb-2">
                 View source on this site
