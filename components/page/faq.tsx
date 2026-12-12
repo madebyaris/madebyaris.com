@@ -22,16 +22,16 @@ export function Faq({
       {faqs.map((faq, index) => (
         <details
           key={faq.question}
-          className="group py-5 md:py-6"
+          className="faq-item py-5 md:py-6"
         >
-          <summary className="cursor-pointer list-none sm:text-lg font-semibold hover:text-[#2944E0] group-open:text-[#2944E0] text-[#0B0C0E] flex items-center justify-between gap-4">
+          <summary className="cursor-pointer list-none sm:text-lg font-semibold hover:text-[#2944E0] text-[#0B0C0E] flex items-center justify-between gap-4">
             <span className="flex items-baseline gap-3">
               <span className="font-mono text-xs font-bold text-[#3A57FC]">
                 {String(index + 1).padStart(2, '0')}
               </span>
               <span>{faq.question}</span>
             </span>
-            <span aria-hidden="true" className="text-[#3A57FC] transition-transform duration-200 group-open:rotate-45 text-xl leading-none shrink-0">
+            <span aria-hidden="true" className="faq-toggle text-[#3A57FC] transition-transform duration-200 text-xl leading-none shrink-0">
               +
             </span>
           </summary>

@@ -182,9 +182,18 @@ h3,
   line-height: 1.65;
 }
 
-a.scope-entry:is(:hover, :focus-visible) {
+a.scope-entry:hover,
+a.scope-entry:focus-visible {
   border-color: var(--cobalt);
   box-shadow: inset 0 2px var(--cobalt);
+}
+
+.faq-item[open] > summary {
+  color: var(--cobalt-hover);
+}
+
+.faq-item[open] > summary > .faq-toggle {
+  transform: rotate(45deg);
 }
 
 main :is(h2, h3)[id] {
