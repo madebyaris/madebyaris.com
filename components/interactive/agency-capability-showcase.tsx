@@ -102,7 +102,7 @@ const CAPABILITIES: CapabilityTrack[] = [
     id: 'web-cursor',
     code: '04',
     title: 'Next.js, Headless WP & Cursor',
-    mobileTitle: 'Next.js, WordPress and Cursor',
+    mobileTitle: 'Next.js and Cursor',
     mobileIntro: 'I move your site to Next.js while your editors keep using WordPress. I also coach teams on reviewing code written with Cursor.',
     summary:
       'High-speed Next.js App Router sites, headless WordPress migrations, and Cursor workflows for in-house teams.',
@@ -200,6 +200,7 @@ function DesktopServices() {
               <button
                 type="button"
                 aria-expanded={isActive}
+                aria-controls="capability-panel"
                 onClick={() => setActiveId(item.id)}
                 className="w-full text-left focus-visible:outline-2 focus-visible:outline-[#3A57FC]"
               >
@@ -246,7 +247,7 @@ function DesktopServices() {
       </div>
 
       {/* Right 7 cols: Signature Ahrefs Gradient Showcase Stage */}
-      <div className="lg:col-span-7 flex">
+      <div id="capability-panel" className="lg:col-span-7 flex">
         <div className="w-full rounded-2xl p-5 sm:p-7 bg-gradient-to-br from-[#8B5CF6] via-[#5B6CFF] to-[#3A57FC] text-white flex flex-col justify-between shadow-xl">
           <div className="flex items-center justify-between gap-3 mb-4">
             <span className="font-mono text-[11px] uppercase tracking-[0.14em] text-white/90">
