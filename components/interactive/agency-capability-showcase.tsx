@@ -3,12 +3,14 @@
 import { useState } from 'react'
 import Link from 'next/link'
 import { motion, AnimatePresence, useReducedMotion } from 'framer-motion'
-import { ArrowRight, Check } from 'lucide-react'
+import { ArrowRight, Check, Plus } from 'lucide-react'
 
 interface CapabilityTrack {
   id: string
   code: string
   title: string
+  mobileTitle: string
+  mobileIntro: string
   summary: string
   primaryLink: { href: string; label: string }
   secondaryLink: { href: string; label: string }
@@ -25,6 +27,8 @@ const CAPABILITIES: CapabilityTrack[] = [
     id: 'ai-agents',
     code: '01',
     title: 'Custom AI & Agents',
+    mobileTitle: 'Custom AI agents',
+    mobileIntro: 'I connect agents to your tools and data, test their answers, and set a limit on what each customer can spend.',
     summary:
       'Take an AI pilot to production, or ship custom agents, RAG search, and MCP tools directly inside your repo.',
     primaryLink: { href: '/ai-implementation', label: 'AI Engineering' },
@@ -48,6 +52,8 @@ const CAPABILITIES: CapabilityTrack[] = [
     id: 'geo-seo',
     code: '02',
     title: 'AI Search (GEO & AEO) & SEO',
+    mobileTitle: 'AI search and SEO',
+    mobileIntro: 'I check where AI assistants mention your brand, fix pages that search engines miss, and track changes in Search Console.',
     summary:
       'Get your brand cited in ChatGPT, Gemini, Perplexity, and Google AI Overviews with schema and code fixes.',
     primaryLink: { href: '/services/ai-search-geo-aeo', label: 'AI Search (GEO & AEO)' },
@@ -71,6 +77,8 @@ const CAPABILITIES: CapabilityTrack[] = [
     id: 'product-saas',
     code: '03',
     title: 'AI SaaS & Product Builds',
+    mobileTitle: 'SaaS and Rust apps',
+    mobileIntro: 'I build subscription apps with sign-in and billing, plus desktop tools in Rust. You get a written plan before I start.',
     summary:
       'End-to-end SaaS platforms, AI MVPs, and Rust CLI or Tauri desktop tools with clean architecture and clear bills.',
     primaryLink: { href: '/product-engineering', label: 'Product Engineering' },
@@ -79,9 +87,9 @@ const CAPABILITIES: CapabilityTrack[] = [
     panelTitle: 'Multi-Tenant SaaS & Rust Systems',
     panelSubtitle: 'Auth, billing, database modeling, and AI layers engineered as one coherent system.',
     metrics: [
-      { label: 'Timeline', value: '4 to 12 wks' },
-      { label: 'Demos', value: 'Weekly live' },
-      { label: 'IP Rights', value: '100% Yours' },
+      { label: 'Timeline', value: '4 to 12 weeks' },
+      { label: 'Live demos', value: 'Weekly' },
+      { label: 'Code ownership', value: '100% yours' },
     ],
     stack: ['Next.js 16', 'TypeScript', 'Rust & Tauri', 'Fastify', 'PostgreSQL', 'Stripe'],
     bullets: [
@@ -94,6 +102,8 @@ const CAPABILITIES: CapabilityTrack[] = [
     id: 'web-cursor',
     code: '04',
     title: 'Next.js, Headless WP & Cursor',
+    mobileTitle: 'Next.js, WordPress and Cursor',
+    mobileIntro: 'I move your site to Next.js while your editors keep using WordPress. I also coach teams on reviewing code written with Cursor.',
     summary:
       'High-speed Next.js App Router sites, headless WordPress migrations, and Cursor workflows for in-house teams.',
     primaryLink: { href: '/services/nextjs-development', label: 'Next.js Development' },
@@ -115,18 +125,57 @@ const CAPABILITIES: CapabilityTrack[] = [
   },
 ]
 
-/**
- * Ahrefs-inspired interactive white platform sheet inside a dramatic black frame:
- * Left vertical accordion/rail with vivid #FF8800 active border and #3A57FC links,
- * Right signature cobalt-to-purple-to-amber gradient showcase card.
- */
+function MobileServices() {
+  return (
+    <div className="lg:hidden">
+      {CAPABILITIES.map(item => (
+        <details key={item.id} className="border-b border-slate-200 [&[open]>summary]:text-[#2944E0] [&[open]>summary>svg]:rotate-45">
+          <summary className="flex cursor-pointer list-none items-center gap-4 py-5 text-xl font-semibold leading-tight tracking-tight [&::-webkit-details-marker]:hidden">
+            <span className="flex-1">{item.mobileTitle}</span>
+            <Plus aria-hidden="true" className="size-5 shrink-0 text-[#2944E0]" />
+          </summary>
+          <div className="pb-5 max-w-prose">
+            <p className="leading-relaxed text-slate-600">{item.mobileIntro}</p>
+            <dl className="my-4 divide-y divide-slate-100">
+              {item.metrics.map(metric => (
+                <div key={metric.label} className="flex flex-wrap justify-between gap-x-4 gap-y-1 py-2.5">
+                  <dt className="text-slate-600">{metric.label}</dt>
+                  <dd className="font-semibold tabular-nums">{metric.value}</dd>
+                </div>
+              ))}
+            </dl>
+            <p className="mb-3 text-sm leading-relaxed text-slate-600">{item.stack.join(' · ')}</p>
+            <div className="flex flex-col items-start">
+              {[item.primaryLink, item.secondaryLink].map(link => (
+                <Link key={link.href} href={link.href} className="inline-flex min-h-11 items-center gap-2 font-semibold text-[#2944E0] hover:underline">
+                  {link.label}
+                  <ArrowRight aria-hidden="true" className="size-4 shrink-0" />
+                </Link>
+              ))}
+            </div>
+          </div>
+        </details>
+      ))}
+    </div>
+  )
+}
+
 export function AgencyCapabilityShowcase() {
+  return (
+    <>
+      <MobileServices />
+      <DesktopServices />
+    </>
+  )
+}
+
+function DesktopServices() {
   const [activeId, setActiveId] = useState(CAPABILITIES[0].id)
   const reduced = useReducedMotion()
   const active = CAPABILITIES.find((c) => c.id === activeId) ?? CAPABILITIES[0]
 
   return (
-    <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-stretch">
+    <div className="hidden lg:grid grid-cols-12 gap-10 items-stretch">
       {/* Left 5 cols: Ahrefs-style vertical capability selector */}
       <div className="lg:col-span-5 flex flex-col divide-y divide-[#E5E7EB]">
         {CAPABILITIES.map((item) => {
