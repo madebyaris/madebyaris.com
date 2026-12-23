@@ -165,7 +165,7 @@ export function AgencyHeroVisual() {
             <div
               role="tablist"
               aria-label="Agency delivery pipeline stages"
-              className="inline-flex flex-wrap justify-center gap-1 rounded-lg bg-[#F1F3F9] p-1 border border-[#E5E7EB]"
+              className="grid w-full grid-cols-2 gap-1 rounded-lg bg-[#F1F3F9] p-1 border border-[#E5E7EB] sm:inline-flex sm:w-auto sm:flex-wrap sm:justify-center"
             >
               {STAGES.map((stage, index) => {
                 const isActive = index === activeIndex
@@ -176,7 +176,7 @@ export function AgencyHeroVisual() {
                     role="tab"
                     aria-selected={isActive}
                     onClick={() => setActiveIndex(index)}
-                    className={`relative px-3 sm:px-4 py-1.5 rounded-md text-xs font-semibold transition-colors cursor-pointer ${
+                    className={`relative w-full px-3 sm:w-auto sm:px-4 py-1.5 rounded-md text-xs font-semibold transition-colors cursor-pointer ${
                       isActive
                         ? 'text-[#B45309]'
                         : 'text-[#525660] hover:text-[#0B0C0E]'

@@ -572,7 +572,7 @@ a.btn-primary:active {
 .prose h4 { font-size: 1.15rem; }
 
 .prose a {
-  color: var(--signal);
+  color: var(--cobalt);
   text-decoration: underline;
   text-underline-offset: 3px;
   font-weight: 500;
@@ -580,7 +580,7 @@ a.btn-primary:active {
 }
 
 .prose a:hover {
-  color: var(--signal-hover);
+  color: var(--cobalt-hover);
 }
 
 .prose strong,
