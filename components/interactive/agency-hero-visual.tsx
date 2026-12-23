@@ -209,10 +209,9 @@ export function AgencyHeroVisual() {
                   src={arisPortrait}
                   alt="Aris Setiawan, Founder and Owner of MadeByAris AI Development Agency"
                   fill
-                  priority
                   placeholder="blur"
                   sizes="(max-width: 1024px) 100vw, 440px"
-                  className="object-cover object-[50%_20%] lg:object-[50%_24%] transition-transform duration-700 ease-out group-hover:scale-[1.03]"
+                  className="object-cover object-[50%_18%] transition-transform duration-700 ease-out group-hover:scale-[1.03]"
                 />
                 <div
                   aria-hidden="true"
@@ -261,10 +260,9 @@ export function AgencyHeroVisual() {
                   <Image
                     src={agencyHeroArt}
                     alt="Electric cobalt and amber geometric architecture grid representing production AI systems"
-                    fill
-                    priority
-                    placeholder="blur"
-                    sizes="(max-width: 1024px) 100vw, 620px"
+                  fill
+                  placeholder="blur"
+                  sizes="(max-width: 1024px) 100vw, 620px"
                     className="object-cover object-center opacity-80"
                   />
                 </motion.div>
@@ -274,11 +272,11 @@ export function AgencyHeroVisual() {
                 />
 
                 <div className="relative z-10 flex items-center justify-between gap-3 mb-3">
-                  <span className="inline-flex items-center gap-2 rounded-full bg-white/10 backdrop-blur-md border border-white/15 px-2.5 py-0.5 font-mono text-[10px] uppercase tracking-[0.14em] text-[#FFB866]">
+                  <span className="inline-flex items-center gap-2 whitespace-nowrap rounded-full bg-white/10 backdrop-blur-md border border-white/15 px-2.5 py-0.5 font-mono text-[10px] uppercase tracking-[0.14em] text-[#FFB866]">
                     <span className="h-1.5 w-1.5 rounded-full bg-[#C2410C]" />
                     Stage {active.step} of 04
                   </span>
-                  <span className="font-mono text-[10px] uppercase tracking-[0.12em] text-zinc-300">
+                  <span className="font-mono text-[10px] uppercase tracking-[0.12em] text-zinc-300 whitespace-nowrap">
                     EU · UK · SG · ID
                   </span>
                 </div>
@@ -288,7 +286,7 @@ export function AgencyHeroVisual() {
                     <p className="font-mono text-[9.5px] uppercase tracking-[0.12em] text-zinc-400">
                       {active.metricKey}
                     </p>
-                    <p className="font-display text-sm sm:text-base font-bold text-white mt-0.5">
+                    <p className="font-display text-sm sm:text-base font-bold text-white mt-0.5 text-balance">
                       {active.metricValue}
                     </p>
                   </div>
@@ -296,7 +294,7 @@ export function AgencyHeroVisual() {
                     <p className="font-mono text-[9.5px] uppercase tracking-[0.12em] text-zinc-400">
                       {active.secondaryKey}
                     </p>
-                    <p className="font-display text-sm sm:text-base font-bold text-[#FFB866] mt-0.5">
+                    <p className="font-display text-sm sm:text-base font-bold text-[#FFB866] mt-0.5 text-balance">
                       {active.secondaryValue}
                     </p>
                   </div>
@@ -305,17 +303,17 @@ export function AgencyHeroVisual() {
 
               {/* Dynamic Stage Details & Checklist */}
               <div className="flex-1 rounded-xl border border-[#DDD6C8] bg-[#FAFBFF] p-4 sm:p-5 flex flex-col justify-between">
-                <AnimatePresence mode="wait">
+                <AnimatePresence mode="wait" initial={false}>
                   <motion.div
                     key={active.step}
-                    initial={reduced ? false : { opacity: 0, y: 6 }}
-                    animate={{ opacity: 1, y: 0 }}
-                    exit={reduced ? undefined : { opacity: 0, y: -6 }}
-                    transition={{ duration: 0.24, ease: EASE }}
+                    initial={reduced ? false : { opacity: 0 }}
+                    animate={{ opacity: 1 }}
+                    exit={reduced ? undefined : { opacity: 0 }}
+                    transition={{ duration: 0.18, ease: EASE }}
                   >
-                    <h2 className="font-display text-base sm:text-lg font-bold text-[#1A1814] tracking-tight mb-1.5">
+                    <p className="font-display text-base sm:text-lg font-bold text-[#1A1814] tracking-tight mb-1.5">
                       {active.headline}
-                    </h2>
+                    </p>
                     <p className="text-xs sm:text-sm text-[#5C574E] leading-relaxed mb-4">
                       {active.detail}
                     </p>
@@ -337,13 +335,13 @@ export function AgencyHeroVisual() {
                 <div className="mt-4 pt-3.5 border-t border-[#DDD6C8] flex flex-col gap-2.5">
                   <div className="rounded-md bg-[#1A1814] px-3 py-2 flex items-center gap-2 overflow-hidden">
                     <Terminal className="h-3.5 w-3.5 text-[#C2410C] shrink-0" />
-                    <AnimatePresence mode="wait">
+                    <AnimatePresence mode="wait" initial={false}>
                       <motion.p
                         key={active.step}
-                        initial={reduced ? false : { opacity: 0, y: 4 }}
-                        animate={{ opacity: 1, y: 0 }}
-                        exit={reduced ? undefined : { opacity: 0, y: -4 }}
-                        transition={{ duration: 0.2 }}
+                        initial={reduced ? false : { opacity: 0 }}
+                        animate={{ opacity: 1 }}
+                        exit={reduced ? undefined : { opacity: 0 }}
+                        transition={{ duration: 0.16 }}
                         className="font-mono text-[11px] text-zinc-200 truncate"
                       >
                         {active.command}

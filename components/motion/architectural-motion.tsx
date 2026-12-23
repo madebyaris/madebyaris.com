@@ -4,8 +4,6 @@ import { useRef, type ReactNode, type MouseEvent } from 'react'
 import { motion, useReducedMotion, useScroll, useSpring } from 'framer-motion'
 import { cn } from '@/lib/utils'
 
-const EASE_ARCHITECTURAL = [0.22, 1, 0.36, 1] as const
-
 interface RevealProps {
   children: ReactNode
   className?: string
@@ -13,24 +11,8 @@ interface RevealProps {
   y?: number
 }
 
-export function Reveal({ children, className, delay = 0, y = 16 }: RevealProps) {
-  const reduced = useReducedMotion()
-
-  if (reduced) {
-    return <div className={className}>{children}</div>
-  }
-
-  return (
-    <motion.div
-      initial={{ opacity: 0, y }}
-      whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true, amount: 'some' }}
-      transition={{ duration: 0.42, delay, ease: EASE_ARCHITECTURAL }}
-      className={className}
-    >
-      {children}
-    </motion.div>
-  )
+export function Reveal({ children, className }: RevealProps) {
+  return <div className={className}>{children}</div>
 }
 
 export function StaggerGroup({
@@ -40,30 +22,7 @@ export function StaggerGroup({
   children: ReactNode
   className?: string
 }) {
-  const reduced = useReducedMotion()
-
-  if (reduced) {
-    return <div className={className}>{children}</div>
-  }
-
-  return (
-    <motion.div
-      initial="hidden"
-      whileInView="visible"
-      viewport={{ once: true, amount: 'some' }}
-      variants={{
-        hidden: {},
-        visible: {
-          transition: {
-            staggerChildren: 0.06,
-          },
-        },
-      }}
-      className={className}
-    >
-      {children}
-    </motion.div>
-  )
+  return <div className={className}>{children}</div>
 }
 
 export function StaggerItem({
@@ -73,27 +32,7 @@ export function StaggerItem({
   children: ReactNode
   className?: string
 }) {
-  const reduced = useReducedMotion()
-
-  if (reduced) {
-    return <div className={className}>{children}</div>
-  }
-
-  return (
-    <motion.div
-      variants={{
-        hidden: { opacity: 0, y: 14 },
-        visible: {
-          opacity: 1,
-          y: 0,
-          transition: { duration: 0.45, ease: EASE_ARCHITECTURAL },
-        },
-      }}
-      className={className}
-    >
-      {children}
-    </motion.div>
-  )
+  return <div className={className}>{children}</div>
 }
 
 interface SpotlightSurfaceProps {

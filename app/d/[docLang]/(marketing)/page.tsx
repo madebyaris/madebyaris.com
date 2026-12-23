@@ -247,40 +247,37 @@ export default function HomePage() {
     <>
       <JsonLd data={structuredData} />
 
-      <section className="w-full bg-[#F4F0E7] text-[#1A1814] pt-12 sm:pt-16 pb-16 md:pb-20 overflow-x-clip">
+      <section className="w-full bg-[#F4F0E7] text-[#1A1814] pt-12 sm:pt-16 pb-14 md:pb-16 overflow-x-clip">
         <div className="max-w-[1120px] mx-auto px-5 sm:px-6 lg:px-10">
-          <div className="grid gap-12 lg:grid-cols-[1.2fr_0.8fr] lg:gap-16 items-start">
-            <div>
-              <p className="mb-5 font-mono text-[11px] uppercase tracking-[0.16em] text-[#5C574E]">
-                MadeByAris · Indonesia · EU · UK · SG
-              </p>
-              <h1 className="font-display text-[2.4rem] sm:text-5xl lg:text-[4.15rem] font-medium leading-[1.02] tracking-[-0.035em] text-[#1A1814] mb-6 text-balance">
-                AI Development Agency for production software, agents, and AI search
-              </h1>
-              <p className="text-base sm:text-lg text-[#5C574E] leading-relaxed max-w-2xl mb-8">
-                MadeByAris is an AI software development agency owned by{' '}
-                <strong className="text-[#1A1814] font-semibold">Aris Setiawan</strong> (13+ years shipping software, First Cursor Ambassador in Indonesia). We build custom AI agents, LLM systems, Next.js &amp; Rust products, and GEO/SEO engineering directly with senior engineers from scoping to launch.
-              </p>
-              <div className="flex flex-wrap items-center gap-3.5">
-                <Link
-                  href={contactHref('ai-implementation')}
-                  className="btn-primary inline-flex items-center justify-center gap-2 rounded-md text-sm px-5 sm:px-6 py-3.5"
-                >
-                  <span>Book a project scoping call</span>
-                  <ArrowUpRight className="w-4 h-4" />
-                </Link>
-                <Link
-                  href="/services/ai-search-geo-aeo"
-                  className="btn-secondary inline-flex items-center justify-center gap-2 rounded-md text-sm px-5 sm:px-6 py-3.5"
-                >
-                  <span>Get a free AI &amp; GEO audit</span>
-                </Link>
-              </div>
-              <p className="mt-5 text-sm text-[#5C574E]">
-                Direct owner reply in 24h · 515+ GitHub stars · 100% client IP
-              </p>
+          <div className="max-w-3xl">
+            <p className="mb-5 font-mono text-[11px] uppercase tracking-[0.16em] text-[#5C574E]">
+              MadeByAris · Indonesia · EU · UK · SG
+            </p>
+            <h1 className="font-display text-[2.4rem] sm:text-5xl lg:text-[4.15rem] font-medium leading-[1.02] tracking-[-0.035em] text-[#1A1814] mb-6 text-balance">
+              AI Development Agency for production software, agents, and AI search
+            </h1>
+            <p className="text-base sm:text-lg text-[#5C574E] leading-relaxed max-w-2xl mb-8">
+              MadeByAris is an AI software development agency owned by{' '}
+              <strong className="text-[#1A1814] font-semibold">Aris Setiawan</strong> (13+ years shipping software, First Cursor Ambassador in Indonesia). We build custom AI agents, LLM systems, Next.js &amp; Rust products, and GEO/SEO engineering directly with senior engineers from scoping to launch.
+            </p>
+            <div className="flex flex-wrap items-center gap-3.5">
+              <Link
+                href={contactHref('ai-implementation')}
+                className="btn-primary inline-flex items-center justify-center gap-2 rounded-md text-sm px-5 sm:px-6 py-3.5"
+              >
+                <span>Book a project scoping call</span>
+                <ArrowUpRight className="w-4 h-4" />
+              </Link>
+              <Link
+                href="/services/ai-search-geo-aeo"
+                className="btn-secondary inline-flex items-center justify-center gap-2 rounded-md text-sm px-5 sm:px-6 py-3.5"
+              >
+                <span>Get a free AI &amp; GEO audit</span>
+              </Link>
             </div>
-            <AgencyHeroVisual />
+            <p className="mt-5 text-sm text-[#5C574E]">
+              Direct owner reply in 24h · 515+ GitHub stars · 100% client IP
+            </p>
           </div>
 
           <div className="mt-12 pt-6 border-t border-[#DDD6C8]">
@@ -295,6 +292,15 @@ export default function HomePage() {
               Partnering with engineering leaders across Europe (EU &amp; UK), Singapore, and Indonesia.
             </p>
           </div>
+        </div>
+      </section>
+
+      <section className="w-full bg-[#FBF8F2] border-y border-[#DDD6C8] py-12 md:py-16" aria-labelledby="home-delivery">
+        <div className="max-w-[1120px] mx-auto px-5 sm:px-6 lg:px-10">
+          <h2 id="home-delivery" className="sr-only">
+            Agency delivery process
+          </h2>
+          <AgencyHeroVisual />
         </div>
       </section>
 
