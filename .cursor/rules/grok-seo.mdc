@@ -1,0 +1,83 @@
+---
+description: Read this when you build or change a public web page, its metadata, structured data, sitemap, robots file, redirects, or images, or content that search engines and AI assistants read. Covers Next.js App Router and headless WordPress. Skip it for screens behind a login.
+globs: app/**/page.*, **/app/**/page.*, **/app/**/layout.*, **/app/**/not-found.*, **/pages/**/*.tsx, **/pages/**/*.astro, **/robots.*, **/sitemap.*, **/opengraph-image.*, **/next.config.*, **/proxy.ts, **/middleware.ts, **/*.html, **/wp-content/themes/**/*.php
+alwaysApply: false
+---
+
+# Search
+
+Make each public page easy to find, to read, and to quote. For a screen behind a login, stop here. If you create that screen, give it `noindex`.
+
+Apply the parts that your task touches. A copy fix on a page is not a reason to rebuild its metadata. Report what else is wrong.
+
+In a Next.js project, read the `next` version in `package.json` first. The API names below depend on it. In another framework, reach the same result with its own API, and do not use the Next.js names.
+
+## Write the page
+
+- Put the content and the links in the server HTML. A crawler must not need a click or a client fetch.
+- Use one `h1` that names the topic. Go down one heading level at a time.
+- Use `header`, `nav`, `main`, `article`, and `footer` for what they are.
+- Use a real link for navigation: `<Link href>` or `<a href>`. A button with `router.push` is not a link.
+- Write link text that names the target. "Pricing for teams" is a name. "Click here" is not.
+
+## Set the metadata
+
+- Give each page its own title and description. Export `metadata` or `generateMetadata` from a server file.
+- Set `metadataBase` in the root layout. Set `alternates.canonical` on each page. In the root layout, every page that sets none inherits it and points to the home page.
+- `openGraph` replaces the parent's object and does not merge. Repeat the shared image, or use an `opengraph-image` file.
+- `params` and `searchParams` are promises from Next.js 15. Await them.
+
+## Return the right status
+
+- Missing content: call `notFound()` before the page streams. After a `Suspense` or `loading` boundary has streamed, the status stays 200.
+- A failed CMS request: throw. Do not turn an outage into a 404, because search engines drop pages that return 404.
+- A moved page: one permanent redirect, straight to the final URL.
+- `sitemap` lists only canonical URLs that return 200 and can be indexed, with the real change date.
+- `robots.txt` stops crawling, not indexing. To remove a page, use `noindex` and let crawlers reach it. Keep previews and staging out of the index.
+
+## With headless WordPress
+
+- The canonical URL is on the front-end domain, not the CMS domain. Check what an SEO plugin returns before you copy it.
+- Links inside `content.rendered` can point to the CMS. Rewrite the internal ones.
+- `title.rendered` contains HTML entities. Decode them before they go into metadata or JSON-LD.
+- `date_gmt` has no time zone. Add `Z` before you parse it.
+- `content.rendered` is HTML from outside the app. Sanitize it unless the project trusts every author, and say which one you chose.
+
+## Add structured data
+
+- Mark up only what the page shows. Never invent a rating, a review, a price, an author, or a FAQ.
+- Choose the type that matches the page: `BlogPosting`, `Product`, `SoftwareApplication`, `Organization`, or `BreadcrumbList`.
+- Render it in a plain `<script type="application/ld+json">` with `JSON.stringify(data).replace(/</g, '\\u003c')`.
+- Google stopped showing FAQ results in May 2026. Do not add `FAQPage` to win one.
+
+## Keep it fast
+
+Targets: LCP 2.5s or less, INP 200ms or less, CLS 0.1 or less.
+
+- Give every image a width and height, or `fill` with `sizes` in a box that has a size. Write `alt` text that says what the image shows, and `alt=""` for decoration.
+- For the main image in the first view, use `loading="eager"` and `fetchPriority="high"`. If the same image is the largest one at every width, `preload` with `fetchPriority="high"` also works, without `loading`. Next.js 16 deprecated `priority`, so use it only on older versions. Leave images further down on the lazy default.
+- Load fonts with `next/font`, in the weights you use.
+- Keep `'use client'` on the smallest part that needs it. Load third-party scripts with `next/script`.
+
+## Write for answers
+
+- On an informational page, answer the question in the first paragraph. Then explain.
+- Name the product, company, or person in full at first use, and use the same name everywhere.
+- Give a claim its number, date, or source. Leave out a claim that you cannot support.
+- Link to the related pages on the site.
+- Do not make a page for each wording of one question. Google says that it does not use `llms.txt`, so do not present that file as an SEO gain.
+
+## Check it
+
+Run the production build, then read what a crawler gets:
+
+1. `curl -s <url>` contains the `h1`, the body text, one canonical, the title, and the description.
+2. `curl -sI <url>` gives 200, and a missing slug gives 404.
+3. The page shows every claim in the JSON-LD. A URL, an ID, or an image field only has to point to something on the page.
+
+If the RankMySEO MCP tools are connected and the site is on the account, find it with `list_projects`. Then read `site_issues` and `next_actions`, and fix what this task covers. They describe the live site, not your local build. Ask first before a call that adds, removes, or uses an allowance, such as `check_site`, `check_ranks`, or `write_article`. Without the tools, the steps above are enough.
+
+```
+Bad: `'use client'` page, content from `useEffect`, a canonical in the root layout, and JSON-LD with a 4.9 rating that nobody gave.
+Good: Server page with `generateMetadata`, a canonical for each slug, a 404 for a missing slug, and `BlogPosting` data from the same fields that the page shows.
+```

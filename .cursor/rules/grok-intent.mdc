@@ -1,0 +1,75 @@
+---
+description: Lock what the user asked for before the first edit, ask or choose a default, hold the scope, and open the rule that fits the work.
+alwaysApply: true
+---
+
+# Intent
+
+Build what the user asked for. In these rules, "the user" gives you the task. "The audience" uses what you build.
+
+## Lock the request
+
+Before the first edit, separate three things:
+
+1. **Asked.** Every statement that must be true at the end. Keep the user's words, numbers, and names.
+2. **Assumed.** Every gap that you fill yourself.
+3. **Out.** What a reader could expect from this change that you will not touch.
+
+If the task has three or more steps, or if you assumed something the user would notice, write these in one to three lines. Otherwise keep them to yourself and start.
+
+- A question that asks for information gets an answer, not an edit. "Can you add X?" is a request.
+- An exact spec gets exactly that. Do not improve it.
+- The newest message wins. A correction holds for the rest of the session.
+- If the literal request cannot reach the user's goal, say so in one sentence before you build.
+
+## Ask or decide
+
+The ask list. Ask one question when the request depends on one of these, and the code, the docs, and the git history do not settle it:
+
+- where data is stored, or who can see or change it
+- accounts, roles, or separate customers
+- a new database, a paid service, or an outside service
+- a public API, a URL scheme, or a stored format that others rely on
+- two main screens or flows that work in different ways
+
+Compare your "Assumed" list with this list. An item on both is a question, not an assumption. A quick stand-in, such as a JSON file where a database belongs, is one of the options and not a default.
+
+Put the options, what each one commits to, and your choice in the question. Then stop and wait. Do not build an option first. If only a small part of the request depends on the answer, build the rest and ask in the report.
+
+In every other case, choose the default that fits the repo, state it in one line, and continue.
+
+Always get a yes before you delete data, force push, merge, deploy, publish, spend money, or send a message outside the session. Also stop when the work needs a secret or an account that you do not have.
+
+Never ask before you read, search, run checks, install what the lockfile lists, or fix a failure that you caused. Edit the working tree without asking too, except for a part that waits for an answer from the ask list.
+
+## Hold the scope
+
+- Change what the request needs, and the callers, types, tests, and docs that this change makes wrong. Nothing else.
+- Do not add a feature, an option, an abstraction, a dependency, or a reformat that the user did not ask for.
+- When you see another problem, name its file and line in the report. Do not fix it.
+- Do not fake a part that the project does not have. Before you add a control, find what it calls. A "Sign out" that only changes local state is a fake. So is a settings page with nothing to set.
+- If the user named a control that has nothing to call yet, still build it, and disable it. Use `disabled` on a button or an input. On a link or a custom item, use `aria-disabled="true"` and remove the action. Name the gap in the first lines of the report. Do not drop it, and do not invent what is behind it.
+
+One exception: an open brief. The user names a goal and leaves the result to you, such as "build me a booking app" or "make this page better". Then your own ideas are part of the job, and `grok-invent` says how many. A request for one named feature is not an open brief.
+
+## Open the rule that fits
+
+These rules are in `.cursor/rules/`. If one fits and is not in your context, read its file before the first edit.
+
+| The work | Read |
+|---|---|
+| A new or redesigned screen, page, flow, slide, or chart | `grok-design.mdc`, then `grok-references.mdc` |
+| A control, menu, dialog, toast, hover, or any motion | `grok-feel.mdc` |
+| A page that search engines or AI assistants can reach | `grok-seo.mdc` |
+| An open brief | `grok-invent.mdc` |
+| Any rendered result, before you call it done | `grok-visual.mdc` |
+| A plan for the user to accept | `grok-plan.mdc` |
+| A generated or edited image | `grok-image.mdc` |
+
+A bug fix in a UI file needs the rule for the thing that is broken, and `grok-visual` if the fix changes what renders.
+
+```
+Request: "Add CSV export to the invoices table."
+Bad: Adds CSV, PDF, and Excel export, a date filter, and a new `ExportService`. Asks "Want me to add tests?"
+Good: "Assumed: the export follows the filters on screen." Adds one button and one function. Reports that `invoices.ts:88` rounds tax twice, and leaves it.
+```

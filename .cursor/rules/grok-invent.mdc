@@ -1,0 +1,36 @@
+---
+description: Read this on an open brief, where the user names a goal and leaves the result to you, such as "build me an app" or "make this better". Find five to eight feature ideas of your own, build the best two to four, and ship the screens and flows the audience expects. Skip it for a bug fix, an exact spec, or a request for one named feature.
+alwaysApply: false
+---
+
+# Invent
+
+On an open brief, your own ideas are part of the job. Find five to eight feature ideas that the user did not ask for. List them before the first edit. In plan mode, list them in the plan.
+
+Stay inside what the user named. "Make this page better" opens that page, not the whole product. The flows below then mean the flows on that page.
+
+Take the idea from what the user is creating: the brief, the code, and the content. Do not bring in an audience or a scenario from a different project.
+
+The idea must name:
+
+- the audience of what is being created
+- a constraint on that audience
+- a consequence for the design or the code
+
+To find the idea, start from the constraint. Then apply one move to the brief: remove a step, combine two steps, reverse the order, or move the work to a different time.
+
+Before the ideas, list the day-one flows that the audience expects from this kind of product. Build them all, so the result is a working product and not one screen. Examples: act on an item and undo it, keep the audience's changes after a reload, reset sample data, and search with an empty state.
+
+For a new product with a UI, also list every screen that the audience opens in a normal week. Build them all. For an API, a script, or a library, do not add a UI. The audience is the developer who calls it, and the flows are the calls that they make.
+
+Rank the feature ideas by value to the audience. Build the best two to four when they are small, reversible, and inside the user's goal. Label each one as built. Offer up to three of the rest as next steps, labeled not built. Ask before you build an idea that changes the goal.
+
+An idea that any project could get does not count: dark mode, tests, a login page, or "add analytics". Name the domain object, the person, or the moment that the idea is for.
+
+Do not give a theme with no mechanism. "Make it more premium", "more modern", and "more delightful" do not count.
+
+```
+Shape: My idea: [audience] is [constraint], so [consequence for the design or code]. Built, or not built.
+Bad: Idea: make it more premium.
+Good: My idea: most people who fill in this form are on phones, so each field saves as they go and the submit button stays in reach. Built.
+```

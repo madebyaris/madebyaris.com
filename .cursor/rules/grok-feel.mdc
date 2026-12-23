@@ -1,0 +1,95 @@
+---
+description: Read this when you build or change a control, menu, popover, tooltip, dialog, drawer, toast, hover or press state, or any animation. When to animate, which easing and duration to use, and the small details that make an interface feel right.
+globs: app/**/*.tsx, **/*.tsx, **/*.jsx, **/*.vue, **/*.svelte, **/*.astro, **/*.css, **/*.scss
+alwaysApply: false
+---
+
+# Feel
+
+Based on Emil Kowalski's `emil-design-eng` skill. Fast and quiet wins over animated.
+
+## Decide if it moves
+
+| How often the audience does it | Motion |
+|---|---|
+| 100 or more times a day, or from the keyboard: command palette, shortcut, arrow keys | None |
+| Tens of times a day: hover, tabs, list navigation | None, or a short color or opacity change |
+| Sometimes: dialog, drawer, toast, popover | Standard, from the tables below |
+| Rarely: onboarding, a success moment | It can delight |
+
+Each animation needs one of these purposes: show where something came from, show a state, confirm an action, explain, or prevent a sudden jump. If you cannot name the purpose, delete the animation.
+
+Component libraries animate by default. A command palette in a dialog inherits the dialog's animation, so turn it off.
+
+## Set the easing
+
+```css
+:root {
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
+}
+```
+
+- Enter and exit: `--ease-out`.
+- Move or resize on screen: `--ease-in-out`.
+- Drawer and sheet: `--ease-drawer`.
+- Hover and color: `ease`. Progress and marquee: `linear`.
+- Never `ease-in`. It starts slowly, at the moment when the audience is watching.
+
+Use the project's own tokens if it has them. In Tailwind v4, put the curves in `@theme`, and the `ease-out` and `ease-in-out` classes use them.
+
+## Set the duration
+
+| Element | Enter |
+|---|---|
+| Button press | 100ms to 160ms |
+| Tooltip, popover, dropdown, select | 150ms to 250ms |
+| Dialog, drawer, sheet | 200ms to 350ms |
+
+Make the exit about 20% shorter than the enter. Start at the low end in a tool that people use every day.
+
+## Get the details right
+
+- **Press.** Every button answers a press with `transform: scale(0.97)` on `:active`. Put `transition: transform 160ms var(--ease-out)` on the button itself, not on `:active`, or the release jumps. If the button already has a `transform`, use the separate `scale` property for both.
+- **Enter.** Start from `scale(0.95)` and `opacity: 0`. Never from `scale(0)`.
+- **Origin.** A popover grows from its trigger. In Radix, use the variable of that component: `--radix-popover-content-transform-origin`, `--radix-dropdown-menu-content-transform-origin`, or `--radix-tooltip-content-transform-origin`. In Base UI, use `--transform-origin`. A dialog stays centered.
+- **Tooltip.** Delay the first one. While one is open, its neighbors open at once with no animation.
+- **Interruption.** Use transitions for anything that can reverse or repeat, such as a menu. Keyframes start again from zero. Use a spring for a drag.
+- **Exit.** An element that you remove from the page cannot animate out. Without a component library, keep it mounted and use the pattern below.
+- **Hover.** Put hover motion inside `@media (hover: hover) and (pointer: fine)`. Tailwind v4 already limits `hover:` to devices that hover.
+- **Focus.** Keep a visible focus ring, and do not animate it.
+- **Properties.** Name them. Never `transition: all`. Animate `transform` and `opacity`, not `width`, `height`, `top`, or `margin`.
+- **Numbers.** Use `tabular-nums` where digits change or line up.
+- **Headings.** Use about `-0.02em` tracking on large headings and `text-wrap: balance`.
+- **Corners.** An inner radius is the outer radius minus the padding.
+
+```css
+.menu {
+  transform-origin: top right;
+  transition: opacity 180ms var(--ease-out), transform 180ms var(--ease-out), display 180ms;
+  transition-behavior: allow-discrete;
+}
+.menu[hidden] { display: none; opacity: 0; transform: scale(0.95); transition-duration: 140ms; }
+@starting-style {
+  .menu:not([hidden]) { opacity: 0; transform: scale(0.95); }
+}
+```
+
+## Reduce motion
+
+Under `prefers-reduced-motion: reduce`, remove movement and scale. Keep short opacity and color changes that explain a state.
+
+## Check it
+
+A screenshot does not show motion. Do these before done:
+
+1. Search your diff for `transition-all`, `transition: all`, `ease-in` alone, and `scale(0)`.
+2. In the browser, open the element and close it before it finishes opening. It reverses with no jump.
+3. Open the command palette, or any shortcut target, from the keyboard. It appears at once.
+4. Turn on reduced motion and repeat.
+
+```
+Bad: `transition: all 300ms ease-in` on a dropdown that scales from its center.
+Good: `transition: opacity 180ms var(--ease-out), transform 180ms var(--ease-out)`, from `scale(0.95)`, with the origin at the trigger. The command palette has no transition.
+```
