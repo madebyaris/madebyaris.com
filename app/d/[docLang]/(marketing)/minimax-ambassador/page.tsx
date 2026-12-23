@@ -283,7 +283,7 @@ export default function MiniMaxAmbassadorPage() {
                   className="flex items-start gap-3 p-4 bg-[#FBF8F2] border border-[#DDD6C8] rounded-xl hover:border-[#1A1814] hover:bg-[#EFEBE3] transition-colors group"
                 >
                   <ArrowRight className="w-4 h-4 text-[#1A1814] mt-0.5 shrink-0 group-hover:translate-x-0.5 transition-transform" />
-                  <span className="text-sm text-[#1A1814] font-medium group-hover:text-[#C2410C] transition-colors">
+                  <span className="text-sm text-[#1A1814] font-medium group-hover:text-[#9A3412] transition-colors">
                     {guide.title}
                   </span>
                 </Link>

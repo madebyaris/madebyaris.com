@@ -48,4 +48,4 @@ Warm paper, ink type, one burnt-orange action color. Pages are left-aligned, wit
 
 ## Motion
 
-CSS transitions use `--ease-out` (`cubic-bezier(0.23, 1, 0.32, 1)`). Shared Framer Motion reveals currently render content immediately, without an opacity fade. Hover is a short color change. Reduced motion keeps opacity and color, and drops movement and press scale.
+CSS transitions use `--ease-out` (`cubic-bezier(0.23, 1, 0.32, 1)`). Shared Framer Motion reveals keep content visible and move it a short distance into place. Hover is a short color change. Reduced motion keeps opacity and color, and drops movement and press scale.

@@ -271,12 +271,12 @@ export function AgencyHeroVisual() {
                   className="pointer-events-none absolute inset-0 bg-gradient-to-r from-[#1A1814]/92 via-[#1A1814]/68 to-[#1A1814]/30"
                 />
 
-                <div className="relative z-10 flex items-center justify-between gap-3 mb-3">
-                  <span className="inline-flex items-center gap-2 whitespace-nowrap rounded-full bg-white/10 backdrop-blur-md border border-white/15 px-2.5 py-0.5 font-mono text-[10px] uppercase tracking-[0.14em] text-[#FFB866]">
+                <div className="relative z-10 flex flex-wrap items-center justify-between gap-2 mb-3">
+                  <span className="inline-flex items-center gap-2 rounded-full bg-white/10 backdrop-blur-md border border-white/15 px-2.5 py-0.5 font-mono text-[10px] uppercase tracking-[0.14em] text-[#FFB866]">
                     <span className="h-1.5 w-1.5 rounded-full bg-[#C2410C]" />
                     Stage {active.step} of 04
                   </span>
-                  <span className="font-mono text-[10px] uppercase tracking-[0.12em] text-zinc-300 whitespace-nowrap">
+                  <span className="font-mono text-[10px] uppercase tracking-[0.12em] text-zinc-300">
                     EU · UK · SG · ID
                   </span>
                 </div>
@@ -311,9 +311,9 @@ export function AgencyHeroVisual() {
                     exit={reduced ? undefined : { opacity: 0 }}
                     transition={{ duration: 0.18, ease: EASE }}
                   >
-                    <p className="font-display text-base sm:text-lg font-bold text-[#1A1814] tracking-tight mb-1.5">
+                    <h3 className="font-display text-base sm:text-lg font-bold text-[#1A1814] tracking-tight mb-1.5">
                       {active.headline}
-                    </p>
+                    </h3>
                     <p className="text-xs sm:text-sm text-[#5C574E] leading-relaxed mb-4">
                       {active.detail}
                     </p>
