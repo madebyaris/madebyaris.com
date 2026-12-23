@@ -145,7 +145,7 @@ const structuredData = buildPageGraph({
 })
 
 const darkLinkClass =
-  'text-[#93A8FF] underline decoration-[#93A8FF]/40 underline-offset-4 hover:text-[#FFB866] hover:decoration-[#FFB866] transition-colors font-medium'
+  'text-[#FFB866] underline decoration-[#FFB866]/40 underline-offset-4 hover:text-white hover:decoration-white transition-colors font-medium'
 
 export default function VercelDeploymentPage() {
   return (
@@ -155,13 +155,13 @@ export default function VercelDeploymentPage() {
       <nav className="mb-8" aria-label="Breadcrumb">
         <ol className="flex flex-wrap items-center gap-2 font-mono text-xs uppercase tracking-[0.08em] text-[#525660]">
           <li>
-            <Link href="/services" className="hover:text-[#3A57FC] transition-colors">
+            <Link href="/services" className="hover:text-[#0B0C0E] transition-colors">
               Services
             </Link>
           </li>
           <li className="text-[#CBD5E1]">/</li>
           <li>
-            <Link href="/services/nextjs-development" className="hover:text-[#3A57FC] transition-colors">
+            <Link href="/services/nextjs-development" className="hover:text-[#0B0C0E] transition-colors">
               Next.js Development
             </Link>
           </li>
@@ -224,11 +224,11 @@ export default function VercelDeploymentPage() {
               key={item.title}
               className="scope-entry group"
             >
-              <div className="p-3 bg-[#EEF2FF] text-[#3A57FC] rounded-xl w-fit mb-4 group-hover:bg-[#3A57FC] group-hover:text-white transition-colors">
+              <div className="p-3 bg-[#F1F5F9] text-[#0B0C0E] rounded-xl w-fit mb-4 group-hover:bg-[#0B0C0E] group-hover:text-white transition-colors">
                 <item.icon className="w-5 h-5" />
               </div>
               <h3 className="font-display font-bold text-[#0B0C0E] mb-2">{item.title}</h3>
-              <p className="text-sm text-[#4B5563] leading-relaxed">{item.description}</p>
+              <p className="text-sm text-[#525660] leading-relaxed">{item.description}</p>
             </div>
           ))}
         </div>
@@ -268,12 +268,12 @@ export default function VercelDeploymentPage() {
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-          <div className="rounded-2xl border border-[#DDE4FF] bg-[#F3F5FF]/70 p-6 md:p-7">
+          <div className="rounded-2xl border border-[#E5E7EB] bg-[#F1F5F9]/70 p-6 md:p-7">
             <h3 className="font-display font-bold text-[#0B0C0E] mb-4">Good fit</h3>
             <ul className="space-y-3">
               {goodFit.map((item) => (
                 <li key={item} className="flex items-start gap-3 text-sm text-[#1F2937]">
-                  <CheckCircle2 className="w-5 h-5 text-[#3A57FC] shrink-0 mt-0.5" />
+                  <CheckCircle2 className="w-5 h-5 text-[#0B0C0E] shrink-0 mt-0.5" />
                   <span>{item}</span>
                 </li>
               ))}
@@ -307,7 +307,7 @@ export default function VercelDeploymentPage() {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
             {outcomes.map((item) => (
               <div key={item} className="flex items-center gap-3 p-4 bg-[#F8FAFC] border border-[#E5E7EB] rounded-xl">
-                <CheckCircle2 className="w-5 h-5 text-[#3A57FC] shrink-0" />
+                <CheckCircle2 className="w-5 h-5 text-[#0B0C0E] shrink-0" />
                 <span className="text-sm text-[#1F2937] font-medium">{item}</span>
               </div>
             ))}
@@ -333,7 +333,7 @@ export default function VercelDeploymentPage() {
                 {String(item.step).padStart(2, '0')}
               </div>
               <h3 className="font-display font-bold text-[#0B0C0E] mb-1.5">{item.title}</h3>
-              <p className="text-sm text-[#4B5563] leading-relaxed">{item.desc}</p>
+              <p className="text-sm text-[#525660] leading-relaxed">{item.desc}</p>
             </div>
           ))}
         </div>

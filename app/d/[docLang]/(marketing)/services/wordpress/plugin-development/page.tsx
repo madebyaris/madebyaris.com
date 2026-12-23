@@ -128,7 +128,7 @@ const structuredData = buildPageGraph({
   },
 })
 
-const linkClass = 'text-[#3A57FC] underline decoration-[#3A57FC]/35 underline-offset-4 hover:text-[#2944E0] hover:decoration-[#3A57FC] transition-colors'
+const linkClass = 'text-[#0B0C0E] underline decoration-[#0B0C0E]/35 underline-offset-4 hover:text-[#3A57FC] hover:decoration-[#FF8800] transition-colors'
 
 const displayFaqs = faqs.map((faq) =>
   faq.question === 'Can the plugin work with Elementor or WooCommerce?'
@@ -154,10 +154,10 @@ export default function PluginDevelopmentPage() {
 
       {/* Breadcrumb */}
       <nav className="mb-6" aria-label="Breadcrumb">
-        <ol className="flex flex-wrap items-center gap-1.5 text-sm text-[#4B5563]">
-          <li><Link href="/services" className="hover:text-[#3A57FC] transition-colors">Services</Link></li>
+        <ol className="flex flex-wrap items-center gap-1.5 text-sm text-[#525660]">
+          <li><Link href="/services" className="hover:text-[#0B0C0E] transition-colors">Services</Link></li>
           <li aria-hidden="true" className="text-[#9CA3AF]">/</li>
-          <li><Link href="/services/wordpress" className="hover:text-[#3A57FC] transition-colors">WordPress</Link></li>
+          <li><Link href="/services/wordpress" className="hover:text-[#0B0C0E] transition-colors">WordPress</Link></li>
           <li aria-hidden="true" className="text-[#9CA3AF]">/</li>
           <li className="font-medium text-[#0B0C0E]" aria-current="page">Plugin Development</li>
         </ol>
@@ -199,10 +199,10 @@ export default function PluginDevelopmentPage() {
         <h2 className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-4">
           What custom WordPress plugin development gets you
         </h2>
-        <p className="text-[#4B5563] leading-relaxed mb-4">
+        <p className="text-[#525660] leading-relaxed mb-4">
           Custom WordPress plugin development means writing a plugin for one job on your site: a booking flow, a CRM sync, a members area, or an API endpoint. It runs alongside your theme and other plugins, uses WordPress hooks, and keeps your data in your own database. You get the feature you need without stacking general plugins that each do part of it.
         </p>
-        <p className="text-[#4B5563] leading-relaxed">
+        <p className="text-[#525660] leading-relaxed">
           Need WordPress data in an app or a Next.js site? See{' '}
           <Link href="/blog/php-api-development-for-nextjs" className={linkClass}>
             PHP API development for Next.js
@@ -214,9 +214,9 @@ export default function PluginDevelopmentPage() {
       {/* Outcomes Section */}
       <section className="mb-16">
         <div className="text-center mb-10">
-          <div className="inline-flex items-center gap-2 rounded-md border border-[#DDE4FF] bg-[#EEF2FF] px-3 py-1 mb-4">
-            <Puzzle className="w-3.5 h-3.5 text-[#3A57FC]" />
-            <span className="font-mono text-[11px] font-semibold tracking-[0.12em] uppercase text-[#3A57FC]">What changes for you</span>
+          <div className="inline-flex items-center gap-2 rounded-md border border-[#E5E7EB] bg-[#F1F5F9] px-3 py-1 mb-4">
+            <Puzzle className="w-3.5 h-3.5 text-[#0B0C0E]" />
+            <span className="font-mono text-[11px] font-semibold tracking-[0.12em] uppercase text-[#0B0C0E]">What changes for you</span>
           </div>
           <h2 className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-3">
             What a WordPress plugin developer <span className="gradient-text">should deliver</span>
@@ -229,11 +229,11 @@ export default function PluginDevelopmentPage() {
               key={item.title}
               className="scope-entry group"
             >
-              <div className="p-3 bg-[#EEF2FF] text-[#3A57FC] rounded-xl w-fit mb-4 group-hover:bg-[#3A57FC] group-hover:text-white transition-colors">
+              <div className="p-3 bg-[#F1F5F9] text-[#0B0C0E] rounded-xl w-fit mb-4 group-hover:bg-[#0B0C0E] group-hover:text-white transition-colors">
                 <item.icon className="w-5 h-5" />
               </div>
               <h3 className="font-display font-semibold text-[#0B0C0E] mb-2">{item.title}</h3>
-              <p className="text-sm text-[#4B5563] leading-relaxed">{item.description}</p>
+              <p className="text-sm text-[#525660] leading-relaxed">{item.description}</p>
             </div>
           ))}
         </div>
@@ -247,7 +247,7 @@ export default function PluginDevelopmentPage() {
           <h2 className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-3">
             Do you need a <span className="gradient-text">custom plugin?</span>
           </h2>
-          <p className="text-sm text-[#4B5563] max-w-xl mx-auto">
+          <p className="text-sm text-[#525660] max-w-xl mx-auto">
             If an existing plugin does the job, I will point you to it and save you the build.
           </p>
         </div>
@@ -257,7 +257,7 @@ export default function PluginDevelopmentPage() {
             <h3 className="font-display font-semibold text-[#0B0C0E] mb-4">Good fit</h3>
             <ul className="space-y-3">
               {goodFit.map((item) => (
-                <li key={item} className="flex items-start gap-3 text-sm text-[#4B5563]">
+                <li key={item} className="flex items-start gap-3 text-sm text-[#525660]">
                   <CheckCircle2 className="w-5 h-5 text-emerald-600 shrink-0" />
                   {item}
                 </li>
@@ -268,7 +268,7 @@ export default function PluginDevelopmentPage() {
             <h3 className="font-display font-semibold text-[#0B0C0E] mb-4">Probably not worth it</h3>
             <ul className="space-y-3">
               {poorFit.map((item) => (
-                <li key={item} className="flex items-start gap-3 text-sm text-[#4B5563]">
+                <li key={item} className="flex items-start gap-3 text-sm text-[#525660]">
                   <XCircle className="w-5 h-5 text-[#9CA3AF] shrink-0" />
                   {item}
                 </li>
@@ -292,13 +292,13 @@ export default function PluginDevelopmentPage() {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
             {deliverables.map((item) => (
               <div key={item} className="flex items-center gap-3 p-3.5 bg-[#F8FAFC] border border-[#E5E7EB] rounded-xl">
-                <CheckCircle2 className="w-5 h-5 text-[#3A57FC] shrink-0" />
+                <CheckCircle2 className="w-5 h-5 text-[#0B0C0E] shrink-0" />
                 <span className="text-sm text-[#0B0C0E] font-medium">{item}</span>
               </div>
             ))}
           </div>
         </div>
-        <p className="text-sm text-[#4B5563] text-center mt-6">
+        <p className="text-sm text-[#525660] text-center mt-6">
           Planning a Next.js front end on top? Read{' '}
           <Link href="/blog/headless-wordpress-with-nextjs" className={linkClass}>
             how I wire headless WordPress to Next.js
@@ -323,13 +323,13 @@ export default function PluginDevelopmentPage() {
           {processSteps.map((item) => (
             <div
               key={item.step}
-              className="rounded-2xl border border-[#E5E7EB] bg-[#F8FAFC] hover:border-[#3A57FC] transition-colors p-6 text-center"
+              className="rounded-2xl border border-[#E5E7EB] bg-[#F8FAFC] hover:border-[#0B0C0E] transition-colors p-6 text-center"
             >
-              <div className="w-10 h-10 rounded-xl bg-[#EEF2FF] border border-[#DDE4FF] text-[#3A57FC] font-mono font-bold text-sm flex items-center justify-center mx-auto mb-4">
+              <div className="w-10 h-10 rounded-xl bg-[#F1F5F9] border border-[#E5E7EB] text-[#0B0C0E] font-mono font-bold text-sm flex items-center justify-center mx-auto mb-4">
                 {String(item.step).padStart(2, '0')}
               </div>
               <h3 className="font-display font-semibold text-[#0B0C0E] mb-1.5">{item.title}</h3>
-              <p className="text-sm text-[#4B5563] leading-relaxed">{item.desc}</p>
+              <p className="text-sm text-[#525660] leading-relaxed">{item.desc}</p>
             </div>
           ))}
         </div>

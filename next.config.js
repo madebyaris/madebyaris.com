@@ -27,6 +27,7 @@ const nextConfig = {
       },
     ],
     formats: ['image/avif', 'image/webp'],
+    qualities: [75, 90],
     // WordPress upload URLs change when the file changes, so a long TTL
     // avoids re-optimizing the same image every minute.
     minimumCacheTTL: 2678400,

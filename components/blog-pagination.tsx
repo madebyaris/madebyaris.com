@@ -58,7 +58,7 @@ export function BlogPagination({ currentPage, totalPages }: BlogPaginationProps)
         {hasPreviousPage ? (
           <Link
             href={buildBlogPageHref(currentPage - 1)}
-            className="inline-flex items-center gap-1.5 rounded-lg border border-[#E5E7EB] bg-white px-4 py-2 text-sm font-semibold text-[#0B0C0E] transition-colors hover:border-[#3A57FC] hover:bg-[#F3F5FF] hover:text-[#3A57FC]"
+            className="inline-flex items-center gap-1.5 rounded-lg border border-[#E5E7EB] bg-white px-4 py-2 text-sm font-semibold text-[#0B0C0E] transition-colors hover:border-[#0B0C0E] hover:bg-[#F1F5F9] hover:text-[#0B0C0E]"
           >
             <ChevronLeft className="h-4 w-4" />
             Previous
@@ -75,7 +75,7 @@ export function BlogPagination({ currentPage, totalPages }: BlogPaginationProps)
             page === 'ellipsis' ? (
               <span
                 key={`ellipsis-${index}`}
-                className="px-2 font-mono text-sm font-medium text-[#6B7280]"
+                className="px-2 font-mono text-sm font-medium text-[#525660]"
                 aria-hidden="true"
               >
                 ...
@@ -84,7 +84,7 @@ export function BlogPagination({ currentPage, totalPages }: BlogPaginationProps)
               <span
                 key={page}
                 aria-current="page"
-                className="inline-flex min-w-10 items-center justify-center rounded-lg border border-[#3A57FC] bg-[#3A57FC] px-3 py-2 text-sm font-semibold text-white shadow-[0_8px_20px_-8px_rgba(58,87,252,0.55)]"
+                className="inline-flex min-w-10 items-center justify-center rounded-lg border border-[#0B0C0E] bg-[#0B0C0E] px-3 py-2 text-sm font-semibold text-white shadow-[0_8px_20px_-8px_rgba(26,24,20,0.55)]"
               >
                 {page}
               </span>
@@ -92,7 +92,7 @@ export function BlogPagination({ currentPage, totalPages }: BlogPaginationProps)
               <Link
                 key={page}
                 href={buildBlogPageHref(page)}
-                className="inline-flex min-w-10 items-center justify-center rounded-lg border border-[#E5E7EB] bg-white px-3 py-2 text-sm font-semibold text-[#0B0C0E] transition-colors hover:border-[#3A57FC] hover:bg-[#F3F5FF] hover:text-[#3A57FC]"
+                className="inline-flex min-w-10 items-center justify-center rounded-lg border border-[#E5E7EB] bg-white px-3 py-2 text-sm font-semibold text-[#0B0C0E] transition-colors hover:border-[#0B0C0E] hover:bg-[#F1F5F9] hover:text-[#0B0C0E]"
               >
                 {page}
               </Link>
@@ -103,7 +103,7 @@ export function BlogPagination({ currentPage, totalPages }: BlogPaginationProps)
         {hasNextPage ? (
           <Link
             href={buildBlogPageHref(currentPage + 1)}
-            className="inline-flex items-center gap-1.5 rounded-lg border border-[#E5E7EB] bg-white px-4 py-2 text-sm font-semibold text-[#0B0C0E] transition-colors hover:border-[#3A57FC] hover:bg-[#F3F5FF] hover:text-[#3A57FC]"
+            className="inline-flex items-center gap-1.5 rounded-lg border border-[#E5E7EB] bg-white px-4 py-2 text-sm font-semibold text-[#0B0C0E] transition-colors hover:border-[#0B0C0E] hover:bg-[#F1F5F9] hover:text-[#0B0C0E]"
           >
             Next
             <ChevronRight className="h-4 w-4" />

@@ -46,8 +46,8 @@ export function EnhancedCard({
         {(Icon || title) && (
           <div className="mb-4">
             {Icon && (
-              <div className="mb-4 p-3 bg-[#F8FAFC] border border-[#E5E7EB] rounded-xl w-fit group-hover:bg-[#EEF2FF] group-hover:border-[#DDE4FF] transition-colors">
-                <Icon className="w-6 h-6 text-[#3A57FC] transition-colors" />
+              <div className="mb-4 p-3 bg-[#F8FAFC] border border-[#E5E7EB] rounded-xl w-fit group-hover:bg-[#F1F5F9] group-hover:border-[#E5E7EB] transition-colors">
+                <Icon className="w-6 h-6 text-[#0B0C0E] transition-colors" />
               </div>
             )}
             {title && (

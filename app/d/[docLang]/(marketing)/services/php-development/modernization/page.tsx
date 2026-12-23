@@ -117,7 +117,7 @@ const structuredData = buildPageGraph({
   },
 })
 
-const linkClass = 'text-[#3A57FC] underline decoration-[#3A57FC]/35 underline-offset-4 hover:text-[#2944E0] hover:decoration-[#3A57FC] transition-colors'
+const linkClass = 'text-[#0B0C0E] underline decoration-[#0B0C0E]/35 underline-offset-4 hover:text-[#3A57FC] hover:decoration-[#FF8800] transition-colors'
 
 export default function ModernizationPage() {
   return (
@@ -126,10 +126,10 @@ export default function ModernizationPage() {
 
       {/* Breadcrumb */}
       <nav className="mb-6" aria-label="Breadcrumb">
-        <ol className="flex flex-wrap items-center gap-1.5 text-sm text-[#4B5563]">
-          <li><Link href="/services" className="hover:text-[#3A57FC] transition-colors">Services</Link></li>
+        <ol className="flex flex-wrap items-center gap-1.5 text-sm text-[#525660]">
+          <li><Link href="/services" className="hover:text-[#0B0C0E] transition-colors">Services</Link></li>
           <li aria-hidden="true" className="text-[#9CA3AF]">/</li>
-          <li><Link href="/services/php-development" className="hover:text-[#3A57FC] transition-colors">PHP Development</Link></li>
+          <li><Link href="/services/php-development" className="hover:text-[#0B0C0E] transition-colors">PHP Development</Link></li>
           <li aria-hidden="true" className="text-[#9CA3AF]">/</li>
           <li className="font-medium text-[#0B0C0E]" aria-current="page">Modernization</li>
         </ol>
@@ -171,10 +171,10 @@ export default function ModernizationPage() {
         <h2 className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-4">
           How legacy PHP modernization works
         </h2>
-        <p className="text-[#4B5563] leading-relaxed mb-4">
+        <p className="text-[#525660] leading-relaxed mb-4">
           Legacy PHP modernization means moving an old app to a supported PHP version and a structure your team can change safely. I start by adding tests around the parts that earn money, then upgrade in small steps: the PHP version, the dependencies, and, if it pays off, a gradual move to Laravel. The current app keeps serving users while each step ships.
         </p>
-        <p className="text-[#4B5563] leading-relaxed">
+        <p className="text-[#525660] leading-relaxed">
           Often the reason to upgrade is a new front end. Once the app is on current PHP, it can serve a clean API, as I describe in{' '}
           <Link href="/blog/php-api-development-for-nextjs" className={linkClass}>PHP API development for Next.js</Link>.
         </p>
@@ -193,7 +193,7 @@ export default function ModernizationPage() {
             <h3 className="font-display font-semibold text-[#0B0C0E] mb-4">Time to upgrade</h3>
             <ul className="space-y-3">
               {goodFit.map((item) => (
-                <li key={item} className="flex items-start gap-3 text-sm text-[#4B5563]">
+                <li key={item} className="flex items-start gap-3 text-sm text-[#525660]">
                   <CheckCircle2 className="w-5 h-5 text-emerald-600 shrink-0" />
                   {item}
                 </li>
@@ -204,7 +204,7 @@ export default function ModernizationPage() {
             <h3 className="font-display font-semibold text-[#0B0C0E] mb-4">Probably leave it alone</h3>
             <ul className="space-y-3">
               {poorFit.map((item) => (
-                <li key={item} className="flex items-start gap-3 text-sm text-[#4B5563]">
+                <li key={item} className="flex items-start gap-3 text-sm text-[#525660]">
                   <XCircle className="w-5 h-5 text-[#9CA3AF] shrink-0" />
                   {item}
                 </li>
@@ -230,11 +230,11 @@ export default function ModernizationPage() {
               key={item.title}
               className="scope-entry group"
             >
-              <div className="p-3 bg-[#EEF2FF] text-[#3A57FC] rounded-xl w-fit mb-4 group-hover:bg-[#3A57FC] group-hover:text-white transition-colors">
+              <div className="p-3 bg-[#F1F5F9] text-[#0B0C0E] rounded-xl w-fit mb-4 group-hover:bg-[#0B0C0E] group-hover:text-white transition-colors">
                 <item.icon className="w-5 h-5" />
               </div>
               <h3 className="font-display font-semibold text-[#0B0C0E] mb-2">{item.title}</h3>
-              <p className="text-sm text-[#4B5563] leading-relaxed">{item.description}</p>
+              <p className="text-sm text-[#525660] leading-relaxed">{item.description}</p>
             </div>
           ))}
         </div>
@@ -274,13 +274,13 @@ export default function ModernizationPage() {
           {processSteps.map((item) => (
             <div
               key={item.step}
-              className="rounded-2xl border border-[#E5E7EB] bg-[#F8FAFC] hover:border-[#3A57FC] transition-colors p-6 text-center"
+              className="rounded-2xl border border-[#E5E7EB] bg-[#F8FAFC] hover:border-[#0B0C0E] transition-colors p-6 text-center"
             >
-              <div className="w-10 h-10 rounded-xl bg-[#EEF2FF] border border-[#DDE4FF] text-[#3A57FC] font-mono font-bold text-sm flex items-center justify-center mx-auto mb-4">
+              <div className="w-10 h-10 rounded-xl bg-[#F1F5F9] border border-[#E5E7EB] text-[#0B0C0E] font-mono font-bold text-sm flex items-center justify-center mx-auto mb-4">
                 {String(item.step).padStart(2, '0')}
               </div>
               <h3 className="font-display font-semibold text-[#0B0C0E] mb-1.5">{item.title}</h3>
-              <p className="text-sm text-[#4B5563] leading-relaxed">{item.desc}</p>
+              <p className="text-sm text-[#525660] leading-relaxed">{item.desc}</p>
             </div>
           ))}
         </div>

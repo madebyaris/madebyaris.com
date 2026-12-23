@@ -30,10 +30,10 @@ export function CapabilityMarquee() {
         {[...CAPABILITIES, ...CAPABILITIES].map((item, idx) => (
           <div
             key={`${item}-${idx}`}
-            className="inline-flex items-center gap-8 font-mono text-[11px] uppercase tracking-[0.14em] text-[#4B5563]"
+            className="inline-flex items-center gap-8 font-mono text-[11px] uppercase tracking-[0.14em] text-[#525660]"
           >
             <span className="inline-flex items-center gap-2.5 whitespace-nowrap">
-              <span className="h-1.5 w-1.5 rounded-full bg-[#3A57FC]" />
+              <span className="h-1.5 w-1.5 rounded-full bg-[#0B0C0E]" />
               {item}
             </span>
           </div>

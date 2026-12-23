@@ -80,7 +80,7 @@ const labels = {
 } as const
 
 const linkClass =
-  'font-medium text-[#3A57FC] underline decoration-[#DDE4FF] underline-offset-4 hover:text-[#FF8800] transition-colors'
+  'font-medium text-[#0B0C0E] underline decoration-[#E5E7EB] underline-offset-4 hover:text-[#3A57FC] transition-colors'
 
 export function SpecialistLanding(props: SpecialistLandingProps) {
   const locale = props.locale ?? 'en'
@@ -109,9 +109,9 @@ export function SpecialistLanding(props: SpecialistLandingProps) {
       <JsonLd data={structuredData} />
 
       <nav className="mb-6" aria-label="Breadcrumb">
-        <ol className="flex items-center space-x-2 font-mono text-xs text-[#6B7280]">
+        <ol className="flex items-center space-x-2 font-mono text-xs text-[#525660]">
           <li>
-            <Link href="/services" className="hover:text-[#3A57FC] transition-colors">
+            <Link href="/services" className="hover:text-[#0B0C0E] transition-colors">
               {t.home}
             </Link>
           </li>
@@ -151,14 +151,14 @@ export function SpecialistLanding(props: SpecialistLandingProps) {
               {props.signsTitle}
             </h2>
           </div>
-          <div className="lg:col-span-8 border-t-2 border-[#111830]">
-            <ul className="divide-y divide-[#CED4E0]">
+          <div className="lg:col-span-8 border-t-2 border-[#0B0C0E]">
+            <ul className="divide-y divide-[#E5E7EB]">
               {props.signs.map((item) => (
                 <li
                   key={item}
                   className="py-4 flex items-start gap-3 text-sm sm:text-base text-[#1F2937] leading-relaxed"
                 >
-                  <span className="mt-1 flex h-5 w-5 shrink-0 items-center justify-center rounded-md bg-[#EEF2FF] text-[#3A57FC]">
+                  <span className="mt-1 flex h-5 w-5 shrink-0 items-center justify-center rounded-md bg-[#F1F5F9] text-[#0B0C0E]">
                     <Check strokeWidth={2.5} className="w-3.5 h-3.5" />
                   </span>
                   <span>{item}</span>
@@ -187,18 +187,18 @@ export function SpecialistLanding(props: SpecialistLandingProps) {
               className="scope-entry flex flex-col justify-between"
             >
               <div>
-                <span className="font-mono text-xs font-bold text-[#3A57FC] bg-[#EEF2FF] border border-[#DDE4FF] rounded-md px-2 py-0.5 inline-block mb-3">
+                <span className="font-mono text-xs font-bold text-[#0B0C0E] bg-[#F1F5F9] border border-[#E5E7EB] rounded-md px-2 py-0.5 inline-block mb-3">
                   {String(idx + 1).padStart(2, '0')}
                 </span>
                 <h3 className="font-display text-lg sm:text-xl font-bold text-[#0B0C0E] mb-2">
                   {item.title}
                 </h3>
-                <p className="text-sm text-[#4B5563] leading-relaxed">{item.body}</p>
+                <p className="text-sm text-[#525660] leading-relaxed">{item.body}</p>
               </div>
               {item.href && item.cta && (
                 <Link
                   href={item.href}
-                  className="mt-5 pt-4 border-t border-[#E5E7EB] inline-flex items-center gap-1.5 font-mono text-xs font-semibold text-[#3A57FC] hover:text-[#FF8800] transition-colors"
+                  className="mt-5 pt-4 border-t border-[#E5E7EB] inline-flex items-center gap-1.5 font-mono text-xs font-semibold text-[#0B0C0E] hover:text-[#3A57FC] transition-colors"
                 >
                   {item.cta}
                   <ArrowUpRight className="w-3.5 h-3.5" />
@@ -208,7 +208,7 @@ export function SpecialistLanding(props: SpecialistLandingProps) {
           ))}
         </div>
         {props.sourceNote && (
-          <p className="font-mono text-xs text-[#6B7280] mt-4">{props.sourceNote}</p>
+          <p className="font-mono text-xs text-[#525660] mt-4">{props.sourceNote}</p>
         )}
       </section>
 
@@ -226,7 +226,7 @@ export function SpecialistLanding(props: SpecialistLandingProps) {
           >
             {props.proof.title}
           </h2>
-          <div className="text-zinc-300 leading-relaxed max-w-3xl [&_a]:text-[#93A8FF] [&_a]:underline [&_strong]:text-white">
+          <div className="text-zinc-300 leading-relaxed max-w-3xl [&_a]:text-[#FFB866] [&_a]:underline [&_a:hover]:text-white [&_strong]:text-white">
             {props.proof.body}
           </div>
         </section>
@@ -246,13 +246,13 @@ export function SpecialistLanding(props: SpecialistLandingProps) {
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 border border-[#E5E7EB] rounded-2xl bg-white divide-y lg:divide-y-0 lg:divide-x divide-[#E5E7EB] overflow-hidden">
           {props.steps.map((item, index) => (
             <div key={item.title} className="p-6 hover:bg-[#F8FAFC] transition-colors">
-              <span className="font-mono text-xs font-bold text-[#3A57FC] block mb-3">
+              <span className="font-mono text-xs font-bold text-[#0B0C0E] block mb-3">
                 {t.stepPrefix} {String(index + 1).padStart(2, '0')}
               </span>
               <h3 className="font-display text-base font-bold text-[#0B0C0E] mb-2">
                 {item.title}
               </h3>
-              <p className="text-sm text-[#4B5563] leading-relaxed">{item.desc}</p>
+              <p className="text-sm text-[#525660] leading-relaxed">{item.desc}</p>
             </div>
           ))}
         </div>
@@ -276,7 +276,7 @@ export function SpecialistLanding(props: SpecialistLandingProps) {
         secondary={{ href: t.seeAllHref, label: t.seeAll }}
       />
 
-      <p className="text-center text-sm text-[#4B5563] mb-6 max-w-xl mx-auto">
+      <p className="text-center text-sm text-[#525660] mb-6 max-w-xl mx-auto">
         {t.related}{' '}
         {props.related.map((item, index) => (
           <span key={item.href}>
@@ -290,7 +290,7 @@ export function SpecialistLanding(props: SpecialistLandingProps) {
       </p>
 
       {props.alternate && (
-        <p className="text-center text-sm text-[#4B5563] max-w-xl mx-auto">
+        <p className="text-center text-sm text-[#525660] max-w-xl mx-auto">
           {props.alternate.prefix}{' '}
           <Link href={props.alternate.href} className={linkClass}>
             {props.alternate.label}

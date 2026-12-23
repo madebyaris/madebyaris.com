@@ -129,10 +129,10 @@ function MobileServices() {
   return (
     <div className="lg:hidden">
       {CAPABILITIES.map(item => (
-        <details key={item.id} className="border-b border-slate-200 [&[open]>summary]:text-[#2944E0] [&[open]>summary>svg]:rotate-45">
+        <details key={item.id} className="border-b border-slate-200 [&[open]>summary]:text-[#0B0C0E] [&[open]>summary>svg]:rotate-45">
           <summary className="flex cursor-pointer list-none items-center gap-4 py-5 text-xl font-semibold leading-tight tracking-tight [&::-webkit-details-marker]:hidden">
             <span className="flex-1">{item.mobileTitle}</span>
-            <Plus aria-hidden="true" className="size-5 shrink-0 text-[#2944E0]" />
+            <Plus aria-hidden="true" className="size-5 shrink-0 text-[#0B0C0E]" />
           </summary>
           <div className="pb-5 max-w-prose">
             <p className="leading-relaxed text-slate-600">{item.mobileIntro}</p>
@@ -147,7 +147,7 @@ function MobileServices() {
             <p className="mb-3 text-sm leading-relaxed text-slate-600">{item.stack.join(' · ')}</p>
             <div className="flex flex-col items-start">
               {[item.primaryLink, item.secondaryLink].map(link => (
-                <Link key={link.href} href={link.href} className="inline-flex min-h-11 items-center gap-2 font-semibold text-[#2944E0] hover:underline">
+                <Link key={link.href} href={link.href} className="inline-flex min-h-11 items-center gap-2 font-semibold text-[#0B0C0E] hover:underline">
                   {link.label}
                   <ArrowRight aria-hidden="true" className="size-4 shrink-0" />
                 </Link>
@@ -205,7 +205,7 @@ function DesktopServices() {
                   aria-controls={`summary-${item.id}`}
                   onClick={isActive ? undefined : () => setActiveId(item.id)}
                   className={`block w-full pl-5 pt-5 text-left font-display text-lg sm:text-xl font-bold tracking-tight transition-colors ${
-                    isActive ? 'cursor-default text-[#0B0C0E]' : 'cursor-pointer pb-5 text-[#6B7280] hover:text-[#0B0C0E]'
+                    isActive ? 'cursor-default text-[#0B0C0E]' : 'cursor-pointer pb-5 text-[#525660] hover:text-[#0B0C0E]'
                   }`}
                 >
                   {item.title}
@@ -219,20 +219,20 @@ function DesktopServices() {
                   transition={{ duration: 0.22 }}
                   className="mt-2.5"
                 >
-                  <p className="text-sm text-[#4B5563] leading-relaxed mb-3.5">
+                  <p className="text-sm text-[#525660] leading-relaxed mb-3.5">
                     {item.summary}
                   </p>
                   <div className="flex flex-col gap-1.5">
                     <Link
                       href={item.primaryLink.href}
-                      className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#3A57FC] hover:text-[#2944E0] w-fit group"
+                      className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#0B0C0E] hover:text-[#3A57FC] w-fit group"
                     >
                       <span>{item.primaryLink.label}</span>
                       <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform" />
                     </Link>
                     <Link
                       href={item.secondaryLink.href}
-                      className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#3A57FC] hover:text-[#2944E0] w-fit group"
+                      className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#0B0C0E] hover:text-[#3A57FC] w-fit group"
                     >
                       <span>{item.secondaryLink.label}</span>
                       <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform" />
@@ -247,7 +247,7 @@ function DesktopServices() {
 
       {/* Right 7 cols: Signature Ahrefs Gradient Showcase Stage */}
       <div role="region" aria-labelledby={`service-${active.id}`} className="lg:col-span-7 flex">
-        <div className="w-full rounded-2xl p-5 sm:p-7 bg-gradient-to-br from-[#8B5CF6] via-[#5B6CFF] to-[#3A57FC] text-white flex flex-col justify-between shadow-xl">
+        <div className="w-full rounded-2xl p-5 sm:p-7 bg-gradient-to-br from-[#8B5CF6] via-[#5B6CFF] to-[#0B0C0E] text-white flex flex-col justify-between shadow-xl">
           <div className="flex items-center justify-between gap-3 mb-4">
             <span className="font-mono text-[11px] uppercase tracking-[0.14em] text-white/90">
               {active.code} / {active.badge}
@@ -273,11 +273,11 @@ function DesktopServices() {
                     <h4 className="font-display text-lg sm:text-xl font-bold tracking-tight text-[#0B0C0E]">
                       {active.panelTitle}
                     </h4>
-                    <p className="text-xs sm:text-sm text-[#4B5563] mt-1">
+                    <p className="text-xs sm:text-sm text-[#525660] mt-1">
                       {active.panelSubtitle}
                     </p>
                   </div>
-                  <span className="font-mono text-xs font-bold text-[#3A57FC] bg-[#EEF2FF] border border-[#DDE4FF] rounded-md px-2.5 py-1 shrink-0">
+                  <span className="font-mono text-xs font-bold text-[#0B0C0E] bg-[#F1F5F9] border border-[#E5E7EB] rounded-md px-2.5 py-1 shrink-0">
                     TRACK {active.code}
                   </span>
                 </div>
@@ -289,7 +289,7 @@ function DesktopServices() {
                       key={m.label}
                       className="rounded-lg bg-[#F8FAFC] border border-[#E5E7EB] p-3"
                     >
-                      <p className="font-mono text-[10px] uppercase tracking-[0.1em] text-[#6B7280]">
+                      <p className="font-mono text-[10px] uppercase tracking-[0.1em] text-[#525660]">
                         {m.label}
                       </p>
                       <p className="font-display text-sm sm:text-base font-bold text-[#0B0C0E] mt-0.5">
@@ -306,7 +306,7 @@ function DesktopServices() {
                       key={b}
                       className="flex items-start gap-2.5 text-xs sm:text-sm text-[#1F2937]"
                     >
-                      <Check strokeWidth={2.5} className="h-4 w-4 text-[#FF8800] shrink-0 mt-0.5" />
+                      <Check strokeWidth={2.5} className="h-4 w-4 text-[#3A57FC] shrink-0 mt-0.5" />
                       <span>{b}</span>
                     </li>
                   ))}
@@ -319,7 +319,7 @@ function DesktopServices() {
                   {active.stack.map((tech) => (
                     <span
                       key={tech}
-                      className="rounded-md bg-[#F3F5FF] border border-[#DDE4FF] px-2.5 py-1 font-mono text-[10.5px] font-medium text-[#2944E0]"
+                      className="rounded-md bg-[#F1F5F9] border border-[#E5E7EB] px-2.5 py-1 font-mono text-[10.5px] font-medium text-[#0B0C0E]"
                     >
                       {tech}
                     </span>
@@ -327,7 +327,7 @@ function DesktopServices() {
                 </div>
                 <Link
                   href={active.primaryLink.href}
-                  className="inline-flex items-center gap-1.5 text-xs font-bold text-[#3A57FC] hover:text-[#FF8800] transition-colors"
+                  className="inline-flex items-center gap-1.5 text-xs font-bold text-[#0B0C0E] hover:text-[#3A57FC] transition-colors"
                 >
                   <span>Explore service</span>
                   <ArrowRight className="w-3.5 h-3.5" />

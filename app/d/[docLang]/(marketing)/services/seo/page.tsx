@@ -169,9 +169,9 @@ const processSteps = [
 ]
 
 const linkClass =
-  'text-[#3A57FC] underline decoration-[#DDE4FF] underline-offset-4 hover:text-[#FF8800] hover:decoration-[#FF8800] transition-colors font-medium'
+  'text-[#0B0C0E] underline decoration-[#E5E7EB] underline-offset-4 hover:text-[#3A57FC] hover:decoration-[#FF8800] transition-colors font-medium'
 const darkLinkClass =
-  'text-[#93A8FF] underline decoration-[#93A8FF]/40 underline-offset-4 hover:text-[#FFB866] hover:decoration-[#FFB866] transition-colors font-medium'
+  'text-[#FFB866] underline decoration-[#FFB866]/40 underline-offset-4 hover:text-white hover:decoration-white transition-colors font-medium'
 
 const faqs: FaqItem[] = [
   {
@@ -241,7 +241,7 @@ export default function SeoServicesPage() {
       <nav className="mb-8" aria-label="Breadcrumb">
         <ol className="flex flex-wrap items-center gap-2 font-mono text-xs uppercase tracking-[0.08em] text-[#525660]">
           <li>
-            <Link href="/services" className="hover:text-[#3A57FC] transition-colors">
+            <Link href="/services" className="hover:text-[#0B0C0E] transition-colors">
               Services
             </Link>
           </li>
@@ -305,7 +305,7 @@ export default function SeoServicesPage() {
           <h2 id="offers" className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-3">
             Four ways <span className="gradient-text">to work with me</span>
           </h2>
-          <p className="text-sm md:text-base text-[#4B5563] max-w-xl mx-auto">
+          <p className="text-sm md:text-base text-[#525660] max-w-xl mx-auto">
             Start with one. An audit is the cheapest way to find out whether the rest is worth paying for.
           </p>
         </div>
@@ -316,11 +316,11 @@ export default function SeoServicesPage() {
               key={item.title}
               className="scope-entry group"
             >
-              <div className="p-3 bg-[#EEF2FF] text-[#3A57FC] rounded-xl w-fit mb-4 group-hover:bg-[#3A57FC] group-hover:text-white transition-colors">
+              <div className="p-3 bg-[#F1F5F9] text-[#0B0C0E] rounded-xl w-fit mb-4 group-hover:bg-[#0B0C0E] group-hover:text-white transition-colors">
                 <item.icon className="w-5 h-5" />
               </div>
               <h3 className="font-display font-bold text-[#0B0C0E] mb-2">{item.title}</h3>
-              <p className="text-sm text-[#4B5563] leading-relaxed">{item.description}</p>
+              <p className="text-sm text-[#525660] leading-relaxed">{item.description}</p>
             </div>
           ))}
         </div>
@@ -345,7 +345,7 @@ export default function SeoServicesPage() {
           <ul className="space-y-3.5">
             {auditChecks.map((item) => (
               <li key={item} className="flex items-start gap-3 text-sm text-[#1F2937]">
-                <CheckCircle2 className="w-5 h-5 text-[#3A57FC] shrink-0 mt-0.5" />
+                <CheckCircle2 className="w-5 h-5 text-[#0B0C0E] shrink-0 mt-0.5" />
                 <span>{item}</span>
               </li>
             ))}
@@ -432,12 +432,12 @@ export default function SeoServicesPage() {
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-          <div className="rounded-2xl border border-[#DDE4FF] bg-[#F3F5FF]/70 p-6 md:p-7">
+          <div className="rounded-2xl border border-[#E5E7EB] bg-[#F1F5F9]/70 p-6 md:p-7">
             <h3 className="font-display font-bold text-[#0B0C0E] mb-4">Good fit</h3>
             <ul className="space-y-3">
               {goodFit.map((item) => (
                 <li key={item} className="flex items-start gap-3 text-sm text-[#1F2937]">
-                  <CheckCircle2 className="w-5 h-5 text-[#3A57FC] shrink-0 mt-0.5" />
+                  <CheckCircle2 className="w-5 h-5 text-[#0B0C0E] shrink-0 mt-0.5" />
                   <span>{item}</span>
                 </li>
               ))}
@@ -475,7 +475,7 @@ export default function SeoServicesPage() {
                 {String(item.step).padStart(2, '0')}
               </div>
               <h3 className="font-display font-bold text-[#0B0C0E] mb-1.5">{item.title}</h3>
-              <p className="text-sm text-[#4B5563] leading-relaxed">{item.desc}</p>
+              <p className="text-sm text-[#525660] leading-relaxed">{item.desc}</p>
             </div>
           ))}
         </div>
@@ -489,7 +489,7 @@ export default function SeoServicesPage() {
           <h2 id="topics" className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-3">
             SEO guides <span className="gradient-text">and related services</span>
           </h2>
-          <p className="text-sm md:text-base text-[#4B5563] max-w-xl mx-auto">
+          <p className="text-sm md:text-base text-[#525660] max-w-xl mx-auto">
             What I have written about SEO, grouped with the services that put it into practice.
           </p>
         </div>
@@ -505,7 +505,7 @@ export default function SeoServicesPage() {
                 <span>{item.title}</span>
                 <ArrowRight className="w-4 h-4 text-[#64748B] group-hover:text-[#3A57FC] group-hover:translate-x-1 transition-all shrink-0" />
               </h3>
-              <p className="text-sm text-[#4B5563] leading-relaxed">{item.description}</p>
+              <p className="text-sm text-[#525660] leading-relaxed">{item.description}</p>
             </Link>
           ))}
         </div>

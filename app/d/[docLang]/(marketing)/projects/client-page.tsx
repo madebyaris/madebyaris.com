@@ -95,10 +95,10 @@ export default function ClientProjectsPage() {
         visual={
           <dl className="grid sm:grid-cols-2 gap-x-6 gap-y-5">
             {heroProofStats.map(stat => (
-              <div key={stat.label} className="border-t border-white/40 pt-4">
-                <dt className="text-sm">{stat.label}</dt>
-                <dd className="text-2xl font-bold tracking-tight">{stat.value}</dd>
-                <dd className="text-sm text-white/90">{stat.note}</dd>
+              <div key={stat.label} className="border-t border-white/30 pt-4">
+                <dt className="text-sm text-white">{stat.label}</dt>
+                <dd className="text-2xl font-medium tracking-tight text-white">{stat.value}</dd>
+                <dd className="text-sm text-white">{stat.note}</dd>
               </div>
             ))}
           </dl>
@@ -127,13 +127,13 @@ export default function ClientProjectsPage() {
           <div className="mt-12 grid grid-cols-1 md:grid-cols-3 rounded-2xl border border-[#E5E7EB] bg-white divide-y md:divide-y-0 md:divide-x divide-[#E5E7EB] overflow-hidden shadow-xs">
             {whatToCheck.map((item) => (
               <div key={item.title} className="p-6">
-                <span className="inline-block font-mono text-xs font-bold text-[#3A57FC] bg-[#EEF2FF] border border-[#DDE4FF] rounded px-2 py-0.5 mb-3">
+                <span className="inline-block font-mono text-xs font-bold text-[#0B0C0E] bg-[#F1F5F9] border border-[#E5E7EB] rounded px-2 py-0.5 mb-3">
                   CHECK {item.code}
                 </span>
                 <h2 className="font-display text-base font-bold text-[#0B0C0E] mb-1.5">
                   {item.title}
                 </h2>
-                <p className="text-sm text-[#4B5563] leading-relaxed">{item.desc}</p>
+                <p className="text-sm text-[#525660] leading-relaxed">{item.desc}</p>
               </div>
             ))}
           </div>
@@ -157,7 +157,7 @@ export default function ClientProjectsPage() {
                 id="projects-ai-notes"
                 className="font-display text-3xl md:text-4xl font-bold text-white tracking-tight mb-3"
               >
-                Selected AI systems <span className="text-[#93A8FF]">(under NDA)</span>
+                Selected AI systems <span className="text-[#FFB866]">(under NDA)</span>
               </h2>
               <p className="text-base text-zinc-300 leading-relaxed">
                 Client details stay private. These generalized notes show the types of production AI problems I solve.
@@ -191,7 +191,7 @@ export default function ClientProjectsPage() {
                       <p className="text-sm text-zinc-300 leading-relaxed">{item.problem}</p>
                     </div>
                     <div className="pt-4 border-t border-white/10">
-                      <p className="font-mono text-xs uppercase tracking-[0.14em] text-[#93A8FF] mb-1">
+                      <p className="font-mono text-xs uppercase tracking-[0.14em] text-[#FFB866] mb-1">
                         What I built
                       </p>
                       <p className="text-sm text-zinc-200 leading-relaxed">{item.built}</p>
@@ -207,7 +207,7 @@ export default function ClientProjectsPage() {
       {/* ================================================================
           BAND 4: LIVE CLIENT WEB PRODUCTS (WHITE)
           ================================================================ */}
-      <section id="live-work" className="w-full bg-white py-16 md:py-24 scroll-mt-24">
+      <section id="live-work" className="w-full bg-[#FFFFFF] py-16 md:py-24 scroll-mt-24">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-8">
             <div className="max-w-2xl">
@@ -215,11 +215,11 @@ export default function ClientProjectsPage() {
               <h2 className="font-display text-3xl md:text-4xl font-bold text-[#0B0C0E] tracking-tight mb-2">
                 Live client <span className="gradient-text">web products</span>
               </h2>
-              <p className="text-base text-[#4B5563] leading-relaxed">
+              <p className="text-base text-[#525660] leading-relaxed">
                 {projects.length} public web apps, marketplaces, portals, and commerce sites shipped across Next.js, React, Node.js, Laravel, and WordPress.
               </p>
             </div>
-            <span className="inline-flex self-start md:self-auto rounded-md border border-[#DDE4FF] bg-[#EEF2FF] px-3 py-1.5 font-mono text-xs font-semibold text-[#2944E0]">
+            <span className="inline-flex self-start md:self-auto rounded-md border border-[#E5E7EB] bg-[#F1F5F9] px-3 py-1.5 font-mono text-xs font-semibold text-[#0B0C0E]">
               Showing {filteredProjects.length} of {projects.length}
             </span>
           </div>
@@ -236,14 +236,14 @@ export default function ClientProjectsPage() {
                   aria-pressed={selectedCategory === category}
                   onClick={() => setSelectedCategory(category)}
                   className={`relative px-3.5 py-2 rounded-lg text-xs font-semibold transition-colors cursor-pointer ${
-                    isActive ? 'text-white' : 'text-[#4B5563] hover:text-[#0B0C0E]'
+                    isActive ? 'text-white' : 'text-[#525660] hover:text-[#0B0C0E]'
                   }`}
                 >
                   {isActive && (
                     <motion.span
                       layoutId="projects-category-pill"
                       transition={{ type: 'spring', stiffness: 420, damping: 32 }}
-                      className="absolute inset-0 rounded-lg bg-[#3A57FC]"
+                      className="absolute inset-0 rounded-lg bg-[#0B0C0E]"
                     />
                   )}
                   <span className="relative z-10">{label}</span>
@@ -263,12 +263,12 @@ export default function ClientProjectsPage() {
                     ) : <Briefcase aria-hidden="true" />}
                   </div>
                   <div className="col-span-2 sm:col-span-1">
-                    <p className="text-sm text-[#2944E0]">{project.category}</p>
+                    <p className="text-sm text-[#0B0C0E]">{project.category}</p>
                     <h3 className="text-2xl font-bold tracking-tight group-hover:underline">{project.title}</h3>
                     <p className="text-[#41495B] max-w-2xl mt-1">{project.description}</p>
                     <p className="text-sm mt-3 text-slate-600">{project.tags.join(' · ')}</p>
                   </div>
-                  <span className="col-start-2 row-start-1 sm:col-start-3 flex items-center gap-1 text-sm font-semibold text-[#2944E0]">
+                  <span className="col-start-2 row-start-1 sm:col-start-3 flex items-center gap-1 text-sm font-semibold text-[#0B0C0E]">
                     Visit site <ArrowUpRight className="size-4" />
                   </span>
                 </a>

@@ -96,7 +96,7 @@ const guides = [
   { title: 'Apakah Cursor AI gratis? (Bahasa Indonesia)', href: '/blog/apakah-cursor-ai-gratis' },
 ]
 
-const linkClass = 'text-[#3A57FC] underline decoration-[#3A57FC]/35 underline-offset-4 hover:text-[#2944E0] hover:decoration-[#3A57FC] transition-colors'
+const linkClass = 'text-[#0B0C0E] underline decoration-[#0B0C0E]/35 underline-offset-4 hover:text-[#3A57FC] hover:decoration-[#FF8800] transition-colors'
 
 export default function CursorAmbassadorPage() {
   return (
@@ -105,9 +105,9 @@ export default function CursorAmbassadorPage() {
 
       {/* Breadcrumb */}
       <nav className="mb-6" aria-label="Breadcrumb">
-        <ol className="flex flex-wrap items-center gap-1.5 text-sm text-[#4B5563]">
+        <ol className="flex flex-wrap items-center gap-1.5 text-sm text-[#525660]">
           <li>
-            <Link href="/" className="hover:text-[#3A57FC] transition-colors">
+            <Link href="/" className="hover:text-[#0B0C0E] transition-colors">
               Home
             </Link>
           </li>
@@ -171,10 +171,10 @@ export default function CursorAmbassadorPage() {
         <h2 className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-4">
           What a Cursor Ambassador does
         </h2>
-        <p className="text-[#4B5563] leading-relaxed mb-4">
+        <p className="text-[#525660] leading-relaxed mb-4">
           {faqs[0].answer}
         </p>
-        <p className="text-[#4B5563] leading-relaxed">
+        <p className="text-[#525660] leading-relaxed">
           In practice that means three things: I teach teams a shipping loop they can repeat, I write guides from real client repos, and I’m blunt about when AI-generated code needs a harder review.
         </p>
       </section>
@@ -187,11 +187,11 @@ export default function CursorAmbassadorPage() {
               key={item.title}
               className="scope-entry group"
             >
-              <div className="p-3 bg-[#EEF2FF] text-[#3A57FC] rounded-xl w-fit mb-4 group-hover:bg-[#3A57FC] group-hover:text-white transition-colors">
+              <div className="p-3 bg-[#F1F5F9] text-[#0B0C0E] rounded-xl w-fit mb-4 group-hover:bg-[#0B0C0E] group-hover:text-white transition-colors">
                 <item.icon className="w-5 h-5" />
               </div>
               <h3 className="font-display font-semibold text-[#0B0C0E] mb-2">{item.title}</h3>
-              <p className="text-sm text-[#4B5563] leading-relaxed">{item.description}</p>
+              <p className="text-sm text-[#525660] leading-relaxed">{item.description}</p>
             </div>
           ))}
         </div>
@@ -203,12 +203,12 @@ export default function CursorAmbassadorPage() {
       <section id="cursor-guides" className="mb-16 scroll-mt-24">
         <div className="rounded-2xl border border-[#E5E7EB] bg-white p-6 md:p-8">
           <div className="flex items-center gap-2.5 mb-2">
-            <Code2 className="w-5 h-5 text-[#3A57FC]" />
+            <Code2 className="w-5 h-5 text-[#0B0C0E]" />
             <h2 className="font-display text-xl md:text-2xl font-bold text-[#0B0C0E] tracking-tight">
               Free Cursor guides
             </h2>
           </div>
-          <p className="text-sm text-[#4B5563] mb-6">
+          <p className="text-sm text-[#525660] mb-6">
             The questions developers ask me most, answered from real projects. For the full map with rules you can copy, see the{' '}
             <Link href="/guides/cursor" className={`font-medium ${linkClass}`}>
               Cursor guide for shipping teams
@@ -221,10 +221,10 @@ export default function CursorAmbassadorPage() {
               <li key={guide.href}>
                 <Link
                   href={guide.href}
-                  className="flex items-start gap-3 p-4 bg-[#F8FAFC] border border-[#E5E7EB] rounded-xl hover:border-[#3A57FC] hover:bg-[#EEF2FF] transition-colors group"
+                  className="flex items-start gap-3 p-4 bg-[#F8FAFC] border border-[#E5E7EB] rounded-xl hover:border-[#0B0C0E] hover:bg-[#F1F5F9] transition-colors group"
                 >
-                  <ArrowRight className="w-4 h-4 text-[#3A57FC] mt-0.5 shrink-0 group-hover:translate-x-0.5 transition-transform" />
-                  <span className="text-sm text-[#0B0C0E] font-medium group-hover:text-[#3A57FC] transition-colors">
+                  <ArrowRight className="w-4 h-4 text-[#0B0C0E] mt-0.5 shrink-0 group-hover:translate-x-0.5 transition-transform" />
+                  <span className="text-sm text-[#0B0C0E] font-medium group-hover:text-[#2944E0] transition-colors">
                     {guide.title}
                   </span>
                 </Link>

@@ -10,8 +10,8 @@ const reuiAlertVariants = cva(
   {
     variants: {
       variant: {
-        default: 'border-[#E5E7EB] bg-white text-[#0B0C0E] [&>svg]:text-[#4B5563]',
-        signal: 'border-[#DDE4FF] bg-[#EEF2FF] text-[#0B0C0E] [&>svg]:text-[#3A57FC]',
+        default: 'border-[#E5E7EB] bg-white text-[#0B0C0E] [&>svg]:text-[#525660]',
+        signal: 'border-[#E5E7EB] bg-[#F1F5F9] text-[#0B0C0E] [&>svg]:text-[#0B0C0E]',
         success: 'border-emerald-600/25 bg-emerald-50/70 text-[#0B0C0E] [&>svg]:text-emerald-700',
         destructive: 'border-red-600/25 bg-red-50/70 text-red-950 [&>svg]:text-red-600',
         obsidian: 'border-white/10 bg-[#0D0F14] text-white [&>svg]:text-[#FFB866]',

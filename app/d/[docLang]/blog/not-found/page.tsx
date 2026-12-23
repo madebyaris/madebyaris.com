@@ -39,7 +39,7 @@ export default async function BlogNotFoundPage() {
     <div className="py-6 md:py-12 max-w-3xl mx-auto">
       <div className="rounded-2xl border border-[#E5E7EB] bg-[#F8FAFC] p-6 sm:p-8 mb-10">
         <div className="flex items-start gap-4">
-          <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-[#3A57FC] text-white shadow-[0_10px_24px_-10px_rgba(58,87,252,0.55)]">
+          <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-[#0B0C0E] text-white shadow-[0_10px_24px_-10px_rgba(26,24,20,0.55)]">
             <FileQuestion className="h-6 w-6" aria-hidden />
           </span>
           <div>
@@ -50,7 +50,7 @@ export default async function BlogNotFoundPage() {
             <h1 className="font-display text-2xl sm:text-3xl font-bold text-[#0B0C0E] tracking-tight">
               This page is not here
             </h1>
-            <p className="mt-3 text-base text-[#4B5563] leading-relaxed">
+            <p className="mt-3 text-base text-[#525660] leading-relaxed">
               The link may be outdated or the URL might be mistyped. Try one of the main sections
               below, or read a recent post from the blog.
             </p>
@@ -64,11 +64,11 @@ export default async function BlogNotFoundPage() {
             <li key={href}>
               <Link
                 href={href}
-                className="flex items-center justify-between rounded-xl border border-[#E5E7EB] bg-white px-4 py-3 text-sm font-semibold text-[#0B0C0E] hover:border-[#3A57FC] hover:bg-[#F3F5FF] hover:text-[#3A57FC] transition-colors group"
+                className="flex items-center justify-between rounded-xl border border-[#E5E7EB] bg-white px-4 py-3 text-sm font-semibold text-[#0B0C0E] hover:border-[#0B0C0E] hover:bg-[#F1F5F9] hover:text-[#0B0C0E] transition-colors group"
               >
                 {label}
                 <ArrowRight
-                  className="h-4 w-4 text-[#6B7280] group-hover:text-[#FF8800] group-hover:translate-x-0.5 transition-all"
+                  className="h-4 w-4 text-[#525660] group-hover:text-[#3A57FC] group-hover:translate-x-0.5 transition-all"
                   aria-hidden
                 />
               </Link>
@@ -88,7 +88,7 @@ export default async function BlogNotFoundPage() {
             </h2>
             <Link
               href="/blog"
-              className="inline-flex items-center gap-1.5 font-mono text-xs font-semibold uppercase tracking-[0.08em] text-[#3A57FC] hover:text-[#FF8800] transition-colors"
+              className="inline-flex items-center gap-1.5 font-mono text-xs font-semibold uppercase tracking-[0.08em] text-[#0B0C0E] hover:text-[#3A57FC] transition-colors"
             >
               Browse all posts
               <ArrowUpRight className="h-3.5 w-3.5" aria-hidden />
@@ -103,7 +103,7 @@ export default async function BlogNotFoundPage() {
                 <li key={post.id}>
                   <Link
                     href={`/blog/${post.slug}`}
-                    className="flex items-center gap-4 rounded-xl border border-[#E5E7EB] bg-white p-3.5 hover:border-[#3A57FC] hover:shadow-[0_14px_32px_-20px_rgba(58,87,252,0.35)] transition-all group"
+                    className="flex items-center gap-4 rounded-xl border border-[#E5E7EB] bg-white p-3.5 hover:border-[#0B0C0E] hover:shadow-[0_14px_32px_-20px_rgba(26,24,20,0.35)] transition-all group"
                   >
                     <div className="relative h-16 w-24 shrink-0 overflow-hidden rounded-lg border border-[#E5E7EB] bg-[#0B0C0E]">
                       {featuredMedia?.source_url ? (
@@ -132,7 +132,7 @@ export default async function BlogNotFoundPage() {
                         className="font-display font-bold text-[#0B0C0E] group-hover:text-[#3A57FC] transition-colors line-clamp-2 leading-snug"
                         dangerouslySetInnerHTML={{ __html: post.title.rendered }}
                       />
-                      <span className="mt-1 block font-mono text-[11px] text-[#6B7280]">
+                      <span className="mt-1 block font-mono text-[11px] text-[#525660]">
                         {new Date(post.date).toLocaleDateString('en-US', {
                           year: 'numeric',
                           month: 'short',
@@ -141,7 +141,7 @@ export default async function BlogNotFoundPage() {
                       </span>
                     </div>
                     <ArrowUpRight
-                      className="h-4 w-4 shrink-0 text-[#3A57FC] group-hover:text-[#FF8800] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all"
+                      className="h-4 w-4 shrink-0 text-[#0B0C0E] group-hover:text-[#3A57FC] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all"
                       aria-hidden
                     />
                   </Link>

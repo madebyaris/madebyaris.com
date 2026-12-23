@@ -121,7 +121,7 @@ const structuredData = buildPageGraph({
 })
 
 const linkClass =
-  'text-[#3A57FC] underline decoration-[#DDE4FF] underline-offset-4 hover:text-[#FF8800] hover:decoration-[#FF8800] transition-colors font-medium'
+  'text-[#0B0C0E] underline decoration-[#E5E7EB] underline-offset-4 hover:text-[#3A57FC] hover:decoration-[#FF8800] transition-colors font-medium'
 
 export default function AiIdeTutoringPage() {
   return (
@@ -131,13 +131,13 @@ export default function AiIdeTutoringPage() {
       <nav className="mb-8" aria-label="Breadcrumb">
         <ol className="flex flex-wrap items-center gap-2 font-mono text-xs uppercase tracking-[0.08em] text-[#525660]">
           <li>
-            <Link href="/services" className="hover:text-[#3A57FC] transition-colors">
+            <Link href="/services" className="hover:text-[#0B0C0E] transition-colors">
               Services
             </Link>
           </li>
           <li className="text-[#CBD5E1]">/</li>
           <li>
-            <Link href="/services/vibe-code-friend" className="hover:text-[#3A57FC] transition-colors">
+            <Link href="/services/vibe-code-friend" className="hover:text-[#0B0C0E] transition-colors">
               Cursor mentoring
             </Link>
           </li>
@@ -237,12 +237,12 @@ export default function AiIdeTutoringPage() {
               className="scope-entry group"
             >
               <div className="flex items-start gap-4">
-                <div className="p-3 bg-[#EEF2FF] text-[#3A57FC] rounded-xl group-hover:bg-[#3A57FC] group-hover:text-white transition-colors shrink-0">
+                <div className="p-3 bg-[#F1F5F9] text-[#0B0C0E] rounded-xl group-hover:bg-[#0B0C0E] group-hover:text-white transition-colors shrink-0">
                   <topic.icon className="w-5 h-5" />
                 </div>
                 <div>
                   <h3 className="font-display text-lg font-bold text-[#0B0C0E] mb-1.5">{topic.title}</h3>
-                  <p className="text-sm text-[#4B5563] leading-relaxed">{topic.description}</p>
+                  <p className="text-sm text-[#525660] leading-relaxed">{topic.description}</p>
                 </div>
               </div>
             </div>
@@ -268,7 +268,7 @@ export default function AiIdeTutoringPage() {
                 {String(item.step).padStart(2, '0')}
               </div>
               <h3 className="font-display font-bold text-[#0B0C0E] mb-1.5">{item.title}</h3>
-              <p className="text-sm text-[#4B5563] leading-relaxed">{item.desc}</p>
+              <p className="text-sm text-[#525660] leading-relaxed">{item.desc}</p>
             </div>
           ))}
         </div>

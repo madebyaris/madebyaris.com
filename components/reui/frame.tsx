@@ -105,7 +105,7 @@ function FrameDescription({ className, ...props }: React.ComponentProps<'div'>) 
   return (
     <div
       data-slot="frame-description"
-      className={cn('text-xs text-[#4B5563]', className)}
+      className={cn('text-xs text-[#525660]', className)}
       {...props}
     />
   )

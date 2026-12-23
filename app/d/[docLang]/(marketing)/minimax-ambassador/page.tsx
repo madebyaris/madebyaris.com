@@ -85,7 +85,7 @@ const guides = [
   { title: 'AI chatbot development', href: '/blog/ai-chatbot-development' },
 ]
 
-const linkClass = 'text-[#3A57FC] underline decoration-[#3A57FC]/35 underline-offset-4 hover:text-[#2944E0] hover:decoration-[#3A57FC] transition-colors'
+const linkClass = 'text-[#0B0C0E] underline decoration-[#0B0C0E]/35 underline-offset-4 hover:text-[#3A57FC] hover:decoration-[#FF8800] transition-colors'
 
 export default function MiniMaxAmbassadorPage() {
   return (
@@ -94,9 +94,9 @@ export default function MiniMaxAmbassadorPage() {
 
       {/* Breadcrumb */}
       <nav className="mb-6" aria-label="Breadcrumb">
-        <ol className="flex flex-wrap items-center gap-1.5 text-sm text-[#4B5563]">
+        <ol className="flex flex-wrap items-center gap-1.5 text-sm text-[#525660]">
           <li>
-            <Link href="/" className="hover:text-[#3A57FC] transition-colors">
+            <Link href="/" className="hover:text-[#0B0C0E] transition-colors">
               Home
             </Link>
           </li>
@@ -171,8 +171,8 @@ export default function MiniMaxAmbassadorPage() {
         <h2 className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-4">
           What a <span className="gradient-text-minimax">MiniMax</span> ambassador does
         </h2>
-        <p className="text-[#4B5563] leading-relaxed mb-4">{faqs[0].answer}</p>
-        <p className="text-[#4B5563] leading-relaxed">
+        <p className="text-[#525660] leading-relaxed mb-4">{faqs[0].answer}</p>
+        <p className="text-[#525660] leading-relaxed">
           When a team wants a feature built on MiniMax models, I can also plan and ship it with them, from the first prompt to the production API call.
         </p>
       </section>
@@ -195,11 +195,11 @@ export default function MiniMaxAmbassadorPage() {
               key={item.title}
               className="scope-entry group"
             >
-              <div className="p-3 bg-[#EEF2FF] text-[#3A57FC] rounded-xl w-fit mb-4 group-hover:bg-[#3A57FC] group-hover:text-white transition-colors">
+              <div className="p-3 bg-[#F1F5F9] text-[#0B0C0E] rounded-xl w-fit mb-4 group-hover:bg-[#0B0C0E] group-hover:text-white transition-colors">
                 <item.icon className="w-5 h-5" />
               </div>
               <h3 className="font-display font-semibold text-[#0B0C0E] mb-2">{item.title}</h3>
-              <p className="text-sm text-[#4B5563] leading-relaxed">{item.description}</p>
+              <p className="text-sm text-[#525660] leading-relaxed">{item.description}</p>
             </div>
           ))}
         </div>
@@ -217,13 +217,13 @@ export default function MiniMaxAmbassadorPage() {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
             {whatIDo.map((item) => (
               <div key={item} className="flex items-start gap-3 p-4 bg-[#F8FAFC] border border-[#E5E7EB] rounded-xl">
-                <ArrowRight className="w-4 h-4 text-[#3A57FC] mt-0.5 shrink-0" />
+                <ArrowRight className="w-4 h-4 text-[#0B0C0E] mt-0.5 shrink-0" />
                 <span className="text-sm text-[#0B0C0E] font-medium">{item}</span>
               </div>
             ))}
           </div>
 
-          <p className="mt-6 text-sm text-[#4B5563]">
+          <p className="mt-6 text-sm text-[#525660]">
             The rules are free on GitHub:{' '}
             <a
               href="https://github.com/madebyaris/advance-minimax-m2-cursor-rules"
@@ -240,7 +240,7 @@ export default function MiniMaxAmbassadorPage() {
 
       {/* MiniMax Indonesia callout */}
       <section className="mb-16">
-        <div className="rounded-2xl border border-[#E5E7EB] bg-[#F8FAFC] hover:border-[#3A57FC] transition-colors p-6 md:p-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+        <div className="rounded-2xl border border-[#E5E7EB] bg-[#F8FAFC] hover:border-[#0B0C0E] transition-colors p-6 md:p-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
           <div>
             <span className="inline-flex items-center gap-1.5 rounded-md border border-[#FE604A]/25 bg-white px-2.5 py-0.5 font-mono text-[11px] font-semibold uppercase tracking-[0.1em] text-[#DC0F12] mb-3">
               Bahasa Indonesia
@@ -248,7 +248,7 @@ export default function MiniMaxAmbassadorPage() {
             <h2 className="font-display text-xl md:text-2xl font-bold text-[#0B0C0E] tracking-tight mb-2">
               MiniMax Indonesia: panduan coding
             </h2>
-            <p className="text-sm text-[#4B5563] leading-relaxed max-w-2xl">
+            <p className="text-sm text-[#525660] leading-relaxed max-w-2xl">
               Panduan singkat dalam Bahasa Indonesia: apa itu MiniMax M-2.1, cara pakai MiniMax Coding Plan di IDE, dan langkah awal dengan MiniMax API.
             </p>
           </div>
@@ -266,12 +266,12 @@ export default function MiniMaxAmbassadorPage() {
       <section className="mb-16">
         <div className="rounded-2xl border border-[#E5E7EB] bg-white p-6 md:p-8">
           <div className="flex items-center gap-2.5 mb-2">
-            <BookOpen className="w-5 h-5 text-[#3A57FC]" />
+            <BookOpen className="w-5 h-5 text-[#0B0C0E]" />
             <h2 className="font-display text-xl md:text-2xl font-bold text-[#0B0C0E] tracking-tight">
               Where to start with AI features
             </h2>
           </div>
-          <p className="text-sm text-[#4B5563] mb-6">
+          <p className="text-sm text-[#525660] mb-6">
             Guides I wrote on shipping AI features. They apply whether you pick MiniMax or another model.
           </p>
 
@@ -280,10 +280,10 @@ export default function MiniMaxAmbassadorPage() {
               <li key={guide.href}>
                 <Link
                   href={guide.href}
-                  className="flex items-start gap-3 p-4 bg-[#F8FAFC] border border-[#E5E7EB] rounded-xl hover:border-[#3A57FC] hover:bg-[#EEF2FF] transition-colors group"
+                  className="flex items-start gap-3 p-4 bg-[#F8FAFC] border border-[#E5E7EB] rounded-xl hover:border-[#0B0C0E] hover:bg-[#F1F5F9] transition-colors group"
                 >
-                  <ArrowRight className="w-4 h-4 text-[#3A57FC] mt-0.5 shrink-0 group-hover:translate-x-0.5 transition-transform" />
-                  <span className="text-sm text-[#0B0C0E] font-medium group-hover:text-[#3A57FC] transition-colors">
+                  <ArrowRight className="w-4 h-4 text-[#0B0C0E] mt-0.5 shrink-0 group-hover:translate-x-0.5 transition-transform" />
+                  <span className="text-sm text-[#0B0C0E] font-medium group-hover:text-[#2944E0] transition-colors">
                     {guide.title}
                   </span>
                 </Link>

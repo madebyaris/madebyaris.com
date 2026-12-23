@@ -4,7 +4,7 @@ import { useRef, type ReactNode, type MouseEvent } from 'react'
 import { motion, useReducedMotion, useScroll, useSpring } from 'framer-motion'
 import { cn } from '@/lib/utils'
 
-const EASE_ARCHITECTURAL = [0.22, 1, 0.36, 1] as const
+const EASE_OUT = [0.23, 1, 0.32, 1] as const
 
 interface RevealProps {
   children: ReactNode
@@ -22,10 +22,10 @@ export function Reveal({ children, className, delay = 0, y = 16 }: RevealProps) 
 
   return (
     <motion.div
-      initial={{ opacity: 0, y }}
+      initial={{ opacity: 1, y }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, amount: 'some' }}
-      transition={{ duration: 0.42, delay, ease: EASE_ARCHITECTURAL }}
+      transition={{ duration: 0.42, delay, ease: EASE_OUT }}
       className={className}
     >
       {children}
@@ -82,13 +82,10 @@ export function StaggerItem({
   return (
     <motion.div
       variants={{
-        hidden: { opacity: 0, y: 14 },
-        visible: {
-          opacity: 1,
-          y: 0,
-          transition: { duration: 0.45, ease: EASE_ARCHITECTURAL },
-        },
+        hidden: { opacity: 1, y: 12 },
+        visible: { opacity: 1, y: 0 },
       }}
+      transition={{ duration: 0.36, ease: EASE_OUT }}
       className={className}
     >
       {children}

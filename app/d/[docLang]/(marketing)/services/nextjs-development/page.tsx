@@ -195,7 +195,7 @@ const structuredData = buildPageGraph({
 })
 
 const linkClass =
-  'text-[#3A57FC] underline decoration-[#DDE4FF] underline-offset-4 hover:text-[#FF8800] hover:decoration-[#FF8800] transition-colors font-medium'
+  'text-[#0B0C0E] underline decoration-[#E5E7EB] underline-offset-4 hover:text-[#3A57FC] hover:decoration-[#FF8800] transition-colors font-medium'
 
 export default function NextjsDevelopmentPage() {
   return (
@@ -205,7 +205,7 @@ export default function NextjsDevelopmentPage() {
       <nav className="mb-8" aria-label="Breadcrumb">
         <ol className="flex flex-wrap items-center gap-2 font-mono text-xs uppercase tracking-[0.08em] text-[#525660]">
           <li>
-            <Link href="/services" className="hover:text-[#3A57FC] transition-colors">
+            <Link href="/services" className="hover:text-[#0B0C0E] transition-colors">
               Services
             </Link>
           </li>
@@ -268,19 +268,19 @@ export default function NextjsDevelopmentPage() {
           <h2 id="fit-title" className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-3">
             Why teams look for a <span className="gradient-text">Next.js developer for hire</span>
           </h2>
-          <p className="text-sm md:text-base text-[#4B5563] max-w-xl mx-auto">
+          <p className="text-sm md:text-base text-[#525660] max-w-xl mx-auto">
             If one of these sounds like your week, we should talk. If the right column fits better, I&apos;ll
             say so.
           </p>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-          <div className="rounded-2xl border border-[#DDE4FF] bg-[#F3F5FF]/70 p-6 md:p-7">
+          <div className="rounded-2xl border border-[#E5E7EB] bg-[#F1F5F9]/70 p-6 md:p-7">
             <h3 className="font-display font-bold text-[#0B0C0E] mb-4">Sounds familiar</h3>
             <ul className="space-y-3">
               {pains.map((item) => (
                 <li key={item} className="flex items-start gap-3 text-sm text-[#1F2937]">
-                  <CheckCircle2 className="w-5 h-5 text-[#3A57FC] shrink-0 mt-0.5" />
+                  <CheckCircle2 className="w-5 h-5 text-[#0B0C0E] shrink-0 mt-0.5" />
                   <span>{item}</span>
                 </li>
               ))}
@@ -316,11 +316,11 @@ export default function NextjsDevelopmentPage() {
               key={item.title}
               className="scope-entry group"
             >
-              <div className="p-3 bg-[#EEF2FF] text-[#3A57FC] rounded-xl w-fit mb-4 group-hover:bg-[#3A57FC] group-hover:text-white transition-colors">
+              <div className="p-3 bg-[#F1F5F9] text-[#0B0C0E] rounded-xl w-fit mb-4 group-hover:bg-[#0B0C0E] group-hover:text-white transition-colors">
                 <item.icon className="w-5 h-5" />
               </div>
               <h3 className="font-display font-bold text-[#0B0C0E] mb-2">{item.title}</h3>
-              <p className="text-sm text-[#4B5563] leading-relaxed">{item.description}</p>
+              <p className="text-sm text-[#525660] leading-relaxed">{item.description}</p>
             </div>
           ))}
         </div>
@@ -346,7 +346,7 @@ export default function NextjsDevelopmentPage() {
                 {String(index + 1).padStart(2, '0')}
               </div>
               <h3 className="font-display font-bold text-[#0B0C0E] mb-1.5">{step.title}</h3>
-              <p className="text-sm text-[#4B5563] leading-relaxed">{step.description}</p>
+              <p className="text-sm text-[#525660] leading-relaxed">{step.description}</p>
             </div>
           ))}
         </div>
@@ -358,7 +358,7 @@ export default function NextjsDevelopmentPage() {
           <h2 id="engagement-title" className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-3">
             Pick the shape that <span className="gradient-text">fits the work</span>
           </h2>
-          <p className="text-sm md:text-base text-[#4B5563] max-w-xl mx-auto">
+          <p className="text-sm md:text-base text-[#525660] max-w-xl mx-auto">
             Not sure which one? Read{' '}
             <Link href="/blog/cost-to-hire-nextjs-developer" className={linkClass}>
               what it costs to hire a Next.js developer
@@ -374,13 +374,13 @@ export default function NextjsDevelopmentPage() {
               className="scope-entry"
             >
               <h3 className="font-display font-bold text-[#0B0C0E] mb-2">{option.title}</h3>
-              <p className="text-sm text-[#4B5563] leading-relaxed">{option.description}</p>
+              <p className="text-sm text-[#525660] leading-relaxed">{option.description}</p>
             </div>
           ))}
         </div>
 
         <div className="mt-6 rounded-2xl bg-[#0B0C0E] text-white border border-white/10 p-6 md:p-8 shadow-[0_24px_60px_-24px_rgba(11,12,14,0.45)]">
-          <p className="font-mono text-xs uppercase tracking-[0.14em] text-[#93A8FF] text-center mb-5">
+          <p className="font-mono text-xs uppercase tracking-[0.14em] text-[#FFB866] text-center mb-5">
             Stack I use most
           </p>
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-3">
@@ -416,14 +416,14 @@ export default function NextjsDevelopmentPage() {
               className="block scope-entry group h-full"
             >
               <div className="flex items-start gap-4">
-                <div className="p-3 bg-[#EEF2FF] text-[#3A57FC] rounded-xl group-hover:bg-[#3A57FC] group-hover:text-white transition-colors shrink-0">
+                <div className="p-3 bg-[#F1F5F9] text-[#0B0C0E] rounded-xl group-hover:bg-[#0B0C0E] group-hover:text-white transition-colors shrink-0">
                   <service.icon className="w-5 h-5" />
                 </div>
                 <div className="flex-1">
                   <h3 className="font-display text-lg font-bold text-[#0B0C0E] mb-1 group-hover:text-[#3A57FC] transition-colors">
                     {service.title}
                   </h3>
-                  <p className="text-sm text-[#4B5563] leading-relaxed">{service.description}</p>
+                  <p className="text-sm text-[#525660] leading-relaxed">{service.description}</p>
                 </div>
                 <ArrowUpRight className="w-5 h-5 text-[#64748B] group-hover:text-[#3A57FC] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all shrink-0" />
               </div>
@@ -439,7 +439,7 @@ export default function NextjsDevelopmentPage() {
         secondary={{ href: '/services/nextjs-development/nextjs-indonesia', label: 'Baca dalam Bahasa Indonesia' }}
       />
 
-      <p className="text-center text-sm text-[#4B5563] mb-16 max-w-xl mx-auto">
+      <p className="text-center text-sm text-[#525660] mb-16 max-w-xl mx-auto">
         Already have a React app that is slow or hard to change? See{' '}
         <Link href="/services/react-app-improvement" className={linkClass}>
           React app improvement

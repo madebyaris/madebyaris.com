@@ -1,0 +1,70 @@
+---
+description: Read this before you design anything new that the audience sees, such as a screen, page, flow, slide, or chart, or when you redesign one. Set the direction, the hierarchy, and the visual roles, avoid generic layouts, and score taste before done. Skip it for bug fixes and exact specs.
+alwaysApply: false
+---
+
+# Design
+
+A correct screen that could belong to any product is not done.
+
+## Set the direction
+
+1. Name what you are creating, who the audience is, and the one thing they do here. If the brief does not say, state your assumption in one sentence.
+2. Name the mode. A tool that people use every day is quiet, dense, and predictable. A page that they visit once can be expressive.
+3. Read what the project already decided: tokens, components, `DESIGN.md`, and the nearest screen. These win over your taste.
+4. If you add a part to an existing screen, the direction is already set. Match it and go to "Build the hierarchy".
+5. Look at real screens first, as `grok-references` says.
+6. Write two or three directions. A direction is a structure: a layout sketch, type roles, color roles, and one signature element from the brief.
+7. Make them differ by a move, not a restyle: remove a part, combine two parts, reverse the order, or let another element lead.
+8. Choose the one that fits the brief best, not the safest one. Name the rejected direction in one sentence. If `grok-intent` says to ask about this choice, ask, and build the parts that do not depend on the answer.
+
+## Build the hierarchy
+
+- Give each screen or section one job and one focal point.
+- Show one primary action per view. It is the most prominent control there.
+- Make the main thing stand out by making the rest quieter: smaller, lighter, or less contrast. Do not make everything bigger.
+- Use space before lines, and lines before boxes. Space between groups is larger than space inside a group.
+- Align every element with something. Use a few shared edges.
+
+## Set the roles once
+
+Take these from the project. Where it has none, set them before the first component, and do not add a value for one element.
+
+- Type: at most two families and about five sizes. Body text is about 16px, or 13px to 14px in a dense tool. Lines are 45 to 75 characters.
+- Space: one scale, such as 4, 8, 12, 16, 24, 32, 48, 64.
+- Color: neutrals, one accent, and the status colors that the content needs. The accent marks actions and selection, not decoration.
+- Shape: one radius scale, one icon set, and one way to show depth.
+- Contrast: at least 4.5:1 for body text, and 3:1 for large text, control edges, and focus rings. Color is never the only signal.
+- Targets: at least 24px by 24px, and about 44px by 44px on touch screens.
+
+## Replace the defaults
+
+Use a default only when the content has that shape or the project already uses it. When you reject one, choose the replacement from the brief. The next popular look is still a default.
+
+| Default | Do this |
+|---|---|
+| Hero, three equal cards, call to action | Lead with the product, the data, or the decision itself |
+| Every group in a bordered card | Group with space and one heading |
+| Purple or blue gradient, glow, glass, gradient text | A flat surface and one accent with a job |
+| A small badge or label above every heading | Remove it |
+| Emoji or an icon beside every item | Words, or an icon only where it is faster to read |
+| Everything centered | One left edge, with center kept for a single short message |
+| Invented numbers, logos, and quotes | Real content, or a labeled gap in the report |
+
+- Prefer removal to a new part that only decorates, and a native control to a custom one. Keep every flow that the audience uses.
+- Cut a subtitle that repeats its title and text that explains the screen. Keep the text that tells the audience how to recover or what to enter.
+- Build every state that the data can reach: loading, empty, error, long text, one item, and many items.
+
+## Score it before done
+
+Judge the screenshots from `grok-visual`, not the code. Fix the first "no", then start again. Stop after three rounds and report what is left.
+
+1. Does the eye land first on the thing that the audience came to do?
+2. Can you name the one to three choices that control the result, and what you removed?
+3. Does each type size, space, and color have a role?
+4. If you swap the logo, does the screen stop making sense? If it still fits any product, return to the signature element.
+
+```
+Bad: Hero, three equal cards, gradient background. Chose the first sketch.
+Good: The page exists so that a studio owner picks one of two plans. A: one column with a recommended plan and one action. B: a comparison table. Chose A because two plans do not need a table. Cut the feature list.
+```

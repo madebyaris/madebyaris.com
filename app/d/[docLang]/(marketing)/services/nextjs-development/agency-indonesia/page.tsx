@@ -141,7 +141,7 @@ const structuredData = buildPageGraph({
 })
 
 const linkClass =
-  'text-[#3A57FC] underline decoration-[#DDE4FF] underline-offset-4 hover:text-[#FF8800] hover:decoration-[#FF8800] transition-colors font-medium'
+  'text-[#0B0C0E] underline decoration-[#E5E7EB] underline-offset-4 hover:text-[#3A57FC] hover:decoration-[#FF8800] transition-colors font-medium'
 
 export default function AgencyIndonesiaPage() {
   return (
@@ -151,13 +151,13 @@ export default function AgencyIndonesiaPage() {
       <nav className="mb-8" aria-label="Breadcrumb">
         <ol className="flex flex-wrap items-center gap-2 font-mono text-xs uppercase tracking-[0.08em] text-[#525660]">
           <li>
-            <Link href="/services" className="hover:text-[#3A57FC] transition-colors">
+            <Link href="/services" className="hover:text-[#0B0C0E] transition-colors">
               Layanan
             </Link>
           </li>
           <li className="text-[#CBD5E1]">/</li>
           <li>
-            <Link href="/services/nextjs-development" className="hover:text-[#3A57FC] transition-colors">
+            <Link href="/services/nextjs-development" className="hover:text-[#0B0C0E] transition-colors">
               Next.js Development
             </Link>
           </li>
@@ -218,18 +218,18 @@ export default function AgencyIndonesiaPage() {
           <h2 id="fit-title" className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-3">
             Cocok atau <span className="gradient-text">kurang cocok?</span>
           </h2>
-          <p className="text-sm md:text-base text-[#4B5563] max-w-xl mx-auto">
+          <p className="text-sm md:text-base text-[#525660] max-w-xl mx-auto">
             Saya lebih memilih jujur sejak awal daripada proyek tersendat di tengah jalan.
           </p>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-          <div className="rounded-2xl border border-[#DDE4FF] bg-[#F3F5FF]/70 p-6 md:p-7">
+          <div className="rounded-2xl border border-[#E5E7EB] bg-[#F1F5F9]/70 p-6 md:p-7">
             <h3 className="font-display font-bold text-[#0B0C0E] mb-4">Cocok kalau</h3>
             <ul className="space-y-3">
               {goodFit.map((item) => (
                 <li key={item} className="flex items-start gap-3 text-sm text-[#1F2937]">
-                  <CheckCircle2 className="w-5 h-5 text-[#3A57FC] shrink-0 mt-0.5" />
+                  <CheckCircle2 className="w-5 h-5 text-[#0B0C0E] shrink-0 mt-0.5" />
                   <span>{item}</span>
                 </li>
               ))}
@@ -265,11 +265,11 @@ export default function AgencyIndonesiaPage() {
               key={item.title}
               className="scope-entry group"
             >
-              <div className="p-3 bg-[#EEF2FF] text-[#3A57FC] rounded-xl w-fit mb-4 group-hover:bg-[#3A57FC] group-hover:text-white transition-colors">
+              <div className="p-3 bg-[#F1F5F9] text-[#0B0C0E] rounded-xl w-fit mb-4 group-hover:bg-[#0B0C0E] group-hover:text-white transition-colors">
                 <item.icon className="w-5 h-5" />
               </div>
               <h3 className="font-display font-bold text-[#0B0C0E] mb-2">{item.title}</h3>
-              <p className="text-sm text-[#4B5563] leading-relaxed">{item.description}</p>
+              <p className="text-sm text-[#525660] leading-relaxed">{item.description}</p>
             </div>
           ))}
         </div>
@@ -281,7 +281,7 @@ export default function AgencyIndonesiaPage() {
           <h2 id="services-title" className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-3">
             Pekerjaan yang <span className="gradient-text">saya pegang</span>
           </h2>
-          <p className="text-sm md:text-base text-[#4B5563] max-w-xl mx-auto">
+          <p className="text-sm md:text-base text-[#525660] max-w-xl mx-auto">
             Untuk website bisnis kecil, lihat{' '}
             <Link href="/services/nextjs-development/nextjs-indonesia" className={linkClass}>
               jasa pembuatan website Next.js
@@ -298,7 +298,7 @@ export default function AgencyIndonesiaPage() {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
             {services.map((item) => (
               <div key={item} className="flex items-center gap-3 p-4 bg-[#F8FAFC] border border-[#E5E7EB] rounded-xl">
-                <CheckCircle2 className="w-5 h-5 text-[#3A57FC] shrink-0" />
+                <CheckCircle2 className="w-5 h-5 text-[#0B0C0E] shrink-0" />
                 <span className="text-sm text-[#1F2937] font-medium">{item}</span>
               </div>
             ))}
@@ -326,7 +326,7 @@ export default function AgencyIndonesiaPage() {
                 {String(item.step).padStart(2, '0')}
               </div>
               <h3 className="font-display font-bold text-[#0B0C0E] mb-1.5 text-sm">{item.title}</h3>
-              <p className="text-xs text-[#4B5563] leading-relaxed">{item.desc}</p>
+              <p className="text-xs text-[#525660] leading-relaxed">{item.desc}</p>
             </div>
           ))}
         </div>

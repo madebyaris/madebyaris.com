@@ -200,7 +200,7 @@ function splitAfterFirstParagraph(html: string): { leadHtml: string; restHtml: s
 }
 
 const BLOG_PROSE_CLASS =
-  '[&_.prose]:px-0 [&_.prose_a]:text-[#3A57FC] [&_.prose_a:hover]:text-[#2944E0] [&_.prose_blockquote]:border-[#3A57FC] [&_.prose_blockquote]:bg-[#F8FAFC] [&_.prose_code]:bg-[#F3F5FF] [&_.prose_code]:text-[#2944E0] [&_.prose_pre_code]:bg-transparent [&_.prose_pre_code]:text-[#e6e8ec] [&_.prose_table_tr:nth-child(even)_td]:bg-[#F8FAFC]'
+  '[&_.prose]:px-0 [&_.prose_a]:text-[#0B0C0E] [&_.prose_a:hover]:text-[#0B0C0E] [&_.prose_blockquote]:border-[#0B0C0E] [&_.prose_blockquote]:bg-[#F8FAFC] [&_.prose_code]:bg-[#F1F5F9] [&_.prose_code]:text-[#0B0C0E] [&_.prose_pre_code]:bg-transparent [&_.prose_pre_code]:text-[#e6e8ec] [&_.prose_table_tr:nth-child(even)_td]:bg-[#F8FAFC]'
 
 async function getRelatedPosts(post: ProcessedPost, categoryId: number | undefined): Promise<ProcessedPost[]> {
   const sameCategory = categoryId
@@ -289,13 +289,13 @@ export default async function BlogPost({ params }: BlogPostPageProps) {
         <nav className="mb-8 text-sm text-[#525660]" aria-label="Breadcrumb">
           <ol className="flex items-center flex-wrap gap-1">
             <li>
-              <Link href="/" className="hover:text-[#3A57FC] transition-colors">
+              <Link href="/" className="hover:text-[#0B0C0E] transition-colors">
                 Home
               </Link>
             </li>
             <li aria-hidden="true" className="px-1.5 text-[#9CA3AF]">/</li>
             <li>
-              <Link href="/blog" className="hover:text-[#3A57FC] transition-colors">
+              <Link href="/blog" className="hover:text-[#0B0C0E] transition-colors">
                 Blog
               </Link>
             </li>
@@ -305,7 +305,7 @@ export default async function BlogPost({ params }: BlogPostPageProps) {
                 <li>
                   <Link
                     href={blogCategoryPath(category.slug)}
-                    className="hover:text-[#3A57FC] transition-colors"
+                    className="hover:text-[#0B0C0E] transition-colors"
                   >
                     {category.name}
                   </Link>
@@ -329,7 +329,7 @@ export default async function BlogPost({ params }: BlogPostPageProps) {
                 <Link
                   key={c.id}
                   href={blogCategoryPath(c.slug)}
-                  className="inline-flex items-center rounded-md border border-[#DDE4FF] bg-[#F3F5FF] px-2.5 py-1 font-mono text-[10px] font-semibold uppercase tracking-[0.08em] text-[#2944E0] hover:border-[#3A57FC] hover:bg-[#3A57FC] hover:text-white transition-colors"
+                  className="inline-flex items-center rounded-md border border-[#E5E7EB] bg-[#F1F5F9] px-2.5 py-1 font-mono text-[10px] font-semibold uppercase tracking-[0.08em] text-[#0B0C0E] hover:border-[#0B0C0E] hover:bg-[#0B0C0E] hover:text-white transition-colors"
                 >
                   {c.name}
                 </Link>
@@ -346,23 +346,23 @@ export default async function BlogPost({ params }: BlogPostPageProps) {
                 By{' '}
                 <Link
                   href="/about"
-                  className="font-semibold text-[#0B0C0E] hover:text-[#3A57FC] transition-colors"
+                  className="font-semibold text-[#0B0C0E] hover:text-[#3A57FC] underline underline-offset-4 transition-colors"
                 >
                   {authorProfile.name}
                 </Link>
               </span>
               <span className="flex items-center gap-1.5">
-                <Calendar className="h-4 w-4 text-[#3A57FC]" />
+                <Calendar className="h-4 w-4 text-[#0B0C0E]" />
                 <time dateTime={post.date}>{formatDate(post.date)}</time>
               </span>
               {wasUpdated && (
                 <span className="flex items-center gap-1.5">
-                  <RefreshCw className="h-4 w-4 text-[#FF8800]" />
+                  <RefreshCw className="h-4 w-4 text-[#3A57FC]" />
                   Updated <time dateTime={post.modified}>{formatDate(post.modified)}</time>
                 </span>
               )}
               <span className="flex items-center gap-1.5">
-                <Clock className="h-4 w-4 text-[#3A57FC]" />
+                <Clock className="h-4 w-4 text-[#0B0C0E]" />
                 {readingTime} min read
               </span>
             </div>
@@ -371,21 +371,21 @@ export default async function BlogPost({ params }: BlogPostPageProps) {
               <Link
                 href={hub.path}
                 lang="en"
-                className="mt-6 flex items-center gap-3.5 border-l-2 border-[#2944E0] pl-4 hover:underline group"
+                className="mt-6 flex items-center gap-3.5 border-l-2 border-[#0B0C0E] pl-4 hover:underline group"
               >
-                <span className="p-2.5 bg-[#3A57FC] text-white rounded-xl shrink-0">
+                <span className="p-2.5 bg-[#0B0C0E] text-white rounded-xl shrink-0">
                   <Compass className="h-4 w-4" />
                 </span>
                 <span className="text-sm text-[#374151]">
                   Part of the <span className="font-semibold text-[#0B0C0E]">{hub.name} guide</span>: a reading order, rules you can copy, and a cost estimate.
                 </span>
-                <ArrowRight className="ml-auto h-4 w-4 shrink-0 text-[#3A57FC] group-hover:text-[#FF8800] group-hover:translate-x-0.5 transition-all" />
+                <ArrowRight className="ml-auto h-4 w-4 shrink-0 text-[#0B0C0E] group-hover:text-[#3A57FC] group-hover:translate-x-0.5 transition-all" />
               </Link>
             )}
           </header>
 
           {headings.length > 0 && (
-            <div className="[&_details]:border-[#E5E7EB] [&_details]:bg-[#F8FAFC] [&_details]:shadow-none [&_summary]:text-[#0B0C0E] [&_summary]:focus-visible:ring-[#3A57FC] [&_summary_svg:first-of-type]:text-[#3A57FC] [&_nav]:border-[#E5E7EB] [&_a]:text-[#4B5563] [&_a:hover]:text-[#3A57FC]">
+            <div className="[&_details]:border-[#E5E7EB] [&_details]:bg-[#F8FAFC] [&_details]:shadow-none [&_summary]:text-[#0B0C0E] [&_summary]:focus-visible:ring-[#0B0C0E] [&_summary_svg:first-of-type]:text-[#0B0C0E] [&_nav]:border-[#E5E7EB] [&_a]:text-[#525660] [&_a:hover]:text-[#0B0C0E]">
               <TableOfContents headings={headings} />
             </div>
           )}
@@ -404,7 +404,7 @@ export default async function BlogPost({ params }: BlogPostPageProps) {
             </div>
           ) : (
             <div
-              className={`relative ${leadHtml ? 'my-8' : 'mb-10'} aspect-[21/9] w-full overflow-hidden rounded-2xl border border-[#E5E7EB] bg-[#0B0C0E] shadow-[0_20px_50px_-28px_rgba(58,87,252,0.28)]`}
+              className={`relative ${leadHtml ? 'my-8' : 'mb-10'} aspect-[21/9] w-full overflow-hidden rounded-2xl border border-[#E5E7EB] bg-[#0B0C0E] shadow-[0_20px_50px_-28px_rgba(26,24,20,0.28)]`}
             >
               <Image
                 src={blogDefaultCover}
@@ -440,14 +440,14 @@ export default async function BlogPost({ params }: BlogPostPageProps) {
               className="mt-12 pt-8 border-t border-[#E5E7EB] flex flex-wrap items-center gap-2"
               lang="en"
             >
-              <span className="font-mono text-xs uppercase tracking-[0.12em] text-[#6B7280] mr-1">
+              <span className="font-mono text-xs uppercase tracking-[0.12em] text-[#525660] mr-1">
                 More on
               </span>
               {archivedCategories.map((c) => (
                 <Link
                   key={c.id}
                   href={blogCategoryPath(c.slug)}
-                  className="px-3 py-1.5 rounded-md border border-[#DDE4FF] bg-[#F3F5FF] font-mono text-xs font-semibold text-[#2944E0] hover:border-[#3A57FC] hover:bg-[#3A57FC] hover:text-white transition-colors"
+                  className="px-3 py-1.5 rounded-md border border-[#E5E7EB] bg-[#F1F5F9] font-mono text-xs font-semibold text-[#0B0C0E] hover:border-[#0B0C0E] hover:bg-[#0B0C0E] hover:text-white transition-colors"
                 >
                   {c.name}
                 </Link>
@@ -462,7 +462,7 @@ export default async function BlogPost({ params }: BlogPostPageProps) {
             <AuthorImage src={siteConfig.authorImage} alt={authorProfile.name} width={80} height={80} />
             <div className="flex-1 text-center sm:text-left">
               <p className="font-display font-bold text-lg text-[#0B0C0E] mb-1">{authorProfile.name}</p>
-              <p className="text-sm text-[#4B5563] leading-relaxed mb-4">
+              <p className="text-sm text-[#525660] leading-relaxed mb-4">
                 {authorProfile.jobTitle} with {authorProfile.yearsExperience}+ years of client work, based in{' '}
                 {authorProfile.city}, {authorProfile.country}. {authorProfile.roles.join('. ')}.
               </p>
@@ -485,7 +485,7 @@ export default async function BlogPost({ params }: BlogPostPageProps) {
                     href={link.href}
                     target="_blank"
                     rel="noopener noreferrer me"
-                    className="text-[#525660] hover:text-[#3A57FC] transition-colors"
+                    className="text-[#525660] hover:text-[#0B0C0E] transition-colors"
                   >
                     {link.label}
                   </a>
@@ -529,7 +529,7 @@ export default async function BlogPost({ params }: BlogPostPageProps) {
           <div className="mt-8">
             <Link
               href={categoryCopy && category ? blogCategoryPath(category.slug) : '/blog'}
-              className="inline-flex items-center text-sm font-semibold text-[#525660] hover:text-[#3A57FC] transition-colors"
+              className="inline-flex items-center text-sm font-semibold text-[#525660] hover:text-[#0B0C0E] transition-colors"
               lang="en"
             >
               <ArrowLeft className="mr-2 h-4 w-4" />
@@ -543,14 +543,14 @@ export default async function BlogPost({ params }: BlogPostPageProps) {
         <section className="mt-14 pt-12 border-t border-[#E5E7EB]" lang="en">
           <div className="flex flex-wrap items-center justify-between gap-4 mb-8">
             <h2 className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight flex items-center gap-3">
-              <span className="inline-flex h-9 w-9 items-center justify-center rounded-xl bg-[#F3F5FF] border border-[#DDE4FF] text-[#3A57FC]">
+              <span className="inline-flex h-9 w-9 items-center justify-center rounded-xl bg-[#F1F5F9] border border-[#E5E7EB] text-[#0B0C0E]">
                 <BookOpen className="h-4 w-4" />
               </span>
               {category ? `More on ${category.name}` : 'Keep reading'}
             </h2>
             <Link
               href={categoryCopy && category ? blogCategoryPath(category.slug) : '/blog'}
-              className="inline-flex items-center gap-1.5 font-mono text-xs font-semibold uppercase tracking-[0.08em] text-[#3A57FC] hover:text-[#FF8800] transition-colors"
+              className="inline-flex items-center gap-1.5 font-mono text-xs font-semibold uppercase tracking-[0.08em] text-[#0B0C0E] hover:text-[#3A57FC] transition-colors"
             >
               Browse all posts
               <ArrowUpRight className="h-3.5 w-3.5" />
@@ -572,7 +572,7 @@ export default async function BlogPost({ params }: BlogPostPageProps) {
                 <Link
                   key={relatedPost.id}
                   href={`/blog/${relatedPost.slug}`}
-                  className="group flex flex-col h-full rounded-2xl border border-[#E5E7EB] bg-white hover:border-[#3A57FC] hover:shadow-[0_20px_50px_-24px_rgba(58,87,252,0.28)] overflow-hidden transition-all"
+                  className="group flex flex-col h-full rounded-2xl border border-[#E5E7EB] bg-white hover:border-[#0B0C0E] hover:shadow-[0_20px_50px_-24px_rgba(26,24,20,0.28)] overflow-hidden transition-all"
                 >
                   <article className="h-full flex flex-col">
                     <div className="relative aspect-[16/10] w-full overflow-hidden border-b border-[#E5E7EB] bg-[#0B0C0E]">
@@ -623,7 +623,7 @@ export default async function BlogPost({ params }: BlogPostPageProps) {
                         {relatedCategories.slice(0, 2).map((c) => (
                           <span
                             key={c.id}
-                            className="inline-flex items-center px-2.5 py-0.5 rounded-md border border-[#DDE4FF] bg-[#F3F5FF] font-mono text-[10px] font-semibold uppercase tracking-[0.06em] text-[#2944E0]"
+                            className="inline-flex items-center px-2.5 py-0.5 rounded-md border border-[#E5E7EB] bg-[#F1F5F9] font-mono text-[10px] font-semibold uppercase tracking-[0.06em] text-[#0B0C0E]"
                           >
                             {c.name}
                           </span>
@@ -636,7 +636,7 @@ export default async function BlogPost({ params }: BlogPostPageProps) {
                       />
 
                       <div
-                        className="text-sm text-[#4B5563] mb-6 line-clamp-2 leading-relaxed flex-grow"
+                        className="text-sm text-[#525660] mb-6 line-clamp-2 leading-relaxed flex-grow"
                         dangerouslySetInnerHTML={{ __html: relatedPost.excerpt.rendered }}
                       />
 
@@ -644,7 +644,7 @@ export default async function BlogPost({ params }: BlogPostPageProps) {
                         <span className="group-hover:text-[#3A57FC] transition-colors">
                           Read article
                         </span>
-                        <ArrowUpRight className="w-4 h-4 text-[#3A57FC] group-hover:text-[#FF8800] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all" />
+                        <ArrowUpRight className="w-4 h-4 text-[#0B0C0E] group-hover:text-[#3A57FC] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all" />
                       </div>
                     </div>
                   </article>

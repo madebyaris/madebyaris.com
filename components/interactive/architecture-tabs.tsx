@@ -189,20 +189,20 @@ export function ArchitectureTabs() {
               type="button"
               onClick={() => setActiveId(track.id)}
               className={`relative inline-flex items-center gap-2 rounded-lg px-3.5 py-2 text-xs font-medium transition-colors cursor-pointer ${
-                isActive ? 'text-white' : 'text-[#4B5563] hover:text-[#0B0C0E]'
+                isActive ? 'text-white' : 'text-[#525660] hover:text-[#0B0C0E]'
               }`}
             >
               {isActive && (
                 <motion.span
                   layoutId="architecture-tab-pill"
                   transition={{ type: 'spring', stiffness: 420, damping: 32 }}
-                  className="absolute inset-0 rounded-lg bg-[#3A57FC]"
+                  className="absolute inset-0 rounded-lg bg-[#0B0C0E]"
                 />
               )}
               <span className="relative z-10 inline-flex items-center gap-2">
                 <span
                   className={`font-mono text-[10px] ${
-                    isActive ? 'text-[#FFB866]' : 'text-[#3A57FC]'
+                    isActive ? 'text-[#FFB866]' : 'text-[#0B0C0E]'
                   }`}
                 >
                   {track.index}
@@ -235,10 +235,10 @@ export function ArchitectureTabs() {
             >
               <div>
                 <div className="flex items-center justify-between mb-5">
-                  <div className="flex h-10 w-10 items-center justify-center rounded-lg border border-[#DDE4FF] bg-[#EEF2FF] text-[#3A57FC]">
+                  <div className="flex h-10 w-10 items-center justify-center rounded-lg border border-[#E5E7EB] bg-[#F1F5F9] text-[#0B0C0E]">
                     <ActiveIcon className="h-4 w-4" />
                   </div>
-                  <span className="font-mono text-[11px] uppercase tracking-[0.14em] text-[#3A57FC]">
+                  <span className="font-mono text-[11px] uppercase tracking-[0.14em] text-[#0B0C0E]">
                     Track {active.index} / 04
                   </span>
                 </div>
@@ -246,12 +246,12 @@ export function ArchitectureTabs() {
                 <h3 className="font-display text-2xl font-bold tracking-tight text-[#0B0C0E] mb-3">
                   {active.title}
                 </h3>
-                <p className="text-sm text-[#4B5563] leading-relaxed mb-6">
+                <p className="text-sm text-[#525660] leading-relaxed mb-6">
                   {active.summary}
                 </p>
 
                 <div className="mb-6">
-                  <p className="font-mono text-[10px] uppercase tracking-[0.14em] text-[#6B7280] mb-2.5">
+                  <p className="font-mono text-[10px] uppercase tracking-[0.14em] text-[#525660] mb-2.5">
                     Core toolkit
                   </p>
                   <ul className="flex flex-wrap gap-1.5">
@@ -267,12 +267,12 @@ export function ArchitectureTabs() {
                 </div>
 
                 <div className="space-y-2 pt-4 border-t border-[#E5E7EB]">
-                  <p className="font-mono text-[10px] uppercase tracking-[0.14em] text-[#6B7280] mb-2">
+                  <p className="font-mono text-[10px] uppercase tracking-[0.14em] text-[#525660] mb-2">
                     What you get in production
                   </p>
                   {active.deliverables.map((item) => (
                     <div key={item} className="flex items-start gap-2 text-xs text-[#374151]">
-                      <CheckCircle2 className="h-3.5 w-3.5 text-[#3A57FC] shrink-0 mt-0.5" />
+                      <CheckCircle2 className="h-3.5 w-3.5 text-[#0B0C0E] shrink-0 mt-0.5" />
                       <span>{item}</span>
                     </div>
                   ))}
@@ -282,7 +282,7 @@ export function ArchitectureTabs() {
               <div className="mt-7 pt-5 border-t border-[#E5E7EB]">
                 <Link
                   href={active.href}
-                  className="inline-flex items-center gap-2 text-xs font-mono uppercase tracking-[0.1em] text-[#3A57FC] hover:text-[#2944E0] transition-colors group"
+                  className="inline-flex items-center gap-2 text-xs font-mono uppercase tracking-[0.1em] text-[#0B0C0E] hover:text-[#3A57FC] transition-colors group"
                 >
                   <span>{active.ctaLabel}</span>
                   <ArrowUpRight className="h-3.5 w-3.5 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
@@ -307,11 +307,11 @@ export function ArchitectureTabs() {
                   <span className="h-2.5 w-2.5 rounded-full bg-[#FF8800]" />
                 </div>
                 <span className="font-mono text-xs text-zinc-300 inline-flex items-center gap-1.5">
-                  <Terminal className="h-3.5 w-3.5 text-[#93A8FF]" />
+                  <Terminal className="h-3.5 w-3.5 text-[#FFB866]" />
                   {active.blueprintFile}
                 </span>
               </div>
-              <span className="rounded-md border border-[#3A57FC]/40 bg-[#3A57FC]/15 px-2.5 py-0.5 font-mono text-[10px] tracking-[0.12em] text-[#93A8FF]">
+              <span className="rounded-md border border-[#FFB866]/40 bg-[#FFB866]/10 px-2.5 py-0.5 font-mono text-[10px] tracking-[0.12em] text-[#FFB866]">
                 {active.blueprintBadge}
               </span>
             </div>
@@ -331,7 +331,7 @@ export function ArchitectureTabs() {
                     key={line.label}
                     className={`grid grid-cols-1 sm:grid-cols-12 gap-1 sm:gap-4 rounded-xl border px-4 py-3 ${
                       line.accent
-                        ? 'border-[#3A57FC]/45 bg-[#3A57FC]/15'
+                        ? 'border-[#FF8800]/55 bg-[#FF8800]/15'
                         : 'border-white/8 bg-white/[0.03]'
                     }`}
                   >
@@ -372,18 +372,18 @@ export function ArchitectureTabs() {
               onClick={() => setActiveId(track.id)}
               className={`text-left rounded-xl border px-4 py-3 transition-all cursor-pointer ${
                 isActive
-                  ? 'border-[#3A57FC] bg-[#EEF2FF]/60'
-                  : 'border-[#E5E7EB] bg-[#F8FAFC] hover:border-[#3A57FC]/50 hover:bg-white'
+                  ? 'border-[#0B0C0E] bg-[#F1F5F9]/60'
+                  : 'border-[#E5E7EB] bg-[#F8FAFC] hover:border-[#0B0C0E]/50 hover:bg-white'
               }`}
             >
               <div className="flex items-center justify-between mb-1">
-                <span className="font-mono text-[10px] text-[#3A57FC]">{track.index}</span>
+                <span className="font-mono text-[10px] text-[#0B0C0E]">{track.index}</span>
                 {isActive && (
                   <span className="h-1.5 w-1.5 rounded-full bg-[#FF8800]" />
                 )}
               </div>
               <p className="font-display text-xs font-semibold text-[#0B0C0E]">{track.title}</p>
-              <p className="mt-1 text-[11px] text-[#4B5563] line-clamp-1">
+              <p className="mt-1 text-[11px] text-[#525660] line-clamp-1">
                 {track.skills.slice(0, 3).join(' · ')}
               </p>
             </button>

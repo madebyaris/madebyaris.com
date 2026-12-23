@@ -40,7 +40,7 @@ export const metadata: Metadata = buildPageMetadata({
 })
 
 const linkClass =
-  'text-[#3A57FC] font-medium underline decoration-[#3A57FC]/35 underline-offset-4 hover:text-[#2944E0] hover:decoration-[#2944E0] transition-colors'
+  'text-[#0B0C0E] font-medium underline decoration-[#0B0C0E]/35 underline-offset-4 hover:text-[#3A57FC] hover:decoration-[#FF8800] transition-colors'
 
 const painPoints = [
   'Everyone prompts Cursor differently, so the same feature comes back in five styles',
@@ -177,7 +177,7 @@ export default function VibeCodeFriendPage() {
           <>
             <Link
               href={contactHref('cursor-mentoring')}
-              className="inline-flex items-center justify-center gap-2 rounded-md bg-[#FF8800] hover:bg-[#E67600] text-white font-bold text-sm px-6 py-3.5 shadow-[0_12px_28px_-10px_rgba(0,0,0,0.35)] transition-all hover:-translate-y-0.5 group"
+              className="inline-flex items-center justify-center gap-2 rounded-md bg-[#FF8800] hover:bg-[#E67600] text-[#0B0C0E] font-bold text-sm px-6 py-3.5 shadow-[0_12px_28px_-10px_rgba(0,0,0,0.35)] transition-all hover:-translate-y-0.5 group"
             >
               <span>Get Cursor mentoring for your team</span>
               <ArrowUpRight className="w-4 h-4 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
@@ -211,7 +211,7 @@ export default function VibeCodeFriendPage() {
       </PageHero>
 
       {/* Band 1: White: Answer first */}
-      <section className="w-full bg-white py-16 md:py-24" aria-labelledby="what-mentoring-looks-like">
+      <section className="w-full bg-[#FFFFFF] py-16 md:py-24" aria-labelledby="what-mentoring-looks-like">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
             <div className="lg:col-span-7">
@@ -222,10 +222,10 @@ export default function VibeCodeFriendPage() {
               >
                 What Cursor mentoring looks like
               </h2>
-              <p className="text-base text-[#4B5563] leading-relaxed mb-4">
+              <p className="text-base text-[#525660] leading-relaxed mb-4">
                 Cursor mentoring is hands-on coaching on your team’s real code. I start with two or three developers on one repo, write shared project rules with them, and set up a review habit for AI-generated code. Once that loop works, we expand it to the rest of the team over about 30 days. Sessions run remotely, in English or Indonesian.
               </p>
-              <p className="text-base text-[#4B5563] leading-relaxed">
+              <p className="text-base text-[#525660] leading-relaxed">
                 Project rules are the first thing we set up. Here’s{' '}
                 <Link href="/blog/cursor-project-rules" className={linkClass}>
                   how I write Cursor project rules
@@ -238,8 +238,8 @@ export default function VibeCodeFriendPage() {
               </p>
             </div>
 
-            <div className="lg:col-span-5 rounded-2xl border border-[#DDE4FF] bg-[#F3F5FF] p-6 md:p-7">
-              <span className="font-mono text-[11px] font-bold uppercase tracking-[0.14em] text-[#2944E0] block mb-3">
+            <div className="lg:col-span-5 rounded-2xl border border-[#E5E7EB] bg-[#F1F5F9] p-6 md:p-7">
+              <span className="font-mono text-[11px] font-bold uppercase tracking-[0.14em] text-[#0B0C0E] block mb-3">
                 Sound familiar?
               </span>
               <h3 className="font-display text-xl font-bold text-[#0B0C0E] tracking-tight mb-4">
@@ -247,8 +247,8 @@ export default function VibeCodeFriendPage() {
               </h3>
               <ul className="space-y-3.5">
                 {painPoints.map((item) => (
-                  <li key={item} className="flex items-start gap-3 text-sm text-[#4B5563] leading-relaxed">
-                    <AlertCircle className="w-5 h-5 text-[#3A57FC] shrink-0 mt-0.5" />
+                  <li key={item} className="flex items-start gap-3 text-sm text-[#525660] leading-relaxed">
+                    <AlertCircle className="w-5 h-5 text-[#0B0C0E] shrink-0 mt-0.5" />
                     <span>{item}</span>
                   </li>
                 ))}
@@ -269,7 +269,7 @@ export default function VibeCodeFriendPage() {
             >
               What your team <span className="gradient-text">walks away with</span>
             </h2>
-            <p className="text-base text-[#4B5563] leading-relaxed">
+            <p className="text-base text-[#525660] leading-relaxed">
               The review habit starts from my{' '}
               <Link href="/blog/pr-review-checklist-for-ai-generated-code" className={linkClass}>
                 PR review checklist for AI-generated code
@@ -284,13 +284,13 @@ export default function VibeCodeFriendPage() {
                 key={item.title}
                 className="scope-entry"
               >
-                <div className="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-[#EEF2FF] border border-[#DDE4FF] text-[#3A57FC] mb-4">
+                <div className="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-[#F1F5F9] border border-[#E5E7EB] text-[#0B0C0E] mb-4">
                   <item.icon className="w-5 h-5" />
                 </div>
                 <h3 className="font-display text-lg font-bold text-[#0B0C0E] tracking-tight mb-2">
                   {item.title}
                 </h3>
-                <p className="text-sm text-[#4B5563] leading-relaxed">{item.description}</p>
+                <p className="text-sm text-[#525660] leading-relaxed">{item.description}</p>
               </div>
             ))}
           </div>
@@ -316,9 +316,9 @@ export default function VibeCodeFriendPage() {
             {steps.map((item) => (
               <div
                 key={item.step}
-                className="rounded-2xl border border-white/12 bg-white/[0.04] hover:border-[#3A57FC]/70 p-6 md:p-7 transition-all"
+                className="rounded-2xl border border-white/12 bg-white/[0.04] hover:border-[#FFB866]/70 p-6 md:p-7 transition-all"
               >
-                <span className="inline-flex h-9 w-9 items-center justify-center rounded-lg bg-[#FF8800] text-white font-mono text-sm font-bold mb-4">
+                <span className="inline-flex h-9 w-9 items-center justify-center rounded-lg bg-[#FF8800] text-[#0B0C0E] font-mono text-sm font-bold mb-4">
                   0{item.step}
                 </span>
                 <h3 className="font-display text-lg font-bold text-white tracking-tight mb-2">
@@ -353,22 +353,22 @@ export default function VibeCodeFriendPage() {
               >
                 <div>
                   <div className="flex items-start justify-between gap-4 mb-4">
-                    <div className="inline-flex h-11 w-11 items-center justify-center rounded-xl bg-[#EEF2FF] border border-[#DDE4FF] text-[#3A57FC] shrink-0">
+                    <div className="inline-flex h-11 w-11 items-center justify-center rounded-xl bg-[#F1F5F9] border border-[#E5E7EB] text-[#0B0C0E] shrink-0">
                       <format.icon className="w-5 h-5" />
                     </div>
-                    <ArrowUpRight className="w-5 h-5 text-[#6B7280] group-hover:text-[#3A57FC] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all shrink-0" />
+                    <ArrowUpRight className="w-5 h-5 text-[#525660] group-hover:text-[#3A57FC] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all shrink-0" />
                   </div>
                   <h3 className="font-display text-xl font-bold text-[#0B0C0E] tracking-tight mb-2 group-hover:text-[#3A57FC] transition-colors">
                     {format.title}
                   </h3>
-                  <p className="text-sm text-[#4B5563] leading-relaxed mb-5">{format.description}</p>
+                  <p className="text-sm text-[#525660] leading-relaxed mb-5">{format.description}</p>
                 </div>
 
                 <div className="flex flex-wrap gap-2 pt-4 border-t border-[#E5E7EB]">
                   {format.chips.map((chip) => (
                     <span
                       key={chip}
-                      className="rounded-md bg-[#F3F5FF] border border-[#DDE4FF] px-2.5 py-1 font-mono text-[11px] font-medium text-[#2944E0]"
+                      className="rounded-md bg-[#F1F5F9] border border-[#E5E7EB] px-2.5 py-1 font-mono text-[11px] font-medium text-[#0B0C0E]"
                     >
                       {chip}
                     </span>
@@ -381,7 +381,7 @@ export default function VibeCodeFriendPage() {
       </section>
 
       {/* Band 5: White: FAQ */}
-      <section className="w-full bg-white py-16 md:py-24">
+      <section className="w-full bg-[#FFFFFF] py-16 md:py-24">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <Faq id="mentoring-faq" title="Cursor mentoring FAQ" faqs={faqs} className="mb-0" />
         </div>

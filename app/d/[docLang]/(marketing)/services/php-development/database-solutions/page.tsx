@@ -149,7 +149,7 @@ const structuredData = buildPageGraph({
   },
 })
 
-const linkClass = 'text-[#3A57FC] underline decoration-[#3A57FC]/35 underline-offset-4 hover:text-[#2944E0] hover:decoration-[#3A57FC] transition-colors'
+const linkClass = 'text-[#0B0C0E] underline decoration-[#0B0C0E]/35 underline-offset-4 hover:text-[#3A57FC] hover:decoration-[#FF8800] transition-colors'
 
 export default function DatabaseSolutionsPage() {
   return (
@@ -158,10 +158,10 @@ export default function DatabaseSolutionsPage() {
 
       {/* Breadcrumb */}
       <nav className="mb-6" aria-label="Breadcrumb">
-        <ol className="flex flex-wrap items-center gap-1.5 text-sm text-[#4B5563]">
-          <li><Link href="/services" className="hover:text-[#3A57FC] transition-colors">Services</Link></li>
+        <ol className="flex flex-wrap items-center gap-1.5 text-sm text-[#525660]">
+          <li><Link href="/services" className="hover:text-[#0B0C0E] transition-colors">Services</Link></li>
           <li aria-hidden="true" className="text-[#9CA3AF]">/</li>
-          <li><Link href="/services/php-development" className="hover:text-[#3A57FC] transition-colors">PHP Development</Link></li>
+          <li><Link href="/services/php-development" className="hover:text-[#0B0C0E] transition-colors">PHP Development</Link></li>
           <li aria-hidden="true" className="text-[#9CA3AF]">/</li>
           <li className="font-medium text-[#0B0C0E]" aria-current="page">MySQL Optimization</li>
         </ol>
@@ -210,7 +210,7 @@ export default function DatabaseSolutionsPage() {
             </p>
             <ul className="space-y-3">
               {goodFit.map((item) => (
-                <li key={item} className="flex items-start gap-3 text-sm text-[#4B5563]">
+                <li key={item} className="flex items-start gap-3 text-sm text-[#525660]">
                   <CheckCircle2 className="w-5 h-5 text-emerald-600 shrink-0" />
                   {item}
                 </li>
@@ -223,7 +223,7 @@ export default function DatabaseSolutionsPage() {
             </p>
             <ul className="space-y-3">
               {poorFit.map((item) => (
-                <li key={item} className="flex items-start gap-3 text-sm text-[#4B5563]">
+                <li key={item} className="flex items-start gap-3 text-sm text-[#525660]">
                   <XCircle className="w-5 h-5 text-[#9CA3AF] shrink-0" />
                   {item}
                 </li>
@@ -238,15 +238,15 @@ export default function DatabaseSolutionsPage() {
         <h2 className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-4">
           What I need from you
         </h2>
-        <p className="text-[#4B5563] leading-relaxed mb-4">
+        <p className="text-[#525660] leading-relaxed mb-4">
           Before I start, I need access to three things:
         </p>
-        <ul className="list-disc pl-5 space-y-2 text-[#4B5563] leading-relaxed mb-4">
+        <ul className="list-disc pl-5 space-y-2 text-[#525660] leading-relaxed mb-4">
           <li>the server</li>
           <li>the database</li>
           <li>the source code</li>
         </ul>
-        <p className="text-[#4B5563] leading-relaxed">
+        <p className="text-[#525660] leading-relaxed">
           Client work can stay private under an NDA. I do not share client names.
         </p>
       </section>
@@ -267,12 +267,12 @@ export default function DatabaseSolutionsPage() {
               key={item.title}
               className="scope-entry group"
             >
-              <div className="p-3 bg-[#EEF2FF] text-[#3A57FC] rounded-xl w-fit mb-4 group-hover:bg-[#3A57FC] group-hover:text-white transition-colors">
+              <div className="p-3 bg-[#F1F5F9] text-[#0B0C0E] rounded-xl w-fit mb-4 group-hover:bg-[#0B0C0E] group-hover:text-white transition-colors">
                 <item.icon className="w-5 h-5" />
               </div>
               <h3 className="font-display font-semibold text-[#0B0C0E] mb-2">{item.title}</h3>
               {item.description === 'woocommerce-link' ? (
-                <p className="text-sm text-[#4B5563] leading-relaxed">
+                <p className="text-sm text-[#525660] leading-relaxed">
                   I also tune WordPress and WooCommerce databases, such as{' '}
                   <Link href="/services/wordpress/woocommerce" className={linkClass}>
                     WooCommerce stores with slow product queries
@@ -280,7 +280,7 @@ export default function DatabaseSolutionsPage() {
                   .
                 </p>
               ) : (
-                <p className="text-sm text-[#4B5563] leading-relaxed">{item.description}</p>
+                <p className="text-sm text-[#525660] leading-relaxed">{item.description}</p>
               )}
             </div>
           ))}
@@ -292,7 +292,7 @@ export default function DatabaseSolutionsPage() {
         <h2 className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-4">
           One example
         </h2>
-        <p className="text-[#4B5563] leading-relaxed">
+        <p className="text-[#525660] leading-relaxed">
           One app had slow queries because the SQL used too many joins. I changed the table structure. I also changed the logic in the code that sent those queries. After these two changes, the app ran faster.
         </p>
       </section>
@@ -302,7 +302,7 @@ export default function DatabaseSolutionsPage() {
         <h2 className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-4">
           Databases and tools I use
         </h2>
-        <p className="text-[#4B5563] leading-relaxed">
+        <p className="text-[#525660] leading-relaxed">
           I work with MySQL, MariaDB, PostgreSQL and Redis. To find slow queries, I use the slow query log and EXPLAIN. In PHP code, I work with Eloquent and Doctrine. I have designed MySQL databases since 2013. At SEREWare, I built PHP and MySQL web applications and their databases.
         </p>
       </section>
@@ -319,13 +319,13 @@ export default function DatabaseSolutionsPage() {
           {processSteps.map((item) => (
             <div
               key={item.step}
-              className="rounded-2xl border border-[#E5E7EB] bg-[#F8FAFC] hover:border-[#3A57FC] transition-colors p-6 text-center"
+              className="rounded-2xl border border-[#E5E7EB] bg-[#F8FAFC] hover:border-[#0B0C0E] transition-colors p-6 text-center"
             >
-              <div className="w-10 h-10 rounded-xl bg-[#EEF2FF] border border-[#DDE4FF] text-[#3A57FC] font-mono font-bold text-sm flex items-center justify-center mx-auto mb-4">
+              <div className="w-10 h-10 rounded-xl bg-[#F1F5F9] border border-[#E5E7EB] text-[#0B0C0E] font-mono font-bold text-sm flex items-center justify-center mx-auto mb-4">
                 {String(item.step).padStart(2, '0')}
               </div>
               <h3 className="font-display font-semibold text-[#0B0C0E] mb-1.5">{item.title}</h3>
-              <p className="text-sm text-[#4B5563] leading-relaxed">{item.desc}</p>
+              <p className="text-sm text-[#525660] leading-relaxed">{item.desc}</p>
             </div>
           ))}
         </div>
@@ -336,7 +336,7 @@ export default function DatabaseSolutionsPage() {
         <h2 className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-4">
           What you get at the end
         </h2>
-        <p className="text-[#4B5563] leading-relaxed">
+        <p className="text-[#525660] leading-relaxed">
           You get a short report. It tells you what was slow, what changed, and which queries to watch. Keep the slow query log on, so new problems show early. I can check again later if you want.
         </p>
       </section>
@@ -350,7 +350,7 @@ export default function DatabaseSolutionsPage() {
         secondary={{ href: '/services/php-development/modernization', label: 'Old PHP version too? See PHP version upgrades' }}
       />
 
-      <p className="text-center text-sm text-[#4B5563] mb-16 max-w-xl mx-auto leading-relaxed">
+      <p className="text-center text-sm text-[#525660] mb-16 max-w-xl mx-auto leading-relaxed">
         Data behind an API? See{' '}
         <Link href="/services/php-development/api-development" className={linkClass}>
           PHP API development

@@ -11,10 +11,10 @@ const reuiBadgeVariants = cva(
   {
     variants: {
       variant: {
-        paper: 'border-[#E5E7EB] bg-white text-[#4B5563]',
+        paper: 'border-[#E5E7EB] bg-white text-[#525660]',
         subtle: 'border-[#E5E7EB] bg-[#F8FAFC] text-[#374151]',
         obsidian: 'border-[#0B0C0E] bg-[#0B0C0E] text-white',
-        signal: 'border-[#DDE4FF] bg-[#EEF2FF] text-[#3A57FC]',
+        signal: 'border-[#E5E7EB] bg-[#F1F5F9] text-[#0B0C0E]',
         emerald: 'border-emerald-500/25 bg-emerald-500/10 text-emerald-700',
         darkGlass: 'border-white/15 bg-[#0D0F14]/85 text-zinc-200 backdrop-blur-md',
       },

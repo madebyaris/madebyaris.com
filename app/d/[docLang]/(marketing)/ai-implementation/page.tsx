@@ -49,7 +49,7 @@ export const metadata: Metadata = buildPageMetadata({
 })
 
 const linkClass =
-  'text-[#3A57FC] font-medium underline decoration-[#3A57FC]/35 underline-offset-4 hover:text-[#2944E0] hover:decoration-[#2944E0] transition-colors'
+  'text-[#0B0C0E] font-medium underline decoration-[#0B0C0E]/35 underline-offset-4 hover:text-[#3A57FC] hover:decoration-[#FF8800] transition-colors'
 
 const stallReasons = [
   {
@@ -277,7 +277,7 @@ export default function AiImplementationPage() {
           <>
             <Link
               href={contactHref('ai-implementation')}
-              className="inline-flex items-center justify-center gap-2 rounded-md bg-[#FF8800] hover:bg-[#E67600] text-white font-bold text-sm px-6 py-3.5 shadow-[0_12px_28px_-10px_rgba(0,0,0,0.4)] transition-all hover:-translate-y-0.5 group"
+              className="inline-flex items-center justify-center gap-2 rounded-md bg-[#FF8800] hover:bg-[#E67600] text-[#0B0C0E] font-bold text-sm px-6 py-3.5 shadow-[0_12px_28px_-10px_rgba(0,0,0,0.4)] transition-all hover:-translate-y-0.5 group"
             >
               <span>Send me your AI project</span>
               <ArrowUpRight className="w-4 h-4 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
@@ -338,7 +338,7 @@ export default function AiImplementationPage() {
                 </h3>
                 <div className="space-y-4 mt-auto">
                   <div>
-                    <p className="font-mono text-[11px] uppercase tracking-[0.12em] text-[#93A8FF] mb-1.5">
+                    <p className="font-mono text-[11px] uppercase tracking-[0.12em] text-[#FFB866] mb-1.5">
                       The problem
                     </p>
                     <p className="text-sm text-zinc-300 leading-relaxed">{item.problem}</p>
@@ -357,14 +357,14 @@ export default function AiImplementationPage() {
       </section>
 
       {/* Band 2: White: Why AI pilots stall */}
-      <section className="w-full bg-white py-16 md:py-24" aria-labelledby="why-pilots-stall">
+      <section className="w-full bg-[#FFFFFF] py-16 md:py-24" aria-labelledby="why-pilots-stall">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <div className="max-w-3xl mb-10 md:mb-12">
             <span className="section-index block mb-2">02 / The failure modes</span>
             <h2 id="why-pilots-stall" className="font-display text-3xl sm:text-4xl font-bold text-[#0B0C0E] tracking-tight mb-4">
               Why AI pilots stall before production
             </h2>
-            <p className="text-base text-[#4B5563] leading-relaxed">
+            <p className="text-base text-[#525660] leading-relaxed">
               In an RSM survey of middle-market companies (July 2026, as summarized by{' '}
               <a
                 href="https://dkstudio.ai/insights/ai-implementation-partner"
@@ -384,13 +384,13 @@ export default function AiImplementationPage() {
                 key={item.title}
                 className="scope-entry"
               >
-                <span className="inline-flex items-center justify-center rounded-md bg-[#EEF2FF] border border-[#DDE4FF] px-2.5 py-1 font-mono text-xs font-bold text-[#3A57FC] mb-4">
+                <span className="inline-flex items-center justify-center rounded-md bg-[#F1F5F9] border border-[#E5E7EB] px-2.5 py-1 font-mono text-xs font-bold text-[#0B0C0E] mb-4">
                   {String(idx + 1).padStart(2, '0')}
                 </span>
                 <h3 className="font-display text-lg font-bold text-[#0B0C0E] tracking-tight mb-2">
                   {item.title}
                 </h3>
-                <p className="text-sm text-[#4B5563] leading-relaxed">{item.body}</p>
+                <p className="text-sm text-[#525660] leading-relaxed">{item.body}</p>
               </div>
             ))}
           </div>
@@ -405,7 +405,7 @@ export default function AiImplementationPage() {
             <h2 id="what-i-do" className="font-display text-3xl sm:text-4xl font-bold text-[#0B0C0E] tracking-tight mb-3">
               What I build
             </h2>
-            <p className="text-base text-[#4B5563] leading-relaxed">
+            <p className="text-base text-[#525660] leading-relaxed">
               Pick the shape that fits your stage, or send me your repo and I will tell you which one saves you the most time.
             </p>
           </div>
@@ -416,17 +416,17 @@ export default function AiImplementationPage() {
                 key={item.title}
                 className="scope-entry flex flex-col"
               >
-                <div className="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-[#EEF2FF] border border-[#DDE4FF] text-[#3A57FC] mb-4">
+                <div className="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-[#F1F5F9] border border-[#E5E7EB] text-[#0B0C0E] mb-4">
                   <item.icon className="w-5 h-5" />
                 </div>
                 <h3 className="font-display text-lg font-bold text-[#0B0C0E] tracking-tight mb-2">
                   {item.title}
                 </h3>
-                <p className="text-sm text-[#4B5563] leading-relaxed mb-5 flex-grow">{item.body}</p>
+                <p className="text-sm text-[#525660] leading-relaxed mb-5 flex-grow">{item.body}</p>
                 {item.href && item.cta && (
                   <Link
                     href={item.href}
-                    className="group inline-flex items-center gap-1.5 text-sm font-semibold text-[#3A57FC] hover:text-[#2944E0] transition-colors mt-auto pt-4 border-t border-[#E5E7EB]"
+                    className="group inline-flex items-center gap-1.5 text-sm font-semibold text-[#0B0C0E] hover:text-[#3A57FC] transition-colors mt-auto pt-4 border-t border-[#E5E7EB]"
                   >
                     <span>{item.cta}</span>
                     <ArrowRight className="w-4 h-4 group-hover:translate-x-0.5 transition-transform" />
@@ -439,14 +439,14 @@ export default function AiImplementationPage() {
       </section>
 
       {/* Band 4: White: Full-stack skills */}
-      <section className="w-full bg-white py-16 md:py-24" aria-labelledby="stack-behind-ai">
+      <section className="w-full bg-[#FFFFFF] py-16 md:py-24" aria-labelledby="stack-behind-ai">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <div className="max-w-2xl mb-10 md:mb-12">
             <span className="section-index block mb-2">04 / Engineering stack</span>
             <h2 id="stack-behind-ai" className="font-display text-3xl sm:text-4xl font-bold text-[#0B0C0E] tracking-tight mb-3">
               Full-stack skills behind every AI build
             </h2>
-            <p className="text-base text-[#4B5563] leading-relaxed">
+            <p className="text-base text-[#525660] leading-relaxed">
               An LLM wrapper is easy. Shipping AI inside real auth, billing, databases, and legacy apps takes years of production engineering.
             </p>
           </div>
@@ -457,13 +457,13 @@ export default function AiImplementationPage() {
                 key={item.title}
                 className="scope-entry"
               >
-                <div className="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-[#EEF2FF] border border-[#DDE4FF] text-[#3A57FC] mb-4">
+                <div className="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-[#F1F5F9] border border-[#E5E7EB] text-[#0B0C0E] mb-4">
                   <item.icon className="w-5 h-5" />
                 </div>
                 <h3 className="font-display text-lg font-bold text-[#0B0C0E] tracking-tight mb-2">
                   {item.title}
                 </h3>
-                <p className="text-sm text-[#4B5563] leading-relaxed">{item.body}</p>
+                <p className="text-sm text-[#525660] leading-relaxed">{item.body}</p>
               </div>
             ))}
           </div>
@@ -478,7 +478,7 @@ export default function AiImplementationPage() {
             <h2 id="how-i-work" className="font-display text-3xl sm:text-4xl font-bold text-[#0B0C0E] tracking-tight mb-3">
               How I work, in plain answers
             </h2>
-            <p className="text-base text-[#4B5563] leading-relaxed">
+            <p className="text-base text-[#525660] leading-relaxed">
               These are the questions a careful buyer asks before choosing an AI engineering partner.
             </p>
           </div>
@@ -489,13 +489,13 @@ export default function AiImplementationPage() {
                 key={item.question}
                 className="scope-entry"
               >
-                <span className="font-mono text-xs font-bold text-[#3A57FC] block mb-2">
+                <span className="font-mono text-xs font-bold text-[#0B0C0E] block mb-2">
                   {String(idx + 1).padStart(2, '0')}
                 </span>
                 <dt className="font-display text-lg font-bold text-[#0B0C0E] tracking-tight mb-2">
                   {item.question}
                 </dt>
-                <dd className="text-sm text-[#4B5563] leading-relaxed">{item.answer}</dd>
+                <dd className="text-sm text-[#525660] leading-relaxed">{item.answer}</dd>
               </div>
             ))}
           </dl>
@@ -503,7 +503,7 @@ export default function AiImplementationPage() {
       </section>
 
       {/* Band 6: White: Open source projects */}
-      <section className="w-full bg-white py-16 md:py-24">
+      <section className="w-full bg-[#FFFFFF] py-16 md:py-24">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <OpenSourceProjects className="mb-0" />
         </div>
@@ -520,11 +520,11 @@ export default function AiImplementationPage() {
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-            <div className="rounded-2xl border border-[#DDE4FF] bg-white p-6 md:p-7 shadow-xs">
+            <div className="rounded-2xl border border-[#E5E7EB] bg-white p-6 md:p-7 shadow-xs">
               <h3 className="font-display text-lg font-bold text-[#0B0C0E] mb-4">Good fit if:</h3>
               <ul className="space-y-3.5">
                 {goodFit.map((item) => (
-                  <li key={item} className="flex items-start gap-3 text-sm text-[#4B5563] leading-relaxed">
+                  <li key={item} className="flex items-start gap-3 text-sm text-[#525660] leading-relaxed">
                     <CheckCircle2 className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
                     <span>{item}</span>
                   </li>
@@ -535,8 +535,8 @@ export default function AiImplementationPage() {
               <h3 className="font-display text-lg font-bold text-[#0B0C0E] mb-4">Poor fit if:</h3>
               <ul className="space-y-3.5">
                 {poorFit.map((item) => (
-                  <li key={item} className="flex items-start gap-3 text-sm text-[#4B5563] leading-relaxed">
-                    <XCircle className="w-5 h-5 text-[#6B7280] shrink-0 mt-0.5" />
+                  <li key={item} className="flex items-start gap-3 text-sm text-[#525660] leading-relaxed">
+                    <XCircle className="w-5 h-5 text-[#525660] shrink-0 mt-0.5" />
                     <span>{item}</span>
                   </li>
                 ))}
@@ -547,7 +547,7 @@ export default function AiImplementationPage() {
       </section>
 
       {/* Band 8: White: FAQ */}
-      <section className="w-full bg-white py-16 md:py-24">
+      <section className="w-full bg-[#FFFFFF] py-16 md:py-24">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <Faq
             id="ai-implementation-faq"
@@ -569,7 +569,7 @@ export default function AiImplementationPage() {
             secondary={{ href: '/services/ai-development/ai-mvp', label: 'Build a new AI MVP instead' }}
           />
 
-          <p className="text-center text-sm text-[#4B5563] mt-8 max-w-lg mx-auto">
+          <p className="text-center text-sm text-[#525660] mt-8 max-w-lg mx-auto">
             Perusahaan besar di Indonesia? Lihat{' '}
             <Link href="/jasa-implementasi-ai" className={linkClass}>
               implementasi AI untuk perusahaan

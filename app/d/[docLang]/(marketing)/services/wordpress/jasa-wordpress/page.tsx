@@ -260,7 +260,7 @@ const relatedPages = [
   },
 ]
 
-const linkClass = 'text-[#3A57FC] underline decoration-[#3A57FC]/35 underline-offset-4 hover:text-[#2944E0] hover:decoration-[#3A57FC] transition-colors'
+const linkClass = 'text-[#0B0C0E] underline decoration-[#0B0C0E]/35 underline-offset-4 hover:text-[#3A57FC] hover:decoration-[#FF8800] transition-colors'
 
 const faqs: FaqItem[] = [
   {
@@ -320,10 +320,10 @@ export default function JasaWordPressPage() {
       <JsonLd data={structuredData} />
 
       <nav className="mb-6" aria-label="Breadcrumb">
-        <ol className="flex flex-wrap items-center gap-1.5 text-sm text-[#4B5563]">
-          <li><Link href="/services" className="hover:text-[#3A57FC] transition-colors">Layanan</Link></li>
+        <ol className="flex flex-wrap items-center gap-1.5 text-sm text-[#525660]">
+          <li><Link href="/services" className="hover:text-[#0B0C0E] transition-colors">Layanan</Link></li>
           <li aria-hidden="true" className="text-[#9CA3AF]">/</li>
-          <li><Link href="/services/wordpress" className="hover:text-[#3A57FC] transition-colors">WordPress</Link></li>
+          <li><Link href="/services/wordpress" className="hover:text-[#0B0C0E] transition-colors">WordPress</Link></li>
           <li aria-hidden="true" className="text-[#9CA3AF]">/</li>
           <li className="font-medium text-[#0B0C0E]" aria-current="page">Jasa WordPress</li>
         </ol>
@@ -368,13 +368,13 @@ export default function JasaWordPressPage() {
         <h2 className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-4">
           Apa yang kamu dapat dari jasa pembuatan website WordPress ini
         </h2>
-        <p className="text-[#4B5563] leading-relaxed mb-4">
+        <p className="text-[#525660] leading-relaxed mb-4">
           Jasa pembuatan website WordPress ini saya pimpin langsung, dari tema custom sampai website online. Tema dibangun
           dari desain kamu supaya halaman tetap ringan di HP, dan tim kamu bisa update konten lewat wp-admin tanpa menunggu
           developer. Kalau website kamu sudah ada tapi error, lambat, atau kena malware, saya juga yang memimpin perbaikannya. Harga
           dihitung per proyek setelah saya lihat kebutuhannya.
         </p>
-        <p className="text-[#4B5563] leading-relaxed">
+        <p className="text-[#525660] leading-relaxed">
           Semua perubahan saya coba di staging dulu, jadi website live kamu tetap jalan selama saya bekerja. Kamu bicara
           langsung dengan orang yang menulis kodenya, dan setiap proyek dimulai dengan scope tertulis.
         </p>
@@ -385,7 +385,7 @@ export default function JasaWordPressPage() {
           <h2 id="layanan" className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-3">
             Layanan jasa WordPress <span className="gradient-text">yang saya kerjakan</span>
           </h2>
-          <p className="text-sm text-[#4B5563] max-w-xl mx-auto">
+          <p className="text-sm text-[#525660] max-w-xl mx-auto">
             Pilih satu, atau gabungkan. Kalau belum yakin butuh yang mana, ceritakan masalahnya dan saya bantu pilih.
           </p>
         </div>
@@ -396,19 +396,19 @@ export default function JasaWordPressPage() {
               key={item.title}
               className="scope-entry group"
             >
-              <div className="p-3 bg-[#EEF2FF] text-[#3A57FC] rounded-xl w-fit mb-4 group-hover:bg-[#3A57FC] group-hover:text-white transition-colors">
+              <div className="p-3 bg-[#F1F5F9] text-[#0B0C0E] rounded-xl w-fit mb-4 group-hover:bg-[#0B0C0E] group-hover:text-white transition-colors">
                 <item.icon className="w-5 h-5" />
               </div>
               <h3 className="font-display font-semibold text-[#0B0C0E] mb-2">
                 {'href' in item && item.href ? (
-                  <Link href={item.href} className="hover:text-[#3A57FC] transition-colors">
+                  <Link href={item.href} className="hover:text-[#0B0C0E] transition-colors">
                     {item.title}
                   </Link>
                 ) : (
                   item.title
                 )}
               </h3>
-              <p className="text-sm text-[#4B5563] leading-relaxed">{item.description}</p>
+              <p className="text-sm text-[#525660] leading-relaxed">{item.description}</p>
             </div>
           ))}
         </div>
@@ -421,7 +421,7 @@ export default function JasaWordPressPage() {
           <h2 id="perbaikan-title" className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-3">
             Jasa perbaikan website WordPress <span className="gradient-text">yang error, lambat, atau kena hack</span>
           </h2>
-          <p className="text-[#4B5563] leading-relaxed">
+          <p className="text-[#525660] leading-relaxed">
             Jasa perbaikan website ini untuk WordPress yang sudah online tapi bermasalah. Kirim link dan gejalanya. Saya cek
             dulu dan bilang perkiraan penyebabnya sebelum mulai kerja.
           </p>
@@ -433,11 +433,11 @@ export default function JasaWordPressPage() {
               key={item.title}
               className="scope-entry group"
             >
-              <div className="p-3 bg-[#EEF2FF] text-[#3A57FC] rounded-xl w-fit mb-4 group-hover:bg-[#3A57FC] group-hover:text-white transition-colors">
+              <div className="p-3 bg-[#F1F5F9] text-[#0B0C0E] rounded-xl w-fit mb-4 group-hover:bg-[#0B0C0E] group-hover:text-white transition-colors">
                 <item.icon className="w-5 h-5" />
               </div>
               <h3 className="font-display font-semibold text-[#0B0C0E] mb-2">{item.title}</h3>
-              <p className="text-sm text-[#4B5563] leading-relaxed">{item.description}</p>
+              <p className="text-sm text-[#525660] leading-relaxed">{item.description}</p>
             </div>
           ))}
         </div>
@@ -445,24 +445,24 @@ export default function JasaWordPressPage() {
         <div className="max-w-3xl mx-auto">
           <div className="rounded-2xl border border-[#E5E7EB] bg-white p-6 md:p-7 mb-6">
             <div className="flex items-center gap-2.5 mb-4">
-              <ShieldCheck className="w-5 h-5 text-[#3A57FC]" />
+              <ShieldCheck className="w-5 h-5 text-[#0B0C0E]" />
               <h3 className="font-display font-semibold text-[#0B0C0E]">Setelah diperbaiki, celahnya saya tutup</h3>
             </div>
             <ul className="space-y-3">
               {hardening.map((item) => (
-                <li key={item} className="flex items-start gap-3 text-sm text-[#4B5563]">
-                  <CheckCircle2 className="w-5 h-5 text-[#3A57FC] shrink-0" />
+                <li key={item} className="flex items-start gap-3 text-sm text-[#525660]">
+                  <CheckCircle2 className="w-5 h-5 text-[#0B0C0E] shrink-0" />
                   {item}
                 </li>
               ))}
             </ul>
           </div>
-          <p className="text-[#4B5563] leading-relaxed mb-4">
+          <p className="text-[#525660] leading-relaxed mb-4">
             Saya tidak bisa menjamin website kamu tidak akan pernah kena hack lagi. Yang bisa saya lakukan: menutup jalan masuk
             yang paling sering dipakai, yaitu plugin usang dan login admin yang lemah, lalu memastikan ada backup yang bisa
             dipulihkan.
           </p>
-          <p className="text-[#4B5563] leading-relaxed mb-6">
+          <p className="text-[#525660] leading-relaxed mb-6">
             Supaya masalah yang sama tidak balik lagi, jasa maintenance WordPress bulanan menjalankan update dan backup ini secara
             rutin. Kalau masalah utamanya lambat, lihat juga{' '}
             <Link href="/services/wordpress/optimization" className={linkClass}>
@@ -496,7 +496,7 @@ export default function JasaWordPressPage() {
           <h2 id="tema" className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-3">
             Tema custom, template, <span className="gradient-text">atau page builder?</span>
           </h2>
-          <p className="text-sm text-[#4B5563] max-w-xl mx-auto">
+          <p className="text-sm text-[#525660] max-w-xl mx-auto">
             Ketiganya bisa dipakai untuk jasa website WordPress. Masing-masing punya untung dan ruginya.
           </p>
         </div>
@@ -505,11 +505,11 @@ export default function JasaWordPressPage() {
           {buildOptions.map((item) => (
             <div key={item.title} className="rounded-2xl border border-[#E5E7EB] bg-white p-6 md:p-7">
               <h3 className="font-display font-semibold text-[#0B0C0E] mb-4">{item.title}</h3>
-              <p className="flex items-start gap-3 text-sm text-[#4B5563] mb-3">
+              <p className="flex items-start gap-3 text-sm text-[#525660] mb-3">
                 <CheckCircle2 className="w-5 h-5 text-emerald-600 shrink-0" />
                 {item.plus}
               </p>
-              <p className="flex items-start gap-3 text-sm text-[#4B5563]">
+              <p className="flex items-start gap-3 text-sm text-[#525660]">
                 <XCircle className="w-5 h-5 text-[#9CA3AF] shrink-0" />
                 {item.minus}
               </p>
@@ -517,7 +517,7 @@ export default function JasaWordPressPage() {
           ))}
         </div>
 
-        <p className="text-[#4B5563] leading-relaxed max-w-3xl mx-auto">
+        <p className="text-[#525660] leading-relaxed max-w-3xl mx-auto">
           Untuk website yang jadi sumber pelanggan utama, saya biasanya menyarankan tema custom. Kalau kamu baru mulai dan butuh
           online cepat, template yang bagus sering sudah cukup, dan saya akan bilang begitu. Perbandingan lengkapnya ada di{' '}
           <Link href="/blog/jasa-website-company-profile-nextjs-vs-template" className={linkClass}>
@@ -534,7 +534,7 @@ export default function JasaWordPressPage() {
           <h2 id="cocok" className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-3">
             Jasa website WordPress ini <span className="gradient-text">cocok untuk siapa?</span>
           </h2>
-          <p className="text-sm text-[#4B5563] max-w-xl mx-auto">
+          <p className="text-sm text-[#525660] max-w-xl mx-auto">
             Lebih baik saya bilang tidak dari awal daripada mengambil pekerjaan yang kurang pas.
           </p>
         </div>
@@ -544,7 +544,7 @@ export default function JasaWordPressPage() {
             <h3 className="font-display font-semibold text-[#0B0C0E] mb-4">Cocok</h3>
             <ul className="space-y-3">
               {goodFit.map((item) => (
-                <li key={item} className="flex items-start gap-3 text-sm text-[#4B5563]">
+                <li key={item} className="flex items-start gap-3 text-sm text-[#525660]">
                   <CheckCircle2 className="w-5 h-5 text-emerald-600 shrink-0" />
                   {item}
                 </li>
@@ -555,13 +555,13 @@ export default function JasaWordPressPage() {
             <h3 className="font-display font-semibold text-[#0B0C0E] mb-4">Kurang cocok</h3>
             <ul className="space-y-3">
               {poorFit.map((item) => (
-                <li key={item} className="flex items-start gap-3 text-sm text-[#4B5563]">
+                <li key={item} className="flex items-start gap-3 text-sm text-[#525660]">
                   <XCircle className="w-5 h-5 text-[#9CA3AF] shrink-0" />
                   {item}
                 </li>
               ))}
             </ul>
-            <p className="text-sm text-[#4B5563] mt-4">
+            <p className="text-sm text-[#525660] mt-4">
               Untuk yang terakhir, lihat{' '}
               <Link href="/services/saas-development/jasa-pembuatan-aplikasi-web" className={linkClass}>
                 jasa pembuatan aplikasi web
@@ -583,13 +583,13 @@ export default function JasaWordPressPage() {
           {processSteps.map((item) => (
             <div
               key={item.step}
-              className="rounded-2xl border border-[#E5E7EB] bg-[#F8FAFC] hover:border-[#3A57FC] transition-colors p-6 text-center"
+              className="rounded-2xl border border-[#E5E7EB] bg-[#F8FAFC] hover:border-[#0B0C0E] transition-colors p-6 text-center"
             >
-              <div className="w-10 h-10 rounded-xl bg-[#EEF2FF] border border-[#DDE4FF] text-[#3A57FC] font-mono font-bold text-sm flex items-center justify-center mx-auto mb-4">
+              <div className="w-10 h-10 rounded-xl bg-[#F1F5F9] border border-[#E5E7EB] text-[#0B0C0E] font-mono font-bold text-sm flex items-center justify-center mx-auto mb-4">
                 {String(item.step).padStart(2, '0')}
               </div>
               <h3 className="font-display font-semibold text-[#0B0C0E] mb-1.5">{item.title}</h3>
-              <p className="text-sm text-[#4B5563] leading-relaxed">{item.desc}</p>
+              <p className="text-sm text-[#525660] leading-relaxed">{item.desc}</p>
             </div>
           ))}
         </div>
@@ -602,7 +602,7 @@ export default function JasaWordPressPage() {
           <h2 id="detail" className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-3">
             Detail tiap layanan <span className="gradient-text">dan bacaan terkait</span>
           </h2>
-          <p className="text-sm text-[#4B5563] max-w-xl mx-auto">
+          <p className="text-sm text-[#525660] max-w-xl mx-auto">
             Halaman detail layanan WordPress ditulis dalam Bahasa Inggris. Yang lain di bawah ini dalam Bahasa Indonesia, kecuali
             yang ditandai.
           </p>
@@ -620,7 +620,7 @@ export default function JasaWordPressPage() {
                 {item.title}
                 <ArrowRight className="w-4 h-4 text-[#9CA3AF] group-hover:text-[#3A57FC] group-hover:translate-x-0.5 transition-all shrink-0" />
               </span>
-              <span className="block text-sm text-[#4B5563] leading-relaxed">{item.description}</span>
+              <span className="block text-sm text-[#525660] leading-relaxed">{item.description}</span>
             </Link>
           ))}
         </div>
@@ -637,7 +637,7 @@ export default function JasaWordPressPage() {
                 {item.title}
                 <ArrowRight className="w-4 h-4 text-[#9CA3AF] group-hover:text-[#3A57FC] group-hover:translate-x-0.5 transition-all shrink-0" />
               </span>
-              <span className="block text-sm text-[#4B5563] leading-relaxed">{item.description}</span>
+              <span className="block text-sm text-[#525660] leading-relaxed">{item.description}</span>
             </Link>
           ))}
         </div>

@@ -154,7 +154,7 @@ const topics = [
   },
 ]
 
-const linkClass = 'text-[#3A57FC] underline decoration-[#3A57FC]/35 underline-offset-4 hover:text-[#2944E0] hover:decoration-[#3A57FC] transition-colors'
+const linkClass = 'text-[#0B0C0E] underline decoration-[#0B0C0E]/35 underline-offset-4 hover:text-[#3A57FC] hover:decoration-[#FF8800] transition-colors'
 
 const faqs: FaqItem[] = [
   {
@@ -281,12 +281,12 @@ export default function WooCommerceDevelopmentPage() {
         <h2 className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-4">
           When to hire a WooCommerce developer
         </h2>
-        <p className="text-[#4B5563] leading-relaxed mb-4">
+        <p className="text-[#525660] leading-relaxed mb-4">
           Hire a WooCommerce developer when a plugin almost fits, checkout has to work differently, or the store slows
           down as the catalog grows. I read the code, find what is actually wrong, and fix it on a
           staging copy. You talk to the person writing the PHP, and every job starts with a written scope.
         </p>
-        <p className="text-[#4B5563] leading-relaxed">
+        <p className="text-[#525660] leading-relaxed">
           WooCommerce is WordPress underneath, so the work is custom plugins, theme templates, MySQL, and the REST API.
           For jobs outside the store, see my{' '}
           <Link href="/services/wordpress" className={linkClass}>
@@ -301,7 +301,7 @@ export default function WooCommerceDevelopmentPage() {
           <h2 id="offers" className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-3">
             WooCommerce development services <span className="gradient-text">you can hire me for</span>
           </h2>
-          <p className="text-sm text-[#4B5563] max-w-xl mx-auto">
+          <p className="text-sm text-[#525660] max-w-xl mx-auto">
             You may only need one of these. The scope says which, and in what order.
           </p>
         </div>
@@ -312,11 +312,11 @@ export default function WooCommerceDevelopmentPage() {
               key={item.title}
               className="scope-entry group"
             >
-              <div className="p-3 bg-[#EEF2FF] text-[#3A57FC] rounded-xl w-fit mb-4 group-hover:bg-[#3A57FC] group-hover:text-white transition-colors">
+              <div className="p-3 bg-[#F1F5F9] text-[#0B0C0E] rounded-xl w-fit mb-4 group-hover:bg-[#0B0C0E] group-hover:text-white transition-colors">
                 <item.icon className="w-5 h-5" />
               </div>
               <h3 className="font-display font-semibold text-[#0B0C0E] mb-2">{item.title}</h3>
-              <p className="text-sm text-[#4B5563] leading-relaxed">{item.description}</p>
+              <p className="text-sm text-[#525660] leading-relaxed">{item.description}</p>
             </div>
           ))}
         </div>
@@ -328,7 +328,7 @@ export default function WooCommerceDevelopmentPage() {
         <h2 id="speed" className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-4">
           Fixing a slow WooCommerce store
         </h2>
-        <p className="text-[#4B5563] leading-relaxed mb-6">
+        <p className="text-[#525660] leading-relaxed mb-6">
           Cart, checkout, and account pages change for every shopper, so a page cache cannot help them. They depend on
           fast PHP and a fast database, which is where I look first. For speed work on the rest of the site, see my{' '}
           <Link href="/services/wordpress/optimization" className={linkClass}>
@@ -339,8 +339,8 @@ export default function WooCommerceDevelopmentPage() {
         <div className="rounded-2xl border border-[#E5E7EB] bg-white p-6 md:p-7">
           <ul className="space-y-3">
             {speedChecks.map((item) => (
-              <li key={item} className="flex items-start gap-3 text-sm text-[#4B5563]">
-                <CheckCircle2 className="w-5 h-5 text-[#3A57FC] shrink-0" />
+              <li key={item} className="flex items-start gap-3 text-sm text-[#525660]">
+                <CheckCircle2 className="w-5 h-5 text-[#0B0C0E] shrink-0" />
                 {item}
               </li>
             ))}
@@ -350,22 +350,22 @@ export default function WooCommerceDevelopmentPage() {
 
       <section className="mb-16 max-w-3xl mx-auto" aria-labelledby="live-store">
         <div className="flex items-center gap-3 mb-4">
-          <div className="p-3 bg-[#EEF2FF] text-[#3A57FC] rounded-xl">
+          <div className="p-3 bg-[#F1F5F9] text-[#0B0C0E] rounded-xl">
             <ShieldCheck className="w-5 h-5" />
           </div>
           <h2 id="live-store" className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight">
             How I work on a live WooCommerce store
           </h2>
         </div>
-        <p className="text-[#4B5563] leading-relaxed mb-6">
+        <p className="text-[#525660] leading-relaxed mb-6">
           Your store keeps taking orders while I work on it. I treat the live site as read only until a change has passed
           on staging.
         </p>
         <div className="rounded-2xl border border-[#E5E7EB] bg-white p-6 md:p-7">
           <ul className="space-y-3">
             {safetySteps.map((item) => (
-              <li key={item} className="flex items-start gap-3 text-sm text-[#4B5563]">
-                <CheckCircle2 className="w-5 h-5 text-[#3A57FC] shrink-0" />
+              <li key={item} className="flex items-start gap-3 text-sm text-[#525660]">
+                <CheckCircle2 className="w-5 h-5 text-[#0B0C0E] shrink-0" />
                 {item}
               </li>
             ))}
@@ -379,13 +379,13 @@ export default function WooCommerceDevelopmentPage() {
         <h2 id="wrong-fit" className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-4">
           When to move off WooCommerce
         </h2>
-        <p className="text-[#4B5563] leading-relaxed mb-4">
+        <p className="text-[#525660] leading-relaxed mb-4">
           WooCommerce makes sense when you want to own the code, need custom rules, or already run on WordPress. It also
           makes you responsible for hosting, updates, and security, or for paying someone to handle them. If you sell a
           small, simple catalog and nobody on your team wants that job, Shopify may be less work. I will tell you if that
           is your situation.
         </p>
-        <p className="text-[#4B5563] leading-relaxed">
+        <p className="text-[#525660] leading-relaxed">
           A{' '}
           <Link href="/services/wordpress/headless-development" className={linkClass}>
             headless front end in Next.js
@@ -411,7 +411,7 @@ export default function WooCommerceDevelopmentPage() {
             <h3 className="font-display font-semibold text-[#0B0C0E] mb-4">Good fit</h3>
             <ul className="space-y-3">
               {goodFit.map((item) => (
-                <li key={item} className="flex items-start gap-3 text-sm text-[#4B5563]">
+                <li key={item} className="flex items-start gap-3 text-sm text-[#525660]">
                   <CheckCircle2 className="w-5 h-5 text-emerald-600 shrink-0" />
                   {item}
                 </li>
@@ -422,7 +422,7 @@ export default function WooCommerceDevelopmentPage() {
             <h3 className="font-display font-semibold text-[#0B0C0E] mb-4">Look elsewhere</h3>
             <ul className="space-y-3">
               {poorFit.map((item) => (
-                <li key={item} className="flex items-start gap-3 text-sm text-[#4B5563]">
+                <li key={item} className="flex items-start gap-3 text-sm text-[#525660]">
                   <XCircle className="w-5 h-5 text-[#9CA3AF] shrink-0" />
                   {item}
                 </li>
@@ -443,13 +443,13 @@ export default function WooCommerceDevelopmentPage() {
           {processSteps.map((item) => (
             <div
               key={item.step}
-              className="rounded-2xl border border-[#E5E7EB] bg-[#F8FAFC] hover:border-[#3A57FC] transition-colors p-6 text-center"
+              className="rounded-2xl border border-[#E5E7EB] bg-[#F8FAFC] hover:border-[#0B0C0E] transition-colors p-6 text-center"
             >
-              <div className="w-10 h-10 rounded-xl bg-[#EEF2FF] border border-[#DDE4FF] text-[#3A57FC] font-mono font-bold text-sm flex items-center justify-center mx-auto mb-4">
+              <div className="w-10 h-10 rounded-xl bg-[#F1F5F9] border border-[#E5E7EB] text-[#0B0C0E] font-mono font-bold text-sm flex items-center justify-center mx-auto mb-4">
                 {String(item.step).padStart(2, '0')}
               </div>
               <h3 className="font-display font-semibold text-[#0B0C0E] mb-1.5">{item.title}</h3>
-              <p className="text-sm text-[#4B5563] leading-relaxed">{item.desc}</p>
+              <p className="text-sm text-[#525660] leading-relaxed">{item.desc}</p>
             </div>
           ))}
         </div>
@@ -475,7 +475,7 @@ export default function WooCommerceDevelopmentPage() {
                 {item.title}
                 <ArrowRight className="w-4 h-4 text-[#9CA3AF] group-hover:text-[#3A57FC] group-hover:translate-x-0.5 transition-all shrink-0" />
               </h3>
-              <p className="text-sm text-[#4B5563] leading-relaxed">{item.description}</p>
+              <p className="text-sm text-[#525660] leading-relaxed">{item.description}</p>
             </Link>
           ))}
         </div>

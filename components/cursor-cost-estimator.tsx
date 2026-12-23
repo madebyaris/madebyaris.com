@@ -36,7 +36,7 @@ export function CursorCostEstimator() {
               max={500}
               value={seats}
               onChange={(e) => setSeats(Math.max(1, Math.min(500, Number(e.target.value) || 1)))}
-              className="w-28 rounded-xl border border-[#E5E7EB] bg-white px-3 py-2 text-[#0B0C0E] focus:outline-none focus:ring-2 focus:ring-[#3A57FC]/30 focus:border-[#3A57FC]"
+              className="w-28 rounded-xl border border-[#E5E7EB] bg-white px-3 py-2 text-[#0B0C0E] focus:outline-none focus:ring-2 focus:ring-[#0B0C0E]/30 focus:border-[#0B0C0E]"
             />
           </label>
 
@@ -48,7 +48,7 @@ export function CursorCostEstimator() {
                   key={option.value}
                   className={`flex cursor-pointer items-start gap-3 rounded-xl p-3 transition-colors border ${
                     usage === option.value
-                      ? 'bg-[#EEF2FF] border-[#3A57FC]/40'
+                      ? 'bg-[#F1F5F9] border-[#0B0C0E]/40'
                       : 'bg-[#F8FAFC] border-[#E5E7EB] hover:bg-white'
                   }`}
                 >
@@ -58,11 +58,11 @@ export function CursorCostEstimator() {
                     value={option.value}
                     checked={usage === option.value}
                     onChange={() => setUsage(option.value)}
-                    className="mt-1 accent-[#3A57FC]"
+                    className="mt-1 accent-[#0B0C0E]"
                   />
                   <span>
                     <span className="block text-sm font-medium text-[#0B0C0E]">{option.label}</span>
-                    <span className="block text-xs text-[#6B7280]">{option.hint}</span>
+                    <span className="block text-xs text-[#525660]">{option.hint}</span>
                   </span>
                 </label>
               ))}
@@ -71,7 +71,7 @@ export function CursorCostEstimator() {
         </div>
 
         <div className="rounded-2xl bg-[#0B0C0E] border border-white/10 p-6 text-white" aria-live="polite">
-          <p className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-[#93A8FF] mb-2">Suggested plan</p>
+          <p className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-[#FFB866] mb-2">Suggested plan</p>
           <p className="font-display text-2xl font-bold tracking-tight mb-1">
             {plan.name} <span className="text-white/60 text-base font-normal">{usd.format(plan.monthlyUsd)} per person a month</span>
           </p>
@@ -96,9 +96,9 @@ export function CursorCostEstimator() {
         </div>
       </div>
 
-      <p className="mt-4 text-xs text-[#6B7280]">
+      <p className="mt-4 text-xs text-[#525660]">
         Prices checked against{' '}
-        <a href={cursorPricing.sourceUrl} target="_blank" rel="noopener noreferrer" className="underline underline-offset-4 hover:text-[#3A57FC]">
+        <a href={cursorPricing.sourceUrl} target="_blank" rel="noopener noreferrer" className="underline underline-offset-4 hover:text-[#0B0C0E]">
           cursor.com/pricing
         </a>{' '}
         on <time dateTime={cursorPricing.verifiedAt}>{new Date(cursorPricing.verifiedAt).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' })}</time>.

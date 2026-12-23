@@ -166,7 +166,7 @@ const topics = [
   },
 ]
 
-const linkClass = 'text-[#3A57FC] underline decoration-[#3A57FC]/35 underline-offset-4 hover:text-[#2944E0] hover:decoration-[#3A57FC] transition-colors'
+const linkClass = 'text-[#0B0C0E] underline decoration-[#0B0C0E]/35 underline-offset-4 hover:text-[#3A57FC] hover:decoration-[#FF8800] transition-colors'
 
 const faqs: FaqItem[] = [
   {
@@ -231,10 +231,10 @@ export default function WordPressMaintenancePage() {
       <JsonLd data={structuredData} />
 
       <nav className="mb-6" aria-label="Breadcrumb">
-        <ol className="flex flex-wrap items-center gap-1.5 text-sm text-[#4B5563]">
-          <li><Link href="/services" className="hover:text-[#3A57FC] transition-colors">Services</Link></li>
+        <ol className="flex flex-wrap items-center gap-1.5 text-sm text-[#525660]">
+          <li><Link href="/services" className="hover:text-[#0B0C0E] transition-colors">Services</Link></li>
           <li aria-hidden="true" className="text-[#9CA3AF]">/</li>
-          <li><Link href="/services/wordpress" className="hover:text-[#3A57FC] transition-colors">WordPress</Link></li>
+          <li><Link href="/services/wordpress" className="hover:text-[#0B0C0E] transition-colors">WordPress</Link></li>
           <li aria-hidden="true" className="text-[#9CA3AF]">/</li>
           <li className="font-medium text-[#0B0C0E]" aria-current="page">Maintenance</li>
         </ol>
@@ -277,12 +277,12 @@ export default function WordPressMaintenancePage() {
         <h2 className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-4">
           What my WordPress maintenance services cover
         </h2>
-        <p className="text-[#4B5563] leading-relaxed mb-4">
+        <p className="text-[#525660] leading-relaxed mb-4">
           WordPress maintenance services keep a site updated, backed up, secure, and working after every change. I test
           core, theme, and plugin updates on a staging copy before they go live. I keep off-site backups, test a restore,
           and watch uptime and security. Each month you get a short report of what changed.
         </p>
-        <p className="text-[#4B5563] leading-relaxed">
+        <p className="text-[#525660] leading-relaxed">
           Clicking update is the easy part. The hard part is the update that breaks a template or a checkout, and that is
           where a developer helps. I build WordPress themes and plugins, so I can read the code behind the error and fix it.
         </p>
@@ -293,7 +293,7 @@ export default function WordPressMaintenancePage() {
           <h2 id="plan-heading" className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-3">
             What a WordPress maintenance plan <span className="gradient-text">includes</span>
           </h2>
-          <p className="text-sm text-[#4B5563] max-w-xl mx-auto">
+          <p className="text-sm text-[#525660] max-w-xl mx-auto">
             These are the recurring tasks I run on a site I look after.
           </p>
         </div>
@@ -304,16 +304,16 @@ export default function WordPressMaintenancePage() {
               key={item.title}
               className="scope-entry group"
             >
-              <div className="p-3 bg-[#EEF2FF] text-[#3A57FC] rounded-xl w-fit mb-4 group-hover:bg-[#3A57FC] group-hover:text-white transition-colors">
+              <div className="p-3 bg-[#F1F5F9] text-[#0B0C0E] rounded-xl w-fit mb-4 group-hover:bg-[#0B0C0E] group-hover:text-white transition-colors">
                 <item.icon className="w-5 h-5" />
               </div>
               <h3 className="font-display font-semibold text-[#0B0C0E] mb-2">{item.title}</h3>
-              <p className="text-sm text-[#4B5563] leading-relaxed">{item.description}</p>
+              <p className="text-sm text-[#525660] leading-relaxed">{item.description}</p>
             </div>
           ))}
         </div>
 
-        <p className="text-sm text-[#4B5563] text-center mt-6 max-w-2xl mx-auto">
+        <p className="text-sm text-[#525660] text-center mt-6 max-w-2xl mx-auto">
           Comparing plans from different developers? I wrote down{' '}
           <Link href="/blog/website-maintenance-cost" className={linkClass}>
             what a website maintenance plan should cover
@@ -328,21 +328,21 @@ export default function WordPressMaintenancePage() {
         <h2 id="scope" className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-4">
           Where WordPress website maintenance stops
         </h2>
-        <p className="text-[#4B5563] leading-relaxed mb-6">
+        <p className="text-[#525660] leading-relaxed mb-6">
           A maintenance plan keeps the site you have healthy. Bigger jobs get their own scope and price, so the monthly plan
           stays predictable. These sit outside it:
         </p>
         <div className="rounded-2xl border border-[#E5E7EB] bg-white p-6 md:p-7 mb-6">
           <ul className="space-y-3">
             {outOfScope.map((item) => (
-              <li key={item} className="flex items-start gap-3 text-sm text-[#4B5563]">
+              <li key={item} className="flex items-start gap-3 text-sm text-[#525660]">
                 <XCircle className="w-5 h-5 text-[#9CA3AF] shrink-0" />
                 {item}
               </li>
             ))}
           </ul>
         </div>
-        <p className="text-[#4B5563] leading-relaxed">
+        <p className="text-[#525660] leading-relaxed">
           When one of these comes up, I quote it separately. See{' '}
           <Link href="/services/wordpress/redesign" className={linkClass}>WordPress redesign</Link>,{' '}
           <Link href="/services/wordpress/plugin-development" className={linkClass}>custom plugins</Link>,{' '}
@@ -353,14 +353,14 @@ export default function WordPressMaintenancePage() {
 
       <section id="hacked" className="mb-16 max-w-3xl mx-auto scroll-mt-32" aria-labelledby="malware">
         <div className="flex items-center gap-3 mb-4">
-          <div className="p-3 bg-[#EEF2FF] text-[#3A57FC] rounded-xl">
+          <div className="p-3 bg-[#F1F5F9] text-[#0B0C0E] rounded-xl">
             <ShieldAlert className="w-5 h-5" />
           </div>
           <h2 id="malware" className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight">
             WordPress malware removal service
           </h2>
         </div>
-        <p className="text-[#4B5563] leading-relaxed mb-6">
+        <p className="text-[#525660] leading-relaxed mb-6">
           A hacked site can redirect visitors to spam, send junk email, or show a red warning in Google. Here is what I do,
           in order. I do not promise a finish time, because a cleanup depends on how deep the infection goes and what backups
           exist.
@@ -371,17 +371,17 @@ export default function WordPressMaintenancePage() {
               key={item.title}
               className="rounded-2xl border border-[#E5E7EB] bg-white p-6 flex items-start gap-4"
             >
-              <div className="w-9 h-9 rounded-xl bg-[#EEF2FF] border border-[#DDE4FF] text-[#3A57FC] font-mono font-bold text-sm flex items-center justify-center shrink-0">
+              <div className="w-9 h-9 rounded-xl bg-[#F1F5F9] border border-[#E5E7EB] text-[#0B0C0E] font-mono font-bold text-sm flex items-center justify-center shrink-0">
                 {String(index + 1).padStart(2, '0')}
               </div>
               <div>
                 <h3 className="font-display font-semibold text-[#0B0C0E] mb-1">{item.title}</h3>
-                <p className="text-sm text-[#4B5563] leading-relaxed">{item.desc}</p>
+                <p className="text-sm text-[#525660] leading-relaxed">{item.desc}</p>
               </div>
             </li>
           ))}
         </ol>
-        <p className="text-[#4B5563] leading-relaxed mt-6">
+        <p className="text-[#525660] leading-relaxed mt-6">
           Google decides when a warning comes off, so that last step is out of my hands. After the cleanup, the site can move
           onto a maintenance plan, or you get the hardening notes to follow yourself.
         </p>
@@ -401,7 +401,7 @@ export default function WordPressMaintenancePage() {
             <h3 className="font-display font-semibold text-[#0B0C0E] mb-4">Good fit</h3>
             <ul className="space-y-3">
               {goodFit.map((item) => (
-                <li key={item} className="flex items-start gap-3 text-sm text-[#4B5563]">
+                <li key={item} className="flex items-start gap-3 text-sm text-[#525660]">
                   <CheckCircle2 className="w-5 h-5 text-emerald-600 shrink-0" />
                   {item}
                 </li>
@@ -412,7 +412,7 @@ export default function WordPressMaintenancePage() {
             <h3 className="font-display font-semibold text-[#0B0C0E] mb-4">Probably not worth it</h3>
             <ul className="space-y-3">
               {poorFit.map((item) => (
-                <li key={item} className="flex items-start gap-3 text-sm text-[#4B5563]">
+                <li key={item} className="flex items-start gap-3 text-sm text-[#525660]">
                   <XCircle className="w-5 h-5 text-[#9CA3AF] shrink-0" />
                   {item}
                 </li>
@@ -433,13 +433,13 @@ export default function WordPressMaintenancePage() {
           {processSteps.map((item) => (
             <div
               key={item.step}
-              className="rounded-2xl border border-[#E5E7EB] bg-[#F8FAFC] hover:border-[#3A57FC] transition-colors p-6 text-center"
+              className="rounded-2xl border border-[#E5E7EB] bg-[#F8FAFC] hover:border-[#0B0C0E] transition-colors p-6 text-center"
             >
-              <div className="w-10 h-10 rounded-xl bg-[#EEF2FF] border border-[#DDE4FF] text-[#3A57FC] font-mono font-bold text-sm flex items-center justify-center mx-auto mb-4">
+              <div className="w-10 h-10 rounded-xl bg-[#F1F5F9] border border-[#E5E7EB] text-[#0B0C0E] font-mono font-bold text-sm flex items-center justify-center mx-auto mb-4">
                 {String(item.step).padStart(2, '0')}
               </div>
               <h3 className="font-display font-semibold text-[#0B0C0E] mb-1.5">{item.title}</h3>
-              <p className="text-sm text-[#4B5563] leading-relaxed">{item.desc}</p>
+              <p className="text-sm text-[#525660] leading-relaxed">{item.desc}</p>
             </div>
           ))}
         </div>
@@ -465,7 +465,7 @@ export default function WordPressMaintenancePage() {
                 {item.title}
                 <ArrowRight className="w-4 h-4 text-[#9CA3AF] group-hover:text-[#3A57FC] group-hover:translate-x-0.5 transition-all shrink-0" />
               </h3>
-              <p className="text-sm text-[#4B5563] leading-relaxed">{item.description}</p>
+              <p className="text-sm text-[#525660] leading-relaxed">{item.description}</p>
             </Link>
           ))}
         </div>

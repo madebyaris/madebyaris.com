@@ -59,9 +59,9 @@ export default function SpaceXAIAmbassadorPage() {
 
       {/* Breadcrumb */}
       <nav className="mb-6" aria-label="Breadcrumb">
-        <ol className="flex flex-wrap items-center gap-1.5 text-sm text-[#4B5563]">
+        <ol className="flex flex-wrap items-center gap-1.5 text-sm text-[#525660]">
           <li>
-            <Link href="/" className="hover:text-[#3A57FC] transition-colors">
+            <Link href="/" className="hover:text-[#0B0C0E] transition-colors">
               Home
             </Link>
           </li>
@@ -120,9 +120,9 @@ export default function SpaceXAIAmbassadorPage() {
       {/* Highlights */}
       <section className="mb-16">
         <div className="text-center mb-10">
-          <div className="inline-flex items-center gap-2 rounded-md border border-[#DDE4FF] bg-[#EEF2FF] px-3 py-1 mb-4">
-            <Sparkles className="w-3.5 h-3.5 text-[#3A57FC]" />
-            <span className="font-mono text-[11px] font-semibold tracking-[0.12em] uppercase text-[#3A57FC]">What I focus on</span>
+          <div className="inline-flex items-center gap-2 rounded-md border border-[#E5E7EB] bg-[#F1F5F9] px-3 py-1 mb-4">
+            <Sparkles className="w-3.5 h-3.5 text-[#0B0C0E]" />
+            <span className="font-mono text-[11px] font-semibold tracking-[0.12em] uppercase text-[#0B0C0E]">What I focus on</span>
           </div>
           <h2 className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-3">
             Ambassador <span className="gradient-text">highlights</span>
@@ -135,11 +135,11 @@ export default function SpaceXAIAmbassadorPage() {
               key={item.title}
               className="scope-entry group"
             >
-              <div className="p-3 bg-[#EEF2FF] text-[#3A57FC] rounded-xl w-fit mb-4 group-hover:bg-[#3A57FC] group-hover:text-white transition-colors">
+              <div className="p-3 bg-[#F1F5F9] text-[#0B0C0E] rounded-xl w-fit mb-4 group-hover:bg-[#0B0C0E] group-hover:text-white transition-colors">
                 <item.icon className="w-5 h-5" />
               </div>
               <h3 className="font-display font-semibold text-[#0B0C0E] mb-2">{item.title}</h3>
-              <p className="text-sm text-[#4B5563] leading-relaxed">{item.description}</p>
+              <p className="text-sm text-[#525660] leading-relaxed">{item.description}</p>
             </div>
           ))}
         </div>
@@ -157,7 +157,7 @@ export default function SpaceXAIAmbassadorPage() {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
             {whatIDo.map((item) => (
               <div key={item} className="flex items-start gap-3 p-4 bg-[#F8FAFC] border border-[#E5E7EB] rounded-xl">
-                <ArrowRight className="w-4 h-4 text-[#3A57FC] mt-0.5 shrink-0" />
+                <ArrowRight className="w-4 h-4 text-[#0B0C0E] mt-0.5 shrink-0" />
                 <span className="text-sm text-[#0B0C0E] font-medium">{item}</span>
               </div>
             ))}

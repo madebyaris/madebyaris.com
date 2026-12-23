@@ -52,7 +52,7 @@ export function BlogListingView({ posts, currentPage, totalPages }: BlogListingV
         and running Next.js and WordPress sites. Read in English or Indonesian.
       </PageHero>
 
-      <section className="w-full bg-white pt-8 pb-16 md:pb-24">
+      <section className="w-full bg-[#FFFFFF] pt-8 pb-16 md:pb-24">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <Suspense
             fallback={

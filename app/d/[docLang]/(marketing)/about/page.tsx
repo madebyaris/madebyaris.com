@@ -25,7 +25,7 @@ import { contactHref } from '@/lib/contact-services'
 import { Reveal, StaggerGroup, StaggerItem } from '@/components/motion/architectural-motion'
 
 const timelineCardClass =
-  'rounded-2xl border border-[#E5E7EB] bg-white p-6 hover:border-[#3A57FC] transition-colors shadow-xs'
+  'rounded-2xl border border-[#E5E7EB] bg-white p-6 hover:border-[#0B0C0E] transition-colors shadow-xs'
 
 const timelineData = [
   {
@@ -35,7 +35,7 @@ const timelineData = [
         <h3 className="font-display text-lg font-bold text-[#0B0C0E] mb-2">
           Senior AI software engineer and AI consultant
         </h3>
-        <p className="text-sm text-[#4B5563] leading-relaxed">
+        <p className="text-sm text-[#525660] leading-relaxed">
           Running MadeByAris full time, focused on production AI engineering and full-stack products:<br />
           • Taking AI pilots to production with evals, logging, LLM harnesses, and spend caps<br />
           • Building multi-agent workflows, MCP servers, and AI features inside existing codebases<br />
@@ -53,7 +53,7 @@ const timelineData = [
         <h3 className="font-display text-lg font-bold text-[#0B0C0E] mb-2">
           Founder, MadeByAris
         </h3>
-        <p className="text-sm text-[#4B5563] leading-relaxed">
+        <p className="text-sm text-[#525660] leading-relaxed">
           My own independent engineering practice, delivering:<br />
           • AI engineering, full-stack web products, and APIs with <b className="text-[#0B0C0E]">TypeScript</b>, <b className="text-[#0B0C0E]">Next.js</b>, <b className="text-[#0B0C0E]">React</b>, <b className="text-[#0B0C0E]">Rust</b>, and <b className="text-[#0B0C0E]">Laravel</b><br />
           • Database query tuning and speed work on slow production websites<br />
@@ -72,7 +72,7 @@ const timelineData = [
         <h3 className="font-display text-lg font-bold text-[#0B0C0E] mb-2">
           Senior full-stack developer
         </h3>
-        <p className="text-sm text-[#4B5563] leading-relaxed">
+        <p className="text-sm text-[#525660] leading-relaxed">
           At <b className="text-[#0B0C0E]">SAB Digital Marketing Agency</b> I:<br />
           • Made client websites faster and cleaned up their codebases<br />
           • Built new features and reworked existing ones<br />
@@ -88,7 +88,7 @@ const timelineData = [
     content: (
       <div className={timelineCardClass}>
         <h3 className="font-display text-lg font-bold text-[#0B0C0E] mb-2">CEO</h3>
-        <p className="text-sm text-[#4B5563] leading-relaxed">
+        <p className="text-sm text-[#525660] leading-relaxed">
           Led <b className="text-[#0B0C0E]">Raja Kreatif Asia</b> as CEO, focused on growing the company.<br />
           In that time we added services and reached new markets while keeping the standards our clients hired us for.
         </p>
@@ -102,7 +102,7 @@ const timelineData = [
         <h3 className="font-display text-lg font-bold text-[#0B0C0E] mb-2">
           COO and co-founder
         </h3>
-        <p className="text-sm text-[#4B5563] leading-relaxed">
+        <p className="text-sm text-[#525660] leading-relaxed">
           As COO at <b className="text-[#0B0C0E]">Raja Kreatif Asia</b>, I:<br />
           • Built business practices that could last, and a better office environment<br />
           • Launched <b className="text-[#0B0C0E]">Raja Kreatif Class</b> (kelas.rajakreatif.com), a WordPress learning platform<br />
@@ -122,7 +122,7 @@ const timelineData = [
         <h3 className="font-display text-lg font-bold text-[#0B0C0E] mb-2">
           CMO and co-founder
         </h3>
-        <p className="text-sm text-[#4B5563] leading-relaxed">
+        <p className="text-sm text-[#525660] leading-relaxed">
           I started at <b className="text-[#0B0C0E]">Raja Kreatif Asia</b> as CMO, where I:<br />
           • Helped small businesses, enterprises, and government agencies with website development, branding, and SEO<br />
           • Was the link between our team and clients, making sure work was delivered as promised<br />
@@ -139,7 +139,7 @@ const timelineData = [
         <h3 className="font-display text-lg font-bold text-[#0B0C0E] mb-2">
           WordPress developer
         </h3>
-        <p className="text-sm text-[#4B5563] leading-relaxed">
+        <p className="text-sm text-[#525660] leading-relaxed">
           At <b className="text-[#0B0C0E]">Hongkiat.com</b> I built new features and made the site faster using <b className="text-[#0B0C0E]">WordPress</b>, <b className="text-[#0B0C0E]">PHP</b>, <b className="text-[#0B0C0E]">MySQL</b>, <b className="text-[#0B0C0E]">HTML</b>, <b className="text-[#0B0C0E]">CSS</b>, <b className="text-[#0B0C0E]">JavaScript</b>, and <b className="text-[#0B0C0E]">jQuery</b>.
         </p>
       </div>
@@ -152,7 +152,7 @@ const timelineData = [
         <h3 className="font-display text-lg font-bold text-[#0B0C0E] mb-2">
           Frontend developer
         </h3>
-        <p className="text-sm text-[#4B5563] leading-relaxed">
+        <p className="text-sm text-[#525660] leading-relaxed">
           At <b className="text-[#0B0C0E]">PT. DheZign Online Solution</b> we designed website and mobile app mockups, turned them into HTML, and built the websites on WordPress.
           Stack: <b className="text-[#0B0C0E]">WordPress</b>, <b className="text-[#0B0C0E]">PHP</b>, <b className="text-[#0B0C0E]">MySQL</b>, <b className="text-[#0B0C0E]">HTML</b>, <b className="text-[#0B0C0E]">CSS</b>, <b className="text-[#0B0C0E]">JavaScript</b>, <b className="text-[#0B0C0E]">jQuery</b>, <b className="text-[#0B0C0E]">Bootstrap</b>, and <b className="text-[#0B0C0E]">CodeIgniter</b>.
         </p>
@@ -166,7 +166,7 @@ const timelineData = [
         <h3 className="font-display text-lg font-bold text-[#0B0C0E] mb-2">
           Junior full-stack developer
         </h3>
-        <p className="text-sm text-[#4B5563] leading-relaxed">
+        <p className="text-sm text-[#525660] leading-relaxed">
           At <b className="text-[#0B0C0E]">SEREWare</b> I built web applications, designed systems and databases, and made web app animations.<br />
           Stack: <b className="text-[#0B0C0E]">PHP</b> and <b className="text-[#0B0C0E]">MySQL</b>.
         </p>
@@ -180,7 +180,7 @@ const timelineData = [
         <h3 className="font-display text-lg font-bold text-[#0B0C0E] mb-2">
           Junior backend developer
         </h3>
-        <p className="text-sm text-[#4B5563] leading-relaxed">
+        <p className="text-sm text-[#525660] leading-relaxed">
           At <b className="text-[#0B0C0E]">PT. Elkabumi Caraka Daya</b> I built back ends for their clients, made reports with iReport, and designed databases.
           Stack: PHP, MySQL, and JavaScript.
         </p>
@@ -315,48 +315,64 @@ export default function AboutPage() {
       {/* ================================================================
           BAND 1: FULL-BLEED ELECTRIC COBALT FOUNDER HERO
           ================================================================ */}
-      <section className="w-full bg-[#3A57FC] text-white pt-10 sm:pt-14 pb-16 md:pb-24 overflow-x-clip">
+      <section className="studio-hero page-hero-band w-full bg-[#3A57FC] text-white pt-10 sm:pt-14 pb-16 md:pb-24 overflow-x-clip">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
             {/* Left Column: Founder Bio & Actions */}
             <div className="lg:col-span-7 flex flex-col">
               <p className="text-sm font-medium mb-5">Founder of MadeByAris</p>
-              <h1 className="font-display leading-[1.02] lg:text-[3.85rem] sm:text-5xl text-4xl font-bold text-white tracking-[-0.03em] mb-6">
+              <h1 className="font-display leading-[1.02] lg:text-[3.85rem] sm:text-5xl text-4xl font-medium text-white tracking-[-0.035em] mb-6">
                 Aris Setiawan
-                <span className="block text-[#DBE4FF] font-medium text-2xl sm:text-3xl lg:text-[2.1rem] mt-2 leading-tight">
+                <span className="block text-white font-medium text-2xl sm:text-3xl lg:text-[2.1rem] mt-2 leading-tight">
                   Senior AI software engineer and AI consultant
                 </span>
               </h1>
 
-              <p className="text-base sm:text-lg text-white/95 max-w-xl mb-4 leading-relaxed">
+              <p className="text-base sm:text-lg text-white max-w-xl mb-6 leading-relaxed">
                 I&apos;ve spent 13+ years building software and have run my own practice since 2015.
                 From Indonesia, I work with teams in Europe and Indonesia on AI features,
                 web apps, and the APIs behind them.
               </p>
+              <div className="flex flex-wrap items-center gap-3.5 mb-7">
+                <Link
+                  href={contactHref('ai-implementation')}
+                  className="btn-primary inline-flex items-center justify-center gap-2 rounded-md text-sm px-6 py-3.5"
+                >
+                  <span>Tell me what you need</span>
+                  <ArrowUpRight className="w-4 h-4" />
+                </Link>
+                <Link
+                  href="/projects"
+                  className="btn-secondary inline-flex items-center justify-center gap-2 rounded-md text-sm px-6 py-3.5"
+                >
+                  <span>See open source and projects</span>
+                  <ArrowRight className="w-4 h-4" />
+                </Link>
+              </div>
               <p className="text-base text-white max-w-xl mb-5 leading-relaxed">
                 You can <Link href="/services" className="underline underline-offset-4">hire me to build a product</Link> or
                 bring me in for <Link href="/services/vibe-code-friend" className="underline underline-offset-4">Cursor mentoring</Link>.
                 In mentoring sessions, we review code your team is about to ship.
               </p>
-              <p className="text-sm text-white/80 max-w-xl mb-7 leading-relaxed">
+              <p className="text-sm text-white max-w-xl mb-7 leading-relaxed">
                 I was the{' '}
                 <Link
                   href="/cursor-ambassador"
-                  className="text-white underline decoration-white/45 underline-offset-4 hover:text-[#FFB866] hover:decoration-[#FFB866] transition-colors"
+                  className="text-white underline decoration-white/70 underline-offset-4 hover:text-white transition-colors"
                 >
                   first Cursor Ambassador in Indonesia
                 </Link>
                 , I’m a{' '}
                 <Link
                   href="/spacexai-ambassador"
-                  className="text-white underline decoration-white/45 underline-offset-4 hover:text-[#FFB866] hover:decoration-[#FFB866] transition-colors"
+                  className="text-white underline decoration-white/70 underline-offset-4 hover:text-white transition-colors"
                 >
                   SpaceXAI Ambassador
                 </Link>
                 , and a{' '}
                 <Link
                   href="/minimax-ambassador"
-                  className="text-white underline decoration-white/45 underline-offset-4 hover:text-[#FFB866] hover:decoration-[#FFB866] transition-colors"
+                  className="text-white underline decoration-white/70 underline-offset-4 hover:text-white transition-colors"
                 >
                   MiniMax Dev Community Expert
                 </Link>
@@ -364,45 +380,30 @@ export default function AboutPage() {
               </p>
 
               {/* Quick Info Rail */}
-              <div className="flex flex-wrap gap-x-5 gap-y-2.5 mb-8 py-3.5 border-y border-white/20 font-mono text-xs text-white/90">
+              <div className="flex flex-wrap gap-x-5 gap-y-2.5 mb-8 py-3.5 border-y border-white/30 font-mono text-xs text-white">
                 <div className="flex items-center gap-2">
-                  <MapPin className="w-3.5 h-3.5 text-[#FFB866]" />
+                  <MapPin className="w-3.5 h-3.5 text-white" />
                   <span>Indonesia (UTC+7) · EU morning overlap</span>
                 </div>
                 <div className="flex items-center gap-2">
-                  <Calendar className="w-3.5 h-3.5 text-[#FFB866]" />
+                  <Calendar className="w-3.5 h-3.5 text-white" />
                   <span>13+ years shipping</span>
                 </div>
                 <div className="flex items-center gap-2">
-                  <MessageSquare className="w-3.5 h-3.5 text-[#FFB866]" />
+                  <MessageSquare className="w-3.5 h-3.5 text-white" />
                   <span>English and Indonesian</span>
                 </div>
               </div>
 
-              {/* Action Row & Profiles */}
+              {/* Profiles */}
               <div className="flex flex-wrap items-center gap-3.5">
-                <Link
-                  href={contactHref('ai-implementation')}
-                  className="inline-flex items-center justify-center gap-2 rounded-md bg-[#FF8800] hover:bg-[#E67600] text-white font-bold text-sm px-6 py-3.5 shadow-[0_12px_28px_-10px_rgba(0,0,0,0.35)] transition-all hover:-translate-y-0.5 group"
-                >
-                  <span>Tell me what you need</span>
-                  <ArrowUpRight className="w-4 h-4 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
-                </Link>
-                <Link
-                  href="/projects"
-                  className="inline-flex items-center justify-center gap-2 rounded-md border border-white/50 hover:border-white bg-white/10 hover:bg-white/18 text-white font-semibold text-sm px-6 py-3.5 transition-all"
-                >
-                  <span>See open source and projects</span>
-                  <ArrowRight className="w-4 h-4" />
-                </Link>
-
-                <div className="flex items-center gap-2 sm:pl-2">
+                <div className="flex items-center gap-2">
                   <Link
                     href="https://www.linkedin.com/in/arissetia/"
                     target="_blank"
                     rel="noopener noreferrer"
                     aria-label="Aris Setiawan on LinkedIn"
-                    className="p-2.5 rounded-md border border-white/25 bg-white/10 hover:bg-white text-white hover:text-[#0B0C0E] transition-colors"
+                    className="p-2.5 rounded-md border border-[#E5E7EB] bg-[#F8FAFC] hover:border-[#0B0C0E] text-[#0B0C0E] transition-colors"
                   >
                     <LinkedinIcon className="w-4 h-4" />
                   </Link>
@@ -411,7 +412,7 @@ export default function AboutPage() {
                     target="_blank"
                     rel="noopener noreferrer"
                     aria-label="Aris Setiawan on GitHub"
-                    className="p-2.5 rounded-md border border-white/25 bg-white/10 hover:bg-white text-white hover:text-[#0B0C0E] transition-colors"
+                    className="p-2.5 rounded-md border border-[#E5E7EB] bg-[#F8FAFC] hover:border-[#0B0C0E] text-[#0B0C0E] transition-colors"
                   >
                     <GithubIcon className="w-4 h-4" />
                   </Link>
@@ -420,7 +421,7 @@ export default function AboutPage() {
                     target="_blank"
                     rel="noopener noreferrer"
                     aria-label="Aris Setiawan on Upwork"
-                    className="p-2.5 rounded-md border border-white/25 bg-white/10 hover:bg-white text-white hover:text-[#0B0C0E] transition-colors"
+                    className="p-2.5 rounded-md border border-[#E5E7EB] bg-[#F8FAFC] hover:border-[#0B0C0E] text-[#0B0C0E] transition-colors"
                   >
                     <UpworkIcon className="w-4 h-4" />
                   </Link>
@@ -430,7 +431,7 @@ export default function AboutPage() {
 
             {/* Right Column: Unobstructed Founder Portrait Card */}
             <div className="lg:col-span-5">
-              <div className="overflow-hidden rounded-md bg-[#111830] shadow-[10px_12px_0_#2039B6]">
+              <div className="overflow-hidden rounded-md bg-[#0B0C0E]">
                 <div className="relative aspect-[4/4.6] w-full overflow-hidden bg-[#0B0C0E]">
                   <Image
                     src={arisPortrait}
@@ -472,9 +473,9 @@ export default function AboutPage() {
           {/* Bottom Hero Anchor Strip */}
           <nav
             aria-label="About page sections"
-            className="mt-12 pt-6 border-t border-white/15 flex flex-wrap items-center justify-between gap-3"
+            className="mt-12 pt-6 border-t border-white/30 flex flex-wrap items-center justify-between gap-3"
           >
-            <span className="font-mono text-xs uppercase tracking-[0.14em] text-white/70">
+            <span className="font-mono text-xs uppercase tracking-[0.14em] text-white">
               On this page
             </span>
             <div className="flex flex-wrap gap-2">
@@ -482,7 +483,7 @@ export default function AboutPage() {
                 <a
                   key={item.href}
                   href={item.href}
-                  className="inline-flex items-center gap-2 rounded-md border border-white/20 bg-white/10 hover:bg-white hover:text-[#0B0C0E] px-3.5 py-1.5 font-mono text-xs text-white transition-colors"
+                  className="inline-flex items-center gap-2 rounded-md border border-white/55 bg-transparent hover:border-white px-3.5 py-1.5 font-mono text-xs text-white transition-colors"
                 >
                   <span className="opacity-75">{item.code}</span>
                   <span>{item.label}</span>
@@ -496,15 +497,15 @@ export default function AboutPage() {
       {/* ================================================================
           BAND 2: PULL QUOTE & ENGINEERING STACK (CRISP WHITE)
           ================================================================ */}
-      <section className="w-full bg-white py-16 md:py-24" aria-labelledby="about-skills">
+      <section className="w-full bg-[#FFFFFF] py-16 md:py-24" aria-labelledby="about-skills">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           {/* Founder Motto Banner */}
           <Reveal className="mb-16 md:mb-20">
-            <div className="rounded-2xl border border-[#DDE4FF] bg-[#F3F5FF] px-6 py-10 md:px-12 md:py-12 text-center">
+            <div className="rounded-2xl border border-[#E5E7EB] bg-[#F1F5F9] px-6 py-10 md:px-12 md:py-12 text-center">
               <blockquote className="font-display text-2xl md:text-3xl font-semibold text-[#0B0C0E] italic leading-relaxed tracking-tight mb-3">
                 &ldquo;The greatest purpose&rdquo;
               </blockquote>
-              <p className="font-mono text-xs font-semibold uppercase tracking-[0.14em] text-[#3A57FC]">
+              <p className="font-mono text-xs font-semibold uppercase tracking-[0.14em] text-[#0B0C0E]">
                 The line I work by
               </p>
             </div>
@@ -521,7 +522,7 @@ export default function AboutPage() {
                 >
                   The skills I <span className="gradient-text">ship with in production</span>
                 </h2>
-                <p className="text-base text-[#4B5563] leading-relaxed">
+                <p className="text-base text-[#525660] leading-relaxed">
                   Shipping AI features reliably requires understanding every layer around the model. These are the tools and systems I work in directly.
                 </p>
               </div>
@@ -533,16 +534,16 @@ export default function AboutPage() {
                   <div className="h-full scope-entry flex flex-col">
                     <div className="flex items-center justify-between mb-4">
                       <div className="flex items-center gap-3">
-                        <div className="p-2.5 bg-[#EEF2FF] border border-[#DDE4FF] rounded-lg text-[#3A57FC]">
+                        <div className="p-2.5 bg-[#F1F5F9] border border-[#E5E7EB] rounded-lg text-[#0B0C0E]">
                           <group.icon className="w-4 h-4" />
                         </div>
                         <h3 className="font-display text-lg font-bold text-[#0B0C0E]">
                           {group.title}
                         </h3>
                       </div>
-                      <span className="font-mono text-xs font-bold text-[#3A57FC]">{group.code}</span>
+                      <span className="font-mono text-xs font-bold text-[#0B0C0E]">{group.code}</span>
                     </div>
-                    <p className="text-sm text-[#4B5563] leading-relaxed mb-5">
+                    <p className="text-sm text-[#525660] leading-relaxed mb-5">
                       {group.description}
                     </p>
                     <ul className="flex flex-wrap gap-1.5 mt-auto pt-4 border-t border-[#E5E7EB]">
@@ -598,7 +599,7 @@ export default function AboutPage() {
                 id="about-process"
                 className="font-display text-3xl md:text-4xl font-bold text-white tracking-tight mb-3"
               >
-                How I <span className="text-[#93A8FF]">work</span>
+                How I <span className="text-[#FFB866]">work</span>
               </h2>
               <p className="text-base text-zinc-300 leading-relaxed">
                 The same four steps whether I build for you or coach your team. If something isn&apos;t
@@ -628,7 +629,7 @@ export default function AboutPage() {
           ================================================================ */}
       <section
         id="history"
-        className="w-full bg-white py-16 md:py-24 scroll-mt-24"
+        className="w-full bg-[#FFFFFF] py-16 md:py-24 scroll-mt-24"
         aria-labelledby="about-history"
       >
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
@@ -641,7 +642,7 @@ export default function AboutPage() {
               >
                 Where I&apos;ve <span className="gradient-text">worked since 2013</span>
               </h2>
-              <p className="text-base text-[#4B5563] leading-relaxed">
+              <p className="text-base text-[#525660] leading-relaxed">
                 Every role, newest first. Some overlap because I&apos;ve run MadeByAris alongside other jobs since 2015.
               </p>
             </div>

@@ -20,7 +20,7 @@ function EmptyState({ type }: { type: 'projects' | 'posts' }) {
   return (
     <div className="col-span-full flex flex-col items-center justify-center rounded-2xl border border-[#E5E7EB] bg-[#F8FAFC] p-12 text-center">
       <p className="font-display text-lg font-bold text-[#0B0C0E]">No {type} to show yet</p>
-      <p className="mt-2 text-sm text-[#4B5563]">
+      <p className="mt-2 text-sm text-[#525660]">
         New {type} appear here as soon as we publish them.
       </p>
     </div>
@@ -37,7 +37,7 @@ export function HomeContent({ type, initialData }: HomeContentProps) {
             <SpotlightSurface
               key={project.id}
               tone="paper"
-              className="rounded-2xl border border-[#E5E7EB] bg-white hover:border-[#3A57FC] transition-all"
+              className="rounded-2xl border border-[#E5E7EB] bg-white hover:border-[#0B0C0E] transition-all"
             >
               <article className="group flex flex-col h-full">
                 {project.acf?.featured_image && (
@@ -60,7 +60,7 @@ export function HomeContent({ type, initialData }: HomeContentProps) {
                       dangerouslySetInnerHTML={{ __html: project.title.rendered }}
                     />
                     <div
-                      className="mt-2 line-clamp-2 text-sm text-[#4B5563]"
+                      className="mt-2 line-clamp-2 text-sm text-[#525660]"
                       dangerouslySetInnerHTML={{ __html: project.content.rendered }}
                     />
                     {project.acf?.technologies && (
@@ -68,7 +68,7 @@ export function HomeContent({ type, initialData }: HomeContentProps) {
                         {project.acf.technologies.map((tech: string) => (
                           <span
                             key={tech}
-                            className="inline-flex items-center rounded-md border border-[#DDE4FF] bg-[#F3F5FF] px-2 py-0.5 font-mono text-[10.5px] text-[#2944E0]"
+                            className="inline-flex items-center rounded-md border border-[#E5E7EB] bg-[#F1F5F9] px-2 py-0.5 font-mono text-[10.5px] text-[#0B0C0E]"
                           >
                             {tech}
                           </span>
@@ -93,7 +93,7 @@ export function HomeContent({ type, initialData }: HomeContentProps) {
                         href={project.acf.github_url}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="text-[#4B5563] hover:text-[#0B0C0E] inline-flex items-center gap-1 transition-colors"
+                        className="text-[#525660] hover:text-[#0B0C0E] inline-flex items-center gap-1 transition-colors"
                       >
                         Read code
                         <ArrowUpRight className="w-3.5 h-3.5" />

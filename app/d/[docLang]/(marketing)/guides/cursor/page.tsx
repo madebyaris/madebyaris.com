@@ -39,7 +39,7 @@ export const metadata: Metadata = buildPageMetadata({
 })
 
 const linkClass =
-  'text-[#3A57FC] font-medium underline decoration-[#3A57FC]/35 underline-offset-4 hover:text-[#2944E0] hover:decoration-[#2944E0] transition-colors'
+  'text-[#0B0C0E] font-medium underline decoration-[#0B0C0E]/35 underline-offset-4 hover:text-[#3A57FC] hover:decoration-[#FF8800] transition-colors'
 
 const usd = (n: number) => `$${n}`
 
@@ -158,7 +158,7 @@ export default async function CursorGuidePage() {
             {startHere && (
               <Link
                 href={`/blog/${startHere.slug}`}
-                className="inline-flex items-center justify-center gap-2 rounded-md bg-[#FF8800] hover:bg-[#E67600] text-white font-bold text-sm px-6 py-3.5 shadow-[0_12px_28px_-10px_rgba(0,0,0,0.35)] transition-all hover:-translate-y-0.5 group"
+                className="inline-flex items-center justify-center gap-2 rounded-md bg-[#FF8800] hover:bg-[#E67600] text-[#0B0C0E] font-bold text-sm px-6 py-3.5 shadow-[0_12px_28px_-10px_rgba(0,0,0,0.35)] transition-all hover:-translate-y-0.5 group"
               >
                 <span>Start with the beginner tutorial</span>
                 <ArrowRight className="w-4 h-4 group-hover:translate-x-0.5 transition-transform" />
@@ -196,7 +196,7 @@ export default async function CursorGuidePage() {
       </PageHero>
 
       {/* Band 1: White: The loop */}
-      <section className="w-full bg-white py-16 md:py-24 scroll-mt-24" id="loop" aria-labelledby="loop-heading">
+      <section className="w-full bg-[#FFFFFF] py-16 md:py-24 scroll-mt-24" id="loop" aria-labelledby="loop-heading">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <div className="max-w-2xl mb-10 md:mb-12">
             <span className="section-index block mb-2">01 / Daily workflow</span>
@@ -217,15 +217,15 @@ export default async function CursorGuidePage() {
                 >
                   <div>
                     <div className="flex items-center justify-between mb-4">
-                      <span className="rounded-md bg-[#EEF2FF] border border-[#DDE4FF] px-2.5 py-1 font-mono text-xs font-bold text-[#3A57FC]">
+                      <span className="rounded-md bg-[#F1F5F9] border border-[#E5E7EB] px-2.5 py-1 font-mono text-xs font-bold text-[#0B0C0E]">
                         Step 0{index + 1}
                       </span>
-                      <ArrowRight className="w-4 h-4 text-[#6B7280] group-hover:text-[#3A57FC] group-hover:translate-x-0.5 transition-all" />
+                      <ArrowRight className="w-4 h-4 text-[#525660] group-hover:text-[#3A57FC] group-hover:translate-x-0.5 transition-all" />
                     </div>
                     <h3 className="font-display text-lg font-bold text-[#0B0C0E] tracking-tight mb-2 group-hover:text-[#3A57FC] transition-colors">
                       {item.step}
                     </h3>
-                    <p className="text-sm text-[#4B5563] leading-relaxed">{item.text}</p>
+                    <p className="text-sm text-[#525660] leading-relaxed">{item.text}</p>
                   </div>
                 </Link>
               </li>
@@ -249,7 +249,7 @@ export default async function CursorGuidePage() {
             >
               Reading order
             </h2>
-            <p className="text-base text-[#4B5563]">
+            <p className="text-base text-[#525660]">
               {posts.length} posts, grouped by where you are.{' '}
               <Link href={blogCategoryPath(cursorHub.categorySlug)} className={linkClass}>
                 See them newest first
@@ -265,21 +265,21 @@ export default async function CursorGuidePage() {
                   <h3 className="font-display text-xl font-bold text-[#0B0C0E] tracking-tight mb-1">
                     {group.title}
                   </h3>
-                  <p className="text-sm text-[#4B5563]">{group.summary}</p>
+                  <p className="text-sm text-[#525660]">{group.summary}</p>
                 </div>
                 <ul className="grid grid-cols-1 md:grid-cols-2 gap-6">
                   {group.posts.map((post) => (
                     <li key={post.id}>
                       <Link
                         href={`/blog/${post.slug}`}
-                        className="group flex h-full items-start gap-3.5 rounded-2xl border border-[#E5E7EB] bg-white hover:border-[#3A57FC] p-6 transition-all"
+                        className="group flex h-full items-start gap-3.5 rounded-2xl border border-[#E5E7EB] bg-white hover:border-[#0B0C0E] p-6 transition-all"
                       >
-                        <ArrowRight className="w-4 h-4 text-[#3A57FC] mt-1 shrink-0 group-hover:translate-x-0.5 transition-transform" />
+                        <ArrowRight className="w-4 h-4 text-[#0B0C0E] mt-1 shrink-0 group-hover:translate-x-0.5 transition-transform" />
                         <span>
                           <span className="block font-display text-base font-bold text-[#0B0C0E] group-hover:text-[#3A57FC] transition-colors">
                             {decodeHtmlEntities(stripHtml(post.title.rendered))}
                           </span>
-                          <span className="block text-sm text-[#4B5563] mt-1.5 leading-relaxed">{excerpt(post)}</span>
+                          <span className="block text-sm text-[#525660] mt-1.5 leading-relaxed">{excerpt(post)}</span>
                         </span>
                       </Link>
                     </li>
@@ -292,16 +292,16 @@ export default async function CursorGuidePage() {
       </section>
 
       {/* Band 3: White: Rules you can copy */}
-      <section id="rules" className="w-full bg-white py-16 md:py-24 scroll-mt-24" aria-labelledby="rules-heading">
+      <section id="rules" className="w-full bg-[#FFFFFF] py-16 md:py-24 scroll-mt-24" aria-labelledby="rules-heading">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <div className="max-w-2xl mb-10 md:mb-12">
             <span className="section-index block mb-2">03 / Copy-paste rules</span>
             <h2 id="rules-heading" className="font-display text-3xl sm:text-4xl font-bold text-[#0B0C0E] tracking-tight mb-3">
               Rules you can copy
             </h2>
-            <p className="text-base text-[#4B5563] leading-relaxed">
+            <p className="text-base text-[#525660] leading-relaxed">
               Drop these into{' '}
-              <code className="font-mono text-sm bg-[#EEF2FF] text-[#2944E0] border border-[#DDE4FF] rounded px-1.5 py-0.5">
+              <code className="font-mono text-sm bg-[#F1F5F9] text-[#0B0C0E] border border-[#E5E7EB] rounded px-1.5 py-0.5">
                 .cursor/rules/
               </code>{' '}
               and edit the paths to match your repo. Each one comes from a post that explains why every line is there.
@@ -318,11 +318,11 @@ export default async function CursorGuidePage() {
                   <h3 className="font-display text-lg font-bold text-[#0B0C0E] tracking-tight">
                     {rule.title}
                   </h3>
-                  <span className="font-mono text-[11px] text-[#6B7280] bg-[#F8FAFC] border border-[#E5E7EB] rounded px-2 py-0.5 shrink-0">
+                  <span className="font-mono text-[11px] text-[#525660] bg-[#F8FAFC] border border-[#E5E7EB] rounded px-2 py-0.5 shrink-0">
                     {rule.file}
                   </span>
                 </div>
-                <p className="text-sm text-[#4B5563] mb-4 leading-relaxed">{rule.summary}</p>
+                <p className="text-sm text-[#525660] mb-4 leading-relaxed">{rule.summary}</p>
                 <pre className="flex-1 overflow-x-auto rounded-xl bg-[#0B0C0E] border border-[#232732] p-4 font-mono text-xs leading-relaxed text-zinc-100 max-h-80">
                   <code>{rule.body}</code>
                 </pre>
@@ -331,7 +331,7 @@ export default async function CursorGuidePage() {
                   <a
                     href={cursorRulePath(rule.file)}
                     download={rule.file}
-                    className="inline-flex items-center gap-2 rounded-full border border-[#E5E7EB] bg-[#F8FAFC] px-4 py-2 text-xs font-semibold text-[#0B0C0E] hover:border-[#3A57FC] hover:text-[#3A57FC] transition-colors"
+                    className="inline-flex items-center gap-2 rounded-full border border-[#E5E7EB] bg-[#F8FAFC] px-4 py-2 text-xs font-semibold text-[#0B0C0E] hover:border-[#0B0C0E] hover:text-[#0B0C0E] transition-colors"
                   >
                     <Download className="h-3.5 w-3.5" />
                     Download
@@ -356,7 +356,7 @@ export default async function CursorGuidePage() {
           <div className="max-w-2xl mb-10 md:mb-12">
             <span className="section-index block mb-2">04 / Tool split</span>
             <div className="flex items-center gap-2.5 mb-3">
-              <Scale className="w-6 h-6 text-[#3A57FC] shrink-0" />
+              <Scale className="w-6 h-6 text-[#0B0C0E] shrink-0" />
               <h2
                 id="comparison-heading"
                 className="font-display text-3xl sm:text-4xl font-bold text-[#0B0C0E] tracking-tight"
@@ -364,14 +364,14 @@ export default async function CursorGuidePage() {
                 Cursor or Copilot: which job goes where
               </h2>
             </div>
-            <p className="text-base text-[#4B5563] leading-relaxed">
+            <p className="text-base text-[#525660] leading-relaxed">
               I pick the tool for the job in front of me. This is the split I use on client work.
             </p>
           </div>
 
           <div className="overflow-x-auto rounded-2xl border border-[#E5E7EB] bg-white shadow-xs">
             <table className="w-full text-sm text-left">
-              <thead className="font-mono text-xs uppercase tracking-[0.08em] text-[#6B7280] bg-[#F8FAFC] border-b border-[#E5E7EB]">
+              <thead className="font-mono text-xs uppercase tracking-[0.08em] text-[#525660] bg-[#F8FAFC] border-b border-[#E5E7EB]">
                 <tr>
                   <th scope="col" className="px-5 py-4 font-semibold">The job</th>
                   <th scope="col" className="px-5 py-4 font-semibold">I use</th>
@@ -388,22 +388,22 @@ export default async function CursorGuidePage() {
                       <span
                         className={`inline-flex rounded-md px-2.5 py-0.5 font-mono text-xs font-semibold ${
                           row.pick === 'Cursor'
-                            ? 'bg-[#3A57FC] text-white'
-                            : 'bg-[#F8FAFC] border border-[#E5E7EB] text-[#4B5563]'
+                            ? 'bg-[#0B0C0E] text-white'
+                            : 'bg-[#F8FAFC] border border-[#E5E7EB] text-[#525660]'
                         }`}
                       >
                         {row.pick}
                       </span>
                     </td>
-                    <td className="px-5 py-4 text-[#4B5563] leading-relaxed align-top">{row.why}</td>
+                    <td className="px-5 py-4 text-[#525660] leading-relaxed align-top">{row.why}</td>
                   </tr>
                 ))}
               </tbody>
             </table>
           </div>
 
-          <p className="mt-5 flex items-start gap-2.5 text-xs text-[#6B7280] max-w-3xl leading-relaxed">
-            <Info className="h-4 w-4 shrink-0 text-[#3A57FC] mt-0.5" />
+          <p className="mt-5 flex items-start gap-2.5 text-xs text-[#525660] max-w-3xl leading-relaxed">
+            <Info className="h-4 w-4 shrink-0 text-[#0B0C0E] mt-0.5" />
             <span>
               Disclosure: I am the Cursor Ambassador for Indonesia and a SpaceXAI Ambassador, and SpaceX owns Cursor. Weigh my
               picks with that in mind. Based on client work, written up on{' '}
@@ -418,14 +418,14 @@ export default async function CursorGuidePage() {
       </section>
 
       {/* Band 5: White: Cost Estimator */}
-      <section id="cost" className="w-full bg-white py-16 md:py-24 scroll-mt-24" aria-labelledby="cost-heading">
+      <section id="cost" className="w-full bg-[#FFFFFF] py-16 md:py-24 scroll-mt-24" aria-labelledby="cost-heading">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <div className="max-w-2xl mb-10 md:mb-12">
             <span className="section-index block mb-2">05 / Pricing calculator</span>
             <h2 id="cost-heading" className="font-display text-3xl sm:text-4xl font-bold text-[#0B0C0E] tracking-tight mb-3">
               What Cursor will cost your team
             </h2>
-            <p className="text-base text-[#4B5563] leading-relaxed">
+            <p className="text-base text-[#525660] leading-relaxed">
               Pick a team size and how hard people lean on agents. The estimate uses Cursor’s current plans and tells you the date I
               last checked them. For what each plan includes and why third-party models cost extra,{' '}
               <Link href="/blog/cursor-ai-pricing" className={linkClass}>
@@ -453,7 +453,7 @@ export default async function CursorGuidePage() {
               06 / Release log
             </span>
             <div className="flex items-center gap-2.5 mb-3">
-              <History className="w-6 h-6 text-[#93A8FF] shrink-0" />
+              <History className="w-6 h-6 text-[#FFB866] shrink-0" />
               <h2
                 id="changelog-heading"
                 className="font-display text-3xl sm:text-4xl font-bold text-white tracking-tight"
@@ -486,7 +486,7 @@ export default async function CursorGuidePage() {
                   <p className="text-white font-medium mt-2 leading-relaxed">{entry.cursorChange}</p>
                   {entry.myWorkflowChange && (
                     <p className="text-sm text-zinc-300 mt-2 leading-relaxed">
-                      <span className="font-semibold text-[#93A8FF]">What I changed: </span>
+                      <span className="font-semibold text-[#FFB866]">What I changed: </span>
                       {entry.myWorkflowChange}
                     </p>
                   )}
@@ -507,7 +507,7 @@ export default async function CursorGuidePage() {
       </section>
 
       {/* Band 7: White: FAQ */}
-      <section className="w-full bg-white py-16 md:py-24">
+      <section className="w-full bg-[#FFFFFF] py-16 md:py-24">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <Faq id="cursor-guide-faq" title="Cursor questions I get most" faqs={faqs} className="mb-0" />
         </div>
@@ -517,7 +517,7 @@ export default async function CursorGuidePage() {
       <section className="w-full bg-[#F8FAFC] border-t border-[#E5E7EB] py-16 md:py-24">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <div className="mb-10 rounded-2xl border border-[#E5E7EB] bg-white p-6 md:p-8 flex flex-col sm:flex-row gap-6 items-start">
-            <div className="inline-flex h-12 w-12 items-center justify-center rounded-xl bg-[#EEF2FF] border border-[#DDE4FF] text-[#3A57FC] shrink-0">
+            <div className="inline-flex h-12 w-12 items-center justify-center rounded-xl bg-[#F1F5F9] border border-[#E5E7EB] text-[#0B0C0E] shrink-0">
               <CursorIcon className="h-6 w-auto" />
             </div>
             <div>
@@ -525,13 +525,13 @@ export default async function CursorGuidePage() {
               <h2 className="font-display font-bold text-xl text-[#0B0C0E] tracking-tight mb-2">
                 Who wrote this
               </h2>
-              <p className="text-sm sm:text-base text-[#4B5563] leading-relaxed mb-4 max-w-3xl">
+              <p className="text-sm sm:text-base text-[#525660] leading-relaxed mb-4 max-w-3xl">
                 I’m Aris Setiawan, the first Cursor Ambassador in Indonesia, with 13+ years of client work. The loop, the rules, and
                 the tool picks on this page come from client repos I ship. Prices and release notes link to Cursor’s own pages.
               </p>
               <Link
                 href="/cursor-ambassador"
-                className="group inline-flex items-center gap-2 text-sm font-semibold text-[#3A57FC] hover:text-[#2944E0] transition-colors"
+                className="group inline-flex items-center gap-2 text-sm font-semibold text-[#0B0C0E] hover:text-[#3A57FC] transition-colors"
               >
                 <span>What a Cursor Ambassador does</span>
                 <ArrowRight className="h-4 w-4 group-hover:translate-x-0.5 transition-transform" />

@@ -147,9 +147,8 @@ export function AgencyHeroVisual() {
       className="w-full"
     >
       {/* Signature Ahrefs Cobalt-to-Amber Gradient Outer Bezel */}
-      <div className="rounded-2xl p-2.5 sm:p-4 bg-gradient-to-br from-[#6278FF] via-[#7A5AF8] to-[#FF8800] shadow-[0_36px_90px_-24px_rgba(9,14,41,0.55)]">
-        {/* Crisp White Product-Grade Inner Canvas */}
-        <div className="rounded-xl bg-white text-[#0B0C0E] border border-white/80 overflow-hidden shadow-inner">
+      <div className="rounded-lg border border-[#E5E7EB] bg-[#F8FAFC]">
+        <div className="rounded-lg bg-[#F8FAFC] text-[#0B0C0E] overflow-hidden">
           {/* Console Top Header + Ahrefs-style Segmented Pill Bar */}
           <div className="px-5 sm:px-8 pt-6 pb-5 border-b border-[#E5E7EB] bg-[#FAFBFF] text-center">
             <div className="flex items-center justify-center gap-2 mb-1.5">
@@ -158,7 +157,7 @@ export function AgencyHeroVisual() {
                 Agency Delivery Control Center
               </p>
             </div>
-            <p className="text-xs sm:text-sm text-[#6B7280] mb-4">
+            <p className="text-xs sm:text-sm text-[#525660] mb-4">
               Inspect how Aris Setiawan and MadeByAris take AI products from scoping call to production.
             </p>
 
@@ -166,7 +165,7 @@ export function AgencyHeroVisual() {
             <div
               role="tablist"
               aria-label="Agency delivery pipeline stages"
-              className="inline-flex flex-wrap justify-center gap-1 rounded-lg bg-[#F1F3F9] p-1 border border-[#E5E7EB]"
+              className="grid w-full grid-cols-2 gap-1 rounded-lg bg-[#F1F3F9] p-1 border border-[#E5E7EB] sm:inline-flex sm:w-auto sm:flex-wrap sm:justify-center"
             >
               {STAGES.map((stage, index) => {
                 const isActive = index === activeIndex
@@ -177,10 +176,10 @@ export function AgencyHeroVisual() {
                     role="tab"
                     aria-selected={isActive}
                     onClick={() => setActiveIndex(index)}
-                    className={`relative px-3 sm:px-4 py-1.5 rounded-md text-xs font-semibold transition-colors cursor-pointer ${
+                    className={`relative w-full px-3 sm:w-auto sm:px-4 py-1.5 rounded-md text-xs font-semibold transition-colors cursor-pointer ${
                       isActive
                         ? 'text-[#B45309]'
-                        : 'text-[#4B5563] hover:text-[#0B0C0E]'
+                        : 'text-[#525660] hover:text-[#0B0C0E]'
                     }`}
                   >
                     {isActive && (
@@ -210,10 +209,9 @@ export function AgencyHeroVisual() {
                   src={arisPortrait}
                   alt="Aris Setiawan, Founder and Owner of MadeByAris AI Development Agency"
                   fill
-                  priority
                   placeholder="blur"
                   sizes="(max-width: 1024px) 100vw, 440px"
-                  className="object-cover object-[50%_20%] lg:object-[50%_24%] transition-transform duration-700 ease-out group-hover:scale-[1.03]"
+                  className="object-cover object-[50%_18%] transition-transform duration-700 ease-out group-hover:scale-[1.03]"
                 />
                 <div
                   aria-hidden="true"
@@ -235,7 +233,7 @@ export function AgencyHeroVisual() {
                   <p className="font-display text-base font-bold tracking-tight">
                     Aris Setiawan
                   </p>
-                  <span className="rounded bg-[#3A57FC] px-2 py-0.5 font-mono text-[10px] font-semibold text-white">
+                  <span className="rounded bg-[#FF8800] px-2 py-0.5 font-mono text-[10px] font-semibold text-[#0B0C0E]">
                     13+ YRS
                   </span>
                 </div>
@@ -262,10 +260,9 @@ export function AgencyHeroVisual() {
                   <Image
                     src={agencyHeroArt}
                     alt="Electric cobalt and amber geometric architecture grid representing production AI systems"
-                    fill
-                    priority
-                    placeholder="blur"
-                    sizes="(max-width: 1024px) 100vw, 620px"
+                  fill
+                  placeholder="blur"
+                  sizes="(max-width: 1024px) 100vw, 620px"
                     className="object-cover object-center opacity-80"
                   />
                 </motion.div>
@@ -274,7 +271,7 @@ export function AgencyHeroVisual() {
                   className="pointer-events-none absolute inset-0 bg-gradient-to-r from-[#0B0C0E]/92 via-[#0B0C0E]/68 to-[#0B0C0E]/30"
                 />
 
-                <div className="relative z-10 flex items-center justify-between gap-3 mb-3">
+                <div className="relative z-10 flex flex-wrap items-center justify-between gap-2 mb-3">
                   <span className="inline-flex items-center gap-2 rounded-full bg-white/10 backdrop-blur-md border border-white/15 px-2.5 py-0.5 font-mono text-[10px] uppercase tracking-[0.14em] text-[#FFB866]">
                     <span className="h-1.5 w-1.5 rounded-full bg-[#FF8800]" />
                     Stage {active.step} of 04
@@ -289,7 +286,7 @@ export function AgencyHeroVisual() {
                     <p className="font-mono text-[9.5px] uppercase tracking-[0.12em] text-zinc-400">
                       {active.metricKey}
                     </p>
-                    <p className="font-display text-sm sm:text-base font-bold text-white mt-0.5">
+                    <p className="font-display text-sm sm:text-base font-bold text-white mt-0.5 text-balance">
                       {active.metricValue}
                     </p>
                   </div>
@@ -297,7 +294,7 @@ export function AgencyHeroVisual() {
                     <p className="font-mono text-[9.5px] uppercase tracking-[0.12em] text-zinc-400">
                       {active.secondaryKey}
                     </p>
-                    <p className="font-display text-sm sm:text-base font-bold text-[#FFB866] mt-0.5">
+                    <p className="font-display text-sm sm:text-base font-bold text-[#FFB866] mt-0.5 text-balance">
                       {active.secondaryValue}
                     </p>
                   </div>
@@ -306,18 +303,18 @@ export function AgencyHeroVisual() {
 
               {/* Dynamic Stage Details & Checklist */}
               <div className="flex-1 rounded-xl border border-[#E5E7EB] bg-[#FAFBFF] p-4 sm:p-5 flex flex-col justify-between">
-                <AnimatePresence mode="wait">
+                <AnimatePresence mode="wait" initial={false}>
                   <motion.div
                     key={active.step}
-                    initial={reduced ? false : { opacity: 0, y: 6 }}
-                    animate={{ opacity: 1, y: 0 }}
-                    exit={reduced ? undefined : { opacity: 0, y: -6 }}
-                    transition={{ duration: 0.24, ease: EASE }}
+                    initial={reduced ? false : { opacity: 0 }}
+                    animate={{ opacity: 1 }}
+                    exit={reduced ? undefined : { opacity: 0 }}
+                    transition={{ duration: 0.18, ease: EASE }}
                   >
-                    <h2 className="font-display text-base sm:text-lg font-bold text-[#0B0C0E] tracking-tight mb-1.5">
+                    <h3 className="font-display text-base sm:text-lg font-bold text-[#0B0C0E] tracking-tight mb-1.5">
                       {active.headline}
-                    </h2>
-                    <p className="text-xs sm:text-sm text-[#4B5563] leading-relaxed mb-4">
+                    </h3>
+                    <p className="text-xs sm:text-sm text-[#525660] leading-relaxed mb-4">
                       {active.detail}
                     </p>
                     <ul className="space-y-2">
@@ -326,7 +323,7 @@ export function AgencyHeroVisual() {
                           key={item}
                           className="flex items-start gap-2 text-xs text-[#1F2937] font-medium"
                         >
-                          <Check strokeWidth={2.5} className="h-3.5 w-3.5 text-[#3A57FC] shrink-0 mt-0.5" />
+                          <Check strokeWidth={2.5} className="h-3.5 w-3.5 text-[#0B0C0E] shrink-0 mt-0.5" />
                           <span>{item}</span>
                         </li>
                       ))}
@@ -337,14 +334,14 @@ export function AgencyHeroVisual() {
                 {/* Live Command Strip + Progress Bar */}
                 <div className="mt-4 pt-3.5 border-t border-[#E5E7EB] flex flex-col gap-2.5">
                   <div className="rounded-md bg-[#0B0C0E] px-3 py-2 flex items-center gap-2 overflow-hidden">
-                    <Terminal className="h-3.5 w-3.5 text-[#FF8800] shrink-0" />
-                    <AnimatePresence mode="wait">
+                    <Terminal className="h-3.5 w-3.5 text-[#3A57FC] shrink-0" />
+                    <AnimatePresence mode="wait" initial={false}>
                       <motion.p
                         key={active.step}
-                        initial={reduced ? false : { opacity: 0, y: 4 }}
-                        animate={{ opacity: 1, y: 0 }}
-                        exit={reduced ? undefined : { opacity: 0, y: -4 }}
-                        transition={{ duration: 0.2 }}
+                        initial={reduced ? false : { opacity: 0 }}
+                        animate={{ opacity: 1 }}
+                        exit={reduced ? undefined : { opacity: 0 }}
+                        transition={{ duration: 0.16 }}
                         className="font-mono text-[11px] text-zinc-200 truncate"
                       >
                         {active.command}
@@ -359,7 +356,7 @@ export function AgencyHeroVisual() {
                         className="h-1 rounded-full bg-[#E5E7EB] overflow-hidden"
                       >
                         <motion.div
-                          className="h-full bg-[#3A57FC]"
+                          className="h-full bg-[#0B0C0E]"
                           initial={false}
                           animate={{
                             width:

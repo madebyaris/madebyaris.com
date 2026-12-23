@@ -237,7 +237,7 @@ export function HeaderNavDropdown({
           className={cn(
             'rounded p-1 transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#FF8800]',
             isCobalt
-              ? 'text-white/85 hover:text-white'
+              ? 'text-white hover:text-white'
               : isActive
                 ? 'text-[#0B0C0E]'
                 : 'hover:text-[#0B0C0E]',
@@ -266,7 +266,7 @@ export function HeaderNavDropdown({
             aria-hidden="true"
             className={cn(
               'absolute left-0 right-0 -bottom-[1px] h-[2px] rounded-full',
-              isCobalt ? 'bg-[#FF8800]' : 'bg-[#3A57FC]',
+              isCobalt ? 'bg-[#FF8800]' : 'bg-[#0B0C0E]',
             )}
           />
         )}
@@ -298,7 +298,7 @@ export function HeaderNavDropdown({
                           key={group.heading}
                           className={cn(groupIndex > 0 && 'pt-5 border-t border-[#E5E7EB]')}
                         >
-                          <p className="font-mono text-[11px] font-semibold uppercase tracking-[0.12em] text-[#6B7280] mb-4">
+                          <p className="font-mono text-[11px] font-semibold uppercase tracking-[0.12em] text-[#525660] mb-4">
                             {group.heading}
                           </p>
                           <ul className={cn(isCompactColumn ? 'space-y-2.5' : 'space-y-4')}>
@@ -311,8 +311,8 @@ export function HeaderNavDropdown({
                                     role="menuitem"
                                     onClick={closeNow}
                                     className={cn(
-                                      'group block -mx-2 px-2 py-1 rounded-md transition-colors hover:bg-[#F3F5FF] focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#3A57FC]',
-                                      itemActive && 'bg-[#F3F5FF]',
+                                      'group block -mx-2 px-2 py-1 rounded-md transition-colors hover:bg-[#F1F5F9] focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#0B0C0E]',
+                                      itemActive && 'bg-[#F1F5F9]',
                                     )}
                                   >
                                     <span className="flex items-center gap-2">
@@ -323,7 +323,7 @@ export function HeaderNavDropdown({
                                             ? 'text-[14px] font-medium'
                                             : 'text-[15px] font-semibold',
                                           itemActive
-                                            ? 'text-[#3A57FC]'
+                                            ? 'text-[#0B0C0E]'
                                             : 'text-[#0B0C0E] group-hover:text-[#3A57FC]',
                                         )}
                                       >
@@ -335,7 +335,7 @@ export function HeaderNavDropdown({
                                             'inline-flex items-center rounded px-1.5 py-0.5 text-[10px] font-bold leading-none tracking-wide',
                                             item.badge.tone === 'new'
                                               ? 'bg-[#FACC15] text-[#0B0C0E]'
-                                              : 'bg-[#EEF2FF] text-[#3A57FC] border border-[#DDE4FF]',
+                                              : 'bg-[#F1F5F9] text-[#0B0C0E] border border-[#E5E7EB]',
                                           )}
                                         >
                                           {item.badge.text}
@@ -343,7 +343,7 @@ export function HeaderNavDropdown({
                                       )}
                                     </span>
                                     {item.description && (
-                                      <span className="mt-1 block text-[12.5px] leading-[1.45] text-[#6B7280] font-normal">
+                                      <span className="mt-1 block text-[12.5px] leading-[1.45] text-[#525660] font-normal">
                                         {item.description}
                                       </span>
                                     )}

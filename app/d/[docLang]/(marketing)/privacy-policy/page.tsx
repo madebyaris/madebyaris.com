@@ -47,8 +47,8 @@ export default function PrivacyPolicyPage() {
       <JsonLd data={privacyStructuredData} />
 
       <nav className="mb-6" aria-label="Breadcrumb">
-        <ol className="flex flex-wrap items-center gap-1.5 text-sm text-[#4B5563]">
-          <li><Link href="/" className="hover:text-[#3A57FC] transition-colors">Home</Link></li>
+        <ol className="flex flex-wrap items-center gap-1.5 text-sm text-[#525660]">
+          <li><Link href="/" className="hover:text-[#0B0C0E] transition-colors">Home</Link></li>
           <li aria-hidden="true" className="text-[#9CA3AF]">/</li>
           <li className="font-medium text-[#0B0C0E]" aria-current="page">Privacy Policy</li>
         </ol>
@@ -73,13 +73,13 @@ export default function PrivacyPolicyPage() {
             <ArrowLeft className="h-4 w-4" />
             <span>Back to Home</span>
           </Link>
-          <p className="text-sm text-[#4B5563]">
+          <p className="text-sm text-[#525660]">
             Last updated: {lastUpdated}
           </p>
         </div>
 
-        <div className="border-t border-[#CED4E0] pt-8 md:pt-12">
-          <div className="prose max-w-none [&_a]:text-[#3A57FC] [&_a:hover]:text-[#2944E0]">
+        <div className="border-t border-[#E5E7EB] pt-8 md:pt-12">
+          <div className="prose max-w-none [&_a]:text-[#0B0C0E] [&_a:hover]:text-[#0B0C0E]">
             <p className="text-lg leading-relaxed">
               At Made by Aris, I am committed to protecting your privacy and ensuring the security of your personal information.
               This Privacy Policy explains how I collect, use, and safeguard your data when you visit my website or engage my services.
@@ -178,7 +178,7 @@ export default function PrivacyPolicyPage() {
             </p>
 
             <div className="mt-12 pt-8 border-t border-[#E5E7EB]">
-              <p className="text-sm text-[#4B5563]">
+              <p className="text-sm text-[#525660]">
                 By using my website, you acknowledge that you have read and understand this Privacy Policy.
               </p>
             </div>

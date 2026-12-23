@@ -37,7 +37,7 @@ export const metadata: Metadata = buildPageMetadata({
   ],
 })
 
-const linkClass = 'text-[#3A57FC] underline decoration-[#3A57FC]/35 underline-offset-4 hover:text-[#2944E0] hover:decoration-[#3A57FC] transition-colors'
+const linkClass = 'text-[#0B0C0E] underline decoration-[#0B0C0E]/35 underline-offset-4 hover:text-[#3A57FC] hover:decoration-[#FF8800] transition-colors'
 
 const workItems = [
   {
@@ -171,10 +171,10 @@ export default function JasaWooCommercePage() {
       <JsonLd data={structuredData} />
 
       <nav className="mb-6" aria-label="Breadcrumb">
-        <ol className="flex flex-wrap items-center gap-1.5 text-sm text-[#4B5563]">
-          <li><Link href="/services" className="hover:text-[#3A57FC] transition-colors">Layanan</Link></li>
+        <ol className="flex flex-wrap items-center gap-1.5 text-sm text-[#525660]">
+          <li><Link href="/services" className="hover:text-[#0B0C0E] transition-colors">Layanan</Link></li>
           <li aria-hidden="true" className="text-[#9CA3AF]">/</li>
-          <li><Link href="/services/wordpress" className="hover:text-[#3A57FC] transition-colors">WordPress</Link></li>
+          <li><Link href="/services/wordpress" className="hover:text-[#0B0C0E] transition-colors">WordPress</Link></li>
           <li aria-hidden="true" className="text-[#9CA3AF]">/</li>
           <li className="font-medium text-[#0B0C0E]" aria-current="page">Jasa WooCommerce</li>
         </ol>
@@ -216,7 +216,7 @@ export default function JasaWooCommercePage() {
         <h2 className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-4">
           Kapan toko online kamu butuh developer WooCommerce
         </h2>
-        <p className="text-[#4B5563] leading-relaxed">
+        <p className="text-[#525660] leading-relaxed">
           Kamu butuh developer saat plugin bawaan belum sepenuhnya sesuai kebutuhan, alur checkout perlu disesuaikan, atau toko makin
           lambat saat katalog bertambah. Saya baca kodenya, cari penyebabnya, lalu perbaiki di salinan staging. WooCommerce
           berjalan di atas WordPress. Untuk pekerjaan di luar toko, lihat{' '}
@@ -241,7 +241,7 @@ export default function JasaWooCommercePage() {
               className="scope-entry"
             >
               <h3 className="font-display font-semibold text-[#0B0C0E] mb-2">{item.title}</h3>
-              <div className="text-sm text-[#4B5563] leading-relaxed">{item.body}</div>
+              <div className="text-sm text-[#525660] leading-relaxed">{item.body}</div>
             </div>
           ))}
         </div>
@@ -260,13 +260,13 @@ export default function JasaWooCommercePage() {
           {processSteps.map((item) => (
             <div
               key={item.step}
-              className="rounded-2xl border border-[#E5E7EB] bg-[#F8FAFC] hover:border-[#3A57FC] transition-colors p-6 text-center"
+              className="rounded-2xl border border-[#E5E7EB] bg-[#F8FAFC] hover:border-[#0B0C0E] transition-colors p-6 text-center"
             >
-              <div className="w-10 h-10 rounded-xl bg-[#EEF2FF] border border-[#DDE4FF] text-[#3A57FC] font-mono font-bold text-sm flex items-center justify-center mx-auto mb-4">
+              <div className="w-10 h-10 rounded-xl bg-[#F1F5F9] border border-[#E5E7EB] text-[#0B0C0E] font-mono font-bold text-sm flex items-center justify-center mx-auto mb-4">
                 {String(item.step).padStart(2, '0')}
               </div>
               <h3 className="font-display font-semibold text-[#0B0C0E] mb-1.5">{item.title}</h3>
-              <p className="text-sm text-[#4B5563] leading-relaxed">{item.desc}</p>
+              <p className="text-sm text-[#525660] leading-relaxed">{item.desc}</p>
             </div>
           ))}
         </div>
@@ -276,21 +276,21 @@ export default function JasaWooCommercePage() {
         <h2 id="toko-lambat" className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-4">
           Toko WooCommerce lambat: yang saya cek dulu
         </h2>
-        <p className="text-[#4B5563] leading-relaxed mb-6">
+        <p className="text-[#525660] leading-relaxed mb-6">
           Halaman cart, checkout, dan akun berubah untuk setiap pembeli, jadi page cache tidak bisa membantu di sana. Halaman itu
           bergantung pada PHP dan database yang cepat. Berikut yang saya cek dulu:
         </p>
         <div className="rounded-2xl border border-[#E5E7EB] bg-white p-6 md:p-7 mb-6">
           <ul className="space-y-3">
             {speedChecks.map((item) => (
-              <li key={item} className="flex items-start gap-3 text-sm text-[#4B5563]">
-                <CheckCircle2 className="w-5 h-5 text-[#3A57FC] shrink-0" />
+              <li key={item} className="flex items-start gap-3 text-sm text-[#525660]">
+                <CheckCircle2 className="w-5 h-5 text-[#0B0C0E] shrink-0" />
                 {item}
               </li>
             ))}
           </ul>
         </div>
-        <p className="text-[#4B5563] leading-relaxed">
+        <p className="text-[#525660] leading-relaxed">
           Untuk kecepatan bagian lain website, lihat{' '}
           <Link href="/services/wordpress/optimization" className={linkClass}>
             optimasi kecepatan WordPress
@@ -306,8 +306,8 @@ export default function JasaWooCommercePage() {
         <div className="rounded-2xl border border-[#E5E7EB] bg-white p-6 md:p-7">
           <ul className="space-y-3">
             {liveStoreSteps.map((item) => (
-              <li key={item} className="flex items-start gap-3 text-sm text-[#4B5563]">
-                <CheckCircle2 className="w-5 h-5 text-[#3A57FC] shrink-0" />
+              <li key={item} className="flex items-start gap-3 text-sm text-[#525660]">
+                <CheckCircle2 className="w-5 h-5 text-[#0B0C0E] shrink-0" />
                 {item}
               </li>
             ))}
@@ -319,7 +319,7 @@ export default function JasaWooCommercePage() {
         <h2 className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-4">
           Contoh toko yang pernah saya kerjakan
         </h2>
-        <p className="text-[#4B5563] leading-relaxed">
+        <p className="text-[#525660] leading-relaxed">
           Sebagian besar proyek WooCommerce saya terikat NDA, jadi nama klien tidak saya tampilkan. Salah satunya adalah sebuah
           toko perlengkapan bayi.
         </p>
@@ -337,7 +337,7 @@ export default function JasaWooCommercePage() {
             <h3 className="font-display font-semibold text-[#0B0C0E] mb-4">Cocok kalau:</h3>
             <ul className="space-y-3">
               {goodFit.map((item) => (
-                <li key={item} className="flex items-start gap-3 text-sm text-[#4B5563]">
+                <li key={item} className="flex items-start gap-3 text-sm text-[#525660]">
                   <CheckCircle2 className="w-5 h-5 text-emerald-600 shrink-0" />
                   {item}
                 </li>
@@ -348,7 +348,7 @@ export default function JasaWooCommercePage() {
             <h3 className="font-display font-semibold text-[#0B0C0E] mb-4">Kurang cocok kalau:</h3>
             <ul className="space-y-3">
               {poorFit.map((item) => (
-                <li key={item} className="flex items-start gap-3 text-sm text-[#4B5563]">
+                <li key={item} className="flex items-start gap-3 text-sm text-[#525660]">
                   <XCircle className="w-5 h-5 text-[#9CA3AF] shrink-0" />
                   {item}
                 </li>
@@ -367,7 +367,7 @@ export default function JasaWooCommercePage() {
         primary={{ href: contactHref('wordpress'), label: 'Kirim kebutuhan toko kamu' }}
       />
 
-      <p className="text-center text-sm text-[#4B5563] mb-16 max-w-lg mx-auto">
+      <p className="text-center text-sm text-[#525660] mb-16 max-w-lg mx-auto">
         Butuh perawatan rutin setelah toko live? Lihat{' '}
         <Link href="/services/wordpress/maintenance" className={linkClass}>
           maintenance WordPress

@@ -161,9 +161,9 @@ const topics = [
 ]
 
 const linkClass =
-  'text-[#3A57FC] underline decoration-[#DDE4FF] underline-offset-4 hover:text-[#FF8800] hover:decoration-[#FF8800] transition-colors font-medium'
+  'text-[#0B0C0E] underline decoration-[#E5E7EB] underline-offset-4 hover:text-[#3A57FC] hover:decoration-[#FF8800] transition-colors font-medium'
 const darkLinkClass =
-  'text-[#93A8FF] underline decoration-[#93A8FF]/40 underline-offset-4 hover:text-[#FFB866] hover:decoration-[#FFB866] transition-colors font-medium'
+  'text-[#FFB866] underline decoration-[#FFB866]/40 underline-offset-4 hover:text-white hover:decoration-white transition-colors font-medium'
 
 const faqs: FaqItem[] = [
   {
@@ -225,13 +225,13 @@ export default function JasaPembuatanAplikasiWebPage() {
       <nav className="mb-8" aria-label="Breadcrumb">
         <ol className="flex flex-wrap items-center gap-2 font-mono text-xs uppercase tracking-[0.08em] text-[#525660]">
           <li>
-            <Link href="/services" className="hover:text-[#3A57FC] transition-colors">
+            <Link href="/services" className="hover:text-[#0B0C0E] transition-colors">
               Layanan
             </Link>
           </li>
           <li className="text-[#CBD5E1]">/</li>
           <li>
-            <Link href="/services/saas-development" className="hover:text-[#3A57FC] transition-colors">
+            <Link href="/services/saas-development" className="hover:text-[#0B0C0E] transition-colors">
               SaaS development
             </Link>
           </li>
@@ -294,7 +294,7 @@ export default function JasaPembuatanAplikasiWebPage() {
           <h2 id="jenis-aplikasi" className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-3">
             Aplikasi berbasis web <span className="gradient-text">yang bisa saya buatkan</span>
           </h2>
-          <p className="text-sm md:text-base text-[#4B5563] max-w-xl mx-auto">
+          <p className="text-sm md:text-base text-[#525660] max-w-xl mx-auto">
             Contoh jenis aplikasi yang paling sering ditanyakan. Kalau kebutuhan kamu berbeda, ceritakan saja.
           </p>
         </div>
@@ -305,11 +305,11 @@ export default function JasaPembuatanAplikasiWebPage() {
               key={item.title}
               className="scope-entry group"
             >
-              <div className="p-3 bg-[#EEF2FF] text-[#3A57FC] rounded-xl w-fit mb-4 group-hover:bg-[#3A57FC] group-hover:text-white transition-colors">
+              <div className="p-3 bg-[#F1F5F9] text-[#0B0C0E] rounded-xl w-fit mb-4 group-hover:bg-[#0B0C0E] group-hover:text-white transition-colors">
                 <item.icon className="w-5 h-5" />
               </div>
               <h3 className="font-display font-bold text-[#0B0C0E] mb-2">{item.title}</h3>
-              <p className="text-sm text-[#4B5563] leading-relaxed">{item.description}</p>
+              <p className="text-sm text-[#525660] leading-relaxed">{item.description}</p>
             </div>
           ))}
         </div>
@@ -323,7 +323,7 @@ export default function JasaPembuatanAplikasiWebPage() {
           <h2 id="biaya" className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-3">
             Ke mana perginya <span className="gradient-text">biaya server aplikasi</span>
           </h2>
-          <p className="text-sm md:text-base text-[#4B5563] max-w-xl mx-auto">
+          <p className="text-sm md:text-base text-[#525660] max-w-xl mx-auto">
             Tagihan bulanan aplikasi web biasanya datang dari empat pos ini. Begini cara saya menjaga masing-masing tetap kecil.
           </p>
         </div>
@@ -334,15 +334,15 @@ export default function JasaPembuatanAplikasiWebPage() {
               key={item.title}
               className="scope-entry group"
             >
-              <div className="p-3 bg-[#EEF2FF] text-[#3A57FC] rounded-xl w-fit mb-4 group-hover:bg-[#3A57FC] group-hover:text-white transition-colors">
+              <div className="p-3 bg-[#F1F5F9] text-[#0B0C0E] rounded-xl w-fit mb-4 group-hover:bg-[#0B0C0E] group-hover:text-white transition-colors">
                 <item.icon className="w-5 h-5" />
               </div>
               <h3 className="font-display font-bold text-[#0B0C0E] mb-2">{item.title}</h3>
-              <p className="text-sm text-[#4B5563] leading-relaxed">{item.description}</p>
+              <p className="text-sm text-[#525660] leading-relaxed">{item.description}</p>
             </div>
           ))}
         </div>
-        <p className="text-sm text-[#4B5563] mt-6 text-center">
+        <p className="text-sm text-[#525660] mt-6 text-center">
           Cache memegang peran terbesar. Cara kerjanya saya jelaskan di{' '}
           <Link href="/blog/nextjs-cache-on-vercel" className={linkClass}>
             Next.js caching on Vercel
@@ -371,13 +371,13 @@ export default function JasaPembuatanAplikasiWebPage() {
           <ul className="space-y-3">
             {setup.map((item) => (
               <li key={item} className="flex items-start gap-3 text-sm text-[#1F2937]">
-                <CheckCircle2 className="w-5 h-5 text-[#3A57FC] shrink-0 mt-0.5" />
+                <CheckCircle2 className="w-5 h-5 text-[#0B0C0E] shrink-0 mt-0.5" />
                 <span>{item}</span>
               </li>
             ))}
           </ul>
         </div>
-        <p className="text-sm text-[#4B5563] mt-4">
+        <p className="text-sm text-[#525660] mt-4">
           Baca juga{' '}
           <Link href="/blog/next-js-pada-vps-murah" className={linkClass}>
             Next.js di VPS murah
@@ -438,7 +438,7 @@ export default function JasaPembuatanAplikasiWebPage() {
           <h2 id="bukti" className="font-display text-2xl md:text-3xl font-bold text-white tracking-tight mb-4">
             Bukti: SaaS yang saya bangun dan jalankan sendiri
           </h2>
-          <h3 className="font-display font-bold text-[#93A8FF] mb-2">RankMySEO</h3>
+          <h3 className="font-display font-bold text-[#FFB866] mb-2">RankMySEO</h3>
           <p className="text-sm text-white/85 leading-relaxed mb-3">
             <a href="https://rankmyseo.com" className={darkLinkClass} target="_blank" rel="noopener noreferrer">
               RankMySEO
@@ -469,12 +469,12 @@ export default function JasaPembuatanAplikasiWebPage() {
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-          <div className="rounded-2xl border border-[#DDE4FF] bg-[#F3F5FF]/70 p-6 md:p-7">
+          <div className="rounded-2xl border border-[#E5E7EB] bg-[#F1F5F9]/70 p-6 md:p-7">
             <h3 className="font-display font-bold text-[#0B0C0E] mb-4">Cocok kalau</h3>
             <ul className="space-y-3">
               {goodFit.map((item) => (
                 <li key={item} className="flex items-start gap-3 text-sm text-[#1F2937]">
-                  <CheckCircle2 className="w-5 h-5 text-[#3A57FC] shrink-0 mt-0.5" />
+                  <CheckCircle2 className="w-5 h-5 text-[#0B0C0E] shrink-0 mt-0.5" />
                   <span>{item}</span>
                 </li>
               ))}
@@ -514,7 +514,7 @@ export default function JasaPembuatanAplikasiWebPage() {
                 {String(item.step).padStart(2, '0')}
               </div>
               <h3 className="font-display font-bold text-[#0B0C0E] mb-1.5 text-sm">{item.title}</h3>
-              <p className="text-xs text-[#4B5563] leading-relaxed">{item.desc}</p>
+              <p className="text-xs text-[#525660] leading-relaxed">{item.desc}</p>
             </div>
           ))}
         </div>
@@ -539,7 +539,7 @@ export default function JasaPembuatanAplikasiWebPage() {
                 <span>{item.title}</span>
                 <ArrowRight className="w-4 h-4 text-[#64748B] group-hover:text-[#3A57FC] group-hover:translate-x-1 transition-all shrink-0" />
               </h3>
-              <p className="text-sm text-[#4B5563] leading-relaxed">{item.description}</p>
+              <p className="text-sm text-[#525660] leading-relaxed">{item.description}</p>
             </Link>
           ))}
         </div>

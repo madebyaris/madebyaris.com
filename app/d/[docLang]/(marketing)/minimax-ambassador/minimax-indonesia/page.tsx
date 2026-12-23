@@ -81,7 +81,7 @@ const structuredData = buildPageGraph({
   ],
 })
 
-const linkClass = 'text-[#3A57FC] underline decoration-[#3A57FC]/35 underline-offset-4 hover:text-[#2944E0] hover:decoration-[#3A57FC] transition-colors'
+const linkClass = 'text-[#0B0C0E] underline decoration-[#0B0C0E]/35 underline-offset-4 hover:text-[#3A57FC] hover:decoration-[#FF8800] transition-colors'
 
 export default function MiniMaxIndonesiaPage() {
   return (
@@ -90,15 +90,15 @@ export default function MiniMaxIndonesiaPage() {
 
       {/* Breadcrumb */}
       <nav className="mb-6" aria-label="Breadcrumb">
-        <ol className="flex flex-wrap items-center gap-1.5 text-sm text-[#4B5563]">
+        <ol className="flex flex-wrap items-center gap-1.5 text-sm text-[#525660]">
           <li>
-            <Link href="/" className="hover:text-[#3A57FC] transition-colors">
+            <Link href="/" className="hover:text-[#0B0C0E] transition-colors">
               Beranda
             </Link>
           </li>
           <li aria-hidden="true" className="text-[#9CA3AF]">/</li>
           <li>
-            <Link href="/minimax-ambassador" className="hover:text-[#3A57FC] transition-colors">
+            <Link href="/minimax-ambassador" className="hover:text-[#0B0C0E] transition-colors">
               MiniMax
             </Link>
           </li>
@@ -152,8 +152,8 @@ export default function MiniMaxIndonesiaPage() {
         <h2 className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-4">
           {faqItems[0].question}
         </h2>
-        <p className="text-[#4B5563] leading-relaxed mb-4">{faqItems[0].answer}</p>
-        <p className="text-[#4B5563] leading-relaxed">
+        <p className="text-[#525660] leading-relaxed mb-4">{faqItems[0].answer}</p>
+        <p className="text-[#525660] leading-relaxed">
           Di halaman ini saya fokus ke use-case praktis. Untuk spesifikasi model, cek dokumentasi resmi MiniMax yang saya tautkan di bagian Coding Plan.
         </p>
       </section>
@@ -168,7 +168,7 @@ export default function MiniMaxIndonesiaPage() {
           <h2 className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-3">
             MiniMax AI untuk workflow <span className="gradient-text-minimax">coding</span>
           </h2>
-          <p className="text-sm text-[#4B5563] max-w-2xl mx-auto">
+          <p className="text-sm text-[#525660] max-w-2xl mx-auto">
             Manfaat praktis yang langsung terasa di kerja harian developer.
           </p>
         </div>
@@ -180,7 +180,7 @@ export default function MiniMaxIndonesiaPage() {
               className="scope-entry"
             >
               <div className="flex items-start gap-3">
-                <CheckCircle className="w-5 h-5 text-[#3A57FC] mt-0.5 shrink-0" />
+                <CheckCircle className="w-5 h-5 text-[#0B0C0E] mt-0.5 shrink-0" />
                 <p className="text-sm text-[#0B0C0E] font-medium leading-relaxed">{point}</p>
               </div>
             </div>
@@ -196,14 +196,14 @@ export default function MiniMaxIndonesiaPage() {
           <h2 className="font-display text-xl md:text-2xl font-bold text-[#0B0C0E] tracking-tight mb-4">
             Gambaran MiniMax M-2.1
           </h2>
-          <p className="text-sm text-[#4B5563] leading-relaxed mb-6">
+          <p className="text-sm text-[#525660] leading-relaxed mb-6">
             MiniMax M-2.1 adalah salah satu model MiniMax yang bisa dipakai untuk fitur AI di produk dan sebagai asisten coding. Berikut empat skenario yang paling pas untuk dicoba lebih dulu.
           </p>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
             {useCases.map((item) => (
               <div key={item} className="flex items-start gap-3 p-4 bg-[#F8FAFC] border border-[#E5E7EB] rounded-xl">
-                <ArrowRight className="w-4 h-4 text-[#3A57FC] mt-0.5 shrink-0" />
+                <ArrowRight className="w-4 h-4 text-[#0B0C0E] mt-0.5 shrink-0" />
                 <span className="text-sm text-[#0B0C0E] font-medium">{item}</span>
               </div>
             ))}
@@ -219,7 +219,7 @@ export default function MiniMaxIndonesiaPage() {
           <h2 className="font-display text-xl md:text-2xl font-bold text-[#0B0C0E] tracking-tight mb-4">
             MiniMax Coding Plan dan MCP
           </h2>
-          <p className="text-sm text-[#4B5563] leading-relaxed mb-6">
+          <p className="text-sm text-[#525660] leading-relaxed mb-6">
             Coding Plan adalah paket dan tools yang membuat workflow di IDE lebih nyaman. Contohnya web search dan image analysis langsung dari editor, jadi kamu tidak perlu bolak-balik buka browser.
           </p>
 
@@ -230,16 +230,16 @@ export default function MiniMaxIndonesiaPage() {
               { title: 'Pakai tools-nya', desc: 'Gunakan web search, analisis gambar, dan bantuan coding harian langsung di editor.' },
             ].map((step, index) => (
               <div key={step.title} className="rounded-xl border border-[#E5E7EB] bg-[#F8FAFC] p-5">
-                <span className="font-mono text-xs font-bold text-[#3A57FC] block mb-2">
+                <span className="font-mono text-xs font-bold text-[#0B0C0E] block mb-2">
                   {String(index + 1).padStart(2, '0')}
                 </span>
                 <h3 className="font-display font-semibold text-[#0B0C0E] mb-1.5">{step.title}</h3>
-                <p className="text-sm text-[#4B5563] leading-relaxed">{step.desc}</p>
+                <p className="text-sm text-[#525660] leading-relaxed">{step.desc}</p>
               </div>
             ))}
           </div>
 
-          <p className="mt-6 text-sm text-[#4B5563]">
+          <p className="mt-6 text-sm text-[#525660]">
             Belum pernah pakai Cursor? Baca dulu{' '}
             <Link href="/blog/cara-menggunakan-cursor-ai" className={linkClass}>cara menggunakan Cursor AI</Link>.
           </p>
@@ -249,7 +249,7 @@ export default function MiniMaxIndonesiaPage() {
               href="https://platform.minimax.io/docs/api-reference/text-ai-coding-refer"
               target="_blank"
               rel="noreferrer"
-              className="inline-flex items-center gap-2 text-sm font-semibold text-[#3A57FC] hover:text-[#2944E0] transition-colors"
+              className="inline-flex items-center gap-2 text-sm font-semibold text-[#0B0C0E] hover:text-[#3A57FC] transition-colors"
             >
               Dokumentasi MiniMax Coding
               <ExternalLink className="w-4 h-4" />
@@ -258,7 +258,7 @@ export default function MiniMaxIndonesiaPage() {
               href="https://mcp.aibase.com/server/1568219637458673776"
               target="_blank"
               rel="noreferrer"
-              className="inline-flex items-center gap-2 text-sm font-semibold text-[#3A57FC] hover:text-[#2944E0] transition-colors"
+              className="inline-flex items-center gap-2 text-sm font-semibold text-[#0B0C0E] hover:text-[#3A57FC] transition-colors"
             >
               MiniMax Coding Plan MCP
               <ExternalLink className="w-4 h-4" />
@@ -275,7 +275,7 @@ export default function MiniMaxIndonesiaPage() {
           <h2 className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-3">
             Mulai dengan MiniMax API
           </h2>
-          <p className="text-sm text-[#4B5563] max-w-2xl mx-auto">
+          <p className="text-sm text-[#525660] max-w-2xl mx-auto">
             Tiga langkah awal sebelum fitur AI masuk ke produksi.
           </p>
         </div>
@@ -289,11 +289,11 @@ export default function MiniMaxIndonesiaPage() {
               key={step.title}
               className="scope-entry"
             >
-              <div className="w-9 h-9 rounded-xl bg-[#EEF2FF] border border-[#DDE4FF] text-[#3A57FC] font-mono font-bold text-sm flex items-center justify-center mb-4">
+              <div className="w-9 h-9 rounded-xl bg-[#F1F5F9] border border-[#E5E7EB] text-[#0B0C0E] font-mono font-bold text-sm flex items-center justify-center mb-4">
                 {String(index + 1).padStart(2, '0')}
               </div>
               <h3 className="font-display font-semibold text-[#0B0C0E] mb-2">{step.title}</h3>
-              <p className="text-sm text-[#4B5563] leading-relaxed">{step.desc}</p>
+              <p className="text-sm text-[#525660] leading-relaxed">{step.desc}</p>
             </div>
           ))}
         </div>
@@ -313,7 +313,7 @@ export default function MiniMaxIndonesiaPage() {
             <h2 className="font-display text-xl md:text-2xl font-bold text-[#0B0C0E] tracking-tight mb-2">
               Rules yang bisa langsung kamu pakai
             </h2>
-            <p className="text-sm text-[#4B5563] leading-relaxed max-w-2xl">
+            <p className="text-sm text-[#525660] leading-relaxed max-w-2xl">
               Contoh rules dan workflow MiniMax M2 untuk Cursor ada di repo ini. Clone, sesuaikan dengan project kamu, lalu pakai.
             </p>
           </div>

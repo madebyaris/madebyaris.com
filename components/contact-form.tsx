@@ -18,7 +18,7 @@ import {
 } from '@/components/reui/alert'
 
 const fieldClass =
-  'flex w-full rounded-md border border-[#BAC1CE] bg-white px-4 py-3 text-base text-[#0B0C0E] placeholder:text-[#687183] transition-colors focus:border-[#3A57FC] focus:bg-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#3A57FC]/20 disabled:cursor-not-allowed disabled:opacity-50'
+  'flex w-full rounded-md border border-[#BAC1CE] bg-white px-4 py-3 text-base text-[#0B0C0E] placeholder:text-[#687183] transition-colors focus:border-[#0B0C0E] focus:bg-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0B0C0E]/20 disabled:cursor-not-allowed disabled:opacity-50'
 const labelClass =
   'block text-sm font-semibold text-[#151A27]'
 
@@ -84,7 +84,7 @@ export function ContactForm() {
               </option>
             ))}
           </select>
-          <ChevronDown className="pointer-events-none absolute right-3.5 top-1/2 -translate-y-1/2 h-4 w-4 text-[#6B7280]" />
+          <ChevronDown className="pointer-events-none absolute right-3.5 top-1/2 -translate-y-1/2 h-4 w-4 text-[#525660]" />
         </div>
       </div>
 
@@ -155,7 +155,7 @@ export function ContactForm() {
         <button
           type="submit"
           disabled={isPending}
-          className="inline-flex items-center justify-center gap-2 rounded-md bg-[#2944E0] hover:bg-[#142998] text-white font-bold px-6 py-3.5 text-sm transition-all hover:-translate-y-0.5 disabled:pointer-events-none disabled:opacity-50 cursor-pointer group"
+          className="inline-flex items-center justify-center gap-2 rounded-md bg-[#0B0C0E] hover:bg-[#FF8800] text-white hover:text-[#0B0C0E] font-bold px-6 py-3.5 text-sm transition-colors disabled:pointer-events-none disabled:opacity-50 cursor-pointer group"
         >
           {isPending ? (
             <>
@@ -170,7 +170,7 @@ export function ContactForm() {
           )}
         </button>
 
-        <p className="font-mono text-[11px] text-[#6B7280]">
+        <p className="font-mono text-[11px] text-[#525660]">
           No sales call required. Plain answer within 24h.
         </p>
       </div>

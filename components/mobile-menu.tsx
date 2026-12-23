@@ -48,17 +48,17 @@ export default function MobileMenu({
             animate={{ x: 0 }}
             exit={{ x: '100%' }}
             transition={{ type: 'spring', bounce: 0, duration: 0.35 }}
-            className="absolute inset-y-0 right-0 w-full max-w-sm bg-white border-l border-[#E5E7EB] flex flex-col justify-between p-6 overflow-y-auto"
+            className="absolute inset-y-0 right-0 w-full bg-[#FFFFFF] border-l border-[#E5E7EB] flex flex-col justify-between p-6 overflow-y-auto"
           >
             <div>
               <div className="flex items-center justify-between pb-6 mb-6 border-b border-[#E5E7EB]">
-                <span className="font-mono text-xs uppercase tracking-[0.14em] text-[#6B7280]">
+                <span className="font-mono text-xs uppercase tracking-[0.14em] text-[#525660]">
                   Navigation
                 </span>
                 <button
                   onClick={onClose}
                   aria-label="Close menu"
-                  className="p-2 rounded-lg border border-[#E5E7EB] bg-[#F8FAFC] hover:bg-[#EEF2FF] hover:border-[#3A57FC] transition-colors"
+                  className="p-2 rounded-lg border border-[#E5E7EB] bg-[#F8FAFC] hover:bg-[#F1F5F9] hover:border-[#0B0C0E] transition-colors"
                 >
                   <X className="h-5 w-5 text-[#0B0C0E]" />
                 </button>
@@ -70,7 +70,7 @@ export default function MobileMenu({
                   onClick={onClose}
                   className={cn(
                     'font-display text-2xl font-bold tracking-tight py-2 transition-colors hover:text-[#3A57FC]',
-                    pathname === '/' ? 'text-[#3A57FC]' : 'text-[#0B0C0E]',
+                    pathname === '/' ? 'text-[#3A57FC]' : 'text-[#525660]',
                   )}
                 >
                   Home
@@ -84,13 +84,13 @@ export default function MobileMenu({
                           onClick={() => toggleSubmenu(item.href)}
                           className={cn(
                             'font-display text-2xl font-bold tracking-tight py-2 transition-colors hover:text-[#3A57FC] flex items-center justify-between w-full text-left',
-                            pathname?.startsWith(item.href) ? 'text-[#3A57FC]' : 'text-[#0B0C0E]',
+                            pathname?.startsWith(item.href) ? 'text-[#3A57FC]' : 'text-[#525660]',
                           )}
                         >
                           <span>{item.label}</span>
                           <ChevronDown
                             className={cn(
-                              'w-5 h-5 transition-transform text-[#6B7280]',
+                              'w-5 h-5 transition-transform text-[#525660]',
                               expandedItems[item.href] && 'rotate-180',
                             )}
                           />
@@ -103,7 +103,7 @@ export default function MobileMenu({
                               animate={{ height: 'auto', opacity: 1 }}
                               exit={{ height: 0, opacity: 0 }}
                               transition={{ duration: 0.25 }}
-                              className="pl-4 border-l border-[#DDE4FF] ml-1 my-1 space-y-2 overflow-hidden"
+                              className="pl-4 border-l border-[#E5E7EB] ml-1 my-1 space-y-2 overflow-hidden"
                             >
                               {item.children.map((child) => (
                                 <Link
@@ -112,7 +112,7 @@ export default function MobileMenu({
                                   onClick={onClose}
                                   className={cn(
                                     'block py-1.5 text-base font-medium transition-colors hover:text-[#3A57FC]',
-                                    pathname === child.href ? 'text-[#3A57FC]' : 'text-[#4B5563]',
+                                    pathname === child.href ? 'text-[#0B0C0E]' : 'text-[#525660]',
                                   )}
                                 >
                                   {child.label}
@@ -128,7 +128,7 @@ export default function MobileMenu({
                         onClick={onClose}
                         className={cn(
                           'font-display text-2xl font-bold tracking-tight py-2 block transition-colors hover:text-[#3A57FC]',
-                          pathname === item.href ? 'text-[#3A57FC]' : 'text-[#0B0C0E]',
+                          pathname === item.href ? 'text-[#3A57FC]' : 'text-[#525660]',
                         )}
                       >
                         {item.label}
@@ -140,7 +140,7 @@ export default function MobileMenu({
             </div>
 
             <div className="pt-8 mt-8 border-t border-[#E5E7EB] space-y-3">
-              <p className="font-mono text-[11px] uppercase tracking-[0.12em] text-[#6B7280]">
+              <p className="font-mono text-[11px] uppercase tracking-[0.12em] text-[#525660]">
                 UTC+7 · EU / SG / ID
               </p>
               <Link

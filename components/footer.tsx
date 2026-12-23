@@ -46,88 +46,46 @@ const legalLinks = [
 
 export function Footer() {
   return (
-    <footer className="relative w-full bg-[#07080C] text-white overflow-hidden">
-      {/* Subtle Cobalt-to-Amber top architectural hairline */}
-      <div
-        aria-hidden="true"
-        className="h-[2px] w-full bg-gradient-to-r from-[#3A57FC]/20 via-[#3A57FC] to-[#FF8800]"
-      />
-      {/* Ambient top cobalt wash */}
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute inset-x-0 top-0 h-72 bg-[radial-gradient(55%_60%_at_20%_0%,rgba(58,87,252,0.16),transparent_70%)]"
-      />
-
-      <div className="relative z-10 max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10 py-16 md:py-20">
-        {/* Top Row: Brand Identity + Live Studio Telemetry Card */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 pb-12 mb-12 border-b border-white/10 items-start">
+    <footer className="relative w-full bg-[#0B0C0E] text-[#FFFFFF] overflow-hidden">
+      <div className="relative z-10 max-w-[1120px] mx-auto px-5 sm:px-6 lg:px-10 py-16 md:py-20">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 pb-12 mb-12 border-b border-white/10 items-start">
           <div className="lg:col-span-7 flex flex-col gap-4">
-            <span className="font-mono text-xs uppercase tracking-[0.16em] text-[#FFB866]">
-              Founder-Led AI Development Agency · Indonesia (UTC+7)
-            </span>
-            <div className="flex items-center gap-4">
-              <div className="relative h-12 w-12 md:h-14 md:w-14 rounded-xl bg-white overflow-hidden ring-1 ring-white/25 shrink-0 shadow-[0_10px_28px_rgba(0,0,0,0.45)]">
+            <div className="flex items-center gap-3">
+              <div className="relative h-9 w-9 overflow-hidden shrink-0">
                 <Image
                   src={logoMark}
                   alt="MadeByAris astronaut logo"
                   fill
-                  sizes="56px"
-                  className="object-contain p-1"
+                  sizes="36px"
+                  className="object-contain"
                 />
               </div>
-              <div>
-                <h2 className="font-display text-3xl sm:text-4xl lg:text-[2.75rem] font-bold tracking-tighter text-white leading-none">
-                  madebyaris
-                </h2>
-                <p className="font-mono text-xs uppercase tracking-[0.14em] text-[#93A8FF] mt-1">
-                  Production AI · Full-Stack · GEO &amp; SEO
-                </p>
-              </div>
+              <p className="font-display text-2xl font-medium tracking-tight">madebyaris</p>
             </div>
-            <p className="text-sm sm:text-base text-zinc-400 max-w-xl leading-relaxed">
+            <p className="text-sm sm:text-base text-[#CBD5E1] max-w-xl leading-relaxed">
               Owned and led by Aris Setiawan, partnering with European, UK, Singaporean, and Indonesian teams on custom AI agents, full-stack products, and AI search engineering.
             </p>
           </div>
 
-          {/* Sleek Dark Glass Live Studio Clock & Availability Card */}
           <div className="lg:col-span-5 lg:justify-self-end w-full lg:max-w-sm">
-            <div className="rounded-2xl border border-white/10 bg-white/[0.03] p-5 sm:p-6 flex flex-col gap-4">
-              <div className="flex items-center justify-between gap-3">
-                <span className="inline-flex items-center gap-2 rounded-full border border-emerald-400/25 bg-emerald-400/10 px-3 py-1 font-mono text-xs text-emerald-300">
-                  <span className="h-2 w-2 rounded-full bg-emerald-400 animate-pulse" />
-                  Available for new builds
-                </span>
-                <span className="font-mono text-xs uppercase tracking-[0.12em] text-zinc-400">
-                  EU · UK · SG · ID
-                </span>
-              </div>
-
-              <div className="pt-3 border-t border-white/10 flex items-end justify-between gap-4">
-                <div>
-                  <p className="font-mono text-xs uppercase tracking-[0.14em] text-zinc-400 mb-1.5">
-                    Studio local time · WIB (UTC+7)
-                  </p>
-                  <LiveClock className="text-2xl sm:text-3xl text-white" />
-                </div>
-                <span className="font-mono text-xs text-[#FFB866] pb-0.5">
-                  24h reply
-                </span>
-              </div>
-            </div>
+            <p className="font-mono text-[11px] uppercase tracking-[0.16em] text-[#CBD5E1] mb-2">
+              Studio local time · WIB (UTC+7)
+            </p>
+            <LiveClock className="text-2xl sm:text-3xl text-[#FFFFFF]" />
+            <p className="mt-3 text-sm text-[#CBD5E1]">Available for new builds. Reply within 24 hours.</p>
           </div>
         </div>
 
-        {/* Link Grid */}
         <div className="grid grid-cols-2 lg:grid-cols-12 gap-x-8 gap-y-10 pb-12">
           <div className="lg:col-span-2 flex flex-col gap-2.5">
-            <h3 className="font-mono text-xs font-semibold text-[#93A8FF] uppercase tracking-[0.14em] mb-1">
-              Navigation
-            </h3>
+            <h2 className="font-mono text-[11px] font-medium text-[#CBD5E1] uppercase tracking-[0.16em] mb-1">
+              Pages
+            </h2>
             {navigationLinks.map((link) => (
               <Link
                 key={link.name}
                 href={link.href}
-                className="text-sm text-zinc-300 hover:text-white transition-colors w-fit"
+                className="text-sm text-[#E8E1D4] hover:text-white transition-colors w-fit"
               >
                 {link.name}
               </Link>
@@ -135,15 +93,15 @@ export function Footer() {
           </div>
 
           <div className="lg:col-span-4 flex flex-col gap-2.5">
-            <h3 className="font-mono text-xs font-semibold text-[#93A8FF] uppercase tracking-[0.14em] mb-1">
+            <h2 className="font-mono text-[11px] font-medium text-[#CBD5E1] uppercase tracking-[0.16em] mb-1">
               Services
-            </h3>
+            </h2>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-2.5">
               {serviceLinks.map((link) => (
                 <Link
                   key={link.name}
                   href={link.href}
-                  className="text-sm text-zinc-300 hover:text-white transition-colors w-fit"
+                  className="text-sm text-[#E8E1D4] hover:text-white transition-colors w-fit"
                 >
                   {link.name}
                 </Link>
@@ -152,49 +110,42 @@ export function Footer() {
           </div>
 
           <div className="lg:col-span-2 flex flex-col gap-2.5">
-            <h3 className="font-mono text-xs font-semibold text-[#93A8FF] uppercase tracking-[0.14em] mb-1">
+            <h2 className="font-mono text-[11px] font-medium text-[#CBD5E1] uppercase tracking-[0.16em] mb-1">
               Profiles
-            </h3>
+            </h2>
             {socialLinks.map((link) => (
               <a
                 key={link.name}
                 href={link.href}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-sm text-zinc-300 hover:text-white transition-colors inline-flex items-center gap-1.5 group w-fit"
+                className="text-sm text-[#E8E1D4] hover:text-white transition-colors inline-flex items-center gap-1.5 w-fit"
               >
                 <span>{link.name}</span>
-                <ArrowUpRight className="w-3.5 h-3.5 text-zinc-500 group-hover:text-[#FF8800] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all" />
+                <ArrowUpRight className="w-3.5 h-3.5 text-[#CBD5E1]" />
               </a>
             ))}
           </div>
 
           <div className="col-span-2 lg:col-span-4">
-            <div className="rounded-2xl border border-white/10 bg-white/[0.03] p-6 flex flex-col gap-4 h-full justify-between">
-              <div>
-                <h3 className="font-mono text-xs font-semibold text-[#FFB866] uppercase tracking-[0.14em] mb-2">
-                  Start a conversation
-                </h3>
-                <p className="text-sm text-zinc-300 leading-relaxed">
-                  Send a URL, a stalled AI pilot, or your team setup. Aris reads every message directly and replies within 24 hours.
-                </p>
-              </div>
-              <div className="flex flex-wrap items-center gap-3 pt-1">
-                <Link
-                  href={contactHref('ai-implementation')}
-                  className="inline-flex items-center justify-center gap-2 rounded-md bg-[#FF8800] hover:bg-[#E67600] text-white px-5 py-2.5 text-sm font-bold transition-all hover:-translate-y-0.5 shadow-lg shadow-black/25 group"
-                >
-                  <span>Book a scoping call</span>
-                  <ArrowUpRight className="w-4 h-4 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
-                </Link>
-              </div>
-            </div>
+            <h2 className="font-mono text-[11px] font-medium text-[#CBD5E1] uppercase tracking-[0.16em] mb-3">
+              Start a conversation
+            </h2>
+            <p className="text-sm text-[#E8E1D4] leading-relaxed mb-5">
+              Send a URL, a stalled AI pilot, or your team setup. Aris reads every message directly and replies within 24 hours.
+            </p>
+            <Link
+              href={contactHref('ai-implementation')}
+              className="btn-primary inline-flex items-center justify-center gap-2 rounded-md px-5 py-2.5 text-sm font-semibold"
+            >
+              <span>Book a scoping call</span>
+              <ArrowUpRight className="w-4 h-4" />
+            </Link>
           </div>
         </div>
 
-        {/* Bottom Copyright Bar */}
         <div className="pt-8 border-t border-white/10 flex flex-col sm:flex-row justify-between items-center gap-4">
-          <p className="font-mono text-xs text-zinc-400">
+          <p className="font-mono text-xs text-[#CBD5E1]">
             &copy; {new Date().getFullYear()} MadeByAris · Aris Setiawan · Sidoarjo, Indonesia
           </p>
           <nav
@@ -205,7 +156,7 @@ export function Footer() {
               <Link
                 key={link.name}
                 href={link.href}
-                className="font-mono text-xs text-zinc-400 hover:text-white transition-colors"
+                className="font-mono text-xs text-[#CBD5E1] hover:text-white transition-colors"
               >
                 {link.name}
               </Link>

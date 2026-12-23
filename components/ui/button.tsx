@@ -19,14 +19,14 @@ const buttonVariants = cva(
         ghost: 
           "hover:bg-zinc-100 hover:text-zinc-900 text-zinc-600",
         link: 
-          "text-[#3A57FC] underline-offset-4 hover:underline",
+          "text-[#0B0C0E] underline-offset-4 hover:underline",
         primary:
-          "bg-[#FF8800] text-white font-semibold hover:bg-[#E67600] shadow-[0_8px_20px_-6px_rgba(255,136,0,0.45)] hover:-translate-y-0.5 transition-all",
+          "bg-[#FF8800] text-[#0B0C0E] font-semibold hover:bg-[#E67600] transition-colors",
         "glass":
           "bg-white/50 backdrop-blur-sm border border-white/60 text-zinc-700 shadow-[0px_2px_3px_-1px_rgba(0,0,0,0.1),0px_1px_0px_0px_rgba(25,28,33,0.02),0px_0px_0px_1px_rgba(25,28,33,0.08)] hover:bg-white/70",
         // Legacy WordPress VIP variants (kept for compatibility)
         "wp-primary": 
-          "bg-[#FF8800] text-white shadow-sm hover:bg-[#E67600] hover:-translate-y-0.5 transition-all duration-200",
+          "bg-[#FF8800] text-[#0B0C0E] shadow-sm hover:bg-[#E67600] transition-colors duration-200",
         "wp-secondary":
           "bg-transparent text-zinc-900 border-2 border-zinc-900 hover:bg-zinc-900 hover:text-white hover:-translate-y-0.5 transition-all duration-200",
         "wp-outline":

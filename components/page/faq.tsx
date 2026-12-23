@@ -18,24 +18,24 @@ export function Faq({
   subtitle,
 }: FaqProps) {
   const accordion = (
-    <div className="border-t-2 border-[#111830] divide-y divide-[#CED4E0] border-b border-b-[#CED4E0]">
+    <div className="border-t border-[#0B0C0E] divide-y divide-[#E5E7EB] border-b border-[#E5E7EB]">
       {faqs.map((faq, index) => (
         <details
           key={faq.question}
           className="faq-item py-5 md:py-6"
         >
-          <summary className="cursor-pointer list-none sm:text-lg font-semibold hover:text-[#2944E0] text-[#0B0C0E] flex items-center justify-between gap-4">
+          <summary className="cursor-pointer list-none text-base sm:text-lg font-medium hover:text-[#3A57FC] text-[#0B0C0E] flex items-center justify-between gap-4">
             <span className="flex items-baseline gap-3">
-              <span className="font-mono text-xs font-bold text-[#3A57FC]">
+              <span className="font-mono text-xs text-[#525660] tabular-nums">
                 {String(index + 1).padStart(2, '0')}
               </span>
               <span>{faq.question}</span>
             </span>
-            <span aria-hidden="true" className="faq-toggle text-[#3A57FC] transition-transform duration-200 text-xl leading-none shrink-0">
+            <span aria-hidden="true" className="faq-toggle text-[#0B0C0E] text-xl leading-none shrink-0 transition-transform duration-200">
               +
             </span>
           </summary>
-          <div className="mt-4 pl-7 max-w-prose text-base text-[#4B5563] leading-relaxed">
+          <div className="mt-4 pl-7 max-w-prose text-base text-[#525660] leading-relaxed">
             {faq.answer}
           </div>
         </details>
@@ -47,15 +47,14 @@ export function Faq({
     return (
       <section className={`${className} max-w-3xl mx-auto`} aria-labelledby={id}>
         <div className="mb-8">
-          <span className="section-index block mb-2">FAQ</span>
           <h2
             id={id}
-            className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight"
+            className="font-display text-2xl md:text-3xl font-medium text-[#0B0C0E] tracking-[-0.03em]"
           >
             {title}
           </h2>
           {subtitle && (
-            <p className="mt-2 text-sm sm:text-base text-[#4B5563] leading-relaxed">
+            <p className="mt-2 text-sm sm:text-base text-[#525660] leading-relaxed">
               {subtitle}
             </p>
           )}
@@ -69,15 +68,14 @@ export function Faq({
     <section className={className} aria-labelledby={id}>
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
         <div className="lg:col-span-4 lg:sticky lg:top-24">
-          <span className="section-index block mb-2">FAQ</span>
           <h2
             id={id}
-            className="font-display text-2xl sm:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-3"
+            className="font-display text-2xl sm:text-3xl font-medium text-[#0B0C0E] tracking-[-0.03em] mb-3"
           >
             {title}
           </h2>
           {subtitle && (
-            <p className="text-sm sm:text-base text-[#4B5563] leading-relaxed">
+            <p className="text-sm sm:text-base text-[#525660] leading-relaxed">
               {subtitle}
             </p>
           )}

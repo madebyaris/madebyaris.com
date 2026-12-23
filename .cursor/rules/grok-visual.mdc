@@ -1,0 +1,39 @@
+---
+description: Read this before calling any UI, page, component, email, slide, chart, or generated image done. Screenshot the rendered result, at wide and phone widths when the layout changes, then describe it, check it, fix it, and capture again. Skip for logic-only changes.
+alwaysApply: false
+---
+
+# Visual review
+
+Run this on anything that the audience sees rendered. Match the effort to the change. For a one-line style fix, one capture of that element is enough.
+
+## Capture
+
+- Render the real result. Take a screenshot with the browser or screenshot tool that the session has.
+- When the layout is responsive, capture a wide view and a phone-width view.
+- Capture the states that your change affects: empty, loading, long content, error, success, open, and focus.
+- If you cannot render it, finish the work. Then say that it was not reviewed visually. Do not claim a visual review that you did not do.
+
+## Analyze the image
+
+Describe what is in the image before you judge it. Judge the pixels, not what the code meant to do.
+
+1. First glance. What does the eye land on first? Is it the one thing that the audience should do?
+2. Reading order. Name what is read first, second, and third.
+3. Squint. Blur the image or view it in grayscale. The hierarchy should hold without color.
+4. Breakage. Clipped or overflowing text, overlap, bad wraps, broken images, horizontal scroll, layout that shifts on hover, loading, or long content.
+5. Grouping. Related things sit closer together than unrelated things.
+6. Consistency. The same element has the same size, color, and spacing everywhere.
+7. Numbers. Text size, line length, contrast, and target size meet the values in `grok-design`.
+8. Reference. If you used one, put both images side by side. Name the largest difference in density or hierarchy, and decide if you meant it.
+
+A screenshot does not show motion. If something moves, also run the checks in `grok-feel`.
+
+## Loop
+
+Name each issue by where it is in the image and the fix. Fix, capture again, and compare. Stop after three rounds and report what is left.
+
+```
+Bad: Looks good. (Judged from reading the code.)
+Good: Phone width: the primary button wraps under the heading and falls below the fold. Moved it above the details. The second capture shows it in the first view.
+```
