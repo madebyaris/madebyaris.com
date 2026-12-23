@@ -39,7 +39,7 @@ export function ArticleIndex({ posts, heading: Heading = 'h2' }: {
                 <p className="text-sm font-medium text-[#1A1814] mb-3">
                   {[isIndonesianSlug(post.slug) ? 'Bahasa Indonesia' : 'English', ...topics.slice(0, 2)].join(' · ')}
                 </p>
-                <Heading className={`flex justify-between gap-4 font-bold tracking-tight text-balance leading-tight group-hover:text-[#1A1814] [overflow-wrap:anywhere] ${
+                <Heading className={`flex justify-between gap-4 font-bold tracking-tight text-balance leading-tight group-hover:text-[#C2410C] [overflow-wrap:anywhere] ${
                   lead ? 'text-3xl lg:text-4xl' : 'text-2xl'
                 }`}>
                   {plain(post.title.rendered)}

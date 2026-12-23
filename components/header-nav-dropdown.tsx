@@ -324,7 +324,7 @@ export function HeaderNavDropdown({
                                             : 'text-[15px] font-semibold',
                                           itemActive
                                             ? 'text-[#1A1814]'
-                                            : 'text-[#1A1814] group-hover:text-[#1A1814]',
+                                            : 'text-[#1A1814] group-hover:text-[#C2410C]',
                                         )}
                                       >
                                         {item.label}

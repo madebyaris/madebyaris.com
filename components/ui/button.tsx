@@ -21,7 +21,7 @@ const buttonVariants = cva(
         link: 
           "text-[#1A1814] underline-offset-4 hover:underline",
         primary:
-          "bg-[#C2410C] text-white font-semibold hover:bg-[#9A3412] shadow-[0_8px_20px_-6px_rgba(255,136,0,0.45)] hover:-translate-y-0.5 transition-all",
+          "bg-[#C2410C] text-white font-semibold hover:bg-[#9A3412] shadow-[0_8px_20px_-6px_rgba(194,65,12,0.35)] hover:-translate-y-0.5 transition-all",
         "glass":
           "bg-white/50 backdrop-blur-sm border border-white/60 text-zinc-700 shadow-[0px_2px_3px_-1px_rgba(0,0,0,0.1),0px_1px_0px_0px_rgba(25,28,33,0.02),0px_0px_0px_1px_rgba(25,28,33,0.08)] hover:bg-white/70",
         // Legacy WordPress VIP variants (kept for compatibility)

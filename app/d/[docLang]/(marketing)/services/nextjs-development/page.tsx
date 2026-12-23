@@ -380,7 +380,7 @@ export default function NextjsDevelopmentPage() {
         </div>
 
         <div className="mt-6 rounded-2xl bg-[#1A1814] text-white border border-white/10 p-6 md:p-8 shadow-[0_24px_60px_-24px_rgba(11,12,14,0.45)]">
-          <p className="font-mono text-xs uppercase tracking-[0.14em] text-[#C45C12] text-center mb-5">
+          <p className="font-mono text-xs uppercase tracking-[0.14em] text-[#FFB866] text-center mb-5">
             Stack I use most
           </p>
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-3">
@@ -420,12 +420,12 @@ export default function NextjsDevelopmentPage() {
                   <service.icon className="w-5 h-5" />
                 </div>
                 <div className="flex-1">
-                  <h3 className="font-display text-lg font-bold text-[#1A1814] mb-1 group-hover:text-[#1A1814] transition-colors">
+                  <h3 className="font-display text-lg font-bold text-[#1A1814] mb-1 group-hover:text-[#C2410C] transition-colors">
                     {service.title}
                   </h3>
                   <p className="text-sm text-[#5C574E] leading-relaxed">{service.description}</p>
                 </div>
-                <ArrowUpRight className="w-5 h-5 text-[#64748B] group-hover:text-[#1A1814] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all shrink-0" />
+                <ArrowUpRight className="w-5 h-5 text-[#64748B] group-hover:text-[#C2410C] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all shrink-0" />
               </div>
             </Link>
           ))}

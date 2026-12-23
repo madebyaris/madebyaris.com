@@ -51,7 +51,7 @@ export function EnhancedCard({
               </div>
             )}
             {title && (
-              <h3 className="text-lg md:text-xl font-semibold text-[#1A1814] mb-2 tracking-tight group-hover:text-[#1A1814] transition-colors">
+              <h3 className="text-lg md:text-xl font-semibold text-[#1A1814] mb-2 tracking-tight group-hover:text-[#C2410C] transition-colors">
                 {title}
               </h3>
             )}

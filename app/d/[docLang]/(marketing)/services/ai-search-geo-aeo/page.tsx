@@ -48,7 +48,7 @@ export const metadata: Metadata = buildPageMetadata({
 })
 
 const linkClass =
-  'text-[#1A1814] font-medium underline decoration-[#1A1814]/35 underline-offset-4 hover:text-[#1A1814] hover:decoration-[#1A1814] transition-colors'
+  'text-[#1A1814] font-medium underline decoration-[#1A1814]/35 underline-offset-4 hover:text-[#C2410C] hover:decoration-[#C2410C] transition-colors'
 
 const pillars = [
   {
@@ -390,7 +390,7 @@ export default function AiSearchGeoAeoPage() {
             {snapshotIncludes.map((item, idx) => (
               <div
                 key={item.title}
-                className="rounded-2xl border border-white/12 bg-white/[0.04] hover:border-[#1A1814]/70 p-6 md:p-7 transition-all"
+                className="rounded-2xl border border-white/12 bg-white/[0.04] hover:border-[#FFB866]/70 p-6 md:p-7 transition-all"
               >
                 <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-[#FFB866] block mb-2.5">
                   {String(idx + 1).padStart(2, '0')}

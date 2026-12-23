@@ -49,7 +49,7 @@ export const metadata: Metadata = buildPageMetadata({
 })
 
 const linkClass =
-  'text-[#1A1814] font-medium underline decoration-[#1A1814]/35 underline-offset-4 hover:text-[#1A1814] hover:decoration-[#1A1814] transition-colors'
+  'text-[#1A1814] font-medium underline decoration-[#1A1814]/35 underline-offset-4 hover:text-[#C2410C] hover:decoration-[#C2410C] transition-colors'
 
 const stallReasons = [
   {
@@ -338,7 +338,7 @@ export default function AiImplementationPage() {
                 </h3>
                 <div className="space-y-4 mt-auto">
                   <div>
-                    <p className="font-mono text-[11px] uppercase tracking-[0.12em] text-[#C45C12] mb-1.5">
+                    <p className="font-mono text-[11px] uppercase tracking-[0.12em] text-[#FFB866] mb-1.5">
                       The problem
                     </p>
                     <p className="text-sm text-zinc-300 leading-relaxed">{item.problem}</p>
@@ -426,7 +426,7 @@ export default function AiImplementationPage() {
                 {item.href && item.cta && (
                   <Link
                     href={item.href}
-                    className="group inline-flex items-center gap-1.5 text-sm font-semibold text-[#1A1814] hover:text-[#1A1814] transition-colors mt-auto pt-4 border-t border-[#DDD6C8]"
+                    className="group inline-flex items-center gap-1.5 text-sm font-semibold text-[#1A1814] hover:text-[#C2410C] transition-colors mt-auto pt-4 border-t border-[#DDD6C8]"
                   >
                     <span>{item.cta}</span>
                     <ArrowRight className="w-4 h-4 group-hover:translate-x-0.5 transition-transform" />

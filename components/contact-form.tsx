@@ -155,7 +155,7 @@ export function ContactForm() {
         <button
           type="submit"
           disabled={isPending}
-          className="inline-flex items-center justify-center gap-2 rounded-md bg-[#1A1814] hover:bg-[#142998] text-white font-bold px-6 py-3.5 text-sm transition-all hover:-translate-y-0.5 disabled:pointer-events-none disabled:opacity-50 cursor-pointer group"
+          className="inline-flex items-center justify-center gap-2 rounded-md bg-[#1A1814] hover:bg-[#C2410C] text-white font-bold px-6 py-3.5 text-sm transition-all hover:-translate-y-0.5 disabled:pointer-events-none disabled:opacity-50 cursor-pointer group"
         >
           {isPending ? (
             <>

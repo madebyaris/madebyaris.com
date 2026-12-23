@@ -34,7 +34,7 @@ Warm paper, ink type, one burnt-orange action color. Pages are left-aligned, wit
 ## Buttons
 
 - Primary: `.btn-primary`, burnt orange, white text, press scale `0.97`.
-- Secondary: `.btn-secondary`, paper fill, ink border.
+- Secondary: `.btn-secondary`, raised paper fill `#FBF8F2`, hairline border `#DDD6C8`.
 - Labels name the next step.
 
 ## Shared components
@@ -48,4 +48,4 @@ Warm paper, ink type, one burnt-orange action color. Pages are left-aligned, wit
 
 ## Motion
 
-Enter and exit use `cubic-bezier(0.23, 1, 0.32, 1)`. Hover is a short color change. Reduced motion keeps opacity and color, and drops movement and press scale.
+CSS transitions use `--ease-out` (`cubic-bezier(0.23, 1, 0.32, 1)`). Shared Framer Motion reveals currently render content immediately, without an opacity fade. Hover is a short color change. Reduced motion keeps opacity and color, and drops movement and press scale.

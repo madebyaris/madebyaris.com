@@ -367,7 +367,7 @@ export function GeoDiagnosticShowcase() {
               <div>
                 <div className="flex items-start justify-between gap-3 mb-4">
                   <div>
-                    <p className="font-mono text-[10.5px] uppercase tracking-[0.14em] text-[#C45C12]">
+                    <p className="font-mono text-[10.5px] uppercase tracking-[0.14em] text-[#FFB866]">
                       AI Citation Share
                     </p>
                     <div className="flex items-baseline gap-2.5 mt-1">
@@ -379,7 +379,7 @@ export function GeoDiagnosticShowcase() {
                       </span>
                     </div>
                   </div>
-                  <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-[#1A1814]/20 border border-[#1A1814]/40 text-[#C45C12]">
+                  <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-[#1A1814]/20 border border-[#1A1814]/40 text-[#FFB866]">
                     <Sparkles className="w-4 h-4" />
                   </div>
                 </div>
@@ -466,7 +466,7 @@ export function GeoDiagnosticShowcase() {
               </div>
 
               <div className="rounded-lg border border-[#1A1814]/40 bg-[#1A1814]/12 px-3.5 py-2.5">
-                <p className="font-mono text-[10px] uppercase tracking-[0.12em] text-[#C45C12] mb-1">
+                <p className="font-mono text-[10px] uppercase tracking-[0.12em] text-[#FFB866] mb-1">
                   Primary Cited Source [1]
                 </p>
                 <p className="font-mono text-xs text-white truncate flex items-center gap-1.5">
@@ -480,7 +480,7 @@ export function GeoDiagnosticShowcase() {
             <div className="lg:col-span-3 rounded-xl border border-white/10 bg-white/[0.035] p-5 flex flex-col justify-between">
               <div>
                 <div className="flex items-center justify-between gap-2 mb-4">
-                  <p className="font-mono text-[10.5px] uppercase tracking-[0.14em] text-[#C45C12] flex items-center gap-1.5">
+                  <p className="font-mono text-[10.5px] uppercase tracking-[0.14em] text-[#FFB866] flex items-center gap-1.5">
                     <FileCode2 className="w-3.5 h-3.5" />
                     Code Signals
                   </p>
@@ -503,7 +503,7 @@ export function GeoDiagnosticShowcase() {
                       </div>
                       <div className="flex items-center justify-between gap-2 pl-5 font-mono text-[10px]">
                         <span className="text-zinc-400 truncate">{sig.detail}</span>
-                        <span className="text-[#C45C12] font-semibold shrink-0">{sig.status}</span>
+                        <span className="text-[#FFB866] font-semibold shrink-0">{sig.status}</span>
                       </div>
                     </li>
                   ))}

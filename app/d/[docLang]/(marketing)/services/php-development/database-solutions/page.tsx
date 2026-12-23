@@ -149,7 +149,7 @@ const structuredData = buildPageGraph({
   },
 })
 
-const linkClass = 'text-[#1A1814] underline decoration-[#1A1814]/35 underline-offset-4 hover:text-[#1A1814] hover:decoration-[#1A1814] transition-colors'
+const linkClass = 'text-[#1A1814] underline decoration-[#1A1814]/35 underline-offset-4 hover:text-[#C2410C] hover:decoration-[#C2410C] transition-colors'
 
 export default function DatabaseSolutionsPage() {
   return (

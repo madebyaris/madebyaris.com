@@ -81,7 +81,7 @@ const structuredData = buildPageGraph({
   ],
 })
 
-const linkClass = 'text-[#1A1814] underline decoration-[#1A1814]/35 underline-offset-4 hover:text-[#1A1814] hover:decoration-[#1A1814] transition-colors'
+const linkClass = 'text-[#1A1814] underline decoration-[#1A1814]/35 underline-offset-4 hover:text-[#C2410C] hover:decoration-[#C2410C] transition-colors'
 
 export default function MiniMaxIndonesiaPage() {
   return (
@@ -249,7 +249,7 @@ export default function MiniMaxIndonesiaPage() {
               href="https://platform.minimax.io/docs/api-reference/text-ai-coding-refer"
               target="_blank"
               rel="noreferrer"
-              className="inline-flex items-center gap-2 text-sm font-semibold text-[#1A1814] hover:text-[#1A1814] transition-colors"
+              className="inline-flex items-center gap-2 text-sm font-semibold text-[#1A1814] hover:text-[#C2410C] transition-colors"
             >
               Dokumentasi MiniMax Coding
               <ExternalLink className="w-4 h-4" />
@@ -258,7 +258,7 @@ export default function MiniMaxIndonesiaPage() {
               href="https://mcp.aibase.com/server/1568219637458673776"
               target="_blank"
               rel="noreferrer"
-              className="inline-flex items-center gap-2 text-sm font-semibold text-[#1A1814] hover:text-[#1A1814] transition-colors"
+              className="inline-flex items-center gap-2 text-sm font-semibold text-[#1A1814] hover:text-[#C2410C] transition-colors"
             >
               MiniMax Coding Plan MCP
               <ExternalLink className="w-4 h-4" />

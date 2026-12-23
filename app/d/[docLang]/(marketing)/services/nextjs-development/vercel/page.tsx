@@ -145,7 +145,7 @@ const structuredData = buildPageGraph({
 })
 
 const darkLinkClass =
-  'text-[#C45C12] underline decoration-[#C45C12]/40 underline-offset-4 hover:text-[#FFB866] hover:decoration-[#FFB866] transition-colors font-medium'
+  'text-[#FFB866] underline decoration-[#FFB866]/40 underline-offset-4 hover:text-white hover:decoration-white transition-colors font-medium'
 
 export default function VercelDeploymentPage() {
   return (

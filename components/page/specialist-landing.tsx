@@ -152,7 +152,7 @@ export function SpecialistLanding(props: SpecialistLandingProps) {
             </h2>
           </div>
           <div className="lg:col-span-8 border-t-2 border-[#161410]">
-            <ul className="divide-y divide-[#CED4E0]">
+            <ul className="divide-y divide-[#DDD6C8]">
               {props.signs.map((item) => (
                 <li
                   key={item}
@@ -226,7 +226,7 @@ export function SpecialistLanding(props: SpecialistLandingProps) {
           >
             {props.proof.title}
           </h2>
-          <div className="text-zinc-300 leading-relaxed max-w-3xl [&_a]:text-[#C45C12] [&_a]:underline [&_strong]:text-white">
+          <div className="text-zinc-300 leading-relaxed max-w-3xl [&_a]:text-[#FFB866] [&_a]:underline [&_a:hover]:text-white [&_strong]:text-white">
             {props.proof.body}
           </div>
         </section>

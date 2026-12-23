@@ -260,7 +260,7 @@ const relatedPages = [
   },
 ]
 
-const linkClass = 'text-[#1A1814] underline decoration-[#1A1814]/35 underline-offset-4 hover:text-[#1A1814] hover:decoration-[#1A1814] transition-colors'
+const linkClass = 'text-[#1A1814] underline decoration-[#1A1814]/35 underline-offset-4 hover:text-[#C2410C] hover:decoration-[#C2410C] transition-colors'
 
 const faqs: FaqItem[] = [
   {
@@ -616,9 +616,9 @@ export default function JasaWordPressPage() {
               href={item.href}
               className="block scope-entry group"
             >
-              <span className="font-display font-semibold text-[#1A1814] group-hover:text-[#1A1814] transition-colors mb-1.5 flex items-center justify-between gap-3">
+              <span className="font-display font-semibold text-[#1A1814] group-hover:text-[#C2410C] transition-colors mb-1.5 flex items-center justify-between gap-3">
                 {item.title}
-                <ArrowRight className="w-4 h-4 text-[#9CA3AF] group-hover:text-[#1A1814] group-hover:translate-x-0.5 transition-all shrink-0" />
+                <ArrowRight className="w-4 h-4 text-[#9CA3AF] group-hover:text-[#C2410C] group-hover:translate-x-0.5 transition-all shrink-0" />
               </span>
               <span className="block text-sm text-[#5C574E] leading-relaxed">{item.description}</span>
             </Link>
@@ -633,9 +633,9 @@ export default function JasaWordPressPage() {
               href={item.href}
               className="block scope-entry group"
             >
-              <span className="font-display font-semibold text-[#1A1814] group-hover:text-[#1A1814] transition-colors mb-1.5 flex items-center justify-between gap-3">
+              <span className="font-display font-semibold text-[#1A1814] group-hover:text-[#C2410C] transition-colors mb-1.5 flex items-center justify-between gap-3">
                 {item.title}
-                <ArrowRight className="w-4 h-4 text-[#9CA3AF] group-hover:text-[#1A1814] group-hover:translate-x-0.5 transition-all shrink-0" />
+                <ArrowRight className="w-4 h-4 text-[#9CA3AF] group-hover:text-[#C2410C] group-hover:translate-x-0.5 transition-all shrink-0" />
               </span>
               <span className="block text-sm text-[#5C574E] leading-relaxed">{item.description}</span>
             </Link>

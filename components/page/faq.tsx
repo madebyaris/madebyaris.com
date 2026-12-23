@@ -31,7 +31,7 @@ export function Faq({
               </span>
               <span>{faq.question}</span>
             </span>
-            <span aria-hidden="true" className="faq-toggle text-[#1A1814] text-xl leading-none shrink-0">
+            <span aria-hidden="true" className="faq-toggle text-[#1A1814] text-xl leading-none shrink-0 transition-transform duration-200">
               +
             </span>
           </summary>

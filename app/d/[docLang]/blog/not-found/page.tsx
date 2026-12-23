@@ -129,7 +129,7 @@ export default async function BlogNotFoundPage() {
                     </div>
                     <div className="min-w-0 flex-1">
                       <span
-                        className="font-display font-bold text-[#1A1814] group-hover:text-[#1A1814] transition-colors line-clamp-2 leading-snug"
+                        className="font-display font-bold text-[#1A1814] group-hover:text-[#C2410C] transition-colors line-clamp-2 leading-snug"
                         dangerouslySetInnerHTML={{ __html: post.title.rendered }}
                       />
                       <span className="mt-1 block font-mono text-[11px] text-[#6B7280]">

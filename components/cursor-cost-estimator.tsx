@@ -71,7 +71,7 @@ export function CursorCostEstimator() {
         </div>
 
         <div className="rounded-2xl bg-[#1A1814] border border-white/10 p-6 text-white" aria-live="polite">
-          <p className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-[#C45C12] mb-2">Suggested plan</p>
+          <p className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-[#FFB866] mb-2">Suggested plan</p>
           <p className="font-display text-2xl font-bold tracking-tight mb-1">
             {plan.name} <span className="text-white/60 text-base font-normal">{usd.format(plan.monthlyUsd)} per person a month</span>
           </p>

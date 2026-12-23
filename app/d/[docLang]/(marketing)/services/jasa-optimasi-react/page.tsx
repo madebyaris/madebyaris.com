@@ -25,7 +25,7 @@ export const metadata: Metadata = buildPageMetadata({
   ],
 })
 
-const linkClass = 'underline decoration-[#CBD5E1] underline-offset-4 hover:text-[#1A1814] transition-colors'
+const linkClass = 'underline decoration-[#CBD5E1] underline-offset-4 hover:text-[#C2410C] transition-colors'
 
 const faqs: FaqItem[] = [
   {

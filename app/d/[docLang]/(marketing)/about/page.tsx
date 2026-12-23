@@ -382,15 +382,15 @@ export default function AboutPage() {
               {/* Quick Info Rail */}
               <div className="flex flex-wrap gap-x-5 gap-y-2.5 mb-8 py-3.5 border-y border-[#DDD6C8] font-mono text-xs text-[#5C574E]">
                 <div className="flex items-center gap-2">
-                  <MapPin className="w-3.5 h-3.5 text-[#FFB866]" />
+                  <MapPin className="w-3.5 h-3.5 text-[#C2410C]" />
                   <span>Indonesia (UTC+7) · EU morning overlap</span>
                 </div>
                 <div className="flex items-center gap-2">
-                  <Calendar className="w-3.5 h-3.5 text-[#FFB866]" />
+                  <Calendar className="w-3.5 h-3.5 text-[#C2410C]" />
                   <span>13+ years shipping</span>
                 </div>
                 <div className="flex items-center gap-2">
-                  <MessageSquare className="w-3.5 h-3.5 text-[#FFB866]" />
+                  <MessageSquare className="w-3.5 h-3.5 text-[#C2410C]" />
                   <span>English and Indonesian</span>
                 </div>
               </div>
@@ -599,7 +599,7 @@ export default function AboutPage() {
                 id="about-process"
                 className="font-display text-3xl md:text-4xl font-bold text-white tracking-tight mb-3"
               >
-                How I <span className="text-[#C45C12]">work</span>
+                How I <span className="text-[#FFB866]">work</span>
               </h2>
               <p className="text-base text-zinc-300 leading-relaxed">
                 The same four steps whether I build for you or coach your team. If something isn&apos;t

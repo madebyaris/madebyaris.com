@@ -280,7 +280,7 @@ export default function ServicesPage() {
                     {service.title}
                   </h3>
                   <p className="col-span-2 md:col-span-1 text-[#41495B]">{service.description}</p>
-                  <ArrowUpRight aria-hidden="true" className="col-start-2 row-start-1 md:col-start-3 size-6 group-hover:text-[#1A1814]" />
+                  <ArrowUpRight aria-hidden="true" className="col-start-2 row-start-1 md:col-start-3 size-6 group-hover:text-[#C2410C]" />
                 </Link>
               </li>
             ))}
@@ -302,7 +302,7 @@ export default function ServicesPage() {
                 02 / Level Up
               </span>
               <h2 className="font-display text-3xl md:text-4xl font-bold text-white tracking-tight mb-3">
-                Cursor &amp; AI <span className="text-[#C45C12]">workflow coaching</span>
+                Cursor &amp; AI <span className="text-[#FFB866]">workflow coaching</span>
               </h2>
               <p className="text-base text-zinc-300 leading-relaxed max-w-xl">
                 Coaching for developers who already ship. You keep writing the code; I help you and your
@@ -316,16 +316,16 @@ export default function ServicesPage() {
               <Link
                 key={service.href}
                 href={service.href}
-                className="lg:col-span-8 group rounded-2xl border border-white/15 bg-white/[0.05] hover:bg-white/[0.08] hover:border-[#1A1814] p-7 md:p-8 flex flex-col justify-between transition-all"
+                className="lg:col-span-8 group rounded-2xl border border-white/15 bg-white/[0.05] hover:bg-white/[0.08] hover:border-[#FFB866] p-7 md:p-8 flex flex-col justify-between transition-all"
               >
                 <div>
                   <div className="flex items-center justify-between mb-5">
-                    <div className="p-2.5 rounded-lg border border-[#1A1814]/40 bg-[#1A1814]/20 text-[#C45C12]">
+                    <div className="p-2.5 rounded-lg border border-[#1A1814]/40 bg-[#1A1814]/20 text-[#FFB866]">
                       <service.icon className="w-5 h-5" />
                     </div>
                     <ArrowUpRight className="w-5 h-5 text-zinc-400 group-hover:text-[#C2410C] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all" />
                   </div>
-                  <h3 className="font-display text-2xl font-bold text-white mb-3 tracking-tight group-hover:text-[#C45C12] transition-colors">
+                  <h3 className="font-display text-2xl font-bold text-white mb-3 tracking-tight group-hover:text-[#FFB866] transition-colors">
                     {service.title}
                   </h3>
                   <p className="text-sm sm:text-base text-zinc-300 leading-relaxed mb-6 max-w-2xl">
@@ -422,7 +422,7 @@ export default function ServicesPage() {
               >
                 <div>
                   <div className="flex items-start justify-between gap-2 mb-2.5">
-                    <h3 className="font-display text-base font-bold text-[#1A1814] group-hover:text-[#1A1814] transition-colors">
+                    <h3 className="font-display text-base font-bold text-[#1A1814] group-hover:text-[#C2410C] transition-colors">
                       {service.title}
                     </h3>
                     <ArrowUpRight className="w-4 h-4 text-[#6B7280] shrink-0 group-hover:text-[#C2410C] transition-colors" />

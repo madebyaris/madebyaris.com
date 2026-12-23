@@ -225,14 +225,14 @@ function DesktopServices() {
                   <div className="flex flex-col gap-1.5">
                     <Link
                       href={item.primaryLink.href}
-                      className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#1A1814] hover:text-[#1A1814] w-fit group"
+                      className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#1A1814] hover:text-[#C2410C] w-fit group"
                     >
                       <span>{item.primaryLink.label}</span>
                       <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform" />
                     </Link>
                     <Link
                       href={item.secondaryLink.href}
-                      className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#1A1814] hover:text-[#1A1814] w-fit group"
+                      className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#1A1814] hover:text-[#C2410C] w-fit group"
                     >
                       <span>{item.secondaryLink.label}</span>
                       <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform" />

@@ -66,7 +66,7 @@ export function NotFoundPageContent({
                   className="block rounded-xl border border-[#DDD6C8] bg-white px-4 py-3 hover:border-[#1A1814] transition-colors group"
                 >
                   <span
-                    className="font-medium text-[#1A1814] group-hover:text-[#1A1814] line-clamp-2"
+                    className="font-medium text-[#1A1814] group-hover:text-[#C2410C] line-clamp-2"
                     dangerouslySetInnerHTML={{ __html: post.title.rendered }}
                   />
                   <span className="mt-1 block text-xs text-[#6B7280]">
@@ -82,7 +82,7 @@ export function NotFoundPageContent({
           </ul>
           <Link
             href="/blog"
-            className="inline-flex items-center gap-2 mt-4 text-sm font-semibold text-[#1A1814] hover:text-[#1A1814]"
+            className="inline-flex items-center gap-2 mt-4 text-sm font-semibold text-[#1A1814] hover:text-[#C2410C]"
           >
             View all posts
             <ArrowRight className="h-4 w-4" aria-hidden />

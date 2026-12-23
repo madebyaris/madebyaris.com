@@ -45,7 +45,7 @@ export function RelatedPostCard({ post }: RelatedPostCardProps) {
           )}
 
           <h3
-            className="text-lg font-semibold mb-2 line-clamp-2 text-[#1A1814] group-hover:text-[#1A1814] transition-colors tracking-tight"
+            className="text-lg font-semibold mb-2 line-clamp-2 text-[#1A1814] group-hover:text-[#C2410C] transition-colors tracking-tight"
             dangerouslySetInnerHTML={{ __html: post.title.rendered }}
           />
 
@@ -55,7 +55,7 @@ export function RelatedPostCard({ post }: RelatedPostCardProps) {
           />
 
           <div className="mt-auto pt-4 border-t border-[#DDD6C8]">
-            <span className="inline-flex items-center text-sm font-semibold text-[#1A1814] group-hover:text-[#1A1814] transition-colors">
+            <span className="inline-flex items-center text-sm font-semibold text-[#1A1814] group-hover:text-[#C2410C] transition-colors">
               Read Article
               <ArrowRight className="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform" />
             </span>

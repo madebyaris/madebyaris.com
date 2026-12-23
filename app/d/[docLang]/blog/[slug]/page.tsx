@@ -346,7 +346,7 @@ export default async function BlogPost({ params }: BlogPostPageProps) {
                 By{' '}
                 <Link
                   href="/about"
-                  className="font-semibold text-[#1A1814] hover:text-[#1A1814] transition-colors"
+                  className="font-semibold text-[#1A1814] hover:text-[#C2410C] underline underline-offset-4 transition-colors"
                 >
                   {authorProfile.name}
                 </Link>
@@ -469,13 +469,13 @@ export default async function BlogPost({ params }: BlogPostPageProps) {
               <div className="flex flex-wrap justify-center sm:justify-start gap-x-4 gap-y-2 text-sm">
                 <Link
                   href="/about"
-                  className="font-semibold text-[#1A1814] hover:text-[#1A1814] transition-colors"
+                  className="font-semibold text-[#1A1814] hover:text-[#C2410C] transition-colors"
                 >
                   About me
                 </Link>
                 <Link
                   href="/cursor-ambassador"
-                  className="font-semibold text-[#1A1814] hover:text-[#1A1814] transition-colors"
+                  className="font-semibold text-[#1A1814] hover:text-[#C2410C] transition-colors"
                 >
                   Cursor Ambassador
                 </Link>
@@ -631,7 +631,7 @@ export default async function BlogPost({ params }: BlogPostPageProps) {
                       </div>
 
                       <h3
-                        className="font-display text-lg font-bold mb-2.5 line-clamp-2 text-[#1A1814] group-hover:text-[#1A1814] transition-colors tracking-tight leading-snug"
+                        className="font-display text-lg font-bold mb-2.5 line-clamp-2 text-[#1A1814] group-hover:text-[#C2410C] transition-colors tracking-tight leading-snug"
                         dangerouslySetInnerHTML={{ __html: relatedPost.title.rendered }}
                       />
 
@@ -641,7 +641,7 @@ export default async function BlogPost({ params }: BlogPostPageProps) {
                       />
 
                       <div className="mt-auto pt-4 border-t border-[#DDD6C8] flex items-center justify-between font-mono text-[11px] font-semibold uppercase tracking-[0.08em] text-[#1A1814]">
-                        <span className="group-hover:text-[#1A1814] transition-colors">
+                        <span className="group-hover:text-[#C2410C] transition-colors">
                           Read article
                         </span>
                         <ArrowUpRight className="w-4 h-4 text-[#1A1814] group-hover:text-[#C2410C] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all" />

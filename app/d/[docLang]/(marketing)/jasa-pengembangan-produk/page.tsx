@@ -243,7 +243,7 @@ export default function JasaPengembanganProdukPage() {
                 {item.href && item.cta && (
                   <Link
                     href={item.href}
-                    className="group inline-flex items-center gap-1.5 text-sm font-semibold text-[#1A1814] hover:text-[#1A1814] transition-colors mt-auto pt-4 border-t border-[#DDD6C8]"
+                    className="group inline-flex items-center gap-1.5 text-sm font-semibold text-[#1A1814] hover:text-[#C2410C] transition-colors mt-auto pt-4 border-t border-[#DDD6C8]"
                   >
                     <span>{item.cta}</span>
                     <ArrowRight className="w-4 h-4 group-hover:translate-x-0.5 transition-transform" />
@@ -290,7 +290,7 @@ export default function JasaPengembanganProdukPage() {
           <div className="mt-12 pt-12 border-t border-white/10" aria-labelledby="stack">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
               <div className="lg:col-span-7">
-                <span className="font-mono text-[11px] uppercase tracking-[0.14em] text-[#C45C12] block mb-2">
+                <span className="font-mono text-[11px] uppercase tracking-[0.14em] text-[#FFB866] block mb-2">
                   Stack inti
                 </span>
                 <h2 id="stack" className="font-display text-2xl sm:text-3xl font-bold text-white tracking-tight mb-3">
@@ -351,10 +351,10 @@ export default function JasaPengembanganProdukPage() {
               >
                 <div>
                   <div className="flex items-start justify-between gap-3 mb-2">
-                    <h3 className="font-display text-lg font-bold text-[#1A1814] tracking-tight group-hover:text-[#1A1814] transition-colors">
+                    <h3 className="font-display text-lg font-bold text-[#1A1814] tracking-tight group-hover:text-[#C2410C] transition-colors">
                       {item.title}
                     </h3>
-                    <ArrowUpRight className="w-4 h-4 text-[#6B7280] group-hover:text-[#1A1814] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all shrink-0 mt-1" />
+                    <ArrowUpRight className="w-4 h-4 text-[#6B7280] group-hover:text-[#C2410C] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all shrink-0 mt-1" />
                   </div>
                   <p className="text-sm text-[#5C574E] leading-relaxed">{item.body}</p>
                 </div>

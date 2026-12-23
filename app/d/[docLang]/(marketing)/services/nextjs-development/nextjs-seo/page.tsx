@@ -151,7 +151,7 @@ const structuredData = buildPageGraph({
 const linkClass =
   'text-[#1A1814] underline decoration-[#E4DFD4] underline-offset-4 hover:text-[#C2410C] hover:decoration-[#C2410C] transition-colors font-medium'
 const darkLinkClass =
-  'text-[#C45C12] underline decoration-[#C45C12]/40 underline-offset-4 hover:text-[#FFB866] hover:decoration-[#FFB866] transition-colors font-medium'
+  'text-[#FFB866] underline decoration-[#FFB866]/40 underline-offset-4 hover:text-white hover:decoration-white transition-colors font-medium'
 
 export default function NextjsSeoPage() {
   return (
@@ -287,7 +287,7 @@ export default function NextjsSeoPage() {
           <ul className="space-y-3 mb-5">
             {proof.map((item) => (
               <li key={item} className="flex items-start gap-3 text-sm text-white/85">
-                <CheckCircle2 className="w-5 h-5 text-[#C45C12] shrink-0 mt-0.5" />
+                <CheckCircle2 className="w-5 h-5 text-[#FFB866] shrink-0 mt-0.5" />
                 <span>{item}</span>
               </li>
             ))}

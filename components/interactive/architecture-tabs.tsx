@@ -282,7 +282,7 @@ export function ArchitectureTabs() {
               <div className="mt-7 pt-5 border-t border-[#DDD6C8]">
                 <Link
                   href={active.href}
-                  className="inline-flex items-center gap-2 text-xs font-mono uppercase tracking-[0.1em] text-[#1A1814] hover:text-[#1A1814] transition-colors group"
+                  className="inline-flex items-center gap-2 text-xs font-mono uppercase tracking-[0.1em] text-[#1A1814] hover:text-[#C2410C] transition-colors group"
                 >
                   <span>{active.ctaLabel}</span>
                   <ArrowUpRight className="h-3.5 w-3.5 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
@@ -307,11 +307,11 @@ export function ArchitectureTabs() {
                   <span className="h-2.5 w-2.5 rounded-full bg-[#C2410C]" />
                 </div>
                 <span className="font-mono text-xs text-zinc-300 inline-flex items-center gap-1.5">
-                  <Terminal className="h-3.5 w-3.5 text-[#C45C12]" />
+                  <Terminal className="h-3.5 w-3.5 text-[#FFB866]" />
                   {active.blueprintFile}
                 </span>
               </div>
-              <span className="rounded-md border border-[#1A1814]/40 bg-[#1A1814]/15 px-2.5 py-0.5 font-mono text-[10px] tracking-[0.12em] text-[#C45C12]">
+              <span className="rounded-md border border-[#FFB866]/40 bg-[#FFB866]/10 px-2.5 py-0.5 font-mono text-[10px] tracking-[0.12em] text-[#FFB866]">
                 {active.blueprintBadge}
               </span>
             </div>
@@ -331,7 +331,7 @@ export function ArchitectureTabs() {
                     key={line.label}
                     className={`grid grid-cols-1 sm:grid-cols-12 gap-1 sm:gap-4 rounded-xl border px-4 py-3 ${
                       line.accent
-                        ? 'border-[#1A1814]/45 bg-[#1A1814]/15'
+                        ? 'border-[#C2410C]/55 bg-[#C2410C]/15'
                         : 'border-white/8 bg-white/[0.03]'
                     }`}
                   >

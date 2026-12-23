@@ -233,7 +233,7 @@ export function AgencyHeroVisual() {
                   <p className="font-display text-base font-bold tracking-tight">
                     Aris Setiawan
                   </p>
-                  <span className="rounded bg-[#1A1814] px-2 py-0.5 font-mono text-[10px] font-semibold text-white">
+                  <span className="rounded bg-[#C2410C] px-2 py-0.5 font-mono text-[10px] font-semibold text-white">
                     13+ YRS
                   </span>
                 </div>

@@ -48,7 +48,7 @@ export default function MobileMenu({
             animate={{ x: 0 }}
             exit={{ x: '100%' }}
             transition={{ type: 'spring', bounce: 0, duration: 0.35 }}
-            className="absolute inset-y-0 right-0 w-full max-w-sm bg-[#F4F0E7] border-l border-[#DDD6C8] flex flex-col justify-between p-6 overflow-y-auto"
+            className="absolute inset-y-0 right-0 w-full bg-[#F4F0E7] border-l border-[#DDD6C8] flex flex-col justify-between p-6 overflow-y-auto"
           >
             <div>
               <div className="flex items-center justify-between pb-6 mb-6 border-b border-[#DDD6C8]">
@@ -69,8 +69,8 @@ export default function MobileMenu({
                   href="/"
                   onClick={onClose}
                   className={cn(
-                    'font-display text-2xl font-bold tracking-tight py-2 transition-colors hover:text-[#1A1814]',
-                    pathname === '/' ? 'text-[#1A1814]' : 'text-[#1A1814]',
+                    'font-display text-2xl font-bold tracking-tight py-2 transition-colors hover:text-[#C2410C]',
+                    pathname === '/' ? 'text-[#C2410C]' : 'text-[#5C574E]',
                   )}
                 >
                   Home
@@ -83,8 +83,8 @@ export default function MobileMenu({
                         <button
                           onClick={() => toggleSubmenu(item.href)}
                           className={cn(
-                            'font-display text-2xl font-bold tracking-tight py-2 transition-colors hover:text-[#1A1814] flex items-center justify-between w-full text-left',
-                            pathname?.startsWith(item.href) ? 'text-[#1A1814]' : 'text-[#1A1814]',
+                            'font-display text-2xl font-bold tracking-tight py-2 transition-colors hover:text-[#C2410C] flex items-center justify-between w-full text-left',
+                            pathname?.startsWith(item.href) ? 'text-[#C2410C]' : 'text-[#5C574E]',
                           )}
                         >
                           <span>{item.label}</span>
@@ -111,7 +111,7 @@ export default function MobileMenu({
                                   href={child.href}
                                   onClick={onClose}
                                   className={cn(
-                                    'block py-1.5 text-base font-medium transition-colors hover:text-[#1A1814]',
+                                    'block py-1.5 text-base font-medium transition-colors hover:text-[#C2410C]',
                                     pathname === child.href ? 'text-[#1A1814]' : 'text-[#5C574E]',
                                   )}
                                 >
@@ -127,8 +127,8 @@ export default function MobileMenu({
                         href={item.href}
                         onClick={onClose}
                         className={cn(
-                          'font-display text-2xl font-bold tracking-tight py-2 block transition-colors hover:text-[#1A1814]',
-                          pathname === item.href ? 'text-[#1A1814]' : 'text-[#1A1814]',
+                          'font-display text-2xl font-bold tracking-tight py-2 block transition-colors hover:text-[#C2410C]',
+                          pathname === item.href ? 'text-[#C2410C]' : 'text-[#5C574E]',
                         )}
                       >
                         {item.label}

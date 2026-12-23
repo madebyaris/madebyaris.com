@@ -113,7 +113,7 @@ export function TimezoneOverlap({
           <div
             className={`flex h-9 w-9 items-center justify-center rounded-lg border shrink-0 ${
               isDark
-                ? 'border-[#1A1814]/40 bg-[#1A1814]/15 text-[#C45C12]'
+                ? 'border-[#FFB866]/40 bg-[#FFB866]/10 text-[#FFB866]'
                 : 'border-[#E4DFD4] bg-[#EFEBE3] text-[#1A1814]'
             }`}
           >
@@ -186,7 +186,7 @@ export function TimezoneOverlap({
                     isPrimary
                       ? 'text-[#FFB866]'
                       : isDark
-                        ? 'text-[#C45C12]'
+                        ? 'text-[#FFB866]'
                         : 'text-[#6B7280]'
                   }`}
                 >
@@ -267,7 +267,7 @@ export function TimezoneOverlap({
                       ? 'bg-[#C2410C]'
                       : isDesk
                         ? isDark
-                          ? 'bg-[#1A1814]/75'
+                          ? 'bg-white/30'
                           : 'bg-[#1A1814]/40'
                         : 'bg-transparent'
                 }`}

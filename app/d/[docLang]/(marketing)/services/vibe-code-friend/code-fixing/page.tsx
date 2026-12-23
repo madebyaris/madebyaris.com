@@ -124,7 +124,7 @@ const structuredData = buildPageGraph({
 const linkClass =
   'text-[#1A1814] underline decoration-[#E4DFD4] underline-offset-4 hover:text-[#C2410C] hover:decoration-[#C2410C] transition-colors font-medium'
 const darkLinkClass =
-  'text-[#C45C12] underline decoration-[#C45C12]/40 underline-offset-4 hover:text-[#FFB866] hover:decoration-[#FFB866] transition-colors font-medium'
+  'text-[#FFB866] underline decoration-[#FFB866]/40 underline-offset-4 hover:text-white hover:decoration-white transition-colors font-medium'
 
 export default function CodeFixingPage() {
   return (

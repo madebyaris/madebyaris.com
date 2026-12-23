@@ -40,7 +40,7 @@ export const metadata: Metadata = buildPageMetadata({
 })
 
 const linkClass =
-  'text-[#1A1814] font-medium underline decoration-[#1A1814]/35 underline-offset-4 hover:text-[#1A1814] hover:decoration-[#1A1814] transition-colors'
+  'text-[#1A1814] font-medium underline decoration-[#1A1814]/35 underline-offset-4 hover:text-[#C2410C] hover:decoration-[#C2410C] transition-colors'
 
 const painPoints = [
   'Everyone prompts Cursor differently, so the same feature comes back in five styles',
@@ -316,7 +316,7 @@ export default function VibeCodeFriendPage() {
             {steps.map((item) => (
               <div
                 key={item.step}
-                className="rounded-2xl border border-white/12 bg-white/[0.04] hover:border-[#1A1814]/70 p-6 md:p-7 transition-all"
+                className="rounded-2xl border border-white/12 bg-white/[0.04] hover:border-[#FFB866]/70 p-6 md:p-7 transition-all"
               >
                 <span className="inline-flex h-9 w-9 items-center justify-center rounded-lg bg-[#C2410C] text-white font-mono text-sm font-bold mb-4">
                   0{item.step}
@@ -356,9 +356,9 @@ export default function VibeCodeFriendPage() {
                     <div className="inline-flex h-11 w-11 items-center justify-center rounded-xl bg-[#EFEBE3] border border-[#E4DFD4] text-[#1A1814] shrink-0">
                       <format.icon className="w-5 h-5" />
                     </div>
-                    <ArrowUpRight className="w-5 h-5 text-[#6B7280] group-hover:text-[#1A1814] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all shrink-0" />
+                    <ArrowUpRight className="w-5 h-5 text-[#6B7280] group-hover:text-[#C2410C] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all shrink-0" />
                   </div>
-                  <h3 className="font-display text-xl font-bold text-[#1A1814] tracking-tight mb-2 group-hover:text-[#1A1814] transition-colors">
+                  <h3 className="font-display text-xl font-bold text-[#1A1814] tracking-tight mb-2 group-hover:text-[#C2410C] transition-colors">
                     {format.title}
                   </h3>
                   <p className="text-sm text-[#5C574E] leading-relaxed mb-5">{format.description}</p>

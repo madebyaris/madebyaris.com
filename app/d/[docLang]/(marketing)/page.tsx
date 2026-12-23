@@ -403,7 +403,7 @@ export default function HomePage() {
                       </p>
                     </div>
 
-                    <h3 className="font-display text-lg font-bold text-white mb-2 group-hover:text-[#C45C12] transition-colors">
+                    <h3 className="font-display text-lg font-bold text-white mb-2 group-hover:text-[#FFB866] transition-colors">
                       {item.title}
                     </h3>
                     <p className="text-sm text-zinc-300 leading-relaxed mb-6">
@@ -433,7 +433,7 @@ export default function HomePage() {
                 <p className="font-display text-2xl md:text-3xl font-bold tracking-tight text-white mb-1 tabular-nums">
                   {item.value}
                 </p>
-                <p className="text-xs font-semibold text-[#C45C12] mb-1">{item.label}</p>
+                <p className="text-xs font-semibold text-[#FFB866] mb-1">{item.label}</p>
                 <p className="font-mono text-xs text-zinc-400">{item.note}</p>
               </div>
             ))}
@@ -536,7 +536,7 @@ export default function HomePage() {
                 </span>
                 <h2 className="font-display text-2xl sm:text-3xl font-bold text-white tracking-tight mb-3">
                   Level up: Cursor mentoring{' '}
-                  <span className="text-[#C45C12]">for your engineering team</span>
+                  <span className="text-[#FFB866]">for your engineering team</span>
                 </h2>
                 <p className="leading-relaxed text-sm sm:text-base text-zinc-300">
                   Your team bought Cursor seats and the PRs got messier. We set up project rules and an AI review habit on one real repo, then help your engineers adopt it. English or Indonesian.

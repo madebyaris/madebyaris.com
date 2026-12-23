@@ -300,7 +300,7 @@ export default function JasaImplementasiAiPage() {
                 </h3>
                 <div className="space-y-4 mt-auto">
                   <div>
-                    <p className="font-mono text-[11px] uppercase tracking-[0.12em] text-[#C45C12] mb-1.5">
+                    <p className="font-mono text-[11px] uppercase tracking-[0.12em] text-[#FFB866] mb-1.5">
                       Masalahnya
                     </p>
                     <p className="text-sm text-zinc-300 leading-relaxed">{item.problem}</p>

@@ -39,7 +39,7 @@ export const metadata: Metadata = buildPageMetadata({
 })
 
 const linkClass =
-  'text-[#1A1814] font-medium underline decoration-[#1A1814]/35 underline-offset-4 hover:text-[#1A1814] hover:decoration-[#1A1814] transition-colors'
+  'text-[#1A1814] font-medium underline decoration-[#1A1814]/35 underline-offset-4 hover:text-[#C2410C] hover:decoration-[#C2410C] transition-colors'
 
 const usd = (n: number) => `$${n}`
 
@@ -220,9 +220,9 @@ export default async function CursorGuidePage() {
                       <span className="rounded-md bg-[#EFEBE3] border border-[#E4DFD4] px-2.5 py-1 font-mono text-xs font-bold text-[#1A1814]">
                         Step 0{index + 1}
                       </span>
-                      <ArrowRight className="w-4 h-4 text-[#6B7280] group-hover:text-[#1A1814] group-hover:translate-x-0.5 transition-all" />
+                      <ArrowRight className="w-4 h-4 text-[#6B7280] group-hover:text-[#C2410C] group-hover:translate-x-0.5 transition-all" />
                     </div>
-                    <h3 className="font-display text-lg font-bold text-[#1A1814] tracking-tight mb-2 group-hover:text-[#1A1814] transition-colors">
+                    <h3 className="font-display text-lg font-bold text-[#1A1814] tracking-tight mb-2 group-hover:text-[#C2410C] transition-colors">
                       {item.step}
                     </h3>
                     <p className="text-sm text-[#5C574E] leading-relaxed">{item.text}</p>
@@ -276,7 +276,7 @@ export default async function CursorGuidePage() {
                       >
                         <ArrowRight className="w-4 h-4 text-[#1A1814] mt-1 shrink-0 group-hover:translate-x-0.5 transition-transform" />
                         <span>
-                          <span className="block font-display text-base font-bold text-[#1A1814] group-hover:text-[#1A1814] transition-colors">
+                          <span className="block font-display text-base font-bold text-[#1A1814] group-hover:text-[#C2410C] transition-colors">
                             {decodeHtmlEntities(stripHtml(post.title.rendered))}
                           </span>
                           <span className="block text-sm text-[#5C574E] mt-1.5 leading-relaxed">{excerpt(post)}</span>
@@ -453,7 +453,7 @@ export default async function CursorGuidePage() {
               06 / Release log
             </span>
             <div className="flex items-center gap-2.5 mb-3">
-              <History className="w-6 h-6 text-[#C45C12] shrink-0" />
+              <History className="w-6 h-6 text-[#FFB866] shrink-0" />
               <h2
                 id="changelog-heading"
                 className="font-display text-3xl sm:text-4xl font-bold text-white tracking-tight"
@@ -486,7 +486,7 @@ export default async function CursorGuidePage() {
                   <p className="text-white font-medium mt-2 leading-relaxed">{entry.cursorChange}</p>
                   {entry.myWorkflowChange && (
                     <p className="text-sm text-zinc-300 mt-2 leading-relaxed">
-                      <span className="font-semibold text-[#C45C12]">What I changed: </span>
+                      <span className="font-semibold text-[#FFB866]">What I changed: </span>
                       {entry.myWorkflowChange}
                     </p>
                   )}
@@ -531,7 +531,7 @@ export default async function CursorGuidePage() {
               </p>
               <Link
                 href="/cursor-ambassador"
-                className="group inline-flex items-center gap-2 text-sm font-semibold text-[#1A1814] hover:text-[#1A1814] transition-colors"
+                className="group inline-flex items-center gap-2 text-sm font-semibold text-[#1A1814] hover:text-[#C2410C] transition-colors"
               >
                 <span>What a Cursor Ambassador does</span>
                 <ArrowRight className="h-4 w-4 group-hover:translate-x-0.5 transition-transform" />

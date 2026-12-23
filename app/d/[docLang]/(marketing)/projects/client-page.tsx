@@ -157,7 +157,7 @@ export default function ClientProjectsPage() {
                 id="projects-ai-notes"
                 className="font-display text-3xl md:text-4xl font-bold text-white tracking-tight mb-3"
               >
-                Selected AI systems <span className="text-[#C45C12]">(under NDA)</span>
+                Selected AI systems <span className="text-[#FFB866]">(under NDA)</span>
               </h2>
               <p className="text-base text-zinc-300 leading-relaxed">
                 Client details stay private. These generalized notes show the types of production AI problems I solve.
@@ -191,7 +191,7 @@ export default function ClientProjectsPage() {
                       <p className="text-sm text-zinc-300 leading-relaxed">{item.problem}</p>
                     </div>
                     <div className="pt-4 border-t border-white/10">
-                      <p className="font-mono text-xs uppercase tracking-[0.14em] text-[#C45C12] mb-1">
+                      <p className="font-mono text-xs uppercase tracking-[0.14em] text-[#FFB866] mb-1">
                         What I built
                       </p>
                       <p className="text-sm text-zinc-200 leading-relaxed">{item.built}</p>

@@ -78,7 +78,7 @@ export default function PrivacyPolicyPage() {
           </p>
         </div>
 
-        <div className="border-t border-[#CED4E0] pt-8 md:pt-12">
+        <div className="border-t border-[#DDD6C8] pt-8 md:pt-12">
           <div className="prose max-w-none [&_a]:text-[#1A1814] [&_a:hover]:text-[#1A1814]">
             <p className="text-lg leading-relaxed">
               At Made by Aris, I am committed to protecting your privacy and ensuring the security of your personal information.

@@ -98,7 +98,7 @@ h3,
 }
 
 *:focus {
-  outline: 2px solid var(--ink);
+  outline: 2px solid var(--signal);
   outline-offset: 3px;
 }
 
@@ -107,7 +107,7 @@ h3,
 }
 
 *:focus-visible {
-  outline: 2px solid var(--ink);
+  outline: 2px solid var(--signal);
   outline-offset: 3px;
 }
 
@@ -172,7 +172,7 @@ h3,
 }
 
 .scope-entry {
-  border-top: 1px solid #aeb9ce;
+  border-top: 1px solid var(--hairline);
   padding-block: 1.5rem;
   min-width: 0;
 }
@@ -193,12 +193,16 @@ h3,
 
 a.scope-entry:hover,
 a.scope-entry:focus-visible {
-  border-color: var(--cobalt);
-  box-shadow: inset 0 2px var(--cobalt);
+  border-color: var(--signal);
+  box-shadow: inset 0 2px var(--signal);
 }
 
 .faq-item[open] > summary {
   color: var(--cobalt-hover);
+}
+
+.faq-item > summary > .faq-toggle {
+  transition: transform 200ms var(--ease-out);
 }
 
 .faq-item[open] > summary > .faq-toggle {
@@ -343,12 +347,12 @@ a.btn-primary:active {
 }
 
 .btn-secondary {
-  background: #ffffff !important;
+  background: var(--paper-raised) !important;
   color: var(--ink) !important;
-  border: 1px solid #d1d5db !important;
-  box-shadow: 0 1px 2px rgba(11, 12, 14, 0.04) !important;
+  border: 1px solid var(--hairline) !important;
+  box-shadow: none !important;
   font-weight: 600;
-  transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+  transition: background-color 160ms var(--ease-out), border-color 160ms var(--ease-out), color 160ms ease, transform 160ms var(--ease-out), scale 160ms var(--ease-out);
   position: relative;
 }
 
@@ -855,10 +859,13 @@ a.btn-primary:active {
 }
 
 .page-hero-band .border-white\/50,
+.page-hero-band .border-white\/45,
 .page-hero-band .border-white\/40,
 .page-hero-band .border-white\/35,
 .page-hero-band .border-white\/20,
-.page-hero-band .border-white\/15 {
+.page-hero-band .border-white\/15,
+.page-hero-band .border-white\/12,
+.page-hero-band .border-white\/10 {
   border-color: var(--hairline);
 }
 
@@ -868,11 +875,46 @@ a.btn-primary:active {
 .page-hero-band .text-white\/85,
 .page-hero-band .text-white\/80,
 .page-hero-band .text-white\/75,
-.page-hero-band .text-white\/70 {
+.page-hero-band .text-white\/70,
+.page-hero-band .text-white\/65,
+.page-hero-band .text-white\/60,
+.page-hero-band .text-white\/55,
+.page-hero-band .text-white\/40,
+.page-hero-band .text-white\/35 {
   color: var(--ink);
+}
+
+.page-hero-band .text-white\/65,
+.page-hero-band .text-white\/60,
+.page-hero-band .text-white\/55,
+.page-hero-band .text-white\/40,
+.page-hero-band .text-white\/35 {
+  color: var(--ink-muted);
 }
 
 .page-hero-band a.text-white,
 .page-hero-band .underline {
   color: var(--ink);
+}
+
+.page-hero-band a:hover,
+.page-hero-band .hover\:text-white:hover {
+  color: var(--signal);
+}
+
+.page-hero-band .btn-primary,
+.page-hero-band .btn-primary:hover,
+.page-hero-band .btn-primary span,
+.page-hero-band .btn-primary svg,
+.page-hero-band a.bg-\[\#C2410C\],
+.page-hero-band a.bg-\[\#C2410C\]:hover,
+.page-hero-band a.bg-\[\#C2410C\] span,
+.page-hero-band a.bg-\[\#C2410C\] svg {
+  color: #ffffff !important;
+}
+
+.page-hero-band .bg-white\/10,
+.page-hero-band .bg-white\/18,
+.page-hero-band .hover\:bg-white\/18:hover {
+  background-color: var(--paper-raised);
 }

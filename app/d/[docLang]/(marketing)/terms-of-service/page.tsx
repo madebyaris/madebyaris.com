@@ -82,7 +82,7 @@ export default function TermsOfServicePage() {
               <div className="p-2.5 bg-[#EFEBE3] text-[#1A1814] rounded-xl w-fit mx-auto mb-3 group-hover:bg-[#1A1814] group-hover:text-white transition-colors">
                 <section.icon className="w-4 h-4" />
               </div>
-              <span className="text-xs font-semibold text-[#1A1814] group-hover:text-[#1A1814] transition-colors">
+              <span className="text-xs font-semibold text-[#1A1814] group-hover:text-[#C2410C] transition-colors">
                 {section.title}
               </span>
             </a>
@@ -94,7 +94,7 @@ export default function TermsOfServicePage() {
 
       {/* Main Content */}
       <section className="mb-16">
-        <div className="border-t border-[#CED4E0] pt-8 md:pt-12">
+        <div className="border-t border-[#DDD6C8] pt-8 md:pt-12">
           <div className="prose max-w-none [&_a]:text-[#1A1814] [&_a:hover]:text-[#1A1814]">
             <p className="text-lg leading-relaxed mb-8">
               Welcome to Made by Aris. These Terms of Service (&quot;Terms&quot;) govern your use of the Made by Aris website

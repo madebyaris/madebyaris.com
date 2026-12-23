@@ -148,7 +148,7 @@ const structuredData = buildPageGraph({
   },
 })
 
-const linkClass = 'text-[#1A1814] underline decoration-[#1A1814]/35 underline-offset-4 hover:text-[#1A1814] hover:decoration-[#1A1814] transition-colors'
+const linkClass = 'text-[#1A1814] underline decoration-[#1A1814]/35 underline-offset-4 hover:text-[#C2410C] hover:decoration-[#C2410C] transition-colors'
 
 export default function PhpDevelopmentPage() {
   return (
@@ -231,7 +231,7 @@ export default function PhpDevelopmentPage() {
                     <service.icon className="w-5 h-5" />
                   </div>
                   <div className="flex-1">
-                    <h3 className="font-display text-lg font-semibold text-[#1A1814] mb-1 group-hover:text-[#1A1814] transition-colors">
+                    <h3 className="font-display text-lg font-semibold text-[#1A1814] mb-1 group-hover:text-[#C2410C] transition-colors">
                       {service.title}
                     </h3>
                     <p className="text-sm text-[#5C574E] leading-relaxed">{service.description}</p>

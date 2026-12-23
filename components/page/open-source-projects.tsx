@@ -96,7 +96,7 @@ export function OpenSourceProjects({
                           </span>
                         )}
                       </div>
-                      <h3 className="font-display text-lg sm:text-xl font-bold text-[#1A1814] tracking-tight group-hover:text-[#1A1814] transition-colors">
+                      <h3 className="font-display text-lg sm:text-xl font-bold text-[#1A1814] tracking-tight group-hover:text-[#C2410C] transition-colors">
                         {project.name}
                       </h3>
                     </div>

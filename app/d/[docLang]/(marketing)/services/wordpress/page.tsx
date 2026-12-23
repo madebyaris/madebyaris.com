@@ -205,7 +205,7 @@ const structuredData = buildPageGraph({
   },
 })
 
-const linkClass = 'text-[#1A1814] underline decoration-[#1A1814]/35 underline-offset-4 hover:text-[#1A1814] hover:decoration-[#1A1814] transition-colors'
+const linkClass = 'text-[#1A1814] underline decoration-[#1A1814]/35 underline-offset-4 hover:text-[#C2410C] hover:decoration-[#C2410C] transition-colors'
 
 export default function WordPressServicesPage() {
   return (
@@ -286,7 +286,7 @@ export default function WordPressServicesPage() {
                       <service.icon className="w-5 h-5" />
                     </div>
                     <div className="flex-1">
-                      <h3 className="font-display text-lg font-semibold text-[#1A1814] mb-1 group-hover:text-[#1A1814] transition-colors">
+                      <h3 className="font-display text-lg font-semibold text-[#1A1814] mb-1 group-hover:text-[#C2410C] transition-colors">
                         {service.title}
                       </h3>
                       <p className="text-sm text-[#5C574E] leading-relaxed">{service.description}</p>
@@ -319,7 +319,7 @@ export default function WordPressServicesPage() {
                       <service.icon className="w-5 h-5" />
                     </div>
                     <div className="flex-1">
-                      <h3 className="font-display text-lg font-semibold text-[#1A1814] mb-1 group-hover:text-[#1A1814] transition-colors">
+                      <h3 className="font-display text-lg font-semibold text-[#1A1814] mb-1 group-hover:text-[#C2410C] transition-colors">
                         {service.title}
                       </h3>
                       <p className="text-sm text-[#5C574E] leading-relaxed">{service.description}</p>
@@ -380,7 +380,7 @@ export default function WordPressServicesPage() {
               <p className="text-sm text-[#5C574E] leading-relaxed mb-4">{item.description}</p>
               <Link
                 href={item.href}
-                className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#1A1814] hover:text-[#1A1814] transition-colors"
+                className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#1A1814] hover:text-[#C2410C] transition-colors"
               >
                 {item.linkLabel}
                 <ArrowRight className="w-3.5 h-3.5" />

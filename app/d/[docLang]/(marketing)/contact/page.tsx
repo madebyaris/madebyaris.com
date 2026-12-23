@@ -132,7 +132,7 @@ export default function ContactPage() {
                       </p>
                       <Link
                         href="mailto:arissetia.m@gmail.com"
-                        className="text-sm text-[#1A1814] hover:text-[#1A1814] transition-colors font-semibold"
+                        className="text-sm text-[#1A1814] hover:text-[#C2410C] underline underline-offset-4 transition-colors font-semibold"
                       >
                         arissetia.m@gmail.com
                       </Link>
@@ -199,7 +199,7 @@ export default function ContactPage() {
                       rel="noopener noreferrer"
                       className="flex items-center gap-3 px-3.5 py-2.5 rounded-xl border border-[#DDD6C8] bg-[#FBF8F2] hover:border-[#1A1814] hover:bg-[#F3F0E8] transition-colors group"
                     >
-                      <profile.icon className="w-4 h-4 text-[#5C574E] group-hover:text-[#1A1814]" />
+                      <profile.icon className="w-4 h-4 text-[#5C574E] group-hover:text-[#C2410C]" />
                       <span className="text-sm font-semibold text-[#1A1814]">{profile.label}</span>
                       <ArrowUpRight className="w-4 h-4 text-[#6B7280] ml-auto group-hover:text-[#C2410C] transition-colors" />
                     </Link>
@@ -221,7 +221,7 @@ export default function ContactPage() {
               Timezone Overlap
             </span>
             <h2 className="font-display text-2xl sm:text-3xl font-bold text-white tracking-tight mb-2">
-              Live working hours across <span className="text-[#C45C12]">Asia and Europe</span>
+              Live working hours across <span className="text-[#FFB866]">Asia and Europe</span>
             </h2>
             <p className="text-sm sm:text-base text-zinc-300 leading-relaxed">
               Full-day overlap with Indonesia and Singapore, plus a daily morning call slot with European and UK engineering teams.
@@ -283,11 +283,11 @@ export default function ContactPage() {
                     <div className="p-2.5 bg-[#EFEBE3] border border-[#E4DFD4] rounded-lg text-[#1A1814] group-hover:border-[#1A1814] group-hover:bg-[#1A1814] group-hover:text-white transition-all">
                       <service.icon className="w-5 h-5" />
                     </div>
-                    <span className="font-mono text-xs font-bold text-[#6B7280] group-hover:text-[#1A1814] transition-colors">
+                    <span className="font-mono text-xs font-bold text-[#6B7280] group-hover:text-[#C2410C] transition-colors">
                       {service.code}
                     </span>
                   </div>
-                  <h3 className="font-display text-lg font-bold text-[#1A1814] mb-2 group-hover:text-[#1A1814] transition-colors">
+                  <h3 className="font-display text-lg font-bold text-[#1A1814] mb-2 group-hover:text-[#C2410C] transition-colors">
                     {service.title}
                   </h3>
                   <p className="text-sm text-[#5C574E] leading-relaxed">
@@ -295,7 +295,7 @@ export default function ContactPage() {
                   </p>
                 </div>
                 <div className="mt-6 pt-4 border-t border-[#DDD6C8] flex items-center justify-between font-mono text-xs font-semibold uppercase tracking-[0.08em] text-[#1A1814]">
-                  <span className="group-hover:text-[#1A1814] transition-colors">Read details</span>
+                  <span className="group-hover:text-[#C2410C] transition-colors">Read details</span>
                   <ArrowUpRight className="w-4 h-4 text-[#6B7280] group-hover:text-[#C2410C] transition-colors" />
                 </div>
               </Link>

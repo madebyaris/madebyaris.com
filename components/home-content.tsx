@@ -56,7 +56,7 @@ export function HomeContent({ type, initialData }: HomeContentProps) {
                 <div className="p-6 flex flex-col justify-between grow">
                   <div>
                     <h2
-                      className="font-display line-clamp-2 text-lg font-bold text-[#1A1814] group-hover:text-[#1A1814] transition-colors"
+                      className="font-display line-clamp-2 text-lg font-bold text-[#1A1814] group-hover:text-[#C2410C] transition-colors"
                       dangerouslySetInnerHTML={{ __html: project.title.rendered }}
                     />
                     <div
@@ -82,7 +82,7 @@ export function HomeContent({ type, initialData }: HomeContentProps) {
                         href={project.acf.project_url}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="text-[#1A1814] hover:text-[#1A1814] inline-flex items-center gap-1 transition-colors"
+                        className="text-[#1A1814] hover:text-[#C2410C] inline-flex items-center gap-1 transition-colors"
                       >
                         Visit site
                         <ArrowUpRight className="w-3.5 h-3.5" />
