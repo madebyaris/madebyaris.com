@@ -148,7 +148,7 @@ const structuredData = buildPageGraph({
   },
 })
 
-const linkClass = 'text-[#3A57FC] underline decoration-[#3A57FC]/35 underline-offset-4 hover:text-[#2944E0] hover:decoration-[#3A57FC] transition-colors'
+const linkClass = 'text-[#1A1814] underline decoration-[#1A1814]/35 underline-offset-4 hover:text-[#1A1814] hover:decoration-[#1A1814] transition-colors'
 
 export default function PhpDevelopmentPage() {
   return (
@@ -157,10 +157,10 @@ export default function PhpDevelopmentPage() {
 
       {/* Breadcrumb */}
       <nav className="mb-6" aria-label="Breadcrumb">
-        <ol className="flex flex-wrap items-center gap-1.5 text-sm text-[#4B5563]">
-          <li><Link href="/services" className="hover:text-[#3A57FC] transition-colors">Services</Link></li>
+        <ol className="flex flex-wrap items-center gap-1.5 text-sm text-[#5C574E]">
+          <li><Link href="/services" className="hover:text-[#1A1814] transition-colors">Services</Link></li>
           <li aria-hidden="true" className="text-[#9CA3AF]">/</li>
-          <li className="font-medium text-[#0B0C0E]" aria-current="page">PHP Development</li>
+          <li className="font-medium text-[#1A1814]" aria-current="page">PHP Development</li>
         </ol>
       </nav>
 
@@ -197,13 +197,13 @@ export default function PhpDevelopmentPage() {
 
       {/* Answer first */}
       <section className="mb-16 scope-intro">
-        <h2 className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-4">
+        <h2 className="font-display text-2xl md:text-3xl font-bold text-[#1A1814] tracking-tight mb-4">
           What my PHP development services cover
         </h2>
-        <p className="text-[#4B5563] leading-relaxed mb-4">
+        <p className="text-[#5C574E] leading-relaxed mb-4">
           I build and fix PHP applications, REST APIs, and MySQL databases. That covers new custom apps, APIs that feed a Next.js or mobile front end, slow queries, and old codebases that need a supported PHP version or a move to Laravel. You work with me directly, from reading the code to deploying the change.
         </p>
-        <p className="text-[#4B5563] leading-relaxed">
+        <p className="text-[#5C574E] leading-relaxed">
           When a rewrite isn’t worth it, I say so and fix what you have. If you’re weighing PHP against a JavaScript backend, I wrote about{' '}
           <Link href="/blog/tentang-next-js-dan-php" className={linkClass}>how Next.js and PHP work together</Link>{' '}
           (in Indonesian).
@@ -213,11 +213,11 @@ export default function PhpDevelopmentPage() {
       {/* Services Section */}
       <section className="mb-16">
         <div className="text-center mb-10">
-          <div className="inline-flex items-center gap-2 rounded-md border border-[#DDE4FF] bg-[#EEF2FF] px-3 py-1 mb-4">
-            <Code2 className="w-3.5 h-3.5 text-[#3A57FC]" />
-            <span className="font-mono text-[11px] font-semibold tracking-[0.12em] uppercase text-[#3A57FC]">Four kinds of PHP work</span>
+          <div className="inline-flex items-center gap-2 rounded-md border border-[#E4DFD4] bg-[#EFEBE3] px-3 py-1 mb-4">
+            <Code2 className="w-3.5 h-3.5 text-[#1A1814]" />
+            <span className="font-mono text-[11px] font-semibold tracking-[0.12em] uppercase text-[#1A1814]">Four kinds of PHP work</span>
           </div>
-          <h2 className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-3">
+          <h2 className="font-display text-2xl md:text-3xl font-bold text-[#1A1814] tracking-tight mb-3">
             Pick the job that <span className="gradient-text">matches yours</span>
           </h2>
         </div>
@@ -227,14 +227,14 @@ export default function PhpDevelopmentPage() {
             <Link key={service.title} href={service.href} className="group scope-entry h-full">
               <div>
                 <div className="flex items-start gap-4 mb-4">
-                  <div className="p-3 bg-[#EEF2FF] text-[#3A57FC] rounded-xl group-hover:bg-[#3A57FC] group-hover:text-white transition-colors shrink-0">
+                  <div className="p-3 bg-[#EFEBE3] text-[#1A1814] rounded-xl group-hover:bg-[#1A1814] group-hover:text-white transition-colors shrink-0">
                     <service.icon className="w-5 h-5" />
                   </div>
                   <div className="flex-1">
-                    <h3 className="font-display text-lg font-semibold text-[#0B0C0E] mb-1 group-hover:text-[#3A57FC] transition-colors">
+                    <h3 className="font-display text-lg font-semibold text-[#1A1814] mb-1 group-hover:text-[#1A1814] transition-colors">
                       {service.title}
                     </h3>
-                    <p className="text-sm text-[#4B5563] leading-relaxed">{service.description}</p>
+                    <p className="text-sm text-[#5C574E] leading-relaxed">{service.description}</p>
                   </div>
                 </div>
 
@@ -242,7 +242,7 @@ export default function PhpDevelopmentPage() {
                   {service.features.map((feature) => (
                     <span
                       key={feature}
-                      className="px-2.5 py-1 bg-[#F8FAFC] border border-[#E5E7EB] rounded-md text-[11px] text-[#4B5563] font-medium"
+                      className="px-2.5 py-1 bg-[#FBF8F2] border border-[#DDD6C8] rounded-md text-[11px] text-[#5C574E] font-medium"
                     >
                       {feature}
                     </span>
@@ -254,19 +254,19 @@ export default function PhpDevelopmentPage() {
         </div>
       </section>
 
-      <div className="w-full h-px bg-[#E5E7EB] mb-16" />
+      <div className="w-full h-px bg-[#DDD6C8] mb-16" />
 
       {/* Track record */}
       <section className="mb-16">
         <div className="text-center mb-10">
-          <div className="inline-flex items-center gap-2 rounded-md border border-[#DDE4FF] bg-[#EEF2FF] px-3 py-1 mb-4">
-            <History className="w-3.5 h-3.5 text-[#3A57FC]" />
-            <span className="font-mono text-[11px] font-semibold tracking-[0.12em] uppercase text-[#3A57FC]">Track record</span>
+          <div className="inline-flex items-center gap-2 rounded-md border border-[#E4DFD4] bg-[#EFEBE3] px-3 py-1 mb-4">
+            <History className="w-3.5 h-3.5 text-[#1A1814]" />
+            <span className="font-mono text-[11px] font-semibold tracking-[0.12em] uppercase text-[#1A1814]">Track record</span>
           </div>
-          <h2 className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-3">
+          <h2 className="font-display text-2xl md:text-3xl font-bold text-[#1A1814] tracking-tight mb-3">
             13+ years of PHP work <span className="gradient-text">you can check</span>
           </h2>
-          <p className="text-sm text-[#4B5563] max-w-xl mx-auto">
+          <p className="text-sm text-[#5C574E] max-w-xl mx-auto">
             The full timeline is on my <Link href="/about" className={linkClass}>about page</Link>.
           </p>
         </div>
@@ -277,14 +277,14 @@ export default function PhpDevelopmentPage() {
               key={item.year}
               className="scope-entry"
             >
-              <p className="font-mono text-xs font-bold uppercase tracking-[0.08em] text-[#3A57FC] mb-2">{item.year}</p>
-              <p className="text-sm text-[#4B5563] leading-relaxed">{item.text}</p>
+              <p className="font-mono text-xs font-bold uppercase tracking-[0.08em] text-[#1A1814] mb-2">{item.year}</p>
+              <p className="text-sm text-[#5C574E] leading-relaxed">{item.text}</p>
             </div>
           ))}
         </div>
 
-        <div className="rounded-2xl border border-[#E5E7EB] bg-[#F8FAFC] p-6">
-          <p className="text-sm text-[#4B5563] leading-relaxed">
+        <div className="rounded-2xl border border-[#DDD6C8] bg-[#FBF8F2] p-6">
+          <p className="text-sm text-[#5C574E] leading-relaxed">
             I also write up how I work. For PHP, start with{' '}
             <Link href="/blog/php-api-development-for-nextjs" className={linkClass}>PHP API development for Next.js products</Link>
             , which walks through the API layer I put between a PHP backend and a Next.js front end.
@@ -292,34 +292,34 @@ export default function PhpDevelopmentPage() {
         </div>
       </section>
 
-      <div className="w-full h-px bg-[#E5E7EB] mb-16" />
+      <div className="w-full h-px bg-[#DDD6C8] mb-16" />
 
       {/* Fit */}
       <section className="mb-16">
         <div className="text-center mb-10">
-          <h2 className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-3">
+          <h2 className="font-display text-2xl md:text-3xl font-bold text-[#1A1814] tracking-tight mb-3">
             Hire a PHP developer <span className="gradient-text">who reads the code first</span>
           </h2>
-          <p className="text-sm text-[#4B5563] max-w-xl mx-auto">I’m one developer, so here’s who I’m a good match for.</p>
+          <p className="text-sm text-[#5C574E] max-w-xl mx-auto">I’m one developer, so here’s who I’m a good match for.</p>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-          <div className="rounded-2xl border border-[#E5E7EB] bg-white p-6 md:p-7">
-            <h3 className="font-display font-semibold text-[#0B0C0E] mb-4">Good fit</h3>
+          <div className="rounded-2xl border border-[#DDD6C8] bg-white p-6 md:p-7">
+            <h3 className="font-display font-semibold text-[#1A1814] mb-4">Good fit</h3>
             <ul className="space-y-3">
               {goodFit.map((item) => (
-                <li key={item} className="flex items-start gap-3 text-sm text-[#4B5563]">
+                <li key={item} className="flex items-start gap-3 text-sm text-[#5C574E]">
                   <CheckCircle2 className="w-5 h-5 text-emerald-600 shrink-0" />
                   {item}
                 </li>
               ))}
             </ul>
           </div>
-          <div className="rounded-2xl border border-[#E5E7EB] bg-white p-6 md:p-7">
-            <h3 className="font-display font-semibold text-[#0B0C0E] mb-4">Probably someone else</h3>
+          <div className="rounded-2xl border border-[#DDD6C8] bg-white p-6 md:p-7">
+            <h3 className="font-display font-semibold text-[#1A1814] mb-4">Probably someone else</h3>
             <ul className="space-y-3">
               {poorFit.map((item) => (
-                <li key={item} className="flex items-start gap-3 text-sm text-[#4B5563]">
+                <li key={item} className="flex items-start gap-3 text-sm text-[#5C574E]">
                   <XCircle className="w-5 h-5 text-[#9CA3AF] shrink-0" />
                   {item}
                 </li>
@@ -332,7 +332,7 @@ export default function PhpDevelopmentPage() {
       {/* Process Section */}
       <section className="mb-16">
         <div className="text-center mb-10">
-          <h2 className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-3">
+          <h2 className="font-display text-2xl md:text-3xl font-bold text-[#1A1814] tracking-tight mb-3">
             How a PHP project <span className="gradient-text">runs with me</span>
           </h2>
         </div>
@@ -341,13 +341,13 @@ export default function PhpDevelopmentPage() {
           {processSteps.map((item) => (
             <div
               key={item.step}
-              className="rounded-2xl border border-[#E5E7EB] bg-[#F8FAFC] hover:border-[#3A57FC] transition-colors p-6 text-center"
+              className="rounded-2xl border border-[#DDD6C8] bg-[#FBF8F2] hover:border-[#1A1814] transition-colors p-6 text-center"
             >
-              <div className="w-10 h-10 rounded-xl bg-[#EEF2FF] border border-[#DDE4FF] text-[#3A57FC] font-mono font-bold text-sm flex items-center justify-center mx-auto mb-4">
+              <div className="w-10 h-10 rounded-xl bg-[#EFEBE3] border border-[#E4DFD4] text-[#1A1814] font-mono font-bold text-sm flex items-center justify-center mx-auto mb-4">
                 {String(item.step).padStart(2, '0')}
               </div>
-              <h3 className="font-display font-semibold text-[#0B0C0E] mb-1.5">{item.title}</h3>
-              <p className="text-sm text-[#4B5563] leading-relaxed">{item.desc}</p>
+              <h3 className="font-display font-semibold text-[#1A1814] mb-1.5">{item.title}</h3>
+              <p className="text-sm text-[#5C574E] leading-relaxed">{item.desc}</p>
             </div>
           ))}
         </div>

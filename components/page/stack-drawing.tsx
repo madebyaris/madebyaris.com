@@ -15,7 +15,7 @@ export function StackDrawing({ icon }: { icon: ReactNode }) {
           {[154, 77, 0].map((offset, i) => (
             <g key={offset} transform={`translate(0 ${offset})`} stroke="#C8D8FF">
               <path d="M40 110v13l160 82 160-82v-13" fill="#102487" />
-              <path d="M40 110 200 28 360 110 200 192Z" fill={['#2039B6', '#FF973A', '#F8FAFF'][i]} />
+              <path d="M40 110 200 28 360 110 200 192Z" fill={['#1A1814', '#FF973A', '#F8FAFF'][i]} />
               <path d="M200 192v13" />
               <path d="M56 124l22 11m6 3 6 3" stroke="#FEB668" strokeWidth="3" />
               <path d="M313 141l32-17" strokeDasharray="2 3" strokeWidth="4" />
@@ -32,7 +32,7 @@ export function StackDrawing({ icon }: { icon: ReactNode }) {
           <circle cx="200" cy="351" r="5" />
         </g>
       </svg>
-      <span className="absolute top-[29%] left-1/2 -translate-1/2 rotate-x-55 -rotate-z-45 text-[#2944E0] [&_svg]:size-24! [&_svg]:text-current!">
+      <span className="absolute top-[29%] left-1/2 -translate-1/2 rotate-x-55 -rotate-z-45 text-[#1A1814] [&_svg]:size-24! [&_svg]:text-current!">
         {icon}
       </span>
     </div>

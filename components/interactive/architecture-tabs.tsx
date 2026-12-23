@@ -174,7 +174,7 @@ export function ArchitectureTabs() {
       <div
         role="tablist"
         aria-label="Production engineering stack areas"
-        className="inline-flex flex-wrap gap-1.5 rounded-xl border border-[#E5E7EB] bg-[#F8FAFC] p-1.5"
+        className="inline-flex flex-wrap gap-1.5 rounded-xl border border-[#DDD6C8] bg-[#FBF8F2] p-1.5"
       >
         {STACK_TRACKS.map((track) => {
           const isActive = track.id === active.id
@@ -189,20 +189,20 @@ export function ArchitectureTabs() {
               type="button"
               onClick={() => setActiveId(track.id)}
               className={`relative inline-flex items-center gap-2 rounded-lg px-3.5 py-2 text-xs font-medium transition-colors cursor-pointer ${
-                isActive ? 'text-white' : 'text-[#4B5563] hover:text-[#0B0C0E]'
+                isActive ? 'text-white' : 'text-[#5C574E] hover:text-[#1A1814]'
               }`}
             >
               {isActive && (
                 <motion.span
                   layoutId="architecture-tab-pill"
                   transition={{ type: 'spring', stiffness: 420, damping: 32 }}
-                  className="absolute inset-0 rounded-lg bg-[#3A57FC]"
+                  className="absolute inset-0 rounded-lg bg-[#1A1814]"
                 />
               )}
               <span className="relative z-10 inline-flex items-center gap-2">
                 <span
                   className={`font-mono text-[10px] ${
-                    isActive ? 'text-[#FFB866]' : 'text-[#3A57FC]'
+                    isActive ? 'text-[#FFB866]' : 'text-[#1A1814]'
                   }`}
                 >
                   {track.index}
@@ -223,7 +223,7 @@ export function ArchitectureTabs() {
         className="grid grid-cols-1 lg:grid-cols-12 gap-5 items-stretch"
       >
         {/* Left: Light editorial spec panel */}
-        <div className="lg:col-span-5 rounded-2xl border border-[#E5E7EB] bg-white p-6 md:p-7 flex flex-col justify-between">
+        <div className="lg:col-span-5 rounded-2xl border border-[#DDD6C8] bg-white p-6 md:p-7 flex flex-col justify-between">
           <AnimatePresence mode="wait">
             <motion.div
               key={active.id}
@@ -235,18 +235,18 @@ export function ArchitectureTabs() {
             >
               <div>
                 <div className="flex items-center justify-between mb-5">
-                  <div className="flex h-10 w-10 items-center justify-center rounded-lg border border-[#DDE4FF] bg-[#EEF2FF] text-[#3A57FC]">
+                  <div className="flex h-10 w-10 items-center justify-center rounded-lg border border-[#E4DFD4] bg-[#EFEBE3] text-[#1A1814]">
                     <ActiveIcon className="h-4 w-4" />
                   </div>
-                  <span className="font-mono text-[11px] uppercase tracking-[0.14em] text-[#3A57FC]">
+                  <span className="font-mono text-[11px] uppercase tracking-[0.14em] text-[#1A1814]">
                     Track {active.index} / 04
                   </span>
                 </div>
 
-                <h3 className="font-display text-2xl font-bold tracking-tight text-[#0B0C0E] mb-3">
+                <h3 className="font-display text-2xl font-bold tracking-tight text-[#1A1814] mb-3">
                   {active.title}
                 </h3>
-                <p className="text-sm text-[#4B5563] leading-relaxed mb-6">
+                <p className="text-sm text-[#5C574E] leading-relaxed mb-6">
                   {active.summary}
                 </p>
 
@@ -258,7 +258,7 @@ export function ArchitectureTabs() {
                     {active.skills.map((skill) => (
                       <li
                         key={skill}
-                        className="px-2.5 py-1 rounded-md border border-[#E5E7EB] bg-[#F8FAFC] font-mono text-[11px] text-[#374151]"
+                        className="px-2.5 py-1 rounded-md border border-[#DDD6C8] bg-[#FBF8F2] font-mono text-[11px] text-[#374151]"
                       >
                         {skill}
                       </li>
@@ -266,23 +266,23 @@ export function ArchitectureTabs() {
                   </ul>
                 </div>
 
-                <div className="space-y-2 pt-4 border-t border-[#E5E7EB]">
+                <div className="space-y-2 pt-4 border-t border-[#DDD6C8]">
                   <p className="font-mono text-[10px] uppercase tracking-[0.14em] text-[#6B7280] mb-2">
                     What you get in production
                   </p>
                   {active.deliverables.map((item) => (
                     <div key={item} className="flex items-start gap-2 text-xs text-[#374151]">
-                      <CheckCircle2 className="h-3.5 w-3.5 text-[#3A57FC] shrink-0 mt-0.5" />
+                      <CheckCircle2 className="h-3.5 w-3.5 text-[#1A1814] shrink-0 mt-0.5" />
                       <span>{item}</span>
                     </div>
                   ))}
                 </div>
               </div>
 
-              <div className="mt-7 pt-5 border-t border-[#E5E7EB]">
+              <div className="mt-7 pt-5 border-t border-[#DDD6C8]">
                 <Link
                   href={active.href}
-                  className="inline-flex items-center gap-2 text-xs font-mono uppercase tracking-[0.1em] text-[#3A57FC] hover:text-[#2944E0] transition-colors group"
+                  className="inline-flex items-center gap-2 text-xs font-mono uppercase tracking-[0.1em] text-[#1A1814] hover:text-[#1A1814] transition-colors group"
                 >
                   <span>{active.ctaLabel}</span>
                   <ArrowUpRight className="h-3.5 w-3.5 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
@@ -304,14 +304,14 @@ export function ArchitectureTabs() {
                 <div className="flex items-center gap-1.5">
                   <span className="h-2.5 w-2.5 rounded-full bg-white/15" />
                   <span className="h-2.5 w-2.5 rounded-full bg-white/15" />
-                  <span className="h-2.5 w-2.5 rounded-full bg-[#FF8800]" />
+                  <span className="h-2.5 w-2.5 rounded-full bg-[#C2410C]" />
                 </div>
                 <span className="font-mono text-xs text-zinc-300 inline-flex items-center gap-1.5">
-                  <Terminal className="h-3.5 w-3.5 text-[#93A8FF]" />
+                  <Terminal className="h-3.5 w-3.5 text-[#C45C12]" />
                   {active.blueprintFile}
                 </span>
               </div>
-              <span className="rounded-md border border-[#3A57FC]/40 bg-[#3A57FC]/15 px-2.5 py-0.5 font-mono text-[10px] tracking-[0.12em] text-[#93A8FF]">
+              <span className="rounded-md border border-[#1A1814]/40 bg-[#1A1814]/15 px-2.5 py-0.5 font-mono text-[10px] tracking-[0.12em] text-[#C45C12]">
                 {active.blueprintBadge}
               </span>
             </div>
@@ -331,7 +331,7 @@ export function ArchitectureTabs() {
                     key={line.label}
                     className={`grid grid-cols-1 sm:grid-cols-12 gap-1 sm:gap-4 rounded-xl border px-4 py-3 ${
                       line.accent
-                        ? 'border-[#3A57FC]/45 bg-[#3A57FC]/15'
+                        ? 'border-[#1A1814]/45 bg-[#1A1814]/15'
                         : 'border-white/8 bg-white/[0.03]'
                     }`}
                   >
@@ -372,18 +372,18 @@ export function ArchitectureTabs() {
               onClick={() => setActiveId(track.id)}
               className={`text-left rounded-xl border px-4 py-3 transition-all cursor-pointer ${
                 isActive
-                  ? 'border-[#3A57FC] bg-[#EEF2FF]/60'
-                  : 'border-[#E5E7EB] bg-[#F8FAFC] hover:border-[#3A57FC]/50 hover:bg-white'
+                  ? 'border-[#1A1814] bg-[#EFEBE3]/60'
+                  : 'border-[#DDD6C8] bg-[#FBF8F2] hover:border-[#1A1814]/50 hover:bg-white'
               }`}
             >
               <div className="flex items-center justify-between mb-1">
-                <span className="font-mono text-[10px] text-[#3A57FC]">{track.index}</span>
+                <span className="font-mono text-[10px] text-[#1A1814]">{track.index}</span>
                 {isActive && (
-                  <span className="h-1.5 w-1.5 rounded-full bg-[#FF8800]" />
+                  <span className="h-1.5 w-1.5 rounded-full bg-[#C2410C]" />
                 )}
               </div>
-              <p className="font-display text-xs font-semibold text-[#0B0C0E]">{track.title}</p>
-              <p className="mt-1 text-[11px] text-[#4B5563] line-clamp-1">
+              <p className="font-display text-xs font-semibold text-[#1A1814]">{track.title}</p>
+              <p className="mt-1 text-[11px] text-[#5C574E] line-clamp-1">
                 {track.skills.slice(0, 3).join(' · ')}
               </p>
             </button>

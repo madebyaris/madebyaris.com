@@ -202,7 +202,7 @@ export default function JasaImplementasiAiPage() {
           <>
             <Link
               href={contactHref('ai-implementation')}
-              className="inline-flex items-center justify-center gap-2 rounded-md bg-[#FF8800] hover:bg-[#E67600] text-white font-bold text-sm px-6 py-3.5 shadow-[0_12px_28px_-10px_rgba(0,0,0,0.4)] transition-all hover:-translate-y-0.5 group"
+              className="inline-flex items-center justify-center gap-2 rounded-md bg-[#C2410C] hover:bg-[#9A3412] text-white font-bold text-sm px-6 py-3.5 shadow-[0_12px_28px_-10px_rgba(0,0,0,0.4)] transition-all hover:-translate-y-0.5 group"
             >
               <span>Kirim kebutuhan AI perusahaan kamu</span>
               <ArrowUpRight className="w-4 h-4 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
@@ -233,13 +233,13 @@ export default function JasaImplementasiAiPage() {
       </PageHero>
 
       {/* Band 1: White: Yang saya kerjakan */}
-      <section className="w-full bg-white py-16 md:py-24" aria-labelledby="yang-saya-kerjakan">
+      <section className="w-full bg-[#F4F0E7] py-16 md:py-24" aria-labelledby="yang-saya-kerjakan">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <div className="max-w-2xl mb-10 md:mb-12">
             <span className="section-index block mb-2">01 / Ruang lingkup</span>
             <h2
               id="yang-saya-kerjakan"
-              className="font-display text-3xl sm:text-4xl font-bold text-[#0B0C0E] tracking-tight mb-3"
+              className="font-display text-3xl sm:text-4xl font-bold text-[#1A1814] tracking-tight mb-3"
             >
               Yang saya kerjakan
             </h2>
@@ -251,13 +251,13 @@ export default function JasaImplementasiAiPage() {
                 key={item.title}
                 className="scope-entry"
               >
-                <div className="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-[#EEF2FF] border border-[#DDE4FF] text-[#3A57FC] mb-4">
+                <div className="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-[#EFEBE3] border border-[#E4DFD4] text-[#1A1814] mb-4">
                   <item.icon className="w-5 h-5" />
                 </div>
-                <h3 className="font-display text-lg font-bold text-[#0B0C0E] tracking-tight mb-2">
+                <h3 className="font-display text-lg font-bold text-[#1A1814] tracking-tight mb-2">
                   {item.title}
                 </h3>
-                <p className="text-sm text-[#4B5563] leading-relaxed">{item.body}</p>
+                <p className="text-sm text-[#5C574E] leading-relaxed">{item.body}</p>
               </div>
             ))}
           </div>
@@ -300,7 +300,7 @@ export default function JasaImplementasiAiPage() {
                 </h3>
                 <div className="space-y-4 mt-auto">
                   <div>
-                    <p className="font-mono text-[11px] uppercase tracking-[0.12em] text-[#93A8FF] mb-1.5">
+                    <p className="font-mono text-[11px] uppercase tracking-[0.12em] text-[#C45C12] mb-1.5">
                       Masalahnya
                     </p>
                     <p className="text-sm text-zinc-300 leading-relaxed">{item.problem}</p>
@@ -320,7 +320,7 @@ export default function JasaImplementasiAiPage() {
 
       {/* Band 3: Subtle Gray: Jawaban untuk tim IT dan pengadaan */}
       <section
-        className="w-full bg-[#F8FAFC] border-y border-[#E5E7EB] py-16 md:py-24"
+        className="w-full bg-[#FBF8F2] border-y border-[#DDD6C8] py-16 md:py-24"
         aria-labelledby="pertanyaan-pengadaan"
       >
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
@@ -328,11 +328,11 @@ export default function JasaImplementasiAiPage() {
             <span className="section-index block mb-2">03 / IT dan pengadaan</span>
             <h2
               id="pertanyaan-pengadaan"
-              className="font-display text-3xl sm:text-4xl font-bold text-[#0B0C0E] tracking-tight mb-3"
+              className="font-display text-3xl sm:text-4xl font-bold text-[#1A1814] tracking-tight mb-3"
             >
               Jawaban untuk tim IT dan pengadaan
             </h2>
-            <p className="text-base text-[#4B5563] leading-relaxed">
+            <p className="text-base text-[#5C574E] leading-relaxed">
               Ini pertanyaan yang biasanya diajukan sebelum memilih mitra AI.
             </p>
           </div>
@@ -343,13 +343,13 @@ export default function JasaImplementasiAiPage() {
                 key={item.question}
                 className="scope-entry"
               >
-                <span className="font-mono text-xs font-bold text-[#3A57FC] block mb-2">
+                <span className="font-mono text-xs font-bold text-[#1A1814] block mb-2">
                   {String(idx + 1).padStart(2, '0')}
                 </span>
-                <dt className="font-display text-lg font-bold text-[#0B0C0E] tracking-tight mb-2">
+                <dt className="font-display text-lg font-bold text-[#1A1814] tracking-tight mb-2">
                   {item.question}
                 </dt>
-                <dd className="text-sm text-[#4B5563] leading-relaxed">{item.answer}</dd>
+                <dd className="text-sm text-[#5C574E] leading-relaxed">{item.answer}</dd>
               </div>
             ))}
           </dl>
@@ -357,32 +357,32 @@ export default function JasaImplementasiAiPage() {
       </section>
 
       {/* Band 4: White: Cocok dan kurang cocok */}
-      <section className="w-full bg-white py-16 md:py-24" aria-labelledby="cocok">
+      <section className="w-full bg-[#F4F0E7] py-16 md:py-24" aria-labelledby="cocok">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <div className="max-w-2xl mb-10 md:mb-12">
             <span className="section-index block mb-2">04 / Kecocokan proyek</span>
-            <h2 id="cocok" className="font-display text-3xl sm:text-4xl font-bold text-[#0B0C0E] tracking-tight mb-3">
+            <h2 id="cocok" className="font-display text-3xl sm:text-4xl font-bold text-[#1A1814] tracking-tight mb-3">
               Cocok dan kurang cocok
             </h2>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-            <div className="rounded-2xl border border-[#DDE4FF] bg-white p-6 md:p-7 shadow-xs">
-              <h3 className="font-display text-lg font-bold text-[#0B0C0E] mb-4">Cocok kalau:</h3>
+            <div className="rounded-2xl border border-[#E4DFD4] bg-white p-6 md:p-7 shadow-xs">
+              <h3 className="font-display text-lg font-bold text-[#1A1814] mb-4">Cocok kalau:</h3>
               <ul className="space-y-3.5">
                 {goodFit.map((item) => (
-                  <li key={item} className="flex items-start gap-3 text-sm text-[#4B5563] leading-relaxed">
+                  <li key={item} className="flex items-start gap-3 text-sm text-[#5C574E] leading-relaxed">
                     <CheckCircle2 className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
                     <span>{item}</span>
                   </li>
                 ))}
               </ul>
             </div>
-            <div className="rounded-2xl border border-[#E5E7EB] bg-white p-6 md:p-7">
-              <h3 className="font-display text-lg font-bold text-[#0B0C0E] mb-4">Kurang cocok kalau:</h3>
+            <div className="rounded-2xl border border-[#DDD6C8] bg-white p-6 md:p-7">
+              <h3 className="font-display text-lg font-bold text-[#1A1814] mb-4">Kurang cocok kalau:</h3>
               <ul className="space-y-3.5">
                 {poorFit.map((item) => (
-                  <li key={item} className="flex items-start gap-3 text-sm text-[#4B5563] leading-relaxed">
+                  <li key={item} className="flex items-start gap-3 text-sm text-[#5C574E] leading-relaxed">
                     <XCircle className="w-5 h-5 text-[#6B7280] shrink-0 mt-0.5" />
                     <span>{item}</span>
                   </li>
@@ -394,7 +394,7 @@ export default function JasaImplementasiAiPage() {
       </section>
 
       {/* Band 5: Subtle Gray: FAQ */}
-      <section className="w-full bg-[#F8FAFC] border-y border-[#E5E7EB] py-16 md:py-24">
+      <section className="w-full bg-[#FBF8F2] border-y border-[#DDD6C8] py-16 md:py-24">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <Faq
             id="implementasi-ai-faq"
@@ -406,7 +406,7 @@ export default function JasaImplementasiAiPage() {
       </section>
 
       {/* Band 6: White: CTA Band */}
-      <section className="w-full bg-white py-16 md:py-24">
+      <section className="w-full bg-[#F4F0E7] py-16 md:py-24">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <CtaBand
             className="mb-0"

@@ -48,7 +48,7 @@ export function BlogPagination({ currentPage, totalPages }: BlogPaginationProps)
   return (
     <nav
       aria-label="Blog pagination"
-      className="mt-12 flex flex-col items-center gap-4 border-t border-[#E5E7EB] pt-8 sm:flex-row sm:justify-between"
+      className="mt-12 flex flex-col items-center gap-4 border-t border-[#DDD6C8] pt-8 sm:flex-row sm:justify-between"
     >
       <p className="font-mono text-xs font-medium uppercase tracking-[0.12em] text-[#525660]">
         Page {currentPage} of {totalPages}
@@ -58,13 +58,13 @@ export function BlogPagination({ currentPage, totalPages }: BlogPaginationProps)
         {hasPreviousPage ? (
           <Link
             href={buildBlogPageHref(currentPage - 1)}
-            className="inline-flex items-center gap-1.5 rounded-lg border border-[#E5E7EB] bg-white px-4 py-2 text-sm font-semibold text-[#0B0C0E] transition-colors hover:border-[#3A57FC] hover:bg-[#F3F5FF] hover:text-[#3A57FC]"
+            className="inline-flex items-center gap-1.5 rounded-lg border border-[#DDD6C8] bg-white px-4 py-2 text-sm font-semibold text-[#1A1814] transition-colors hover:border-[#1A1814] hover:bg-[#F3F0E8] hover:text-[#1A1814]"
           >
             <ChevronLeft className="h-4 w-4" />
             Previous
           </Link>
         ) : (
-          <span className="inline-flex items-center gap-1.5 rounded-lg border border-[#E5E7EB] bg-[#F8FAFC] px-4 py-2 text-sm font-medium text-[#9CA3AF]">
+          <span className="inline-flex items-center gap-1.5 rounded-lg border border-[#DDD6C8] bg-[#FBF8F2] px-4 py-2 text-sm font-medium text-[#9CA3AF]">
             <ChevronLeft className="h-4 w-4" />
             Previous
           </span>
@@ -84,7 +84,7 @@ export function BlogPagination({ currentPage, totalPages }: BlogPaginationProps)
               <span
                 key={page}
                 aria-current="page"
-                className="inline-flex min-w-10 items-center justify-center rounded-lg border border-[#3A57FC] bg-[#3A57FC] px-3 py-2 text-sm font-semibold text-white shadow-[0_8px_20px_-8px_rgba(58,87,252,0.55)]"
+                className="inline-flex min-w-10 items-center justify-center rounded-lg border border-[#1A1814] bg-[#1A1814] px-3 py-2 text-sm font-semibold text-white shadow-[0_8px_20px_-8px_rgba(26,24,20,0.55)]"
               >
                 {page}
               </span>
@@ -92,7 +92,7 @@ export function BlogPagination({ currentPage, totalPages }: BlogPaginationProps)
               <Link
                 key={page}
                 href={buildBlogPageHref(page)}
-                className="inline-flex min-w-10 items-center justify-center rounded-lg border border-[#E5E7EB] bg-white px-3 py-2 text-sm font-semibold text-[#0B0C0E] transition-colors hover:border-[#3A57FC] hover:bg-[#F3F5FF] hover:text-[#3A57FC]"
+                className="inline-flex min-w-10 items-center justify-center rounded-lg border border-[#DDD6C8] bg-white px-3 py-2 text-sm font-semibold text-[#1A1814] transition-colors hover:border-[#1A1814] hover:bg-[#F3F0E8] hover:text-[#1A1814]"
               >
                 {page}
               </Link>
@@ -103,13 +103,13 @@ export function BlogPagination({ currentPage, totalPages }: BlogPaginationProps)
         {hasNextPage ? (
           <Link
             href={buildBlogPageHref(currentPage + 1)}
-            className="inline-flex items-center gap-1.5 rounded-lg border border-[#E5E7EB] bg-white px-4 py-2 text-sm font-semibold text-[#0B0C0E] transition-colors hover:border-[#3A57FC] hover:bg-[#F3F5FF] hover:text-[#3A57FC]"
+            className="inline-flex items-center gap-1.5 rounded-lg border border-[#DDD6C8] bg-white px-4 py-2 text-sm font-semibold text-[#1A1814] transition-colors hover:border-[#1A1814] hover:bg-[#F3F0E8] hover:text-[#1A1814]"
           >
             Next
             <ChevronRight className="h-4 w-4" />
           </Link>
         ) : (
-          <span className="inline-flex items-center gap-1.5 rounded-lg border border-[#E5E7EB] bg-[#F8FAFC] px-4 py-2 text-sm font-medium text-[#9CA3AF]">
+          <span className="inline-flex items-center gap-1.5 rounded-lg border border-[#DDD6C8] bg-[#FBF8F2] px-4 py-2 text-sm font-medium text-[#9CA3AF]">
             Next
             <ChevronRight className="h-4 w-4" />
           </span>

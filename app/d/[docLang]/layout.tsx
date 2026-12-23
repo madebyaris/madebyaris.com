@@ -9,7 +9,7 @@ export const viewport: Viewport = {
   width: 'device-width',
   initialScale: 1,
   viewportFit: 'cover',
-  themeColor: '#3A57FC',
+  themeColor: '#F4F0E7',
 }
 
 const verificationOther: Record<string, string> = {}

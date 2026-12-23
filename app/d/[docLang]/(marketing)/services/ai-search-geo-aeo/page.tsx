@@ -48,7 +48,7 @@ export const metadata: Metadata = buildPageMetadata({
 })
 
 const linkClass =
-  'text-[#3A57FC] font-medium underline decoration-[#3A57FC]/35 underline-offset-4 hover:text-[#2944E0] hover:decoration-[#2944E0] transition-colors'
+  'text-[#1A1814] font-medium underline decoration-[#1A1814]/35 underline-offset-4 hover:text-[#1A1814] hover:decoration-[#1A1814] transition-colors'
 
 const pillars = [
   {
@@ -249,7 +249,7 @@ export default function AiSearchGeoAeoPage() {
           <>
             <Link
               href={contactHref('geo-aeo')}
-              className="inline-flex items-center justify-center gap-2 rounded-md bg-[#FF8800] hover:bg-[#E67600] text-white font-bold text-sm px-6 py-3.5 shadow-[0_12px_28px_-10px_rgba(0,0,0,0.35)] transition-all hover:-translate-y-0.5 group"
+              className="inline-flex items-center justify-center gap-2 rounded-md bg-[#C2410C] hover:bg-[#9A3412] text-white font-bold text-sm px-6 py-3.5 shadow-[0_12px_28px_-10px_rgba(0,0,0,0.35)] transition-all hover:-translate-y-0.5 group"
             >
               <span>Request a free AI visibility snapshot</span>
               <ArrowUpRight className="w-4 h-4 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
@@ -319,14 +319,14 @@ export default function AiSearchGeoAeoPage() {
       </section>
 
       {/* Band 2: White: GEO, AEO, and SEO pillars */}
-      <section className="w-full bg-white py-16 md:py-24" aria-labelledby="geo-aeo-seo">
+      <section className="w-full bg-[#F4F0E7] py-16 md:py-24" aria-labelledby="geo-aeo-seo">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <div className="max-w-2xl mb-10 md:mb-12">
             <span className="section-index block mb-2">01 / Three layers</span>
-            <h2 id="geo-aeo-seo" className="font-display text-3xl sm:text-4xl font-bold text-[#0B0C0E] tracking-tight mb-3">
+            <h2 id="geo-aeo-seo" className="font-display text-3xl sm:text-4xl font-bold text-[#1A1814] tracking-tight mb-3">
               GEO, AEO, and SEO <span className="gradient-text">in one engineering practice</span>
             </h2>
-            <p className="text-base text-[#4B5563] leading-relaxed">
+            <p className="text-base text-[#5C574E] leading-relaxed">
               Read my full breakdown in{' '}
               <Link href="/blog/seo-for-ai-vs-geo" className={linkClass}>
                 SEO for AI search vs GEO
@@ -346,17 +346,17 @@ export default function AiSearchGeoAeoPage() {
                 className="scope-entry"
               >
                 <div className="flex items-center justify-between mb-5">
-                  <div className="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-[#EEF2FF] border border-[#DDE4FF] text-[#3A57FC]">
+                  <div className="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-[#EFEBE3] border border-[#E4DFD4] text-[#1A1814]">
                     <item.icon className="w-5 h-5" />
                   </div>
-                  <span className="rounded-md bg-[#EEF2FF] border border-[#DDE4FF] px-2.5 py-0.5 font-mono text-xs font-bold text-[#2944E0]">
+                  <span className="rounded-md bg-[#EFEBE3] border border-[#E4DFD4] px-2.5 py-0.5 font-mono text-xs font-bold text-[#1A1814]">
                     {item.badge}
                   </span>
                 </div>
-                <h3 className="font-display text-lg font-bold text-[#0B0C0E] tracking-tight mb-2">
+                <h3 className="font-display text-lg font-bold text-[#1A1814] tracking-tight mb-2">
                   {item.title}
                 </h3>
-                <p className="text-sm text-[#4B5563] leading-relaxed">{item.body}</p>
+                <p className="text-sm text-[#5C574E] leading-relaxed">{item.body}</p>
               </div>
             ))}
           </div>
@@ -390,7 +390,7 @@ export default function AiSearchGeoAeoPage() {
             {snapshotIncludes.map((item, idx) => (
               <div
                 key={item.title}
-                className="rounded-2xl border border-white/12 bg-white/[0.04] hover:border-[#3A57FC]/70 p-6 md:p-7 transition-all"
+                className="rounded-2xl border border-white/12 bg-white/[0.04] hover:border-[#1A1814]/70 p-6 md:p-7 transition-all"
               >
                 <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-[#FFB866] block mb-2.5">
                   {String(idx + 1).padStart(2, '0')}
@@ -405,7 +405,7 @@ export default function AiSearchGeoAeoPage() {
 
           <Link
             href={contactHref('geo-aeo')}
-            className="inline-flex items-center gap-2.5 rounded-md bg-[#FF8800] hover:bg-[#E67600] text-white text-sm font-bold px-6 py-3.5 shadow-[0_14px_30px_-10px_rgba(0,0,0,0.4)] transition-all hover:-translate-y-0.5 group"
+            className="inline-flex items-center gap-2.5 rounded-md bg-[#C2410C] hover:bg-[#9A3412] text-white text-sm font-bold px-6 py-3.5 shadow-[0_14px_30px_-10px_rgba(0,0,0,0.4)] transition-all hover:-translate-y-0.5 group"
           >
             <span>Request my free AI visibility snapshot</span>
             <ArrowRight className="w-4 h-4 group-hover:translate-x-0.5 transition-transform" />
@@ -416,7 +416,7 @@ export default function AiSearchGeoAeoPage() {
       {/* Band 4: White: Comparison Table */}
       <section
         id="comparison"
-        className="w-full bg-white py-16 md:py-24 scroll-mt-24"
+        className="w-full bg-[#F4F0E7] py-16 md:py-24 scroll-mt-24"
         aria-labelledby="comparison-heading"
       >
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
@@ -424,35 +424,35 @@ export default function AiSearchGeoAeoPage() {
             <span className="section-index block mb-2">02 / Comparison</span>
             <h2
               id="comparison-heading"
-              className="font-display text-3xl sm:text-4xl font-bold text-[#0B0C0E] tracking-tight mb-3"
+              className="font-display text-3xl sm:text-4xl font-bold text-[#1A1814] tracking-tight mb-3"
             >
               AI engineer + RankMySEO <span className="gradient-text">vs agencies</span>
             </h2>
-            <p className="text-base text-[#4B5563] leading-relaxed">
+            <p className="text-base text-[#5C574E] leading-relaxed">
               GEO-only consultancies hand over slide decks that stall in your backlog. Traditional SEO agencies rarely
               touch AI architectures or modern TypeScript stacks. I ship both the search layer and the code.
             </p>
           </div>
 
-          <div className="overflow-x-auto rounded-2xl border border-[#E5E7EB] bg-white shadow-xs">
+          <div className="overflow-x-auto rounded-2xl border border-[#DDD6C8] bg-white shadow-xs">
             <table className="w-full text-left border-collapse text-sm">
               <thead>
-                <tr className="border-b border-[#E5E7EB] font-mono text-xs uppercase tracking-[0.08em] text-[#6B7280] bg-[#F8FAFC]">
+                <tr className="border-b border-[#DDD6C8] font-mono text-xs uppercase tracking-[0.08em] text-[#6B7280] bg-[#FBF8F2]">
                   <th className="p-4 md:p-5 font-semibold">Area</th>
-                  <th className="p-4 md:p-5 font-bold text-[#2944E0] bg-[#EEF2FF]">
+                  <th className="p-4 md:p-5 font-bold text-[#1A1814] bg-[#EFEBE3]">
                     MadeByAris (AI Engineer + RankMySEO)
                   </th>
                   <th className="p-4 md:p-5 font-semibold">GEO-only consultancy</th>
                   <th className="p-4 md:p-5 font-semibold">Traditional SEO agency</th>
                 </tr>
               </thead>
-              <tbody className="divide-y divide-[#E5E7EB]">
+              <tbody className="divide-y divide-[#DDD6C8]">
                 {comparisonRows.map((row) => (
                   <tr key={row.aspect}>
-                    <td className="p-4 md:p-5 font-semibold text-[#0B0C0E] align-top">{row.aspect}</td>
-                    <td className="p-4 md:p-5 text-[#0B0C0E] bg-[#F3F5FF]/70 font-medium align-top">{row.mine}</td>
-                    <td className="p-4 md:p-5 text-[#4B5563] align-top">{row.geoOnly}</td>
-                    <td className="p-4 md:p-5 text-[#4B5563] align-top">{row.classicSeo}</td>
+                    <td className="p-4 md:p-5 font-semibold text-[#1A1814] align-top">{row.aspect}</td>
+                    <td className="p-4 md:p-5 text-[#1A1814] bg-[#F3F0E8]/70 font-medium align-top">{row.mine}</td>
+                    <td className="p-4 md:p-5 text-[#5C574E] align-top">{row.geoOnly}</td>
+                    <td className="p-4 md:p-5 text-[#5C574E] align-top">{row.classicSeo}</td>
                   </tr>
                 ))}
               </tbody>
@@ -463,7 +463,7 @@ export default function AiSearchGeoAeoPage() {
 
       {/* Band 5: Subtle Gray: Deliverables */}
       <section
-        className="w-full bg-[#F8FAFC] border-y border-[#E5E7EB] py-16 md:py-24"
+        className="w-full bg-[#FBF8F2] border-y border-[#DDD6C8] py-16 md:py-24"
         aria-labelledby="deliverables-heading"
       >
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
@@ -471,7 +471,7 @@ export default function AiSearchGeoAeoPage() {
             <span className="section-index block mb-2">03 / Deliverables</span>
             <h2
               id="deliverables-heading"
-              className="font-display text-3xl sm:text-4xl font-bold text-[#0B0C0E] tracking-tight mb-3"
+              className="font-display text-3xl sm:text-4xl font-bold text-[#1A1814] tracking-tight mb-3"
             >
               What I ship <span className="gradient-text">for your site</span>
             </h2>
@@ -483,13 +483,13 @@ export default function AiSearchGeoAeoPage() {
                 key={item.title}
                 className="scope-entry"
               >
-                <div className="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-[#EEF2FF] border border-[#DDE4FF] text-[#3A57FC] mb-4">
+                <div className="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-[#EFEBE3] border border-[#E4DFD4] text-[#1A1814] mb-4">
                   <item.icon className="w-5 h-5" />
                 </div>
-                <h3 className="font-display text-lg font-bold text-[#0B0C0E] tracking-tight mb-2">
+                <h3 className="font-display text-lg font-bold text-[#1A1814] tracking-tight mb-2">
                   {item.title}
                 </h3>
-                <p className="text-sm text-[#4B5563] leading-relaxed">{item.description}</p>
+                <p className="text-sm text-[#5C574E] leading-relaxed">{item.description}</p>
               </div>
             ))}
           </div>
@@ -497,22 +497,22 @@ export default function AiSearchGeoAeoPage() {
       </section>
 
       {/* Band 6: White: Proof you can inspect */}
-      <section className="w-full bg-white py-16 md:py-24" aria-labelledby="geo-proof">
+      <section className="w-full bg-[#F4F0E7] py-16 md:py-24" aria-labelledby="geo-proof">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <div className="max-w-2xl mb-10 md:mb-12">
             <span className="section-index block mb-2">04 / Public proof</span>
-            <h2 id="geo-proof" className="font-display text-3xl sm:text-4xl font-bold text-[#0B0C0E] tracking-tight mb-3">
+            <h2 id="geo-proof" className="font-display text-3xl sm:text-4xl font-bold text-[#1A1814] tracking-tight mb-3">
               Proof you can inspect before we talk
             </h2>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             <div className="scope-entry">
-              <span className="font-mono text-xs font-bold text-[#3A57FC] block mb-2.5">01</span>
-              <h3 className="font-display text-lg font-bold text-[#0B0C0E] tracking-tight mb-2">
+              <span className="font-mono text-xs font-bold text-[#1A1814] block mb-2.5">01</span>
+              <h3 className="font-display text-lg font-bold text-[#1A1814] tracking-tight mb-2">
                 RankMySEO: the platform I built
               </h3>
-              <p className="text-sm text-[#4B5563] leading-relaxed">
+              <p className="text-sm text-[#5C574E] leading-relaxed">
                 I built and operate{' '}
                 <a href="https://rankmyseo.com" className={linkClass} target="_blank" rel="noopener noreferrer">
                   RankMySEO
@@ -531,11 +531,11 @@ export default function AiSearchGeoAeoPage() {
             </div>
 
             <div className="scope-entry">
-              <span className="font-mono text-xs font-bold text-[#3A57FC] block mb-2.5">02</span>
-              <h3 className="font-display text-lg font-bold text-[#0B0C0E] tracking-tight mb-2">
+              <span className="font-mono text-xs font-bold text-[#1A1814] block mb-2.5">02</span>
+              <h3 className="font-display text-lg font-bold text-[#1A1814] tracking-tight mb-2">
                 Client search lift (anonymized under NDA)
               </h3>
-              <p className="text-sm text-[#4B5563] leading-relaxed">
+              <p className="text-sm text-[#5C574E] leading-relaxed">
                 Grew one high-traffic content site from 700K to 1.8M Google impressions per 28 days while cutting page load
                 time from about 4 seconds to under 1 second, and grew an international industrial brand serving Singapore,
                 China, Italy, Germany, and the US from 2K to 20K impressions with CTR rising from 0.1% to 1%.
@@ -543,11 +543,11 @@ export default function AiSearchGeoAeoPage() {
             </div>
 
             <div className="scope-entry">
-              <span className="font-mono text-xs font-bold text-[#3A57FC] block mb-2.5">03</span>
-              <h3 className="font-display text-lg font-bold text-[#0B0C0E] tracking-tight mb-2">
+              <span className="font-mono text-xs font-bold text-[#1A1814] block mb-2.5">03</span>
+              <h3 className="font-display text-lg font-bold text-[#1A1814] tracking-tight mb-2">
                 View source on this site
               </h3>
-              <p className="text-sm text-[#4B5563] leading-relaxed">
+              <p className="text-sm text-[#5C574E] leading-relaxed">
                 Every page on madebyaris.com ships with one unified JSON-LD entity graph, explicit AI crawler rules in{' '}
                 <a href="/robots.txt" className={linkClass}>
                   robots.txt
@@ -572,32 +572,32 @@ export default function AiSearchGeoAeoPage() {
       </section>
 
       {/* Band 7: Subtle Gray: Good fit & poor fit */}
-      <section className="w-full bg-[#F8FAFC] border-y border-[#E5E7EB] py-16 md:py-24" aria-labelledby="fit-heading">
+      <section className="w-full bg-[#FBF8F2] border-y border-[#DDD6C8] py-16 md:py-24" aria-labelledby="fit-heading">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <div className="max-w-2xl mb-10 md:mb-12">
             <span className="section-index block mb-2">05 / Qualification</span>
-            <h2 id="fit-heading" className="font-display text-3xl sm:text-4xl font-bold text-[#0B0C0E] tracking-tight mb-3">
+            <h2 id="fit-heading" className="font-display text-3xl sm:text-4xl font-bold text-[#1A1814] tracking-tight mb-3">
               Good fit and <span className="gradient-text">poor fit</span>
             </h2>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-            <div className="rounded-2xl border border-[#DDE4FF] bg-white p-6 md:p-7 shadow-xs">
-              <h3 className="font-display text-lg font-bold text-[#0B0C0E] mb-4">Good fit</h3>
+            <div className="rounded-2xl border border-[#E4DFD4] bg-white p-6 md:p-7 shadow-xs">
+              <h3 className="font-display text-lg font-bold text-[#1A1814] mb-4">Good fit</h3>
               <ul className="space-y-3.5">
                 {goodFit.map((item) => (
-                  <li key={item} className="flex items-start gap-3 text-sm text-[#4B5563] leading-relaxed">
+                  <li key={item} className="flex items-start gap-3 text-sm text-[#5C574E] leading-relaxed">
                     <CheckCircle2 className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
                     <span>{item}</span>
                   </li>
                 ))}
               </ul>
             </div>
-            <div className="rounded-2xl border border-[#E5E7EB] bg-white p-6 md:p-7">
-              <h3 className="font-display text-lg font-bold text-[#0B0C0E] mb-4">Look elsewhere</h3>
+            <div className="rounded-2xl border border-[#DDD6C8] bg-white p-6 md:p-7">
+              <h3 className="font-display text-lg font-bold text-[#1A1814] mb-4">Look elsewhere</h3>
               <ul className="space-y-3.5">
                 {poorFit.map((item) => (
-                  <li key={item} className="flex items-start gap-3 text-sm text-[#4B5563] leading-relaxed">
+                  <li key={item} className="flex items-start gap-3 text-sm text-[#5C574E] leading-relaxed">
                     <XCircle className="w-5 h-5 text-[#6B7280] shrink-0 mt-0.5" />
                     <span>{item}</span>
                   </li>
@@ -609,14 +609,14 @@ export default function AiSearchGeoAeoPage() {
       </section>
 
       {/* Band 8: White: FAQ */}
-      <section className="w-full bg-white py-16 md:py-24">
+      <section className="w-full bg-[#F4F0E7] py-16 md:py-24">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <Faq id="geo-aeo-faq" title="AI search (GEO & AEO) FAQ" faqs={faqs} className="mb-0" />
         </div>
       </section>
 
       {/* Band 9: Subtle Gray: CTA Band */}
-      <section className="w-full bg-[#F8FAFC] border-t border-[#E5E7EB] py-16 md:py-24">
+      <section className="w-full bg-[#FBF8F2] border-t border-[#DDD6C8] py-16 md:py-24">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <CtaBand
             className="mb-0"

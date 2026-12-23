@@ -50,10 +50,10 @@ export default function TermsOfServicePage() {
 
       {/* Breadcrumb */}
       <nav className="mb-6" aria-label="Breadcrumb">
-        <ol className="flex flex-wrap items-center gap-1.5 text-sm text-[#4B5563]">
-          <li><Link href="/" className="hover:text-[#3A57FC] transition-colors">Home</Link></li>
+        <ol className="flex flex-wrap items-center gap-1.5 text-sm text-[#5C574E]">
+          <li><Link href="/" className="hover:text-[#1A1814] transition-colors">Home</Link></li>
           <li aria-hidden="true" className="text-[#9CA3AF]">/</li>
-          <li className="font-medium text-[#0B0C0E]" aria-current="page">Terms of Service</li>
+          <li className="font-medium text-[#1A1814]" aria-current="page">Terms of Service</li>
         </ol>
       </nav>
 
@@ -79,10 +79,10 @@ export default function TermsOfServicePage() {
               href={`#${section.id}`}
               className="scope-entry group text-center"
             >
-              <div className="p-2.5 bg-[#EEF2FF] text-[#3A57FC] rounded-xl w-fit mx-auto mb-3 group-hover:bg-[#3A57FC] group-hover:text-white transition-colors">
+              <div className="p-2.5 bg-[#EFEBE3] text-[#1A1814] rounded-xl w-fit mx-auto mb-3 group-hover:bg-[#1A1814] group-hover:text-white transition-colors">
                 <section.icon className="w-4 h-4" />
               </div>
-              <span className="text-xs font-semibold text-[#0B0C0E] group-hover:text-[#3A57FC] transition-colors">
+              <span className="text-xs font-semibold text-[#1A1814] group-hover:text-[#1A1814] transition-colors">
                 {section.title}
               </span>
             </a>
@@ -90,12 +90,12 @@ export default function TermsOfServicePage() {
         </div>
       </section>
 
-      <div className="w-full h-px bg-[#E5E7EB] mb-16" />
+      <div className="w-full h-px bg-[#DDD6C8] mb-16" />
 
       {/* Main Content */}
       <section className="mb-16">
         <div className="border-t border-[#CED4E0] pt-8 md:pt-12">
-          <div className="prose max-w-none [&_a]:text-[#3A57FC] [&_a:hover]:text-[#2944E0]">
+          <div className="prose max-w-none [&_a]:text-[#1A1814] [&_a:hover]:text-[#1A1814]">
             <p className="text-lg leading-relaxed mb-8">
               Welcome to Made by Aris. These Terms of Service (&quot;Terms&quot;) govern your use of the Made by Aris website
               (the &quot;Website&quot;) and the services offered by Aris Setiawan (&quot;I&quot;, &quot;me&quot;, or &quot;my&quot;).
@@ -211,8 +211,8 @@ export default function TermsOfServicePage() {
               Email: <a href="mailto:arissetia.m@gmail.com">arissetia.m@gmail.com</a>
             </p>
 
-            <div className="mt-12 pt-8 border-t border-[#E5E7EB]">
-              <p className="text-sm text-[#4B5563]">
+            <div className="mt-12 pt-8 border-t border-[#DDD6C8]">
+              <p className="text-sm text-[#5C574E]">
                 By using my website and services, you acknowledge that you have read and agree to these Terms of Service.
               </p>
             </div>

@@ -205,7 +205,7 @@ const structuredData = buildPageGraph({
   },
 })
 
-const linkClass = 'text-[#3A57FC] underline decoration-[#3A57FC]/35 underline-offset-4 hover:text-[#2944E0] hover:decoration-[#3A57FC] transition-colors'
+const linkClass = 'text-[#1A1814] underline decoration-[#1A1814]/35 underline-offset-4 hover:text-[#1A1814] hover:decoration-[#1A1814] transition-colors'
 
 export default function WordPressServicesPage() {
   return (
@@ -246,13 +246,13 @@ export default function WordPressServicesPage() {
 
       {/* Answer first */}
       <section className="mb-16 scope-intro">
-        <h2 className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-4">
+        <h2 className="font-display text-2xl md:text-3xl font-bold text-[#1A1814] tracking-tight mb-4">
           What you get when you hire a WordPress developer like me
         </h2>
-        <p className="text-[#4B5563] leading-relaxed mb-4">
+        <p className="text-[#5C574E] leading-relaxed mb-4">
           I read your site, tell you what is actually wrong, and lead the fix. That can mean a custom theme, a custom plugin, a speed and security pass, or moving the front end to Next.js while your team keeps writing in wp-admin. You talk to the person leading the work, and every project starts with a written scope.
         </p>
-        <p className="text-[#4B5563] leading-relaxed">
+        <p className="text-[#5C574E] leading-relaxed">
           Unsure whether to stay on WordPress at all? Start with{' '}
           <Link href="/blog/wordpress-vs-nextjs-when-worth-it" className={linkClass}>
             WordPress vs Next.js: when it’s worth it
@@ -264,11 +264,11 @@ export default function WordPressServicesPage() {
       {/* Services Section */}
       <section className="mb-16">
         <div className="text-center mb-10">
-          <div className="inline-flex items-center gap-2 rounded-md border border-[#DDE4FF] bg-[#EEF2FF] px-3 py-1 mb-4">
-            <Code2 className="w-3.5 h-3.5 text-[#3A57FC]" />
-            <span className="font-mono text-[11px] font-semibold tracking-[0.12em] uppercase text-[#3A57FC]">What I build</span>
+          <div className="inline-flex items-center gap-2 rounded-md border border-[#E4DFD4] bg-[#EFEBE3] px-3 py-1 mb-4">
+            <Code2 className="w-3.5 h-3.5 text-[#1A1814]" />
+            <span className="font-mono text-[11px] font-semibold tracking-[0.12em] uppercase text-[#1A1814]">What I build</span>
           </div>
-          <h2 className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-3">
+          <h2 className="font-display text-2xl md:text-3xl font-bold text-[#1A1814] tracking-tight mb-3">
             WordPress developer for hire: <span className="gradient-text">pick the job</span>
           </h2>
         </div>
@@ -282,14 +282,14 @@ export default function WordPressServicesPage() {
               >
                 <Link href={service.href} className="group block pb-3">
                   <div className="flex items-start gap-4 mb-4">
-                    <div className="p-3 bg-[#EEF2FF] text-[#3A57FC] rounded-xl group-hover:bg-[#3A57FC] group-hover:text-white transition-colors shrink-0">
+                    <div className="p-3 bg-[#EFEBE3] text-[#1A1814] rounded-xl group-hover:bg-[#1A1814] group-hover:text-white transition-colors shrink-0">
                       <service.icon className="w-5 h-5" />
                     </div>
                     <div className="flex-1">
-                      <h3 className="font-display text-lg font-semibold text-[#0B0C0E] mb-1 group-hover:text-[#3A57FC] transition-colors">
+                      <h3 className="font-display text-lg font-semibold text-[#1A1814] mb-1 group-hover:text-[#1A1814] transition-colors">
                         {service.title}
                       </h3>
-                      <p className="text-sm text-[#4B5563] leading-relaxed">{service.description}</p>
+                      <p className="text-sm text-[#5C574E] leading-relaxed">{service.description}</p>
                     </div>
                   </div>
 
@@ -297,14 +297,14 @@ export default function WordPressServicesPage() {
                     {service.features.map((feature) => (
                       <span
                         key={feature}
-                        className="px-2.5 py-1 bg-[#F8FAFC] border border-[#E5E7EB] rounded-md text-[11px] text-[#4B5563] font-medium"
+                        className="px-2.5 py-1 bg-[#FBF8F2] border border-[#DDD6C8] rounded-md text-[11px] text-[#5C574E] font-medium"
                       >
                         {feature}
                       </span>
                     ))}
                   </div>
                 </Link>
-                <p className="text-sm text-[#4B5563]">
+                <p className="text-sm text-[#5C574E]">
                   <Link href="/services/wordpress/jasa-woocommerce" className={linkClass}>
                     Jasa WooCommerce
                   </Link>{' '}
@@ -315,14 +315,14 @@ export default function WordPressServicesPage() {
               <Link key={service.title} href={service.href} className="group scope-entry h-full">
                 <div>
                   <div className="flex items-start gap-4 mb-4">
-                    <div className="p-3 bg-[#EEF2FF] text-[#3A57FC] rounded-xl group-hover:bg-[#3A57FC] group-hover:text-white transition-colors shrink-0">
+                    <div className="p-3 bg-[#EFEBE3] text-[#1A1814] rounded-xl group-hover:bg-[#1A1814] group-hover:text-white transition-colors shrink-0">
                       <service.icon className="w-5 h-5" />
                     </div>
                     <div className="flex-1">
-                      <h3 className="font-display text-lg font-semibold text-[#0B0C0E] mb-1 group-hover:text-[#3A57FC] transition-colors">
+                      <h3 className="font-display text-lg font-semibold text-[#1A1814] mb-1 group-hover:text-[#1A1814] transition-colors">
                         {service.title}
                       </h3>
-                      <p className="text-sm text-[#4B5563] leading-relaxed">{service.description}</p>
+                      <p className="text-sm text-[#5C574E] leading-relaxed">{service.description}</p>
                     </div>
                   </div>
 
@@ -330,7 +330,7 @@ export default function WordPressServicesPage() {
                     {service.features.map((feature) => (
                       <span
                         key={feature}
-                        className="px-2.5 py-1 bg-[#F8FAFC] border border-[#E5E7EB] rounded-md text-[11px] text-[#4B5563] font-medium"
+                        className="px-2.5 py-1 bg-[#FBF8F2] border border-[#DDD6C8] rounded-md text-[11px] text-[#5C574E] font-medium"
                       >
                         {feature}
                       </span>
@@ -341,7 +341,7 @@ export default function WordPressServicesPage() {
             ),
           )}
         </div>
-        <p className="text-sm text-[#4B5563] mt-6 text-center" lang="id">
+        <p className="text-sm text-[#5C574E] mt-6 text-center" lang="id">
           Cari jasa pembuatan website WordPress dalam Bahasa Indonesia?{' '}
           <Link href="/services/wordpress/jasa-wordpress" className={linkClass}>
             Baca halaman jasa WordPress
@@ -350,19 +350,19 @@ export default function WordPressServicesPage() {
         </p>
       </section>
 
-      <div className="w-full h-px bg-[#E5E7EB] mb-16" />
+      <div className="w-full h-px bg-[#DDD6C8] mb-16" />
 
       {/* Proof Section */}
       <section className="mb-16">
         <div className="text-center mb-10">
-          <div className="inline-flex items-center gap-2 rounded-md border border-[#DDE4FF] bg-[#EEF2FF] px-3 py-1 mb-4">
-            <ShieldCheck className="w-3.5 h-3.5 text-[#3A57FC]" />
-            <span className="font-mono text-[11px] font-semibold tracking-[0.12em] uppercase text-[#3A57FC]">Proof you can check</span>
+          <div className="inline-flex items-center gap-2 rounded-md border border-[#E4DFD4] bg-[#EFEBE3] px-3 py-1 mb-4">
+            <ShieldCheck className="w-3.5 h-3.5 text-[#1A1814]" />
+            <span className="font-mono text-[11px] font-semibold tracking-[0.12em] uppercase text-[#1A1814]">Proof you can check</span>
           </div>
-          <h2 className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-3">
+          <h2 className="font-display text-2xl md:text-3xl font-bold text-[#1A1814] tracking-tight mb-3">
             Why trust me with <span className="gradient-text">your WordPress site</span>
           </h2>
-          <p className="text-sm text-[#4B5563] max-w-xl mx-auto">
+          <p className="text-sm text-[#5C574E] max-w-xl mx-auto">
             Each one links to where you can check it.
           </p>
         </div>
@@ -373,14 +373,14 @@ export default function WordPressServicesPage() {
               key={item.title}
               className="scope-entry group"
             >
-              <div className="p-3 bg-[#EEF2FF] text-[#3A57FC] rounded-xl w-fit mb-4 group-hover:bg-[#3A57FC] group-hover:text-white transition-colors">
+              <div className="p-3 bg-[#EFEBE3] text-[#1A1814] rounded-xl w-fit mb-4 group-hover:bg-[#1A1814] group-hover:text-white transition-colors">
                 <item.icon className="w-5 h-5" />
               </div>
-              <h3 className="font-display font-semibold text-[#0B0C0E] mb-2">{item.title}</h3>
-              <p className="text-sm text-[#4B5563] leading-relaxed mb-4">{item.description}</p>
+              <h3 className="font-display font-semibold text-[#1A1814] mb-2">{item.title}</h3>
+              <p className="text-sm text-[#5C574E] leading-relaxed mb-4">{item.description}</p>
               <Link
                 href={item.href}
-                className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#3A57FC] hover:text-[#2944E0] transition-colors"
+                className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#1A1814] hover:text-[#1A1814] transition-colors"
               >
                 {item.linkLabel}
                 <ArrowRight className="w-3.5 h-3.5" />
@@ -390,36 +390,36 @@ export default function WordPressServicesPage() {
         </div>
       </section>
 
-      <div className="w-full h-px bg-[#E5E7EB] mb-16" />
+      <div className="w-full h-px bg-[#DDD6C8] mb-16" />
 
       {/* Fit */}
       <section className="mb-16">
         <div className="text-center mb-10">
-          <h2 className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-3">
+          <h2 className="font-display text-2xl md:text-3xl font-bold text-[#1A1814] tracking-tight mb-3">
             Should you <span className="gradient-text">hire me?</span>
           </h2>
-          <p className="text-sm text-[#4B5563] max-w-xl mx-auto">
+          <p className="text-sm text-[#5C574E] max-w-xl mx-auto">
             I would rather say no early than take a job I am the wrong person for.
           </p>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-          <div className="rounded-2xl border border-[#E5E7EB] bg-white p-6 md:p-7">
-            <h3 className="font-display font-semibold text-[#0B0C0E] mb-4">Good fit</h3>
+          <div className="rounded-2xl border border-[#DDD6C8] bg-white p-6 md:p-7">
+            <h3 className="font-display font-semibold text-[#1A1814] mb-4">Good fit</h3>
             <ul className="space-y-3">
               {goodFit.map((item) => (
-                <li key={item} className="flex items-start gap-3 text-sm text-[#4B5563]">
+                <li key={item} className="flex items-start gap-3 text-sm text-[#5C574E]">
                   <CheckCircle2 className="w-5 h-5 text-emerald-600 shrink-0" />
                   {item}
                 </li>
               ))}
             </ul>
           </div>
-          <div className="rounded-2xl border border-[#E5E7EB] bg-white p-6 md:p-7">
-            <h3 className="font-display font-semibold text-[#0B0C0E] mb-4">Probably not worth it</h3>
+          <div className="rounded-2xl border border-[#DDD6C8] bg-white p-6 md:p-7">
+            <h3 className="font-display font-semibold text-[#1A1814] mb-4">Probably not worth it</h3>
             <ul className="space-y-3">
               {poorFit.map((item) => (
-                <li key={item} className="flex items-start gap-3 text-sm text-[#4B5563]">
+                <li key={item} className="flex items-start gap-3 text-sm text-[#5C574E]">
                   <XCircle className="w-5 h-5 text-[#9CA3AF] shrink-0" />
                   {item}
                 </li>
@@ -432,7 +432,7 @@ export default function WordPressServicesPage() {
       {/* Process Section */}
       <section className="mb-16">
         <div className="text-center mb-10">
-          <h2 className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-3">
+          <h2 className="font-display text-2xl md:text-3xl font-bold text-[#1A1814] tracking-tight mb-3">
             How a project <span className="gradient-text">runs</span>
           </h2>
         </div>
@@ -441,13 +441,13 @@ export default function WordPressServicesPage() {
           {processSteps.map((item) => (
             <div
               key={item.step}
-              className="rounded-2xl border border-[#E5E7EB] bg-[#F8FAFC] hover:border-[#3A57FC] transition-colors p-6 text-center"
+              className="rounded-2xl border border-[#DDD6C8] bg-[#FBF8F2] hover:border-[#1A1814] transition-colors p-6 text-center"
             >
-              <div className="w-10 h-10 rounded-xl bg-[#EEF2FF] border border-[#DDE4FF] text-[#3A57FC] font-mono font-bold text-sm flex items-center justify-center mx-auto mb-4">
+              <div className="w-10 h-10 rounded-xl bg-[#EFEBE3] border border-[#E4DFD4] text-[#1A1814] font-mono font-bold text-sm flex items-center justify-center mx-auto mb-4">
                 {String(item.step).padStart(2, '0')}
               </div>
-              <h3 className="font-display font-semibold text-[#0B0C0E] mb-1.5">{item.title}</h3>
-              <p className="text-sm text-[#4B5563] leading-relaxed">{item.desc}</p>
+              <h3 className="font-display font-semibold text-[#1A1814] mb-1.5">{item.title}</h3>
+              <p className="text-sm text-[#5C574E] leading-relaxed">{item.desc}</p>
             </div>
           ))}
         </div>

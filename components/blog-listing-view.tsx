@@ -52,7 +52,7 @@ export function BlogListingView({ posts, currentPage, totalPages }: BlogListingV
         and running Next.js and WordPress sites. Read in English or Indonesian.
       </PageHero>
 
-      <section className="w-full bg-white pt-8 pb-16 md:pb-24">
+      <section className="w-full bg-[#F4F0E7] pt-8 pb-16 md:pb-24">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <Suspense
             fallback={
@@ -60,7 +60,7 @@ export function BlogListingView({ posts, currentPage, totalPages }: BlogListingV
                 {[...Array(6)].map((_, i) => (
                   <div
                     key={i}
-                    className="h-[360px] animate-pulse rounded-2xl border border-[#E5E7EB] bg-[#F8FAFC]"
+                    className="h-[360px] animate-pulse rounded-2xl border border-[#DDD6C8] bg-[#FBF8F2]"
                   />
                 ))}
               </div>
@@ -72,7 +72,7 @@ export function BlogListingView({ posts, currentPage, totalPages }: BlogListingV
       </section>
 
       {/* Full-bleed Slate Band + Electric Cobalt CTA */}
-      <section className="w-full bg-[#F8FAFC] border-t border-[#E5E7EB] py-16 md:py-24">
+      <section className="w-full bg-[#FBF8F2] border-t border-[#DDD6C8] py-16 md:py-24">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <CtaBand
             className="mb-0"

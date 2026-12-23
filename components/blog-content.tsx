@@ -67,14 +67,14 @@ export function BlogContent({ initialPosts, currentPage, totalPages }: BlogConte
               placeholder="Search articles on this page"
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
-              className="w-full pl-10 pr-4 py-2.5 rounded-md border border-slate-400 bg-white focus:border-[#3A57FC] transition-colors text-sm text-[#0B0C0E] placeholder:text-slate-600"
+              className="w-full pl-10 pr-4 py-2.5 rounded-md border border-slate-400 bg-white focus:border-[#1A1814] transition-colors text-sm text-[#1A1814] placeholder:text-slate-600"
             />
           </div>
 
           {/* Filter Controls */}
           <div className="flex flex-wrap items-center justify-between lg:justify-end gap-3">
             {/* Category Tabs */}
-            <div className="flex flex-wrap items-center gap-1 p-1 rounded-xl border border-[#E5E7EB] bg-white">
+            <div className="flex flex-wrap items-center gap-1 p-1 rounded-xl border border-[#DDD6C8] bg-white">
               {[
                 { id: 'all' as CategoryFilter, label: 'All' },
                 { id: 'nextjs' as CategoryFilter, label: 'Next.js' },
@@ -90,14 +90,14 @@ export function BlogContent({ initialPosts, currentPage, totalPages }: BlogConte
                     type="button"
                     onClick={() => setSelectedCat(cat.id)}
                     className={`relative px-3 py-1.5 rounded-lg text-xs font-semibold transition-colors cursor-pointer ${
-                      active ? 'text-white' : 'text-[#4B5563] hover:text-[#0B0C0E]'
+                      active ? 'text-white' : 'text-[#5C574E] hover:text-[#1A1814]'
                     }`}
                   >
                     {active && (
                       <motion.span
                         layoutId="blog-cat-pill"
                         transition={{ type: 'spring', stiffness: 420, damping: 32 }}
-                        className="absolute inset-0 rounded-lg bg-[#3A57FC]"
+                        className="absolute inset-0 rounded-lg bg-[#1A1814]"
                       />
                     )}
                     <span className="relative z-10">{cat.label}</span>
@@ -107,7 +107,7 @@ export function BlogContent({ initialPosts, currentPage, totalPages }: BlogConte
             </div>
 
             {/* Language Toggle */}
-            <div className="flex items-center p-1 rounded-xl bg-white border border-[#E5E7EB] font-mono text-[11px]">
+            <div className="flex items-center p-1 rounded-xl bg-white border border-[#DDD6C8] font-mono text-[11px]">
               <span className="px-2 text-[#6B7280] inline-flex items-center">
                 <Globe className="w-3.5 h-3.5" />
               </span>
@@ -119,8 +119,8 @@ export function BlogContent({ initialPosts, currentPage, totalPages }: BlogConte
                   onClick={() => setSelectedLang(lang)}
                   className={`px-2.5 py-1 rounded-lg uppercase font-semibold transition-colors cursor-pointer ${
                     selectedLang === lang
-                      ? 'bg-[#0B0C0E] text-white'
-                      : 'text-[#4B5563] hover:text-[#0B0C0E]'
+                      ? 'bg-[#1A1814] text-white'
+                      : 'text-[#5C574E] hover:text-[#1A1814]'
                   }`}
                 >
                   {lang}
@@ -131,7 +131,7 @@ export function BlogContent({ initialPosts, currentPage, totalPages }: BlogConte
         </div>
 
         {hasActiveFilters && (
-          <div className="flex items-center justify-between pt-3 border-t border-[#E5E7EB] font-mono text-xs text-[#4B5563]">
+          <div className="flex items-center justify-between pt-3 border-t border-[#DDD6C8] font-mono text-xs text-[#5C574E]">
             <span>
               Showing {filteredPosts.length} article{filteredPosts.length === 1 ? '' : 's'} matching filters
             </span>
@@ -142,7 +142,7 @@ export function BlogContent({ initialPosts, currentPage, totalPages }: BlogConte
                 setSelectedLang('all')
                 setSelectedCat('all')
               }}
-              className="font-semibold text-[#3A57FC] hover:text-[#FF8800] cursor-pointer"
+              className="font-semibold text-[#1A1814] hover:text-[#C2410C] cursor-pointer"
             >
               Reset filters
             </button>
@@ -154,12 +154,12 @@ export function BlogContent({ initialPosts, currentPage, totalPages }: BlogConte
       {filteredPosts.length > 0 ? (
         <ArticleIndex posts={filteredPosts} />
       ) : (
-        <div className="flex flex-col items-center justify-center rounded-2xl border border-[#E5E7EB] bg-[#F8FAFC] p-12 text-center">
+        <div className="flex flex-col items-center justify-center rounded-2xl border border-[#DDD6C8] bg-[#FBF8F2] p-12 text-center">
           <Filter className="w-7 h-7 text-[#6B7280] mb-3" />
-          <p className="font-display text-lg font-bold text-[#0B0C0E]">
+          <p className="font-display text-lg font-bold text-[#1A1814]">
             No articles match your filters
           </p>
-          <p className="mt-2 text-sm text-[#4B5563] max-w-sm">
+          <p className="mt-2 text-sm text-[#5C574E] max-w-sm">
             Try switching topics or changing the language selection to view more articles.
           </p>
           <button

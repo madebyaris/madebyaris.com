@@ -115,7 +115,7 @@ const structuredData = buildPageGraph({
   },
 })
 
-const linkClass = 'text-[#3A57FC] underline decoration-[#3A57FC]/35 underline-offset-4 hover:text-[#2944E0] hover:decoration-[#3A57FC] transition-colors'
+const linkClass = 'text-[#1A1814] underline decoration-[#1A1814]/35 underline-offset-4 hover:text-[#1A1814] hover:decoration-[#1A1814] transition-colors'
 
 export default function CustomApplicationsPage() {
   return (
@@ -124,12 +124,12 @@ export default function CustomApplicationsPage() {
 
       {/* Breadcrumb */}
       <nav className="mb-6" aria-label="Breadcrumb">
-        <ol className="flex flex-wrap items-center gap-1.5 text-sm text-[#4B5563]">
-          <li><Link href="/services" className="hover:text-[#3A57FC] transition-colors">Services</Link></li>
+        <ol className="flex flex-wrap items-center gap-1.5 text-sm text-[#5C574E]">
+          <li><Link href="/services" className="hover:text-[#1A1814] transition-colors">Services</Link></li>
           <li aria-hidden="true" className="text-[#9CA3AF]">/</li>
-          <li><Link href="/services/php-development" className="hover:text-[#3A57FC] transition-colors">PHP Development</Link></li>
+          <li><Link href="/services/php-development" className="hover:text-[#1A1814] transition-colors">PHP Development</Link></li>
           <li aria-hidden="true" className="text-[#9CA3AF]">/</li>
-          <li className="font-medium text-[#0B0C0E]" aria-current="page">Custom Applications</li>
+          <li className="font-medium text-[#1A1814]" aria-current="page">Custom Applications</li>
         </ol>
       </nav>
 
@@ -166,17 +166,17 @@ export default function CustomApplicationsPage() {
 
       {/* Answer first */}
       <section className="mb-16 scope-intro">
-        <h2 className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-4">
+        <h2 className="font-display text-2xl md:text-3xl font-bold text-[#1A1814] tracking-tight mb-4">
           What custom PHP application development gets you
         </h2>
-        <p className="text-[#4B5563] leading-relaxed mb-4">
+        <p className="text-[#5C574E] leading-relaxed mb-4">
           Custom PHP application development means building a web app around your own process: the forms, rules, roles, and reports your team uses every day. I build it in Laravel, or in plain PHP when it has to sit next to an existing system, on{' '}
           <Link href="/services/php-development/database-solutions" className={linkClass}>
             a MySQL database you own
           </Link>
           . You get software that matches how you work, in code another developer can pick up later.
         </p>
-        <p className="text-[#4B5563] leading-relaxed">
+        <p className="text-[#5C574E] leading-relaxed">
           If a Next.js front end is on your roadmap, the app can expose its own API from day one. I explain how the two fit in{' '}
           <Link href="/blog/tentang-next-js-dan-php" className={linkClass}>Tentang Next.js dan PHP</Link> (in Indonesian).
         </p>
@@ -185,28 +185,28 @@ export default function CustomApplicationsPage() {
       {/* Fit */}
       <section className="mb-16">
         <div className="text-center mb-10">
-          <h2 className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-3">
+          <h2 className="font-display text-2xl md:text-3xl font-bold text-[#1A1814] tracking-tight mb-3">
             When to hire a <span className="gradient-text">PHP web application developer</span>
           </h2>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-          <div className="rounded-2xl border border-[#E5E7EB] bg-white p-6 md:p-7">
-            <h3 className="font-display font-semibold text-[#0B0C0E] mb-4">Good fit</h3>
+          <div className="rounded-2xl border border-[#DDD6C8] bg-white p-6 md:p-7">
+            <h3 className="font-display font-semibold text-[#1A1814] mb-4">Good fit</h3>
             <ul className="space-y-3">
               {goodFit.map((item) => (
-                <li key={item} className="flex items-start gap-3 text-sm text-[#4B5563]">
+                <li key={item} className="flex items-start gap-3 text-sm text-[#5C574E]">
                   <CheckCircle2 className="w-5 h-5 text-emerald-600 shrink-0" />
                   {item}
                 </li>
               ))}
             </ul>
           </div>
-          <div className="rounded-2xl border border-[#E5E7EB] bg-white p-6 md:p-7">
-            <h3 className="font-display font-semibold text-[#0B0C0E] mb-4">Probably not worth building</h3>
+          <div className="rounded-2xl border border-[#DDD6C8] bg-white p-6 md:p-7">
+            <h3 className="font-display font-semibold text-[#1A1814] mb-4">Probably not worth building</h3>
             <ul className="space-y-3">
               {poorFit.map((item) => (
-                <li key={item} className="flex items-start gap-3 text-sm text-[#4B5563]">
+                <li key={item} className="flex items-start gap-3 text-sm text-[#5C574E]">
                   <XCircle className="w-5 h-5 text-[#9CA3AF] shrink-0" />
                   {item}
                 </li>
@@ -216,12 +216,12 @@ export default function CustomApplicationsPage() {
         </div>
       </section>
 
-      <div className="w-full h-px bg-[#E5E7EB] mb-16" />
+      <div className="w-full h-px bg-[#DDD6C8] mb-16" />
 
       {/* Outcomes */}
       <section className="mb-16">
         <div className="text-center mb-10">
-          <h2 className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-3">
+          <h2 className="font-display text-2xl md:text-3xl font-bold text-[#1A1814] tracking-tight mb-3">
             What you <span className="gradient-text">get</span>
           </h2>
         </div>
@@ -232,11 +232,11 @@ export default function CustomApplicationsPage() {
               key={item.title}
               className="scope-entry group"
             >
-              <div className="p-3 bg-[#EEF2FF] text-[#3A57FC] rounded-xl w-fit mb-4 group-hover:bg-[#3A57FC] group-hover:text-white transition-colors">
+              <div className="p-3 bg-[#EFEBE3] text-[#1A1814] rounded-xl w-fit mb-4 group-hover:bg-[#1A1814] group-hover:text-white transition-colors">
                 <item.icon className="w-5 h-5" />
               </div>
-              <h3 className="font-display font-semibold text-[#0B0C0E] mb-2">{item.title}</h3>
-              <p className="text-sm text-[#4B5563] leading-relaxed">{item.description}</p>
+              <h3 className="font-display font-semibold text-[#1A1814] mb-2">{item.title}</h3>
+              <p className="text-sm text-[#5C574E] leading-relaxed">{item.description}</p>
             </div>
           ))}
         </div>
@@ -245,7 +245,7 @@ export default function CustomApplicationsPage() {
       {/* Process */}
       <section className="mb-16">
         <div className="text-center mb-10">
-          <h2 className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-3">
+          <h2 className="font-display text-2xl md:text-3xl font-bold text-[#1A1814] tracking-tight mb-3">
             How the build <span className="gradient-text">runs</span>
           </h2>
         </div>
@@ -254,13 +254,13 @@ export default function CustomApplicationsPage() {
           {processSteps.map((item) => (
             <div
               key={item.step}
-              className="rounded-2xl border border-[#E5E7EB] bg-[#F8FAFC] hover:border-[#3A57FC] transition-colors p-6 text-center"
+              className="rounded-2xl border border-[#DDD6C8] bg-[#FBF8F2] hover:border-[#1A1814] transition-colors p-6 text-center"
             >
-              <div className="w-10 h-10 rounded-xl bg-[#EEF2FF] border border-[#DDE4FF] text-[#3A57FC] font-mono font-bold text-sm flex items-center justify-center mx-auto mb-4">
+              <div className="w-10 h-10 rounded-xl bg-[#EFEBE3] border border-[#E4DFD4] text-[#1A1814] font-mono font-bold text-sm flex items-center justify-center mx-auto mb-4">
                 {String(item.step).padStart(2, '0')}
               </div>
-              <h3 className="font-display font-semibold text-[#0B0C0E] mb-1.5">{item.title}</h3>
-              <p className="text-sm text-[#4B5563] leading-relaxed">{item.desc}</p>
+              <h3 className="font-display font-semibold text-[#1A1814] mb-1.5">{item.title}</h3>
+              <p className="text-sm text-[#5C574E] leading-relaxed">{item.desc}</p>
             </div>
           ))}
         </div>

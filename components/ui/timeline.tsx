@@ -42,16 +42,16 @@ export const Timeline = ({ data }: { data: TimelineEntry[] }) => {
             className="flex justify-start pt-6 md:pt-10 md:gap-10"
           >
             <div className="sticky flex flex-col md:flex-row z-20 items-center top-28 self-start max-w-xs lg:max-w-sm md:w-full">
-              <div className="h-9 w-9 absolute left-3.5 rounded-full bg-white border border-[#DDE4FF] shadow-xs flex items-center justify-center">
-                <div className="h-2.5 w-2.5 rounded-full bg-[#3A57FC]" />
+              <div className="h-9 w-9 absolute left-3.5 rounded-full bg-white border border-[#E4DFD4] shadow-xs flex items-center justify-center">
+                <div className="h-2.5 w-2.5 rounded-full bg-[#1A1814]" />
               </div>
-              <h3 className="hidden md:block font-display text-lg md:pl-20 md:text-2xl font-bold tracking-tight text-[#0B0C0E]">
+              <h3 className="hidden md:block font-display text-lg md:pl-20 md:text-2xl font-bold tracking-tight text-[#1A1814]">
                 {item.title}
               </h3>
             </div>
 
             <div className="relative pl-16 pr-2 md:pl-4 w-full">
-              <h3 className="md:hidden block font-display text-lg mb-3 text-left font-bold text-[#0B0C0E]">
+              <h3 className="md:hidden block font-display text-lg mb-3 text-left font-bold text-[#1A1814]">
                 {item.title}
               </h3>
               {item.content}
@@ -61,14 +61,14 @@ export const Timeline = ({ data }: { data: TimelineEntry[] }) => {
 
         <div
           style={{ height: height + 'px' }}
-          className="absolute left-8 top-0 overflow-hidden w-px bg-[#E5E7EB]"
+          className="absolute left-8 top-0 overflow-hidden w-px bg-[#DDD6C8]"
         >
           <motion.div
             style={{
               height: heightTransform,
               opacity: opacityTransform,
             }}
-            className="absolute inset-x-0 top-0 w-[2px] -ml-[0.5px] bg-gradient-to-t from-[#FF8800] via-[#3A57FC] to-transparent rounded-full"
+            className="absolute inset-x-0 top-0 w-[2px] -ml-[0.5px] bg-gradient-to-t from-[#C2410C] via-[#1A1814] to-transparent rounded-full"
           />
         </div>
       </div>

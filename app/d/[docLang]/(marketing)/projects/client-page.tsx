@@ -95,10 +95,10 @@ export default function ClientProjectsPage() {
         visual={
           <dl className="grid sm:grid-cols-2 gap-x-6 gap-y-5">
             {heroProofStats.map(stat => (
-              <div key={stat.label} className="border-t border-white/40 pt-4">
-                <dt className="text-sm">{stat.label}</dt>
-                <dd className="text-2xl font-bold tracking-tight">{stat.value}</dd>
-                <dd className="text-sm text-white/90">{stat.note}</dd>
+              <div key={stat.label} className="border-t border-[#DDD6C8] pt-4">
+                <dt className="text-sm text-[#5C574E]">{stat.label}</dt>
+                <dd className="text-2xl font-medium tracking-tight">{stat.value}</dd>
+                <dd className="text-sm text-[#5C574E]">{stat.note}</dd>
               </div>
             ))}
           </dl>
@@ -114,7 +114,7 @@ export default function ClientProjectsPage() {
         My recent client AI work is under NDA, so I describe the architecture without naming clients.
       </PageHero>
 
-      <section className="w-full bg-[#F8FAFC] border-b border-[#E5E7EB] py-16 md:py-24">
+      <section className="w-full bg-[#FBF8F2] border-b border-[#DDD6C8] py-16 md:py-24">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <OpenSourceProjects
             id="projects-open-source"
@@ -124,16 +124,16 @@ export default function ClientProjectsPage() {
           />
 
           {/* 3-Column What to Check Rail */}
-          <div className="mt-12 grid grid-cols-1 md:grid-cols-3 rounded-2xl border border-[#E5E7EB] bg-white divide-y md:divide-y-0 md:divide-x divide-[#E5E7EB] overflow-hidden shadow-xs">
+          <div className="mt-12 grid grid-cols-1 md:grid-cols-3 rounded-2xl border border-[#DDD6C8] bg-white divide-y md:divide-y-0 md:divide-x divide-[#DDD6C8] overflow-hidden shadow-xs">
             {whatToCheck.map((item) => (
               <div key={item.title} className="p-6">
-                <span className="inline-block font-mono text-xs font-bold text-[#3A57FC] bg-[#EEF2FF] border border-[#DDE4FF] rounded px-2 py-0.5 mb-3">
+                <span className="inline-block font-mono text-xs font-bold text-[#1A1814] bg-[#EFEBE3] border border-[#E4DFD4] rounded px-2 py-0.5 mb-3">
                   CHECK {item.code}
                 </span>
-                <h2 className="font-display text-base font-bold text-[#0B0C0E] mb-1.5">
+                <h2 className="font-display text-base font-bold text-[#1A1814] mb-1.5">
                   {item.title}
                 </h2>
-                <p className="text-sm text-[#4B5563] leading-relaxed">{item.desc}</p>
+                <p className="text-sm text-[#5C574E] leading-relaxed">{item.desc}</p>
               </div>
             ))}
           </div>
@@ -157,7 +157,7 @@ export default function ClientProjectsPage() {
                 id="projects-ai-notes"
                 className="font-display text-3xl md:text-4xl font-bold text-white tracking-tight mb-3"
               >
-                Selected AI systems <span className="text-[#93A8FF]">(under NDA)</span>
+                Selected AI systems <span className="text-[#C45C12]">(under NDA)</span>
               </h2>
               <p className="text-base text-zinc-300 leading-relaxed">
                 Client details stay private. These generalized notes show the types of production AI problems I solve.
@@ -191,7 +191,7 @@ export default function ClientProjectsPage() {
                       <p className="text-sm text-zinc-300 leading-relaxed">{item.problem}</p>
                     </div>
                     <div className="pt-4 border-t border-white/10">
-                      <p className="font-mono text-xs uppercase tracking-[0.14em] text-[#93A8FF] mb-1">
+                      <p className="font-mono text-xs uppercase tracking-[0.14em] text-[#C45C12] mb-1">
                         What I built
                       </p>
                       <p className="text-sm text-zinc-200 leading-relaxed">{item.built}</p>
@@ -207,25 +207,25 @@ export default function ClientProjectsPage() {
       {/* ================================================================
           BAND 4: LIVE CLIENT WEB PRODUCTS (WHITE)
           ================================================================ */}
-      <section id="live-work" className="w-full bg-white py-16 md:py-24 scroll-mt-24">
+      <section id="live-work" className="w-full bg-[#F4F0E7] py-16 md:py-24 scroll-mt-24">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-8">
             <div className="max-w-2xl">
               <span className="section-index block mb-2">03 / Production Web Archive</span>
-              <h2 className="font-display text-3xl md:text-4xl font-bold text-[#0B0C0E] tracking-tight mb-2">
+              <h2 className="font-display text-3xl md:text-4xl font-bold text-[#1A1814] tracking-tight mb-2">
                 Live client <span className="gradient-text">web products</span>
               </h2>
-              <p className="text-base text-[#4B5563] leading-relaxed">
+              <p className="text-base text-[#5C574E] leading-relaxed">
                 {projects.length} public web apps, marketplaces, portals, and commerce sites shipped across Next.js, React, Node.js, Laravel, and WordPress.
               </p>
             </div>
-            <span className="inline-flex self-start md:self-auto rounded-md border border-[#DDE4FF] bg-[#EEF2FF] px-3 py-1.5 font-mono text-xs font-semibold text-[#2944E0]">
+            <span className="inline-flex self-start md:self-auto rounded-md border border-[#E4DFD4] bg-[#EFEBE3] px-3 py-1.5 font-mono text-xs font-semibold text-[#1A1814]">
               Showing {filteredProjects.length} of {projects.length}
             </span>
           </div>
 
           {/* Animated Category Filter Rail */}
-          <div className="flex flex-wrap gap-1.5 mb-8 p-1.5 rounded-xl border border-[#E5E7EB] bg-[#F8FAFC]">
+          <div className="flex flex-wrap gap-1.5 mb-8 p-1.5 rounded-xl border border-[#DDD6C8] bg-[#FBF8F2]">
             {[null, ...categories].map((category) => {
               const isActive = selectedCategory === category
               const label = category ?? 'All projects'
@@ -236,14 +236,14 @@ export default function ClientProjectsPage() {
                   aria-pressed={selectedCategory === category}
                   onClick={() => setSelectedCategory(category)}
                   className={`relative px-3.5 py-2 rounded-lg text-xs font-semibold transition-colors cursor-pointer ${
-                    isActive ? 'text-white' : 'text-[#4B5563] hover:text-[#0B0C0E]'
+                    isActive ? 'text-white' : 'text-[#5C574E] hover:text-[#1A1814]'
                   }`}
                 >
                   {isActive && (
                     <motion.span
                       layoutId="projects-category-pill"
                       transition={{ type: 'spring', stiffness: 420, damping: 32 }}
-                      className="absolute inset-0 rounded-lg bg-[#3A57FC]"
+                      className="absolute inset-0 rounded-lg bg-[#1A1814]"
                     />
                   )}
                   <span className="relative z-10">{label}</span>
@@ -263,12 +263,12 @@ export default function ClientProjectsPage() {
                     ) : <Briefcase aria-hidden="true" />}
                   </div>
                   <div className="col-span-2 sm:col-span-1">
-                    <p className="text-sm text-[#2944E0]">{project.category}</p>
+                    <p className="text-sm text-[#1A1814]">{project.category}</p>
                     <h3 className="text-2xl font-bold tracking-tight group-hover:underline">{project.title}</h3>
                     <p className="text-[#41495B] max-w-2xl mt-1">{project.description}</p>
                     <p className="text-sm mt-3 text-slate-600">{project.tags.join(' · ')}</p>
                   </div>
-                  <span className="col-start-2 row-start-1 sm:col-start-3 flex items-center gap-1 text-sm font-semibold text-[#2944E0]">
+                  <span className="col-start-2 row-start-1 sm:col-start-3 flex items-center gap-1 text-sm font-semibold text-[#1A1814]">
                     Visit site <ArrowUpRight className="size-4" />
                   </span>
                 </a>
@@ -281,7 +281,7 @@ export default function ClientProjectsPage() {
       {/* ================================================================
           BAND 5: FINAL CTA BAND (SLATE)
           ================================================================ */}
-      <section className="w-full bg-[#F8FAFC] border-t border-[#E5E7EB] py-16 md:py-24">
+      <section className="w-full bg-[#FBF8F2] border-t border-[#DDD6C8] py-16 md:py-24">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <CtaBand
             className="mb-0"

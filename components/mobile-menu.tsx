@@ -39,7 +39,7 @@ export default function MobileMenu({
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
             transition={{ duration: 0.18 }}
-            className="absolute inset-0 bg-[#0B0C0E]/30 backdrop-blur-sm"
+            className="absolute inset-0 bg-[#1A1814]/30 backdrop-blur-sm"
             onClick={onClose}
           />
 
@@ -48,19 +48,19 @@ export default function MobileMenu({
             animate={{ x: 0 }}
             exit={{ x: '100%' }}
             transition={{ type: 'spring', bounce: 0, duration: 0.35 }}
-            className="absolute inset-y-0 right-0 w-full max-w-sm bg-white border-l border-[#E5E7EB] flex flex-col justify-between p-6 overflow-y-auto"
+            className="absolute inset-y-0 right-0 w-full max-w-sm bg-[#F4F0E7] border-l border-[#DDD6C8] flex flex-col justify-between p-6 overflow-y-auto"
           >
             <div>
-              <div className="flex items-center justify-between pb-6 mb-6 border-b border-[#E5E7EB]">
+              <div className="flex items-center justify-between pb-6 mb-6 border-b border-[#DDD6C8]">
                 <span className="font-mono text-xs uppercase tracking-[0.14em] text-[#6B7280]">
                   Navigation
                 </span>
                 <button
                   onClick={onClose}
                   aria-label="Close menu"
-                  className="p-2 rounded-lg border border-[#E5E7EB] bg-[#F8FAFC] hover:bg-[#EEF2FF] hover:border-[#3A57FC] transition-colors"
+                  className="p-2 rounded-lg border border-[#DDD6C8] bg-[#FBF8F2] hover:bg-[#EFEBE3] hover:border-[#1A1814] transition-colors"
                 >
-                  <X className="h-5 w-5 text-[#0B0C0E]" />
+                  <X className="h-5 w-5 text-[#1A1814]" />
                 </button>
               </div>
 
@@ -69,8 +69,8 @@ export default function MobileMenu({
                   href="/"
                   onClick={onClose}
                   className={cn(
-                    'font-display text-2xl font-bold tracking-tight py-2 transition-colors hover:text-[#3A57FC]',
-                    pathname === '/' ? 'text-[#3A57FC]' : 'text-[#0B0C0E]',
+                    'font-display text-2xl font-bold tracking-tight py-2 transition-colors hover:text-[#1A1814]',
+                    pathname === '/' ? 'text-[#1A1814]' : 'text-[#1A1814]',
                   )}
                 >
                   Home
@@ -83,8 +83,8 @@ export default function MobileMenu({
                         <button
                           onClick={() => toggleSubmenu(item.href)}
                           className={cn(
-                            'font-display text-2xl font-bold tracking-tight py-2 transition-colors hover:text-[#3A57FC] flex items-center justify-between w-full text-left',
-                            pathname?.startsWith(item.href) ? 'text-[#3A57FC]' : 'text-[#0B0C0E]',
+                            'font-display text-2xl font-bold tracking-tight py-2 transition-colors hover:text-[#1A1814] flex items-center justify-between w-full text-left',
+                            pathname?.startsWith(item.href) ? 'text-[#1A1814]' : 'text-[#1A1814]',
                           )}
                         >
                           <span>{item.label}</span>
@@ -103,7 +103,7 @@ export default function MobileMenu({
                               animate={{ height: 'auto', opacity: 1 }}
                               exit={{ height: 0, opacity: 0 }}
                               transition={{ duration: 0.25 }}
-                              className="pl-4 border-l border-[#DDE4FF] ml-1 my-1 space-y-2 overflow-hidden"
+                              className="pl-4 border-l border-[#E4DFD4] ml-1 my-1 space-y-2 overflow-hidden"
                             >
                               {item.children.map((child) => (
                                 <Link
@@ -111,8 +111,8 @@ export default function MobileMenu({
                                   href={child.href}
                                   onClick={onClose}
                                   className={cn(
-                                    'block py-1.5 text-base font-medium transition-colors hover:text-[#3A57FC]',
-                                    pathname === child.href ? 'text-[#3A57FC]' : 'text-[#4B5563]',
+                                    'block py-1.5 text-base font-medium transition-colors hover:text-[#1A1814]',
+                                    pathname === child.href ? 'text-[#1A1814]' : 'text-[#5C574E]',
                                   )}
                                 >
                                   {child.label}
@@ -127,8 +127,8 @@ export default function MobileMenu({
                         href={item.href}
                         onClick={onClose}
                         className={cn(
-                          'font-display text-2xl font-bold tracking-tight py-2 block transition-colors hover:text-[#3A57FC]',
-                          pathname === item.href ? 'text-[#3A57FC]' : 'text-[#0B0C0E]',
+                          'font-display text-2xl font-bold tracking-tight py-2 block transition-colors hover:text-[#1A1814]',
+                          pathname === item.href ? 'text-[#1A1814]' : 'text-[#1A1814]',
                         )}
                       >
                         {item.label}
@@ -139,7 +139,7 @@ export default function MobileMenu({
               </nav>
             </div>
 
-            <div className="pt-8 mt-8 border-t border-[#E5E7EB] space-y-3">
+            <div className="pt-8 mt-8 border-t border-[#DDD6C8] space-y-3">
               <p className="font-mono text-[11px] uppercase tracking-[0.12em] text-[#6B7280]">
                 UTC+7 · EU / SG / ID
               </p>

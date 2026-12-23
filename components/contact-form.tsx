@@ -18,7 +18,7 @@ import {
 } from '@/components/reui/alert'
 
 const fieldClass =
-  'flex w-full rounded-md border border-[#BAC1CE] bg-white px-4 py-3 text-base text-[#0B0C0E] placeholder:text-[#687183] transition-colors focus:border-[#3A57FC] focus:bg-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#3A57FC]/20 disabled:cursor-not-allowed disabled:opacity-50'
+  'flex w-full rounded-md border border-[#BAC1CE] bg-white px-4 py-3 text-base text-[#1A1814] placeholder:text-[#687183] transition-colors focus:border-[#1A1814] focus:bg-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1A1814]/20 disabled:cursor-not-allowed disabled:opacity-50'
 const labelClass =
   'block text-sm font-semibold text-[#151A27]'
 
@@ -151,11 +151,11 @@ export function ContactForm() {
         </ReuiAlert>
       )}
 
-      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-4 border-t border-[#E5E7EB]">
+      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-4 border-t border-[#DDD6C8]">
         <button
           type="submit"
           disabled={isPending}
-          className="inline-flex items-center justify-center gap-2 rounded-md bg-[#2944E0] hover:bg-[#142998] text-white font-bold px-6 py-3.5 text-sm transition-all hover:-translate-y-0.5 disabled:pointer-events-none disabled:opacity-50 cursor-pointer group"
+          className="inline-flex items-center justify-center gap-2 rounded-md bg-[#1A1814] hover:bg-[#142998] text-white font-bold px-6 py-3.5 text-sm transition-all hover:-translate-y-0.5 disabled:pointer-events-none disabled:opacity-50 cursor-pointer group"
         >
           {isPending ? (
             <>

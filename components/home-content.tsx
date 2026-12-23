@@ -18,9 +18,9 @@ interface HomeContentProps {
 
 function EmptyState({ type }: { type: 'projects' | 'posts' }) {
   return (
-    <div className="col-span-full flex flex-col items-center justify-center rounded-2xl border border-[#E5E7EB] bg-[#F8FAFC] p-12 text-center">
-      <p className="font-display text-lg font-bold text-[#0B0C0E]">No {type} to show yet</p>
-      <p className="mt-2 text-sm text-[#4B5563]">
+    <div className="col-span-full flex flex-col items-center justify-center rounded-2xl border border-[#DDD6C8] bg-[#FBF8F2] p-12 text-center">
+      <p className="font-display text-lg font-bold text-[#1A1814]">No {type} to show yet</p>
+      <p className="mt-2 text-sm text-[#5C574E]">
         New {type} appear here as soon as we publish them.
       </p>
     </div>
@@ -37,11 +37,11 @@ export function HomeContent({ type, initialData }: HomeContentProps) {
             <SpotlightSurface
               key={project.id}
               tone="paper"
-              className="rounded-2xl border border-[#E5E7EB] bg-white hover:border-[#3A57FC] transition-all"
+              className="rounded-2xl border border-[#DDD6C8] bg-white hover:border-[#1A1814] transition-all"
             >
               <article className="group flex flex-col h-full">
                 {project.acf?.featured_image && (
-                  <div className="aspect-[16/10] overflow-hidden border-b border-[#E5E7EB] bg-[#0B0C0E]">
+                  <div className="aspect-[16/10] overflow-hidden border-b border-[#DDD6C8] bg-[#1A1814]">
                     <Image
                       src={project.acf.featured_image.url}
                       alt={project.acf.featured_image.alt}
@@ -56,11 +56,11 @@ export function HomeContent({ type, initialData }: HomeContentProps) {
                 <div className="p-6 flex flex-col justify-between grow">
                   <div>
                     <h2
-                      className="font-display line-clamp-2 text-lg font-bold text-[#0B0C0E] group-hover:text-[#3A57FC] transition-colors"
+                      className="font-display line-clamp-2 text-lg font-bold text-[#1A1814] group-hover:text-[#1A1814] transition-colors"
                       dangerouslySetInnerHTML={{ __html: project.title.rendered }}
                     />
                     <div
-                      className="mt-2 line-clamp-2 text-sm text-[#4B5563]"
+                      className="mt-2 line-clamp-2 text-sm text-[#5C574E]"
                       dangerouslySetInnerHTML={{ __html: project.content.rendered }}
                     />
                     {project.acf?.technologies && (
@@ -68,7 +68,7 @@ export function HomeContent({ type, initialData }: HomeContentProps) {
                         {project.acf.technologies.map((tech: string) => (
                           <span
                             key={tech}
-                            className="inline-flex items-center rounded-md border border-[#DDE4FF] bg-[#F3F5FF] px-2 py-0.5 font-mono text-[10.5px] text-[#2944E0]"
+                            className="inline-flex items-center rounded-md border border-[#E4DFD4] bg-[#F3F0E8] px-2 py-0.5 font-mono text-[10.5px] text-[#1A1814]"
                           >
                             {tech}
                           </span>
@@ -76,13 +76,13 @@ export function HomeContent({ type, initialData }: HomeContentProps) {
                       </div>
                     )}
                   </div>
-                  <div className="mt-5 pt-4 border-t border-[#E5E7EB] flex gap-4 font-mono text-xs">
+                  <div className="mt-5 pt-4 border-t border-[#DDD6C8] flex gap-4 font-mono text-xs">
                     {project.acf?.project_url && (
                       <Link
                         href={project.acf.project_url}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="text-[#0B0C0E] hover:text-[#3A57FC] inline-flex items-center gap-1 transition-colors"
+                        className="text-[#1A1814] hover:text-[#1A1814] inline-flex items-center gap-1 transition-colors"
                       >
                         Visit site
                         <ArrowUpRight className="w-3.5 h-3.5" />
@@ -93,7 +93,7 @@ export function HomeContent({ type, initialData }: HomeContentProps) {
                         href={project.acf.github_url}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="text-[#4B5563] hover:text-[#0B0C0E] inline-flex items-center gap-1 transition-colors"
+                        className="text-[#5C574E] hover:text-[#1A1814] inline-flex items-center gap-1 transition-colors"
                       >
                         Read code
                         <ArrowUpRight className="w-3.5 h-3.5" />

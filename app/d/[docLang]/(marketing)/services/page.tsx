@@ -226,10 +226,10 @@ export default function ServicesPage() {
         variant="cobalt"
         title="AI engineering and full-stack services"
         visual={
-          <nav aria-label="Service tracks" className="border-t border-white/50">
+          <nav aria-label="Service tracks" className="border-t border-[#DDD6C8]">
             {serviceAnchors.map(item => (
-              <a key={item.href} href={item.href} className="flex items-center gap-5 border-b border-white/35 py-4 text-lg font-semibold hover:underline underline-offset-4">
-                <span className="font-mono text-sm text-white/85">{item.code}</span>
+              <a key={item.href} href={item.href} className="flex items-center gap-5 border-b border-[#DDD6C8] py-4 text-lg font-medium hover:underline underline-offset-4">
+                <span className="font-mono text-sm text-[#5C574E]">{item.code}</span>
                 {item.label}
                 <ArrowRight aria-hidden="true" className="ml-auto size-5 rotate-45" />
               </a>
@@ -246,16 +246,16 @@ export default function ServicesPage() {
         uses Cursor, I can help you set rules and review the code it writes.
       </PageHero>
 
-      <section id="build" className="w-full bg-white py-16 md:py-24 scroll-mt-24">
+      <section id="build" className="w-full bg-[#F4F0E7] py-16 md:py-24 scroll-mt-24">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <Reveal>
             <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10 md:mb-12">
               <div className="max-w-2xl">
                 <span className="section-index block mb-2">01 / Build</span>
-                <h2 className="font-display text-3xl md:text-4xl font-bold text-[#0B0C0E] tracking-tight mb-3">
+                <h2 className="font-display text-3xl md:text-4xl font-bold text-[#1A1814] tracking-tight mb-3">
                   Hire me to <span className="gradient-text">ship AI and software</span>
                 </h2>
-                <p className="text-base text-[#4B5563] leading-relaxed max-w-xl">
+                <p className="text-base text-[#5C574E] leading-relaxed max-w-xl">
                   You work with me directly, from the first call to launch. I work with startups and
                   engineering teams in Europe, Asia, the US, and the Middle East, and with Indonesian
                   companies in Bahasa Indonesia.
@@ -263,7 +263,7 @@ export default function ServicesPage() {
               </div>
               <Link
                 href={contactHref('ai-implementation')}
-                className="group inline-flex items-center gap-2 text-sm font-bold text-[#3A57FC] hover:text-[#FF8800] transition-colors shrink-0"
+                className="group inline-flex items-center gap-2 text-sm font-bold text-[#1A1814] hover:text-[#C2410C] transition-colors shrink-0"
               >
                 <span>Tell me what you need built</span>
                 <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
@@ -274,13 +274,13 @@ export default function ServicesPage() {
           <ul className="divide-y divide-slate-300 border-y border-slate-300">
             {buildServices.map(service => (
               <li key={service.href}>
-                <Link href={service.href} className="group grid grid-cols-[1fr_auto] md:grid-cols-[2fr_3fr_auto] gap-x-8 gap-y-3 py-6 md:py-8 items-start hover:text-[#2944E0]">
+                <Link href={service.href} className="group grid grid-cols-[1fr_auto] md:grid-cols-[2fr_3fr_auto] gap-x-8 gap-y-3 py-6 md:py-8 items-start hover:text-[#1A1814]">
                   <h3 className="flex gap-4 text-xl sm:text-2xl leading-tight tracking-tight font-semibold">
-                    <service.icon aria-hidden="true" className="mt-1 size-6 text-[#2944E0] shrink-0" />
+                    <service.icon aria-hidden="true" className="mt-1 size-6 text-[#1A1814] shrink-0" />
                     {service.title}
                   </h3>
                   <p className="col-span-2 md:col-span-1 text-[#41495B]">{service.description}</p>
-                  <ArrowUpRight aria-hidden="true" className="col-start-2 row-start-1 md:col-start-3 size-6 group-hover:text-[#2944E0]" />
+                  <ArrowUpRight aria-hidden="true" className="col-start-2 row-start-1 md:col-start-3 size-6 group-hover:text-[#1A1814]" />
                 </Link>
               </li>
             ))}
@@ -302,7 +302,7 @@ export default function ServicesPage() {
                 02 / Level Up
               </span>
               <h2 className="font-display text-3xl md:text-4xl font-bold text-white tracking-tight mb-3">
-                Cursor &amp; AI <span className="text-[#93A8FF]">workflow coaching</span>
+                Cursor &amp; AI <span className="text-[#C45C12]">workflow coaching</span>
               </h2>
               <p className="text-base text-zinc-300 leading-relaxed max-w-xl">
                 Coaching for developers who already ship. You keep writing the code; I help you and your
@@ -316,16 +316,16 @@ export default function ServicesPage() {
               <Link
                 key={service.href}
                 href={service.href}
-                className="lg:col-span-8 group rounded-2xl border border-white/15 bg-white/[0.05] hover:bg-white/[0.08] hover:border-[#3A57FC] p-7 md:p-8 flex flex-col justify-between transition-all"
+                className="lg:col-span-8 group rounded-2xl border border-white/15 bg-white/[0.05] hover:bg-white/[0.08] hover:border-[#1A1814] p-7 md:p-8 flex flex-col justify-between transition-all"
               >
                 <div>
                   <div className="flex items-center justify-between mb-5">
-                    <div className="p-2.5 rounded-lg border border-[#3A57FC]/40 bg-[#3A57FC]/20 text-[#93A8FF]">
+                    <div className="p-2.5 rounded-lg border border-[#1A1814]/40 bg-[#1A1814]/20 text-[#C45C12]">
                       <service.icon className="w-5 h-5" />
                     </div>
-                    <ArrowUpRight className="w-5 h-5 text-zinc-400 group-hover:text-[#FF8800] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all" />
+                    <ArrowUpRight className="w-5 h-5 text-zinc-400 group-hover:text-[#C2410C] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all" />
                   </div>
-                  <h3 className="font-display text-2xl font-bold text-white mb-3 tracking-tight group-hover:text-[#93A8FF] transition-colors">
+                  <h3 className="font-display text-2xl font-bold text-white mb-3 tracking-tight group-hover:text-[#C45C12] transition-colors">
                     {service.title}
                   </h3>
                   <p className="text-sm sm:text-base text-zinc-300 leading-relaxed mb-6 max-w-2xl">
@@ -356,11 +356,11 @@ export default function ServicesPage() {
               href="https://bootcamp.madebyaris.com"
               target="_blank"
               rel="noopener noreferrer"
-              className="lg:col-span-4 group rounded-2xl border border-dashed border-white/25 bg-[#0B0C0E]/70 hover:border-[#FF8800] hover:bg-[#0B0C0E] p-7 flex flex-col justify-between transition-all"
+              className="lg:col-span-4 group rounded-2xl border border-dashed border-white/25 bg-[#1A1814]/70 hover:border-[#C2410C] hover:bg-[#1A1814] p-7 flex flex-col justify-between transition-all"
             >
               <div>
                 <div className="flex items-center justify-between mb-5">
-                  <div className="p-2.5 rounded-lg border border-white/15 bg-white/10 text-[#FFB866] group-hover:bg-[#FF8800] group-hover:text-white group-hover:border-[#FF8800] transition-colors">
+                  <div className="p-2.5 rounded-lg border border-white/15 bg-white/10 text-[#FFB866] group-hover:bg-[#C2410C] group-hover:text-white group-hover:border-[#C2410C] transition-colors">
                     <GraduationCap className="w-5 h-5" />
                   </div>
                   <span className="font-mono text-xs uppercase tracking-[0.12em] text-zinc-400">
@@ -377,7 +377,7 @@ export default function ServicesPage() {
               </div>
               <div className="mt-6 pt-4 border-t border-white/10 flex items-center justify-between font-mono text-xs font-semibold uppercase tracking-[0.08em] text-white">
                 <span className="group-hover:text-[#FFB866] transition-colors">Open bootcamp</span>
-                <ArrowUpRight className="w-4 h-4 text-zinc-400 group-hover:text-[#FF8800]" />
+                <ArrowUpRight className="w-4 h-4 text-zinc-400 group-hover:text-[#C2410C]" />
               </div>
             </a>
           </div>
@@ -389,23 +389,23 @@ export default function ServicesPage() {
           ================================================================ */}
       <section
         id="wordpress"
-        className="w-full bg-[#F8FAFC] border-y border-[#E5E7EB] py-16 md:py-24 scroll-mt-24"
+        className="w-full bg-[#FBF8F2] border-y border-[#DDD6C8] py-16 md:py-24 scroll-mt-24"
       >
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <Reveal>
             <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10 md:mb-12">
               <div className="max-w-2xl">
                 <span className="section-index block mb-2">03 / CMS &amp; Headless</span>
-                <h2 className="font-display text-3xl md:text-4xl font-bold text-[#0B0C0E] tracking-tight mb-3">
+                <h2 className="font-display text-3xl md:text-4xl font-bold text-[#1A1814] tracking-tight mb-3">
                   WordPress <span className="gradient-text">specialties</span>
                 </h2>
-                <p className="text-base text-[#4B5563] leading-relaxed">
+                <p className="text-base text-[#5C574E] leading-relaxed">
                   Themes, plugins, headless setups, speed, maintenance, migrations, and WooCommerce, all part of the Build offer.
                 </p>
               </div>
               <Link
                 href="/services/wordpress"
-                className="group inline-flex items-center gap-2 text-sm font-bold text-[#3A57FC] hover:text-[#FF8800] transition-colors shrink-0"
+                className="group inline-flex items-center gap-2 text-sm font-bold text-[#1A1814] hover:text-[#C2410C] transition-colors shrink-0"
               >
                 <span>View all WordPress services</span>
                 <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
@@ -422,20 +422,20 @@ export default function ServicesPage() {
               >
                 <div>
                   <div className="flex items-start justify-between gap-2 mb-2.5">
-                    <h3 className="font-display text-base font-bold text-[#0B0C0E] group-hover:text-[#3A57FC] transition-colors">
+                    <h3 className="font-display text-base font-bold text-[#1A1814] group-hover:text-[#1A1814] transition-colors">
                       {service.title}
                     </h3>
-                    <ArrowUpRight className="w-4 h-4 text-[#6B7280] shrink-0 group-hover:text-[#FF8800] transition-colors" />
+                    <ArrowUpRight className="w-4 h-4 text-[#6B7280] shrink-0 group-hover:text-[#C2410C] transition-colors" />
                   </div>
-                  <p className="text-sm text-[#4B5563] leading-relaxed mb-5">
+                  <p className="text-sm text-[#5C574E] leading-relaxed mb-5">
                     {service.description}
                   </p>
                 </div>
-                <div className="flex flex-wrap gap-1.5 pt-3.5 border-t border-[#E5E7EB]">
+                <div className="flex flex-wrap gap-1.5 pt-3.5 border-t border-[#DDD6C8]">
                   {service.benefits.map((benefit) => (
                     <span
                       key={benefit}
-                      className="px-2 py-0.5 rounded bg-[#F8FAFC] border border-[#E5E7EB] font-mono text-xs text-[#4B5563]"
+                      className="px-2 py-0.5 rounded bg-[#FBF8F2] border border-[#DDD6C8] font-mono text-xs text-[#5C574E]"
                     >
                       {benefit}
                     </span>
@@ -450,22 +450,22 @@ export default function ServicesPage() {
       {/* ================================================================
           BAND 5: 04 / PROCESS (CRISP WHITE)
           ================================================================ */}
-      <section id="process" className="w-full bg-white py-16 md:py-24 scroll-mt-24">
+      <section id="process" className="w-full bg-[#F4F0E7] py-16 md:py-24 scroll-mt-24">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <Reveal>
             <div className="max-w-2xl mb-10 md:mb-12">
               <span className="section-index block mb-2">04 / Process</span>
-              <h2 className="font-display text-3xl md:text-4xl font-bold text-[#0B0C0E] tracking-tight mb-3">
+              <h2 className="font-display text-3xl md:text-4xl font-bold text-[#1A1814] tracking-tight mb-3">
                 How I <span className="gradient-text">work</span>
               </h2>
-              <p className="text-base text-[#4B5563] leading-relaxed">
+              <p className="text-base text-[#5C574E] leading-relaxed">
                 The same four steps whether I’m building for you or coaching your team. You see progress
                 every week.
               </p>
             </div>
           </Reveal>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 border border-[#E5E7EB] rounded-2xl bg-[#F8FAFC] divide-y lg:divide-y-0 lg:divide-x divide-[#E5E7EB] overflow-hidden">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 border border-[#DDD6C8] rounded-2xl bg-[#FBF8F2] divide-y lg:divide-y-0 lg:divide-x divide-[#DDD6C8] overflow-hidden">
             {[
               { step: '01', title: 'Scoping call', desc: 'What you need, what must not break, and what done looks like' },
               { step: '02', title: 'Written plan', desc: 'Milestones and the trade-offs I’d make, before any code' },
@@ -473,13 +473,13 @@ export default function ServicesPage() {
               { step: '04', title: 'Handoff', desc: 'Docs your team can use, and support if you want it' },
             ].map((item) => (
               <div key={item.step} className="p-6 md:p-7 hover:bg-white transition-colors">
-                <span className="inline-block font-mono text-xs font-bold text-[#3A57FC] bg-[#EEF2FF] border border-[#DDE4FF] rounded-md px-2 py-0.5 mb-4">
+                <span className="inline-block font-mono text-xs font-bold text-[#1A1814] bg-[#EFEBE3] border border-[#E4DFD4] rounded-md px-2 py-0.5 mb-4">
                   STEP {item.step}
                 </span>
-                <h3 className="font-display text-base font-bold text-[#0B0C0E] mb-2">
+                <h3 className="font-display text-base font-bold text-[#1A1814] mb-2">
                   {item.title}
                 </h3>
-                <p className="text-sm text-[#4B5563] leading-relaxed">{item.desc}</p>
+                <p className="text-sm text-[#5C574E] leading-relaxed">{item.desc}</p>
               </div>
             ))}
           </div>
@@ -489,7 +489,7 @@ export default function ServicesPage() {
       {/* ================================================================
           BAND 6: 05 / FAQ (SLATE)
           ================================================================ */}
-      <section className="w-full bg-[#F8FAFC] border-y border-[#E5E7EB] py-16 md:py-24">
+      <section className="w-full bg-[#FBF8F2] border-y border-[#DDD6C8] py-16 md:py-24">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <Faq
             id="services-faq"
@@ -504,7 +504,7 @@ export default function ServicesPage() {
       {/* ================================================================
           BAND 7: FINAL CTA BAND (WHITE)
           ================================================================ */}
-      <section className="w-full bg-white py-16 md:py-24">
+      <section className="w-full bg-[#F4F0E7] py-16 md:py-24">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <CtaBand
             className="mb-0"

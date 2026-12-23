@@ -96,7 +96,7 @@ const guides = [
   { title: 'Apakah Cursor AI gratis? (Bahasa Indonesia)', href: '/blog/apakah-cursor-ai-gratis' },
 ]
 
-const linkClass = 'text-[#3A57FC] underline decoration-[#3A57FC]/35 underline-offset-4 hover:text-[#2944E0] hover:decoration-[#3A57FC] transition-colors'
+const linkClass = 'text-[#1A1814] underline decoration-[#1A1814]/35 underline-offset-4 hover:text-[#1A1814] hover:decoration-[#1A1814] transition-colors'
 
 export default function CursorAmbassadorPage() {
   return (
@@ -105,14 +105,14 @@ export default function CursorAmbassadorPage() {
 
       {/* Breadcrumb */}
       <nav className="mb-6" aria-label="Breadcrumb">
-        <ol className="flex flex-wrap items-center gap-1.5 text-sm text-[#4B5563]">
+        <ol className="flex flex-wrap items-center gap-1.5 text-sm text-[#5C574E]">
           <li>
-            <Link href="/" className="hover:text-[#3A57FC] transition-colors">
+            <Link href="/" className="hover:text-[#1A1814] transition-colors">
               Home
             </Link>
           </li>
           <li aria-hidden="true" className="text-[#9CA3AF]">/</li>
-          <li className="font-medium text-[#0B0C0E]" aria-current="page">Cursor Ambassador</li>
+          <li className="font-medium text-[#1A1814]" aria-current="page">Cursor Ambassador</li>
         </ol>
       </nav>
 
@@ -168,13 +168,13 @@ export default function CursorAmbassadorPage() {
 
       {/* Answer first */}
       <section className="mb-16 scope-intro">
-        <h2 className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-4">
+        <h2 className="font-display text-2xl md:text-3xl font-bold text-[#1A1814] tracking-tight mb-4">
           What a Cursor Ambassador does
         </h2>
-        <p className="text-[#4B5563] leading-relaxed mb-4">
+        <p className="text-[#5C574E] leading-relaxed mb-4">
           {faqs[0].answer}
         </p>
-        <p className="text-[#4B5563] leading-relaxed">
+        <p className="text-[#5C574E] leading-relaxed">
           In practice that means three things: I teach teams a shipping loop they can repeat, I write guides from real client repos, and I’m blunt about when AI-generated code needs a harder review.
         </p>
       </section>
@@ -187,28 +187,28 @@ export default function CursorAmbassadorPage() {
               key={item.title}
               className="scope-entry group"
             >
-              <div className="p-3 bg-[#EEF2FF] text-[#3A57FC] rounded-xl w-fit mb-4 group-hover:bg-[#3A57FC] group-hover:text-white transition-colors">
+              <div className="p-3 bg-[#EFEBE3] text-[#1A1814] rounded-xl w-fit mb-4 group-hover:bg-[#1A1814] group-hover:text-white transition-colors">
                 <item.icon className="w-5 h-5" />
               </div>
-              <h3 className="font-display font-semibold text-[#0B0C0E] mb-2">{item.title}</h3>
-              <p className="text-sm text-[#4B5563] leading-relaxed">{item.description}</p>
+              <h3 className="font-display font-semibold text-[#1A1814] mb-2">{item.title}</h3>
+              <p className="text-sm text-[#5C574E] leading-relaxed">{item.description}</p>
             </div>
           ))}
         </div>
       </section>
 
-      <div className="w-full h-px bg-[#E5E7EB] mb-16" />
+      <div className="w-full h-px bg-[#DDD6C8] mb-16" />
 
       {/* Guides */}
       <section id="cursor-guides" className="mb-16 scroll-mt-24">
-        <div className="rounded-2xl border border-[#E5E7EB] bg-white p-6 md:p-8">
+        <div className="rounded-2xl border border-[#DDD6C8] bg-white p-6 md:p-8">
           <div className="flex items-center gap-2.5 mb-2">
-            <Code2 className="w-5 h-5 text-[#3A57FC]" />
-            <h2 className="font-display text-xl md:text-2xl font-bold text-[#0B0C0E] tracking-tight">
+            <Code2 className="w-5 h-5 text-[#1A1814]" />
+            <h2 className="font-display text-xl md:text-2xl font-bold text-[#1A1814] tracking-tight">
               Free Cursor guides
             </h2>
           </div>
-          <p className="text-sm text-[#4B5563] mb-6">
+          <p className="text-sm text-[#5C574E] mb-6">
             The questions developers ask me most, answered from real projects. For the full map with rules you can copy, see the{' '}
             <Link href="/guides/cursor" className={`font-medium ${linkClass}`}>
               Cursor guide for shipping teams
@@ -221,10 +221,10 @@ export default function CursorAmbassadorPage() {
               <li key={guide.href}>
                 <Link
                   href={guide.href}
-                  className="flex items-start gap-3 p-4 bg-[#F8FAFC] border border-[#E5E7EB] rounded-xl hover:border-[#3A57FC] hover:bg-[#EEF2FF] transition-colors group"
+                  className="flex items-start gap-3 p-4 bg-[#FBF8F2] border border-[#DDD6C8] rounded-xl hover:border-[#1A1814] hover:bg-[#EFEBE3] transition-colors group"
                 >
-                  <ArrowRight className="w-4 h-4 text-[#3A57FC] mt-0.5 shrink-0 group-hover:translate-x-0.5 transition-transform" />
-                  <span className="text-sm text-[#0B0C0E] font-medium group-hover:text-[#3A57FC] transition-colors">
+                  <ArrowRight className="w-4 h-4 text-[#1A1814] mt-0.5 shrink-0 group-hover:translate-x-0.5 transition-transform" />
+                  <span className="text-sm text-[#1A1814] font-medium group-hover:text-[#1A1814] transition-colors">
                     {guide.title}
                   </span>
                 </Link>

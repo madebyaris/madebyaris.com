@@ -121,7 +121,7 @@ const structuredData = buildPageGraph({
 })
 
 const linkClass =
-  'text-[#3A57FC] underline decoration-[#DDE4FF] underline-offset-4 hover:text-[#FF8800] hover:decoration-[#FF8800] transition-colors font-medium'
+  'text-[#1A1814] underline decoration-[#E4DFD4] underline-offset-4 hover:text-[#C2410C] hover:decoration-[#C2410C] transition-colors font-medium'
 
 export default function AiIdeTutoringPage() {
   return (
@@ -131,18 +131,18 @@ export default function AiIdeTutoringPage() {
       <nav className="mb-8" aria-label="Breadcrumb">
         <ol className="flex flex-wrap items-center gap-2 font-mono text-xs uppercase tracking-[0.08em] text-[#525660]">
           <li>
-            <Link href="/services" className="hover:text-[#3A57FC] transition-colors">
+            <Link href="/services" className="hover:text-[#1A1814] transition-colors">
               Services
             </Link>
           </li>
           <li className="text-[#CBD5E1]">/</li>
           <li>
-            <Link href="/services/vibe-code-friend" className="hover:text-[#3A57FC] transition-colors">
+            <Link href="/services/vibe-code-friend" className="hover:text-[#1A1814] transition-colors">
               Cursor mentoring
             </Link>
           </li>
           <li className="text-[#CBD5E1]">/</li>
-          <li className="text-[#0B0C0E] font-semibold">Cursor AI tutoring</li>
+          <li className="text-[#1A1814] font-semibold">Cursor AI tutoring</li>
         </ol>
       </nav>
 
@@ -179,7 +179,7 @@ export default function AiIdeTutoringPage() {
 
       <section className="mb-16 scope-intro">
         <span className="section-index block mb-2">Overview</span>
-        <h2 className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-4">
+        <h2 className="font-display text-2xl md:text-3xl font-bold text-[#1A1814] tracking-tight mb-4">
           What Cursor AI tutoring covers
         </h2>
         <p className="text-[#374151] leading-relaxed mb-4">
@@ -199,7 +199,7 @@ export default function AiIdeTutoringPage() {
       </section>
 
       <section className="mb-16" aria-labelledby="stuck-points">
-        <div className="rounded-2xl bg-[#0B0C0E] text-white border border-white/10 p-6 md:p-10 shadow-[0_24px_60px_-24px_rgba(11,12,14,0.45)] max-w-4xl mx-auto">
+        <div className="rounded-2xl bg-[#1A1814] text-white border border-white/10 p-6 md:p-10 shadow-[0_24px_60px_-24px_rgba(11,12,14,0.45)] max-w-4xl mx-auto">
           <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-[#FFB866] block mb-2">
             Sound familiar?
           </span>
@@ -220,12 +220,12 @@ export default function AiIdeTutoringPage() {
         </div>
       </section>
 
-      <div className="w-full h-px bg-[#E5E7EB] mb-16" />
+      <div className="w-full h-px bg-[#DDD6C8] mb-16" />
 
       <section className="mb-16" aria-labelledby="outcomes">
         <div className="text-center mb-10">
           <span className="section-index block mb-2">Outcomes</span>
-          <h2 id="outcomes" className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-3">
+          <h2 id="outcomes" className="font-display text-2xl md:text-3xl font-bold text-[#1A1814] tracking-tight mb-3">
             How to use Cursor AI <span className="gradient-text">after tutoring</span>
           </h2>
         </div>
@@ -237,12 +237,12 @@ export default function AiIdeTutoringPage() {
               className="scope-entry group"
             >
               <div className="flex items-start gap-4">
-                <div className="p-3 bg-[#EEF2FF] text-[#3A57FC] rounded-xl group-hover:bg-[#3A57FC] group-hover:text-white transition-colors shrink-0">
+                <div className="p-3 bg-[#EFEBE3] text-[#1A1814] rounded-xl group-hover:bg-[#1A1814] group-hover:text-white transition-colors shrink-0">
                   <topic.icon className="w-5 h-5" />
                 </div>
                 <div>
-                  <h3 className="font-display text-lg font-bold text-[#0B0C0E] mb-1.5">{topic.title}</h3>
-                  <p className="text-sm text-[#4B5563] leading-relaxed">{topic.description}</p>
+                  <h3 className="font-display text-lg font-bold text-[#1A1814] mb-1.5">{topic.title}</h3>
+                  <p className="text-sm text-[#5C574E] leading-relaxed">{topic.description}</p>
                 </div>
               </div>
             </div>
@@ -253,7 +253,7 @@ export default function AiIdeTutoringPage() {
       <section className="mb-16" aria-labelledby="how-it-works">
         <div className="text-center mb-10">
           <span className="section-index block mb-2">Session format</span>
-          <h2 id="how-it-works" className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-3">
+          <h2 id="how-it-works" className="font-display text-2xl md:text-3xl font-bold text-[#1A1814] tracking-tight mb-3">
             How tutoring <span className="gradient-text">works</span>
           </h2>
         </div>
@@ -264,11 +264,11 @@ export default function AiIdeTutoringPage() {
               key={item.step}
               className="scope-entry"
             >
-              <div className="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-[#0B0C0E] text-[#FFB866] font-mono text-xs font-bold mb-4">
+              <div className="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-[#1A1814] text-[#FFB866] font-mono text-xs font-bold mb-4">
                 {String(item.step).padStart(2, '0')}
               </div>
-              <h3 className="font-display font-bold text-[#0B0C0E] mb-1.5">{item.title}</h3>
-              <p className="text-sm text-[#4B5563] leading-relaxed">{item.desc}</p>
+              <h3 className="font-display font-bold text-[#1A1814] mb-1.5">{item.title}</h3>
+              <p className="text-sm text-[#5C574E] leading-relaxed">{item.desc}</p>
             </div>
           ))}
         </div>

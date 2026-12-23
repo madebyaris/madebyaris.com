@@ -171,9 +171,9 @@ const clientResults = [
 ]
 
 const linkClass =
-  'text-[#3A57FC] underline decoration-[#DDE4FF] underline-offset-4 hover:text-[#FF8800] hover:decoration-[#FF8800] transition-colors font-medium'
+  'text-[#1A1814] underline decoration-[#E4DFD4] underline-offset-4 hover:text-[#C2410C] hover:decoration-[#C2410C] transition-colors font-medium'
 const darkLinkClass =
-  'text-[#93A8FF] underline decoration-[#93A8FF]/40 underline-offset-4 hover:text-[#FFB866] hover:decoration-[#FFB866] transition-colors font-medium'
+  'text-[#C45C12] underline decoration-[#C45C12]/40 underline-offset-4 hover:text-[#FFB866] hover:decoration-[#FFB866] transition-colors font-medium'
 
 const faqs: FaqItem[] = [
   {
@@ -245,18 +245,18 @@ export default function JasaSeoPage() {
       <nav className="mb-8" aria-label="Breadcrumb">
         <ol className="flex flex-wrap items-center gap-2 font-mono text-xs uppercase tracking-[0.08em] text-[#525660]">
           <li>
-            <Link href="/services" className="hover:text-[#3A57FC] transition-colors">
+            <Link href="/services" className="hover:text-[#1A1814] transition-colors">
               Layanan
             </Link>
           </li>
           <li className="text-[#CBD5E1]">/</li>
           <li>
-            <Link href="/services/seo" className="hover:text-[#3A57FC] transition-colors">
+            <Link href="/services/seo" className="hover:text-[#1A1814] transition-colors">
               SEO
             </Link>
           </li>
           <li className="text-[#CBD5E1]">/</li>
-          <li className="text-[#0B0C0E] font-semibold">Jasa SEO</li>
+          <li className="text-[#1A1814] font-semibold">Jasa SEO</li>
         </ol>
       </nav>
 
@@ -295,7 +295,7 @@ export default function JasaSeoPage() {
 
       <section className="mb-16 scope-intro">
         <span className="section-index block mb-2">Ringkasan</span>
-        <h2 className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-4">
+        <h2 className="font-display text-2xl md:text-3xl font-bold text-[#1A1814] tracking-tight mb-4">
           Apa yang kamu dapat dari jasa SEO ini
         </h2>
         <p className="text-[#374151] leading-relaxed mb-4">
@@ -315,10 +315,10 @@ export default function JasaSeoPage() {
       <section className="mb-16" aria-labelledby="layanan">
         <div className="text-center mb-10">
           <span className="section-index block mb-2">Pilihan layanan</span>
-          <h2 id="layanan" className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-3">
+          <h2 id="layanan" className="font-display text-2xl md:text-3xl font-bold text-[#1A1814] tracking-tight mb-3">
             Jasa audit SEO, riset keyword, <span className="gradient-text">sampai SEO bulanan</span>
           </h2>
-          <p className="text-sm md:text-base text-[#4B5563] max-w-xl mx-auto">
+          <p className="text-sm md:text-base text-[#5C574E] max-w-xl mx-auto">
             Mulai dari satu dulu. Audit adalah cara paling murah untuk tahu apakah layanan lainnya layak kamu bayar.
           </p>
         </div>
@@ -329,21 +329,21 @@ export default function JasaSeoPage() {
               key={item.title}
               className="scope-entry group"
             >
-              <div className="p-3 bg-[#EEF2FF] text-[#3A57FC] rounded-xl w-fit mb-4 group-hover:bg-[#3A57FC] group-hover:text-white transition-colors">
+              <div className="p-3 bg-[#EFEBE3] text-[#1A1814] rounded-xl w-fit mb-4 group-hover:bg-[#1A1814] group-hover:text-white transition-colors">
                 <item.icon className="w-5 h-5" />
               </div>
-              <h3 className="font-display font-bold text-[#0B0C0E] mb-2">{item.title}</h3>
-              <p className="text-sm text-[#4B5563] leading-relaxed">{item.description}</p>
+              <h3 className="font-display font-bold text-[#1A1814] mb-2">{item.title}</h3>
+              <p className="text-sm text-[#5C574E] leading-relaxed">{item.description}</p>
             </div>
           ))}
         </div>
       </section>
 
-      <div className="w-full h-px bg-[#E5E7EB] mb-16" />
+      <div className="w-full h-px bg-[#DDD6C8] mb-16" />
 
       <section id="audit" className="mb-16 max-w-3xl mx-auto scroll-mt-32">
         <span className="section-index block mb-2">Cakupan audit</span>
-        <h2 className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-4">
+        <h2 className="font-display text-2xl md:text-3xl font-bold text-[#1A1814] tracking-tight mb-4">
           Yang saya cek saat audit SEO
         </h2>
         <p className="text-[#374151] leading-relaxed mb-6">
@@ -354,11 +354,11 @@ export default function JasaSeoPage() {
           </Link>{' '}
           (bahasa Inggris).
         </p>
-        <div className="rounded-2xl border border-[#E5E7EB] bg-white p-6 md:p-7">
+        <div className="rounded-2xl border border-[#DDD6C8] bg-white p-6 md:p-7">
           <ul className="space-y-3.5">
             {auditChecks.map((item) => (
               <li key={item} className="flex items-start gap-3 text-sm text-[#1F2937]">
-                <CheckCircle2 className="w-5 h-5 text-[#3A57FC] shrink-0 mt-0.5" />
+                <CheckCircle2 className="w-5 h-5 text-[#1A1814] shrink-0 mt-0.5" />
                 <span>{item}</span>
               </li>
             ))}
@@ -367,7 +367,7 @@ export default function JasaSeoPage() {
       </section>
 
       <section className="mb-16" aria-labelledby="bukti">
-        <div className="rounded-2xl bg-[#0B0C0E] text-white border border-white/10 p-6 md:p-10 shadow-[0_24px_60px_-24px_rgba(11,12,14,0.45)]">
+        <div className="rounded-2xl bg-[#1A1814] text-white border border-white/10 p-6 md:p-10 shadow-[0_24px_60px_-24px_rgba(11,12,14,0.45)]">
           <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-[#FFB866] block mb-2">
             Rekam jejak
           </span>
@@ -435,30 +435,30 @@ export default function JasaSeoPage() {
         </div>
       </section>
 
-      <div className="w-full h-px bg-[#E5E7EB] mb-16" />
+      <div className="w-full h-px bg-[#DDD6C8] mb-16" />
 
       <section className="mb-16" aria-labelledby="cocok">
         <div className="text-center mb-10">
           <span className="section-index block mb-2">Kesesuaian</span>
-          <h2 id="cocok" className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-3">
+          <h2 id="cocok" className="font-display text-2xl md:text-3xl font-bold text-[#1A1814] tracking-tight mb-3">
             Apakah kamu butuh <span className="gradient-text">konsultan SEO?</span>
           </h2>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-          <div className="rounded-2xl border border-[#DDE4FF] bg-[#F3F5FF]/70 p-6 md:p-7">
-            <h3 className="font-display font-bold text-[#0B0C0E] mb-4">Cocok kalau</h3>
+          <div className="rounded-2xl border border-[#E4DFD4] bg-[#F3F0E8]/70 p-6 md:p-7">
+            <h3 className="font-display font-bold text-[#1A1814] mb-4">Cocok kalau</h3>
             <ul className="space-y-3">
               {goodFit.map((item) => (
                 <li key={item} className="flex items-start gap-3 text-sm text-[#1F2937]">
-                  <CheckCircle2 className="w-5 h-5 text-[#3A57FC] shrink-0 mt-0.5" />
+                  <CheckCircle2 className="w-5 h-5 text-[#1A1814] shrink-0 mt-0.5" />
                   <span>{item}</span>
                 </li>
               ))}
             </ul>
           </div>
-          <div className="rounded-2xl border border-[#E5E7EB] bg-[#F8FAFC] p-6 md:p-7">
-            <h3 className="font-display font-bold text-[#0B0C0E] mb-4">Kurang cocok kalau</h3>
+          <div className="rounded-2xl border border-[#DDD6C8] bg-[#FBF8F2] p-6 md:p-7">
+            <h3 className="font-display font-bold text-[#1A1814] mb-4">Kurang cocok kalau</h3>
             <ul className="space-y-3">
               {poorFit.map((item) => (
                 <li key={item} className="flex items-start gap-3 text-sm text-[#374151]">
@@ -474,7 +474,7 @@ export default function JasaSeoPage() {
       <section className="mb-16" aria-labelledby="cara-kerja">
         <div className="text-center mb-10">
           <span className="section-index block mb-2">Alur kerja</span>
-          <h2 id="cara-kerja" className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-3">
+          <h2 id="cara-kerja" className="font-display text-2xl md:text-3xl font-bold text-[#1A1814] tracking-tight mb-3">
             Cara kerja saya, <span className="gradient-text">dari audit sampai perbaikan</span>
           </h2>
         </div>
@@ -485,20 +485,20 @@ export default function JasaSeoPage() {
               key={item.step}
               className="scope-entry"
             >
-              <div className="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-[#0B0C0E] text-[#FFB866] font-mono text-xs font-bold mb-4">
+              <div className="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-[#1A1814] text-[#FFB866] font-mono text-xs font-bold mb-4">
                 {String(item.step).padStart(2, '0')}
               </div>
-              <h3 className="font-display font-bold text-[#0B0C0E] mb-1.5">{item.title}</h3>
-              <p className="text-sm text-[#4B5563] leading-relaxed">{item.desc}</p>
+              <h3 className="font-display font-bold text-[#1A1814] mb-1.5">{item.title}</h3>
+              <p className="text-sm text-[#5C574E] leading-relaxed">{item.desc}</p>
             </div>
           ))}
         </div>
       </section>
 
       <section className="mb-16 max-w-3xl mx-auto" aria-labelledby="surabaya">
-        <div className="rounded-2xl border border-[#DDE4FF] bg-[#F3F5FF]/60 p-6 md:p-8">
+        <div className="rounded-2xl border border-[#E4DFD4] bg-[#F3F0E8]/60 p-6 md:p-8">
           <span className="section-index block mb-2">Lokasi &amp; kolaborasi</span>
-          <h2 id="surabaya" className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-3">
+          <h2 id="surabaya" className="font-display text-2xl md:text-3xl font-bold text-[#1A1814] tracking-tight mb-3">
             Jasa SEO untuk bisnis di Surabaya dan Jawa Timur
           </h2>
           <p className="text-[#374151] leading-relaxed">
@@ -510,15 +510,15 @@ export default function JasaSeoPage() {
         </div>
       </section>
 
-      <div className="w-full h-px bg-[#E5E7EB] mb-16" />
+      <div className="w-full h-px bg-[#DDD6C8] mb-16" />
 
       <section className="mb-16" aria-labelledby="panduan">
         <div className="text-center mb-10">
           <span className="section-index block mb-2">Bacaan lanjutan</span>
-          <h2 id="panduan" className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-3">
+          <h2 id="panduan" className="font-display text-2xl md:text-3xl font-bold text-[#1A1814] tracking-tight mb-3">
             Panduan SEO <span className="gradient-text">dan layanan terkait</span>
           </h2>
-          <p className="text-sm md:text-base text-[#4B5563] max-w-xl mx-auto">
+          <p className="text-sm md:text-base text-[#5C574E] max-w-xl mx-auto">
             Tulisan saya soal SEO, plus layanan yang menjalankannya. Sebagian ditulis dalam bahasa Inggris.
           </p>
         </div>
@@ -531,11 +531,11 @@ export default function JasaSeoPage() {
               lang={item.lang}
               className="block scope-entry group"
             >
-              <h3 className="font-display font-bold text-[#0B0C0E] group-hover:text-[#3A57FC] transition-colors mb-1.5 flex items-center justify-between gap-3">
+              <h3 className="font-display font-bold text-[#1A1814] group-hover:text-[#1A1814] transition-colors mb-1.5 flex items-center justify-between gap-3">
                 <span>{item.title}</span>
-                <ArrowRight className="w-4 h-4 text-[#64748B] group-hover:text-[#3A57FC] group-hover:translate-x-1 transition-all shrink-0" />
+                <ArrowRight className="w-4 h-4 text-[#64748B] group-hover:text-[#1A1814] group-hover:translate-x-1 transition-all shrink-0" />
               </h3>
-              <p className="text-sm text-[#4B5563] leading-relaxed">{item.description}</p>
+              <p className="text-sm text-[#5C574E] leading-relaxed">{item.description}</p>
             </Link>
           ))}
         </div>

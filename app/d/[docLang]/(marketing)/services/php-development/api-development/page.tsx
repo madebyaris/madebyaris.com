@@ -117,7 +117,7 @@ const structuredData = buildPageGraph({
   },
 })
 
-const linkClass = 'text-[#3A57FC] underline decoration-[#3A57FC]/35 underline-offset-4 hover:text-[#2944E0] hover:decoration-[#3A57FC] transition-colors'
+const linkClass = 'text-[#1A1814] underline decoration-[#1A1814]/35 underline-offset-4 hover:text-[#1A1814] hover:decoration-[#1A1814] transition-colors'
 
 export default function ApiDevelopmentPage() {
   return (
@@ -126,12 +126,12 @@ export default function ApiDevelopmentPage() {
 
       {/* Breadcrumb */}
       <nav className="mb-6" aria-label="Breadcrumb">
-        <ol className="flex flex-wrap items-center gap-1.5 text-sm text-[#4B5563]">
-          <li><Link href="/services" className="hover:text-[#3A57FC] transition-colors">Services</Link></li>
+        <ol className="flex flex-wrap items-center gap-1.5 text-sm text-[#5C574E]">
+          <li><Link href="/services" className="hover:text-[#1A1814] transition-colors">Services</Link></li>
           <li aria-hidden="true" className="text-[#9CA3AF]">/</li>
-          <li><Link href="/services/php-development" className="hover:text-[#3A57FC] transition-colors">PHP Development</Link></li>
+          <li><Link href="/services/php-development" className="hover:text-[#1A1814] transition-colors">PHP Development</Link></li>
           <li aria-hidden="true" className="text-[#9CA3AF]">/</li>
-          <li className="font-medium text-[#0B0C0E]" aria-current="page">API Development</li>
+          <li className="font-medium text-[#1A1814]" aria-current="page">API Development</li>
         </ol>
       </nav>
 
@@ -168,13 +168,13 @@ export default function ApiDevelopmentPage() {
 
       {/* Answer first */}
       <section className="mb-16 scope-intro">
-        <h2 className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-4">
+        <h2 className="font-display text-2xl md:text-3xl font-bold text-[#1A1814] tracking-tight mb-4">
           What PHP API development means for a Next.js product
         </h2>
-        <p className="text-[#4B5563] leading-relaxed mb-4">
+        <p className="text-[#5C574E] leading-relaxed mb-4">
           PHP API development means exposing your data and business rules through HTTP endpoints that other apps call. For a Next.js product, that usually means a REST API in Laravel or plain PHP that returns JSON, checks who is asking, and validates every input. Your PHP backend keeps doing what it does well, and the front end can change without touching it.
         </p>
-        <p className="text-[#4B5563] leading-relaxed">
+        <p className="text-[#5C574E] leading-relaxed">
           I walk through the whole approach in{' '}
           <Link href="/blog/php-api-development-for-nextjs" className={linkClass}>PHP API development for Next.js</Link>.
         </p>
@@ -183,32 +183,32 @@ export default function ApiDevelopmentPage() {
       {/* Fit */}
       <section className="mb-16">
         <div className="text-center mb-10">
-          <h2 className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-3">
+          <h2 className="font-display text-2xl md:text-3xl font-bold text-[#1A1814] tracking-tight mb-3">
             When a PHP REST API <span className="gradient-text">is the right call</span>
           </h2>
-          <p className="text-sm text-[#4B5563] max-w-xl mx-auto">
+          <p className="text-sm text-[#5C574E] max-w-xl mx-auto">
             If you have no PHP backend yet, a Next.js route handler may be enough. I explain that option in{' '}
             <Link href="/blog/nextjs-app-router-api" className={linkClass}>building APIs with the Next.js App Router</Link>.
           </p>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-          <div className="rounded-2xl border border-[#E5E7EB] bg-white p-6 md:p-7">
-            <h3 className="font-display font-semibold text-[#0B0C0E] mb-4">Good fit</h3>
+          <div className="rounded-2xl border border-[#DDD6C8] bg-white p-6 md:p-7">
+            <h3 className="font-display font-semibold text-[#1A1814] mb-4">Good fit</h3>
             <ul className="space-y-3">
               {goodFit.map((item) => (
-                <li key={item} className="flex items-start gap-3 text-sm text-[#4B5563]">
+                <li key={item} className="flex items-start gap-3 text-sm text-[#5C574E]">
                   <CheckCircle2 className="w-5 h-5 text-emerald-600 shrink-0" />
                   {item}
                 </li>
               ))}
             </ul>
           </div>
-          <div className="rounded-2xl border border-[#E5E7EB] bg-white p-6 md:p-7">
-            <h3 className="font-display font-semibold text-[#0B0C0E] mb-4">Probably skip the PHP API</h3>
+          <div className="rounded-2xl border border-[#DDD6C8] bg-white p-6 md:p-7">
+            <h3 className="font-display font-semibold text-[#1A1814] mb-4">Probably skip the PHP API</h3>
             <ul className="space-y-3">
               {poorFit.map((item) => (
-                <li key={item} className="flex items-start gap-3 text-sm text-[#4B5563]">
+                <li key={item} className="flex items-start gap-3 text-sm text-[#5C574E]">
                   <XCircle className="w-5 h-5 text-[#9CA3AF] shrink-0" />
                   {item}
                 </li>
@@ -218,12 +218,12 @@ export default function ApiDevelopmentPage() {
         </div>
       </section>
 
-      <div className="w-full h-px bg-[#E5E7EB] mb-16" />
+      <div className="w-full h-px bg-[#DDD6C8] mb-16" />
 
       {/* Outcomes */}
       <section className="mb-16">
         <div className="text-center mb-10">
-          <h2 className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-3">
+          <h2 className="font-display text-2xl md:text-3xl font-bold text-[#1A1814] tracking-tight mb-3">
             What you <span className="gradient-text">get</span>
           </h2>
         </div>
@@ -234,16 +234,16 @@ export default function ApiDevelopmentPage() {
               key={item.title}
               className="scope-entry group"
             >
-              <div className="p-3 bg-[#EEF2FF] text-[#3A57FC] rounded-xl w-fit mb-4 group-hover:bg-[#3A57FC] group-hover:text-white transition-colors">
+              <div className="p-3 bg-[#EFEBE3] text-[#1A1814] rounded-xl w-fit mb-4 group-hover:bg-[#1A1814] group-hover:text-white transition-colors">
                 <item.icon className="w-5 h-5" />
               </div>
-              <h3 className="font-display font-semibold text-[#0B0C0E] mb-2">{item.title}</h3>
-              <p className="text-sm text-[#4B5563] leading-relaxed">{item.description}</p>
+              <h3 className="font-display font-semibold text-[#1A1814] mb-2">{item.title}</h3>
+              <p className="text-sm text-[#5C574E] leading-relaxed">{item.description}</p>
             </div>
           ))}
         </div>
 
-        <p className="text-sm text-[#4B5563] text-center mt-6">
+        <p className="text-sm text-[#5C574E] text-center mt-6">
           If the slow part is the database itself, see{' '}
           <Link href="/services/php-development/database-solutions" className={linkClass}>MySQL database optimization</Link>.
         </p>
@@ -252,17 +252,17 @@ export default function ApiDevelopmentPage() {
       {/* Technologies */}
       <section className="mb-16">
         <div className="text-center mb-10">
-          <h2 className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-3">
+          <h2 className="font-display text-2xl md:text-3xl font-bold text-[#1A1814] tracking-tight mb-3">
             Laravel API <span className="gradient-text">and the rest of the stack</span>
           </h2>
         </div>
 
-        <div className="rounded-2xl border border-[#E5E7EB] bg-white p-6 md:p-7">
+        <div className="rounded-2xl border border-[#DDD6C8] bg-white p-6 md:p-7">
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-3">
             {technologies.map((tech) => (
               <div
                 key={tech}
-                className="p-3 bg-[#F8FAFC] border border-[#E5E7EB] rounded-xl text-center text-sm font-medium text-[#0B0C0E]"
+                className="p-3 bg-[#FBF8F2] border border-[#DDD6C8] rounded-xl text-center text-sm font-medium text-[#1A1814]"
               >
                 {tech}
               </div>
@@ -274,7 +274,7 @@ export default function ApiDevelopmentPage() {
       {/* Process */}
       <section className="mb-16">
         <div className="text-center mb-10">
-          <h2 className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-3">
+          <h2 className="font-display text-2xl md:text-3xl font-bold text-[#1A1814] tracking-tight mb-3">
             How an API project <span className="gradient-text">runs</span>
           </h2>
         </div>
@@ -283,13 +283,13 @@ export default function ApiDevelopmentPage() {
           {processSteps.map((item) => (
             <div
               key={item.step}
-              className="rounded-2xl border border-[#E5E7EB] bg-[#F8FAFC] hover:border-[#3A57FC] transition-colors p-6 text-center"
+              className="rounded-2xl border border-[#DDD6C8] bg-[#FBF8F2] hover:border-[#1A1814] transition-colors p-6 text-center"
             >
-              <div className="w-10 h-10 rounded-xl bg-[#EEF2FF] border border-[#DDE4FF] text-[#3A57FC] font-mono font-bold text-sm flex items-center justify-center mx-auto mb-4">
+              <div className="w-10 h-10 rounded-xl bg-[#EFEBE3] border border-[#E4DFD4] text-[#1A1814] font-mono font-bold text-sm flex items-center justify-center mx-auto mb-4">
                 {String(item.step).padStart(2, '0')}
               </div>
-              <h3 className="font-display font-semibold text-[#0B0C0E] mb-1.5">{item.title}</h3>
-              <p className="text-sm text-[#4B5563] leading-relaxed">{item.desc}</p>
+              <h3 className="font-display font-semibold text-[#1A1814] mb-1.5">{item.title}</h3>
+              <p className="text-sm text-[#5C574E] leading-relaxed">{item.desc}</p>
             </div>
           ))}
         </div>

@@ -64,18 +64,18 @@ export default async function BlogCategoryPage({ params }: CategoryPageProps) {
       <nav className="mb-8" aria-label="Breadcrumb">
         <ol className="flex items-center flex-wrap gap-1 text-sm text-[#525660]">
           <li>
-            <Link href="/" className="hover:text-[#3A57FC] transition-colors">
+            <Link href="/" className="hover:text-[#1A1814] transition-colors">
               Home
             </Link>
           </li>
           <li aria-hidden="true" className="px-1.5 text-[#9CA3AF]">/</li>
           <li>
-            <Link href="/blog" className="hover:text-[#3A57FC] transition-colors">
+            <Link href="/blog" className="hover:text-[#1A1814] transition-colors">
               Blog
             </Link>
           </li>
           <li aria-hidden="true" className="px-1.5 text-[#9CA3AF]">/</li>
-          <li className="font-medium text-[#0B0C0E]">{copy.heading}</li>
+          <li className="font-medium text-[#1A1814]">{copy.heading}</li>
         </ol>
       </nav>
 
@@ -93,20 +93,20 @@ export default async function BlogCategoryPage({ params }: CategoryPageProps) {
       {copy.hubPath && (
         <Link
           href={copy.hubPath}
-          className="mb-12 flex items-center gap-4 rounded-2xl border border-[#DDE4FF] bg-[#F3F5FF] p-5 hover:border-[#3A57FC] hover:shadow-[0_14px_34px_-18px_rgba(58,87,252,0.35)] transition-all group max-w-3xl mx-auto"
+          className="mb-12 flex items-center gap-4 rounded-2xl border border-[#E4DFD4] bg-[#F3F0E8] p-5 hover:border-[#1A1814] hover:shadow-[0_14px_34px_-18px_rgba(26,24,20,0.35)] transition-all group max-w-3xl mx-auto"
         >
-          <span className="p-3 bg-[#3A57FC] text-white rounded-xl shrink-0">
+          <span className="p-3 bg-[#1A1814] text-white rounded-xl shrink-0">
             <Compass className="h-5 w-5" />
           </span>
           <span>
-            <span className="block font-display font-bold text-[#0B0C0E]">
+            <span className="block font-display font-bold text-[#1A1814]">
               Start with the {copy.heading} guide
             </span>
-            <span className="block text-sm text-[#4B5563]">
+            <span className="block text-sm text-[#5C574E]">
               A reading order, rules you can copy, and a cost estimate.
             </span>
           </span>
-          <ArrowRight className="ml-auto h-5 w-5 shrink-0 text-[#3A57FC] group-hover:text-[#FF8800] group-hover:translate-x-0.5 transition-all" />
+          <ArrowRight className="ml-auto h-5 w-5 shrink-0 text-[#1A1814] group-hover:text-[#C2410C] group-hover:translate-x-0.5 transition-all" />
         </Link>
       )}
 
@@ -115,12 +115,12 @@ export default async function BlogCategoryPage({ params }: CategoryPageProps) {
           <ArticleIndex posts={posts} />
         </div>
       ) : (
-        <div className="rounded-2xl border border-[#E5E7EB] bg-[#F8FAFC] p-12 text-center mb-16">
-          <p className="text-[#4B5563]">
+        <div className="rounded-2xl border border-[#DDD6C8] bg-[#FBF8F2] p-12 text-center mb-16">
+          <p className="text-[#5C574E]">
             No posts here yet.{' '}
             <Link
               href="/blog"
-              className="font-semibold text-[#3A57FC] underline underline-offset-4 hover:text-[#2944E0] transition-colors"
+              className="font-semibold text-[#1A1814] underline underline-offset-4 hover:text-[#1A1814] transition-colors"
             >
               Browse the full blog
             </Link>

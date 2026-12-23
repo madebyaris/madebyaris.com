@@ -158,7 +158,7 @@ export function ScrollReadingProgress() {
     <motion.div
       aria-hidden="true"
       style={{ scaleX }}
-      className="fixed top-16 left-0 right-0 z-40 h-[2px] origin-left bg-[#FF8800]"
+      className="fixed top-16 left-0 right-0 z-40 h-[2px] origin-left bg-[#C2410C]"
     />
   )
 }

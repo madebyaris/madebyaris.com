@@ -225,8 +225,8 @@ export function HeaderNavDropdown({
                 ? 'text-white font-semibold'
                 : 'hover:text-white'
               : isActive
-                ? 'text-[#0B0C0E] font-semibold'
-                : 'hover:text-[#0B0C0E]',
+                ? 'text-[#1A1814] font-semibold'
+                : 'hover:text-[#1A1814]',
           )}
         >
           {label}
@@ -235,12 +235,12 @@ export function HeaderNavDropdown({
           type="button"
           data-nav-dropdown-trigger
           className={cn(
-            'rounded p-1 transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#FF8800]',
+            'rounded p-1 transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#C2410C]',
             isCobalt
               ? 'text-white/85 hover:text-white'
               : isActive
-                ? 'text-[#0B0C0E]'
-                : 'hover:text-[#0B0C0E]',
+                ? 'text-[#1A1814]'
+                : 'hover:text-[#1A1814]',
           )}
           aria-expanded={isOpen}
           aria-haspopup="menu"
@@ -266,7 +266,7 @@ export function HeaderNavDropdown({
             aria-hidden="true"
             className={cn(
               'absolute left-0 right-0 -bottom-[1px] h-[2px] rounded-full',
-              isCobalt ? 'bg-[#FF8800]' : 'bg-[#3A57FC]',
+              isCobalt ? 'bg-[#C2410C]' : 'bg-[#1A1814]',
             )}
           />
         )}
@@ -281,8 +281,8 @@ export function HeaderNavDropdown({
           onMouseLeave={onClose}
         >
           <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
-            <div className="rounded-lg bg-white text-[#0B0C0E] border border-[#E5E7EB] shadow-[0_28px_64px_-16px_rgba(11,12,14,0.22)] overflow-hidden">
-              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 lg:divide-x lg:divide-[#E5E7EB]">
+            <div className="rounded-lg bg-white text-[#1A1814] border border-[#DDD6C8] shadow-[0_28px_64px_-16px_rgba(11,12,14,0.22)] overflow-hidden">
+              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 lg:divide-x lg:divide-[#DDD6C8]">
                 {SERVICES_MEGA_COLUMNS.map((columnGroups, colIndex) => {
                   const isCompactColumn = colIndex === 3
                   return (
@@ -296,7 +296,7 @@ export function HeaderNavDropdown({
                       {columnGroups.map((group, groupIndex) => (
                         <div
                           key={group.heading}
-                          className={cn(groupIndex > 0 && 'pt-5 border-t border-[#E5E7EB]')}
+                          className={cn(groupIndex > 0 && 'pt-5 border-t border-[#DDD6C8]')}
                         >
                           <p className="font-mono text-[11px] font-semibold uppercase tracking-[0.12em] text-[#6B7280] mb-4">
                             {group.heading}
@@ -311,8 +311,8 @@ export function HeaderNavDropdown({
                                     role="menuitem"
                                     onClick={closeNow}
                                     className={cn(
-                                      'group block -mx-2 px-2 py-1 rounded-md transition-colors hover:bg-[#F3F5FF] focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#3A57FC]',
-                                      itemActive && 'bg-[#F3F5FF]',
+                                      'group block -mx-2 px-2 py-1 rounded-md transition-colors hover:bg-[#F3F0E8] focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#1A1814]',
+                                      itemActive && 'bg-[#F3F0E8]',
                                     )}
                                   >
                                     <span className="flex items-center gap-2">
@@ -323,8 +323,8 @@ export function HeaderNavDropdown({
                                             ? 'text-[14px] font-medium'
                                             : 'text-[15px] font-semibold',
                                           itemActive
-                                            ? 'text-[#3A57FC]'
-                                            : 'text-[#0B0C0E] group-hover:text-[#3A57FC]',
+                                            ? 'text-[#1A1814]'
+                                            : 'text-[#1A1814] group-hover:text-[#1A1814]',
                                         )}
                                       >
                                         {item.label}
@@ -334,8 +334,8 @@ export function HeaderNavDropdown({
                                           className={cn(
                                             'inline-flex items-center rounded px-1.5 py-0.5 text-[10px] font-bold leading-none tracking-wide',
                                             item.badge.tone === 'new'
-                                              ? 'bg-[#FACC15] text-[#0B0C0E]'
-                                              : 'bg-[#EEF2FF] text-[#3A57FC] border border-[#DDE4FF]',
+                                              ? 'bg-[#FACC15] text-[#1A1814]'
+                                              : 'bg-[#EFEBE3] text-[#1A1814] border border-[#E4DFD4]',
                                           )}
                                         >
                                           {item.badge.text}

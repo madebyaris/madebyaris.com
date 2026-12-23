@@ -51,19 +51,19 @@ export default function ContactPage() {
     <>
       <JsonLd data={structuredData} />
 
-      <section className="bg-[#3A57FC] text-white py-10 md:py-14">
-        <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10 grid lg:grid-cols-2 gap-5 lg:gap-14 items-center">
-          <h1 className="text-4xl sm:text-6xl font-bold tracking-tight leading-[1.04] text-balance">
+      <section className="bg-[#F4F0E7] text-[#1A1814] py-12 md:py-16">
+        <div className="max-w-[1120px] mx-auto px-5 sm:px-6 lg:px-10 grid lg:grid-cols-2 gap-5 lg:gap-14 items-end">
+          <h1 className="font-display text-4xl sm:text-6xl font-medium tracking-[-0.035em] leading-[1.04] text-balance">
             Tell me what you&apos;re building
           </h1>
-          <p className="text-lg leading-relaxed max-w-lg">
+          <p className="text-lg leading-relaxed max-w-lg text-[#5C574E]">
             Send a few lines in English or Indonesian. I read every request and reply within
             24 hours with questions or a straight answer about whether I can help.
           </p>
         </div>
       </section>
 
-      <section id="contact-form" className="relative bg-white py-12 md:py-16 scroll-mt-20">
+      <section id="contact-form" className="relative bg-[#FBF8F2] py-12 md:py-16 scroll-mt-20 border-t border-[#DDD6C8]">
         {contactServices.map(({ id }) => (
           <span key={id} id={serviceAnchor(id)} className="absolute top-0 scroll-mt-20" aria-hidden="true" />
         ))}
@@ -71,27 +71,27 @@ export default function ContactPage() {
           <div className="grid lg:grid-cols-12 gap-12 lg:gap-20 items-start">
             <div className="lg:col-span-7 min-w-0">
               <h2 className="text-3xl tracking-tight font-bold mb-7">Project details</h2>
-              <Suspense fallback={<div className="h-[460px] bg-[#F8FAFC]" />}>
+              <Suspense fallback={<div className="h-[460px] bg-[#FBF8F2]" />}>
                 <ContactForm />
               </Suspense>
             </div>
 
             <div className="lg:col-span-5 space-y-6">
-              <div className="border-t-2 border-[#3A57FC] py-5">
+              <div className="border-t-2 border-[#1A1814] py-5">
                 <h2 className="text-xl font-semibold mb-4">Helpful to include</h2>
                 <ul className="space-y-3 text-[#374151]">
                   {scopingChecklist.map((item) => (
                     <li key={item} className="flex items-start gap-3">
-                      <Check className="size-4 text-[#2944E0] shrink-0 mt-1" />
+                      <Check className="size-4 text-[#1A1814] shrink-0 mt-1" />
                       {item}
                     </li>
                   ))}
                 </ul>
               </div>
               {/* What Happens Next (Obsidian Card) */}
-              <div className="rounded-md bg-[#111830] text-white p-6">
+              <div className="rounded-md bg-[#161410] text-white p-6">
                 <div className="flex items-center gap-2 mb-4">
-                  <span className="h-2 w-2 rounded-full bg-[#FF8800]" />
+                  <span className="h-2 w-2 rounded-full bg-[#C2410C]" />
                   <span className="font-mono text-xs font-semibold uppercase tracking-[0.14em] text-[#FFB866]">
                     What happens next
                   </span>
@@ -116,14 +116,14 @@ export default function ContactPage() {
               </div>
 
               {/* Direct Contact Details */}
-              <div className="rounded-2xl border border-[#E5E7EB] bg-[#F8FAFC] p-6">
-                <h3 className="font-mono text-xs font-semibold uppercase tracking-[0.14em] text-[#4B5563] mb-5">
+              <div className="rounded-2xl border border-[#DDD6C8] bg-[#FBF8F2] p-6">
+                <h3 className="font-mono text-xs font-semibold uppercase tracking-[0.14em] text-[#5C574E] mb-5">
                   Other ways to reach me
                 </h3>
 
                 <div className="space-y-4">
                   <div className="flex items-start gap-3.5">
-                    <div className="p-2 rounded-lg border border-[#DDE4FF] bg-white text-[#3A57FC] shrink-0">
+                    <div className="p-2 rounded-lg border border-[#E4DFD4] bg-white text-[#1A1814] shrink-0">
                       <Mail className="w-4 h-4" />
                     </div>
                     <div>
@@ -132,7 +132,7 @@ export default function ContactPage() {
                       </p>
                       <Link
                         href="mailto:arissetia.m@gmail.com"
-                        className="text-sm text-[#0B0C0E] hover:text-[#3A57FC] transition-colors font-semibold"
+                        className="text-sm text-[#1A1814] hover:text-[#1A1814] transition-colors font-semibold"
                       >
                         arissetia.m@gmail.com
                       </Link>
@@ -140,28 +140,28 @@ export default function ContactPage() {
                   </div>
 
                   <div className="flex items-start gap-3.5">
-                    <div className="p-2 rounded-lg border border-[#DDE4FF] bg-white text-[#3A57FC] shrink-0">
+                    <div className="p-2 rounded-lg border border-[#E4DFD4] bg-white text-[#1A1814] shrink-0">
                       <MapPin className="w-4 h-4" />
                     </div>
                     <div>
                       <p className="font-mono text-xs uppercase tracking-wider text-[#6B7280] mb-0.5">
                         Base
                       </p>
-                      <p className="text-sm text-[#0B0C0E] font-semibold">
+                      <p className="text-sm text-[#1A1814] font-semibold">
                         Sidoarjo, Indonesia (UTC+7)
                       </p>
                     </div>
                   </div>
 
                   <div className="flex items-start gap-3.5">
-                    <div className="p-2 rounded-lg border border-[#DDE4FF] bg-white text-[#3A57FC] shrink-0">
+                    <div className="p-2 rounded-lg border border-[#E4DFD4] bg-white text-[#1A1814] shrink-0">
                       <Clock className="w-4 h-4" />
                     </div>
                     <div>
                       <p className="font-mono text-xs uppercase tracking-wider text-[#6B7280] mb-0.5">
                         Working hours
                       </p>
-                      <p className="text-sm text-[#0B0C0E] font-semibold">
+                      <p className="text-sm text-[#1A1814] font-semibold">
                         Mon to Sat, 09:00 to 17:00 WIB
                       </p>
                     </div>
@@ -170,8 +170,8 @@ export default function ContactPage() {
               </div>
 
               {/* Public Profiles */}
-              <div className="rounded-2xl border border-[#E5E7EB] bg-white p-6">
-                <h3 className="font-mono text-xs font-semibold uppercase tracking-[0.14em] text-[#4B5563] mb-4">
+              <div className="rounded-2xl border border-[#DDD6C8] bg-white p-6">
+                <h3 className="font-mono text-xs font-semibold uppercase tracking-[0.14em] text-[#5C574E] mb-4">
                   Check my background first
                 </h3>
                 <div className="flex flex-col gap-2">
@@ -197,11 +197,11 @@ export default function ContactPage() {
                       href={profile.href}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="flex items-center gap-3 px-3.5 py-2.5 rounded-xl border border-[#E5E7EB] bg-[#F8FAFC] hover:border-[#3A57FC] hover:bg-[#F3F5FF] transition-colors group"
+                      className="flex items-center gap-3 px-3.5 py-2.5 rounded-xl border border-[#DDD6C8] bg-[#FBF8F2] hover:border-[#1A1814] hover:bg-[#F3F0E8] transition-colors group"
                     >
-                      <profile.icon className="w-4 h-4 text-[#4B5563] group-hover:text-[#3A57FC]" />
-                      <span className="text-sm font-semibold text-[#0B0C0E]">{profile.label}</span>
-                      <ArrowUpRight className="w-4 h-4 text-[#6B7280] ml-auto group-hover:text-[#FF8800] transition-colors" />
+                      <profile.icon className="w-4 h-4 text-[#5C574E] group-hover:text-[#1A1814]" />
+                      <span className="text-sm font-semibold text-[#1A1814]">{profile.label}</span>
+                      <ArrowUpRight className="w-4 h-4 text-[#6B7280] ml-auto group-hover:text-[#C2410C] transition-colors" />
                     </Link>
                   ))}
                 </div>
@@ -221,7 +221,7 @@ export default function ContactPage() {
               Timezone Overlap
             </span>
             <h2 className="font-display text-2xl sm:text-3xl font-bold text-white tracking-tight mb-2">
-              Live working hours across <span className="text-[#93A8FF]">Asia and Europe</span>
+              Live working hours across <span className="text-[#C45C12]">Asia and Europe</span>
             </h2>
             <p className="text-sm sm:text-base text-zinc-300 leading-relaxed">
               Full-day overlap with Indonesia and Singapore, plus a daily morning call slot with European and UK engineering teams.
@@ -234,14 +234,14 @@ export default function ContactPage() {
       {/* ================================================================
           BAND 4: COMMON STARTING POINTS (SLATE)
           ================================================================ */}
-      <section className="w-full bg-[#F8FAFC] border-y border-[#E5E7EB] py-16 md:py-24">
+      <section className="w-full bg-[#FBF8F2] border-y border-[#DDD6C8] py-16 md:py-24">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <div className="max-w-2xl mb-10">
             <span className="section-index block mb-2">Common starting points</span>
-            <h2 className="font-display text-3xl md:text-4xl font-bold text-[#0B0C0E] tracking-tight mb-2">
+            <h2 className="font-display text-3xl md:text-4xl font-bold text-[#1A1814] tracking-tight mb-2">
               How I can <span className="gradient-text">help</span>
             </h2>
-            <p className="text-base text-[#4B5563]">
+            <p className="text-base text-[#5C574E]">
               Not sure what to ask for? Start with the closest one.
             </p>
           </div>
@@ -280,23 +280,23 @@ export default function ContactPage() {
               >
                 <div>
                   <div className="flex items-center justify-between mb-5">
-                    <div className="p-2.5 bg-[#EEF2FF] border border-[#DDE4FF] rounded-lg text-[#3A57FC] group-hover:border-[#3A57FC] group-hover:bg-[#3A57FC] group-hover:text-white transition-all">
+                    <div className="p-2.5 bg-[#EFEBE3] border border-[#E4DFD4] rounded-lg text-[#1A1814] group-hover:border-[#1A1814] group-hover:bg-[#1A1814] group-hover:text-white transition-all">
                       <service.icon className="w-5 h-5" />
                     </div>
-                    <span className="font-mono text-xs font-bold text-[#6B7280] group-hover:text-[#3A57FC] transition-colors">
+                    <span className="font-mono text-xs font-bold text-[#6B7280] group-hover:text-[#1A1814] transition-colors">
                       {service.code}
                     </span>
                   </div>
-                  <h3 className="font-display text-lg font-bold text-[#0B0C0E] mb-2 group-hover:text-[#3A57FC] transition-colors">
+                  <h3 className="font-display text-lg font-bold text-[#1A1814] mb-2 group-hover:text-[#1A1814] transition-colors">
                     {service.title}
                   </h3>
-                  <p className="text-sm text-[#4B5563] leading-relaxed">
+                  <p className="text-sm text-[#5C574E] leading-relaxed">
                     {service.description}
                   </p>
                 </div>
-                <div className="mt-6 pt-4 border-t border-[#E5E7EB] flex items-center justify-between font-mono text-xs font-semibold uppercase tracking-[0.08em] text-[#0B0C0E]">
-                  <span className="group-hover:text-[#3A57FC] transition-colors">Read details</span>
-                  <ArrowUpRight className="w-4 h-4 text-[#6B7280] group-hover:text-[#FF8800] transition-colors" />
+                <div className="mt-6 pt-4 border-t border-[#DDD6C8] flex items-center justify-between font-mono text-xs font-semibold uppercase tracking-[0.08em] text-[#1A1814]">
+                  <span className="group-hover:text-[#1A1814] transition-colors">Read details</span>
+                  <ArrowUpRight className="w-4 h-4 text-[#6B7280] group-hover:text-[#C2410C] transition-colors" />
                 </div>
               </Link>
             ))}
@@ -307,7 +307,7 @@ export default function ContactPage() {
       {/* ================================================================
           BAND 5: FINAL CTA BAND (WHITE)
           ================================================================ */}
-      <section className="w-full bg-white py-16 md:py-24">
+      <section className="w-full bg-[#F4F0E7] py-16 md:py-24">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <CtaBand
             className="mb-0"

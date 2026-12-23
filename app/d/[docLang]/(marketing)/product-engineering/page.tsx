@@ -43,7 +43,7 @@ export const metadata: Metadata = buildPageMetadata({
 })
 
 const linkClass =
-  'text-[#3A57FC] font-medium underline decoration-[#3A57FC]/35 underline-offset-4 hover:text-[#2944E0] hover:decoration-[#2944E0] transition-colors'
+  'text-[#1A1814] font-medium underline decoration-[#1A1814]/35 underline-offset-4 hover:text-[#1A1814] hover:decoration-[#1A1814] transition-colors'
 
 const builds = [
   {
@@ -181,7 +181,7 @@ export default function ProductEngineeringPage() {
           <>
             <Link
               href={contactHref('product')}
-              className="inline-flex items-center justify-center gap-2 rounded-md bg-[#FF8800] hover:bg-[#E67600] text-white font-bold text-sm px-6 py-3.5 shadow-[0_12px_28px_-10px_rgba(0,0,0,0.4)] transition-all hover:-translate-y-0.5 group"
+              className="inline-flex items-center justify-center gap-2 rounded-md bg-[#C2410C] hover:bg-[#9A3412] text-white font-bold text-sm px-6 py-3.5 shadow-[0_12px_28px_-10px_rgba(0,0,0,0.4)] transition-all hover:-translate-y-0.5 group"
             >
               <span>Send me your product idea</span>
               <ArrowUpRight className="w-4 h-4 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
@@ -213,13 +213,13 @@ export default function ProductEngineeringPage() {
       </PageHero>
 
       {/* Band 1: White: What we build */}
-      <section className="w-full bg-white py-16 md:py-24" aria-labelledby="what-we-build">
+      <section className="w-full bg-[#F4F0E7] py-16 md:py-24" aria-labelledby="what-we-build">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <div className="max-w-2xl mb-10 md:mb-12">
             <span className="section-index block mb-2">01 / Products</span>
             <h2
               id="what-we-build"
-              className="font-display text-3xl sm:text-4xl font-bold text-[#0B0C0E] tracking-tight mb-3"
+              className="font-display text-3xl sm:text-4xl font-bold text-[#1A1814] tracking-tight mb-3"
             >
               What we build
             </h2>
@@ -231,17 +231,17 @@ export default function ProductEngineeringPage() {
                 key={item.title}
                 className="scope-entry flex flex-col"
               >
-                <div className="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-[#EEF2FF] border border-[#DDE4FF] text-[#3A57FC] mb-4">
+                <div className="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-[#EFEBE3] border border-[#E4DFD4] text-[#1A1814] mb-4">
                   <item.icon className="w-5 h-5" />
                 </div>
-                <h3 className="font-display text-lg font-bold text-[#0B0C0E] tracking-tight mb-2">
+                <h3 className="font-display text-lg font-bold text-[#1A1814] tracking-tight mb-2">
                   {item.title}
                 </h3>
-                <p className="text-sm text-[#4B5563] leading-relaxed mb-5 flex-grow">{item.body}</p>
+                <p className="text-sm text-[#5C574E] leading-relaxed mb-5 flex-grow">{item.body}</p>
                 {item.href && item.cta && (
                   <Link
                     href={item.href}
-                    className="group inline-flex items-center gap-1.5 text-sm font-semibold text-[#3A57FC] hover:text-[#2944E0] transition-colors mt-auto pt-4 border-t border-[#E5E7EB]"
+                    className="group inline-flex items-center gap-1.5 text-sm font-semibold text-[#1A1814] hover:text-[#1A1814] transition-colors mt-auto pt-4 border-t border-[#DDD6C8]"
                   >
                     <span>{item.cta}</span>
                     <ArrowRight className="w-4 h-4 group-hover:translate-x-0.5 transition-transform" />
@@ -288,7 +288,7 @@ export default function ProductEngineeringPage() {
           <div className="mt-12 pt-12 border-t border-white/10" aria-labelledby="stack">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
               <div className="lg:col-span-7">
-                <span className="font-mono text-[11px] uppercase tracking-[0.14em] text-[#93A8FF] block mb-2">
+                <span className="font-mono text-[11px] uppercase tracking-[0.14em] text-[#C45C12] block mb-2">
                   Core stack
                 </span>
                 <h2 id="stack" className="font-display text-2xl sm:text-3xl font-bold text-white tracking-tight mb-3">
@@ -325,17 +325,17 @@ export default function ProductEngineeringPage() {
       </section>
 
       {/* Band 3: Subtle Gray: Specialist work */}
-      <section className="w-full bg-[#F8FAFC] border-y border-[#E5E7EB] py-16 md:py-24" aria-labelledby="specialties">
+      <section className="w-full bg-[#FBF8F2] border-y border-[#DDD6C8] py-16 md:py-24" aria-labelledby="specialties">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <div className="max-w-2xl mb-10 md:mb-12">
             <span className="section-index block mb-2">03 / Focused engagements</span>
             <h2
               id="specialties"
-              className="font-display text-3xl sm:text-4xl font-bold text-[#0B0C0E] tracking-tight mb-3"
+              className="font-display text-3xl sm:text-4xl font-bold text-[#1A1814] tracking-tight mb-3"
             >
               Specialist work, booked on its own
             </h2>
-            <p className="text-base text-[#4B5563] leading-relaxed">
+            <p className="text-base text-[#5C574E] leading-relaxed">
               You do not need a whole product build. Each of these is a standalone project.
             </p>
           </div>
@@ -349,12 +349,12 @@ export default function ProductEngineeringPage() {
               >
                 <div>
                   <div className="flex items-start justify-between gap-3 mb-2">
-                    <h3 className="font-display text-lg font-bold text-[#0B0C0E] tracking-tight group-hover:text-[#3A57FC] transition-colors">
+                    <h3 className="font-display text-lg font-bold text-[#1A1814] tracking-tight group-hover:text-[#1A1814] transition-colors">
                       {item.title}
                     </h3>
-                    <ArrowUpRight className="w-4 h-4 text-[#6B7280] group-hover:text-[#3A57FC] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all shrink-0 mt-1" />
+                    <ArrowUpRight className="w-4 h-4 text-[#6B7280] group-hover:text-[#1A1814] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all shrink-0 mt-1" />
                   </div>
-                  <p className="text-sm text-[#4B5563] leading-relaxed">{item.body}</p>
+                  <p className="text-sm text-[#5C574E] leading-relaxed">{item.body}</p>
                 </div>
               </Link>
             ))}
@@ -363,14 +363,14 @@ export default function ProductEngineeringPage() {
       </section>
 
       {/* Band 4: White: Open source projects */}
-      <section className="w-full bg-white py-16 md:py-24">
+      <section className="w-full bg-[#F4F0E7] py-16 md:py-24">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <OpenSourceProjects className="mb-0" />
         </div>
       </section>
 
       {/* Band 5: Subtle Gray: FAQ */}
-      <section className="w-full bg-[#F8FAFC] border-y border-[#E5E7EB] py-16 md:py-24">
+      <section className="w-full bg-[#FBF8F2] border-y border-[#DDD6C8] py-16 md:py-24">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <Faq
             id="product-engineering-faq"
@@ -382,7 +382,7 @@ export default function ProductEngineeringPage() {
       </section>
 
       {/* Band 6: White: CTA Band */}
-      <section className="w-full bg-white py-16 md:py-24">
+      <section className="w-full bg-[#F4F0E7] py-16 md:py-24">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <CtaBand
             className="mb-0"
@@ -392,7 +392,7 @@ export default function ProductEngineeringPage() {
             secondary={{ href: '/ai-implementation', label: 'See AI implementation' }}
           />
 
-          <p className="text-center text-sm text-[#4B5563] mt-8 max-w-lg mx-auto">
+          <p className="text-center text-sm text-[#5C574E] mt-8 max-w-lg mx-auto">
             Dalam Bahasa Indonesia:{' '}
             <Link href="/jasa-pengembangan-produk" className={linkClass}>
               jasa pengembangan produk
