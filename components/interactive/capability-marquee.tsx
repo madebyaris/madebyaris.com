@@ -15,7 +15,7 @@ export function CapabilityMarquee() {
   return (
     <div
       aria-label="Core agency engineering capabilities"
-      className="relative overflow-hidden rounded-xl border border-[#DDD6C8] bg-white py-3 mb-12"
+      className="relative overflow-hidden rounded-xl border border-[#E5E7EB] bg-white py-3 mb-12"
     >
       <div
         aria-hidden="true"
@@ -30,10 +30,10 @@ export function CapabilityMarquee() {
         {[...CAPABILITIES, ...CAPABILITIES].map((item, idx) => (
           <div
             key={`${item}-${idx}`}
-            className="inline-flex items-center gap-8 font-mono text-[11px] uppercase tracking-[0.14em] text-[#5C574E]"
+            className="inline-flex items-center gap-8 font-mono text-[11px] uppercase tracking-[0.14em] text-[#525660]"
           >
             <span className="inline-flex items-center gap-2.5 whitespace-nowrap">
-              <span className="h-1.5 w-1.5 rounded-full bg-[#1A1814]" />
+              <span className="h-1.5 w-1.5 rounded-full bg-[#0B0C0E]" />
               {item}
             </span>
           </div>

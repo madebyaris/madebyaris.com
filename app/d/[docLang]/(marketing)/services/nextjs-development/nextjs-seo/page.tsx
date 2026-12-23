@@ -149,7 +149,7 @@ const structuredData = buildPageGraph({
 })
 
 const linkClass =
-  'text-[#1A1814] underline decoration-[#E4DFD4] underline-offset-4 hover:text-[#C2410C] hover:decoration-[#C2410C] transition-colors font-medium'
+  'text-[#0B0C0E] underline decoration-[#E5E7EB] underline-offset-4 hover:text-[#3A57FC] hover:decoration-[#FF8800] transition-colors font-medium'
 const darkLinkClass =
   'text-[#FFB866] underline decoration-[#FFB866]/40 underline-offset-4 hover:text-white hover:decoration-white transition-colors font-medium'
 
@@ -161,18 +161,18 @@ export default function NextjsSeoPage() {
       <nav className="mb-8" aria-label="Breadcrumb">
         <ol className="flex flex-wrap items-center gap-2 font-mono text-xs uppercase tracking-[0.08em] text-[#525660]">
           <li>
-            <Link href="/services" className="hover:text-[#1A1814] transition-colors">
+            <Link href="/services" className="hover:text-[#0B0C0E] transition-colors">
               Services
             </Link>
           </li>
           <li className="text-[#CBD5E1]">/</li>
           <li>
-            <Link href="/services/nextjs-development" className="hover:text-[#1A1814] transition-colors">
+            <Link href="/services/nextjs-development" className="hover:text-[#0B0C0E] transition-colors">
               Next.js Development
             </Link>
           </li>
           <li className="text-[#CBD5E1]">/</li>
-          <li className="text-[#1A1814] font-semibold">Next.js SEO</li>
+          <li className="text-[#0B0C0E] font-semibold">Next.js SEO</li>
         </ol>
       </nav>
 
@@ -212,7 +212,7 @@ export default function NextjsSeoPage() {
 
       <section className="mb-16 scope-intro">
         <span className="section-index block mb-2">Overview</span>
-        <h2 className="font-display text-2xl md:text-3xl font-bold text-[#1A1814] tracking-tight mb-4">
+        <h2 className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-4">
           What Next.js SEO services cover
         </h2>
         <p className="text-[#374151] leading-relaxed">
@@ -228,23 +228,23 @@ export default function NextjsSeoPage() {
         </p>
       </section>
 
-      <div className="w-full h-px bg-[#DDD6C8] mb-16" />
+      <div className="w-full h-px bg-[#E5E7EB] mb-16" />
 
       <section className="mb-16 max-w-3xl mx-auto">
         <div className="text-center mb-8">
           <span className="section-index block mb-2">Common blockers</span>
-          <h2 className="font-display text-2xl md:text-3xl font-bold text-[#1A1814] tracking-tight mb-3">
+          <h2 className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-3">
             Technical SEO problems <span className="gradient-text">in Next.js sites</span>
           </h2>
-          <p className="text-sm md:text-base text-[#5C574E]">
+          <p className="text-sm md:text-base text-[#525660]">
             If traffic is flat or falling, it is usually one of these.
           </p>
         </div>
-        <div className="rounded-2xl border border-[#E4DFD4] bg-[#F3F0E8]/70 p-6 md:p-7">
+        <div className="rounded-2xl border border-[#E5E7EB] bg-[#F1F5F9]/70 p-6 md:p-7">
           <ul className="space-y-3.5">
             {problems.map((item) => (
               <li key={item} className="flex items-start gap-3 text-sm text-[#1F2937]">
-                <CheckCircle2 className="w-5 h-5 text-[#1A1814] shrink-0 mt-0.5" />
+                <CheckCircle2 className="w-5 h-5 text-[#0B0C0E] shrink-0 mt-0.5" />
                 <span>{item}</span>
               </li>
             ))}
@@ -252,12 +252,12 @@ export default function NextjsSeoPage() {
         </div>
       </section>
 
-      <div className="w-full h-px bg-[#DDD6C8] mb-16" />
+      <div className="w-full h-px bg-[#E5E7EB] mb-16" />
 
       <section className="mb-16" aria-labelledby="outcomes-title">
         <div className="text-center mb-10">
           <span className="section-index block mb-2">Deliverables</span>
-          <h2 id="outcomes-title" className="font-display text-2xl md:text-3xl font-bold text-[#1A1814] tracking-tight mb-3">
+          <h2 id="outcomes-title" className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-3">
             What you <span className="gradient-text">get</span>
           </h2>
         </div>
@@ -268,18 +268,18 @@ export default function NextjsSeoPage() {
               key={item.title}
               className="scope-entry group"
             >
-              <div className="p-3 bg-[#EFEBE3] text-[#1A1814] rounded-xl w-fit mb-4 group-hover:bg-[#1A1814] group-hover:text-white transition-colors">
+              <div className="p-3 bg-[#F1F5F9] text-[#0B0C0E] rounded-xl w-fit mb-4 group-hover:bg-[#0B0C0E] group-hover:text-white transition-colors">
                 <item.icon className="w-5 h-5" />
               </div>
-              <h3 className="font-display font-bold text-[#1A1814] mb-2">{item.title}</h3>
-              <p className="text-sm text-[#5C574E] leading-relaxed">{item.description}</p>
+              <h3 className="font-display font-bold text-[#0B0C0E] mb-2">{item.title}</h3>
+              <p className="text-sm text-[#525660] leading-relaxed">{item.description}</p>
             </div>
           ))}
         </div>
       </section>
 
       <section className="mb-16 max-w-3xl mx-auto">
-        <div className="rounded-2xl bg-[#1A1814] text-white border border-white/10 p-6 md:p-8 shadow-[0_24px_60px_-24px_rgba(11,12,14,0.45)]">
+        <div className="rounded-2xl bg-[#0B0C0E] text-white border border-white/10 p-6 md:p-8 shadow-[0_24px_60px_-24px_rgba(11,12,14,0.45)]">
           <div className="flex items-center gap-2.5 mb-4">
             <Bot className="w-5 h-5 text-[#FFB866]" />
             <h2 className="font-display text-xl md:text-2xl font-bold text-white">Running on this site</h2>
@@ -306,12 +306,12 @@ export default function NextjsSeoPage() {
         </div>
       </section>
 
-      <div className="w-full h-px bg-[#DDD6C8] mb-16" />
+      <div className="w-full h-px bg-[#E5E7EB] mb-16" />
 
       <section className="mb-16" aria-labelledby="process-title">
         <div className="text-center mb-10">
           <span className="section-index block mb-2">Workflow</span>
-          <h2 id="process-title" className="font-display text-2xl md:text-3xl font-bold text-[#1A1814] tracking-tight mb-3">
+          <h2 id="process-title" className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-3">
             How the <span className="gradient-text">work runs</span>
           </h2>
         </div>
@@ -322,11 +322,11 @@ export default function NextjsSeoPage() {
               key={item.step}
               className="scope-entry"
             >
-              <div className="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-[#1A1814] text-[#FFB866] font-mono text-xs font-bold mb-4">
+              <div className="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-[#0B0C0E] text-[#FFB866] font-mono text-xs font-bold mb-4">
                 {String(item.step).padStart(2, '0')}
               </div>
-              <h3 className="font-display font-bold text-[#1A1814] mb-1.5">{item.title}</h3>
-              <p className="text-sm text-[#5C574E] leading-relaxed">{item.desc}</p>
+              <h3 className="font-display font-bold text-[#0B0C0E] mb-1.5">{item.title}</h3>
+              <p className="text-sm text-[#525660] leading-relaxed">{item.desc}</p>
             </div>
           ))}
         </div>

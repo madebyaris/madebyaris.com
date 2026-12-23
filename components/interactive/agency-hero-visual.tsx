@@ -147,17 +147,17 @@ export function AgencyHeroVisual() {
       className="w-full"
     >
       {/* Signature Ahrefs Cobalt-to-Amber Gradient Outer Bezel */}
-      <div className="rounded-lg border border-[#DDD6C8] bg-[#FBF8F2]">
-        <div className="rounded-lg bg-[#FBF8F2] text-[#1A1814] overflow-hidden">
+      <div className="rounded-lg border border-[#E5E7EB] bg-[#F8FAFC]">
+        <div className="rounded-lg bg-[#F8FAFC] text-[#0B0C0E] overflow-hidden">
           {/* Console Top Header + Ahrefs-style Segmented Pill Bar */}
-          <div className="px-5 sm:px-8 pt-6 pb-5 border-b border-[#DDD6C8] bg-[#FAFBFF] text-center">
+          <div className="px-5 sm:px-8 pt-6 pb-5 border-b border-[#E5E7EB] bg-[#FAFBFF] text-center">
             <div className="flex items-center justify-center gap-2 mb-1.5">
               <span className="inline-flex h-2 w-2 rounded-full bg-emerald-500 animate-pulse" />
-              <p className="font-display text-base sm:text-lg font-bold tracking-tight text-[#1A1814]">
+              <p className="font-display text-base sm:text-lg font-bold tracking-tight text-[#0B0C0E]">
                 Agency Delivery Control Center
               </p>
             </div>
-            <p className="text-xs sm:text-sm text-[#6B7280] mb-4">
+            <p className="text-xs sm:text-sm text-[#525660] mb-4">
               Inspect how Aris Setiawan and MadeByAris take AI products from scoping call to production.
             </p>
 
@@ -165,7 +165,7 @@ export function AgencyHeroVisual() {
             <div
               role="tablist"
               aria-label="Agency delivery pipeline stages"
-              className="inline-flex flex-wrap justify-center gap-1 rounded-lg bg-[#F1F3F9] p-1 border border-[#DDD6C8]"
+              className="inline-flex flex-wrap justify-center gap-1 rounded-lg bg-[#F1F3F9] p-1 border border-[#E5E7EB]"
             >
               {STAGES.map((stage, index) => {
                 const isActive = index === activeIndex
@@ -179,7 +179,7 @@ export function AgencyHeroVisual() {
                     className={`relative px-3 sm:px-4 py-1.5 rounded-md text-xs font-semibold transition-colors cursor-pointer ${
                       isActive
                         ? 'text-[#B45309]'
-                        : 'text-[#5C574E] hover:text-[#1A1814]'
+                        : 'text-[#525660] hover:text-[#0B0C0E]'
                     }`}
                   >
                     {isActive && (
@@ -202,7 +202,7 @@ export function AgencyHeroVisual() {
           {/* Console Split Body: Left Featured Founder Portrait + Right Interactive Blueprint & Bespoke AI Art */}
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 p-5 sm:p-7 items-stretch">
             {/* Left 5 cols: Featured Founder & Agency Owner Editorial Portrait */}
-            <div className="lg:col-span-5 flex flex-col lg:relative lg:min-h-[380px] rounded-xl overflow-hidden border border-[#DDD6C8] bg-[#12100E] group">
+            <div className="lg:col-span-5 flex flex-col lg:relative lg:min-h-[380px] rounded-xl overflow-hidden border border-[#E5E7EB] bg-[#12100E] group">
               {/* Unobstructed portrait frame on mobile/tablet; full-bleed backdrop on desktop */}
               <div className="relative w-full aspect-[4/4] sm:aspect-[5/4] lg:aspect-auto lg:absolute lg:inset-0 overflow-hidden">
                 <Image
@@ -215,12 +215,12 @@ export function AgencyHeroVisual() {
                 />
                 <div
                   aria-hidden="true"
-                  className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#1A1814]/60 via-transparent to-transparent lg:from-[#1A1814] lg:via-[#1A1814]/20"
+                  className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#0B0C0E]/60 via-transparent to-transparent lg:from-[#0B0C0E] lg:via-[#0B0C0E]/20"
                 />
 
                 {/* Top Owner Badge */}
-                <div className="absolute top-3.5 left-3.5 inline-flex items-center gap-1.5 rounded-full bg-[#1A1814]/80 backdrop-blur-md border border-white/15 px-3 py-1">
-                  <span className="h-1.5 w-1.5 rounded-full bg-[#C2410C]" />
+                <div className="absolute top-3.5 left-3.5 inline-flex items-center gap-1.5 rounded-full bg-[#0B0C0E]/80 backdrop-blur-md border border-white/15 px-3 py-1">
+                  <span className="h-1.5 w-1.5 rounded-full bg-[#FF8800]" />
                   <span className="font-mono text-[10px] uppercase tracking-[0.14em] text-white">
                     Agency Owner &amp; Lead Architect
                   </span>
@@ -228,12 +228,12 @@ export function AgencyHeroVisual() {
               </div>
 
               {/* Owner Plate: Stacked cleanly below photo on mobile/tablet so face is never covered; floating glass plate on desktop */}
-              <div className="relative lg:absolute lg:inset-x-3.5 lg:bottom-3.5 lg:rounded-lg bg-[#1A1814] lg:bg-[#1A1814]/85 lg:backdrop-blur-md border-t border-white/10 lg:border lg:border-white/15 p-4 lg:p-3.5 text-white">
+              <div className="relative lg:absolute lg:inset-x-3.5 lg:bottom-3.5 lg:rounded-lg bg-[#0B0C0E] lg:bg-[#0B0C0E]/85 lg:backdrop-blur-md border-t border-white/10 lg:border lg:border-white/15 p-4 lg:p-3.5 text-white">
                 <div className="flex items-center justify-between gap-2 mb-1">
                   <p className="font-display text-base font-bold tracking-tight">
                     Aris Setiawan
                   </p>
-                  <span className="rounded bg-[#C2410C] px-2 py-0.5 font-mono text-[10px] font-semibold text-white">
+                  <span className="rounded bg-[#FF8800] px-2 py-0.5 font-mono text-[10px] font-semibold text-[#0B0C0E]">
                     13+ YRS
                   </span>
                 </div>
@@ -246,7 +246,7 @@ export function AgencyHeroVisual() {
             {/* Right 7 cols: Interactive Pipeline Detail + Bespoke Obsidian AI Artwork Header */}
             <div className="lg:col-span-7 flex flex-col justify-between gap-4">
               {/* Compact Atmospheric Banner featuring Bespoke Obsidian AI Artwork + Live Stage Metrics */}
-              <div className="relative rounded-xl overflow-hidden border border-[#1E2230] bg-[#1A1814] p-4 sm:p-5 text-white min-h-[126px] flex flex-col justify-between">
+              <div className="relative rounded-xl overflow-hidden border border-[#1E2230] bg-[#0B0C0E] p-4 sm:p-5 text-white min-h-[126px] flex flex-col justify-between">
                 <motion.div
                   aria-hidden="true"
                   animate={
@@ -268,12 +268,12 @@ export function AgencyHeroVisual() {
                 </motion.div>
                 <div
                   aria-hidden="true"
-                  className="pointer-events-none absolute inset-0 bg-gradient-to-r from-[#1A1814]/92 via-[#1A1814]/68 to-[#1A1814]/30"
+                  className="pointer-events-none absolute inset-0 bg-gradient-to-r from-[#0B0C0E]/92 via-[#0B0C0E]/68 to-[#0B0C0E]/30"
                 />
 
                 <div className="relative z-10 flex flex-wrap items-center justify-between gap-2 mb-3">
                   <span className="inline-flex items-center gap-2 rounded-full bg-white/10 backdrop-blur-md border border-white/15 px-2.5 py-0.5 font-mono text-[10px] uppercase tracking-[0.14em] text-[#FFB866]">
-                    <span className="h-1.5 w-1.5 rounded-full bg-[#C2410C]" />
+                    <span className="h-1.5 w-1.5 rounded-full bg-[#FF8800]" />
                     Stage {active.step} of 04
                   </span>
                   <span className="font-mono text-[10px] uppercase tracking-[0.12em] text-zinc-300">
@@ -282,7 +282,7 @@ export function AgencyHeroVisual() {
                 </div>
 
                 <div className="relative z-10 grid grid-cols-2 gap-3">
-                  <div className="rounded-lg bg-[#1A1814]/75 backdrop-blur-md border border-white/12 px-3 py-2">
+                  <div className="rounded-lg bg-[#0B0C0E]/75 backdrop-blur-md border border-white/12 px-3 py-2">
                     <p className="font-mono text-[9.5px] uppercase tracking-[0.12em] text-zinc-400">
                       {active.metricKey}
                     </p>
@@ -290,7 +290,7 @@ export function AgencyHeroVisual() {
                       {active.metricValue}
                     </p>
                   </div>
-                  <div className="rounded-lg bg-[#1A1814]/75 backdrop-blur-md border border-white/12 px-3 py-2">
+                  <div className="rounded-lg bg-[#0B0C0E]/75 backdrop-blur-md border border-white/12 px-3 py-2">
                     <p className="font-mono text-[9.5px] uppercase tracking-[0.12em] text-zinc-400">
                       {active.secondaryKey}
                     </p>
@@ -302,7 +302,7 @@ export function AgencyHeroVisual() {
               </div>
 
               {/* Dynamic Stage Details & Checklist */}
-              <div className="flex-1 rounded-xl border border-[#DDD6C8] bg-[#FAFBFF] p-4 sm:p-5 flex flex-col justify-between">
+              <div className="flex-1 rounded-xl border border-[#E5E7EB] bg-[#FAFBFF] p-4 sm:p-5 flex flex-col justify-between">
                 <AnimatePresence mode="wait" initial={false}>
                   <motion.div
                     key={active.step}
@@ -311,10 +311,10 @@ export function AgencyHeroVisual() {
                     exit={reduced ? undefined : { opacity: 0 }}
                     transition={{ duration: 0.18, ease: EASE }}
                   >
-                    <h3 className="font-display text-base sm:text-lg font-bold text-[#1A1814] tracking-tight mb-1.5">
+                    <h3 className="font-display text-base sm:text-lg font-bold text-[#0B0C0E] tracking-tight mb-1.5">
                       {active.headline}
                     </h3>
-                    <p className="text-xs sm:text-sm text-[#5C574E] leading-relaxed mb-4">
+                    <p className="text-xs sm:text-sm text-[#525660] leading-relaxed mb-4">
                       {active.detail}
                     </p>
                     <ul className="space-y-2">
@@ -323,7 +323,7 @@ export function AgencyHeroVisual() {
                           key={item}
                           className="flex items-start gap-2 text-xs text-[#1F2937] font-medium"
                         >
-                          <Check strokeWidth={2.5} className="h-3.5 w-3.5 text-[#1A1814] shrink-0 mt-0.5" />
+                          <Check strokeWidth={2.5} className="h-3.5 w-3.5 text-[#0B0C0E] shrink-0 mt-0.5" />
                           <span>{item}</span>
                         </li>
                       ))}
@@ -332,9 +332,9 @@ export function AgencyHeroVisual() {
                 </AnimatePresence>
 
                 {/* Live Command Strip + Progress Bar */}
-                <div className="mt-4 pt-3.5 border-t border-[#DDD6C8] flex flex-col gap-2.5">
-                  <div className="rounded-md bg-[#1A1814] px-3 py-2 flex items-center gap-2 overflow-hidden">
-                    <Terminal className="h-3.5 w-3.5 text-[#C2410C] shrink-0" />
+                <div className="mt-4 pt-3.5 border-t border-[#E5E7EB] flex flex-col gap-2.5">
+                  <div className="rounded-md bg-[#0B0C0E] px-3 py-2 flex items-center gap-2 overflow-hidden">
+                    <Terminal className="h-3.5 w-3.5 text-[#3A57FC] shrink-0" />
                     <AnimatePresence mode="wait" initial={false}>
                       <motion.p
                         key={active.step}
@@ -353,10 +353,10 @@ export function AgencyHeroVisual() {
                     {STAGES.map((s, idx) => (
                       <div
                         key={s.step}
-                        className="h-1 rounded-full bg-[#DDD6C8] overflow-hidden"
+                        className="h-1 rounded-full bg-[#E5E7EB] overflow-hidden"
                       >
                         <motion.div
-                          className="h-full bg-[#1A1814]"
+                          className="h-full bg-[#0B0C0E]"
                           initial={false}
                           animate={{
                             width:

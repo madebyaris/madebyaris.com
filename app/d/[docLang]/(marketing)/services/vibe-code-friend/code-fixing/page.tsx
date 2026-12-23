@@ -122,7 +122,7 @@ const structuredData = buildPageGraph({
 })
 
 const linkClass =
-  'text-[#1A1814] underline decoration-[#E4DFD4] underline-offset-4 hover:text-[#C2410C] hover:decoration-[#C2410C] transition-colors font-medium'
+  'text-[#0B0C0E] underline decoration-[#E5E7EB] underline-offset-4 hover:text-[#3A57FC] hover:decoration-[#FF8800] transition-colors font-medium'
 const darkLinkClass =
   'text-[#FFB866] underline decoration-[#FFB866]/40 underline-offset-4 hover:text-white hover:decoration-white transition-colors font-medium'
 
@@ -134,18 +134,18 @@ export default function CodeFixingPage() {
       <nav className="mb-8" aria-label="Breadcrumb">
         <ol className="flex flex-wrap items-center gap-2 font-mono text-xs uppercase tracking-[0.08em] text-[#525660]">
           <li>
-            <Link href="/services" className="hover:text-[#1A1814] transition-colors">
+            <Link href="/services" className="hover:text-[#0B0C0E] transition-colors">
               Services
             </Link>
           </li>
           <li className="text-[#CBD5E1]">/</li>
           <li>
-            <Link href="/services/vibe-code-friend" className="hover:text-[#1A1814] transition-colors">
+            <Link href="/services/vibe-code-friend" className="hover:text-[#0B0C0E] transition-colors">
               Cursor mentoring
             </Link>
           </li>
           <li className="text-[#CBD5E1]">/</li>
-          <li className="text-[#1A1814] font-semibold">Fix AI-generated code</li>
+          <li className="text-[#0B0C0E] font-semibold">Fix AI-generated code</li>
         </ol>
       </nav>
 
@@ -182,7 +182,7 @@ export default function CodeFixingPage() {
 
       <section className="mb-16 scope-intro">
         <span className="section-index block mb-2">Approach</span>
-        <h2 className="font-display text-2xl md:text-3xl font-bold text-[#1A1814] tracking-tight mb-4">
+        <h2 className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-4">
           How I fix AI-generated code
         </h2>
         <p className="text-[#374151] leading-relaxed mb-4">
@@ -198,7 +198,7 @@ export default function CodeFixingPage() {
       </section>
 
       <section className="mb-16" aria-labelledby="symptoms">
-        <div className="rounded-2xl bg-[#1A1814] text-white border border-white/10 p-6 md:p-10 shadow-[0_24px_60px_-24px_rgba(11,12,14,0.45)]">
+        <div className="rounded-2xl bg-[#0B0C0E] text-white border border-white/10 p-6 md:p-10 shadow-[0_24px_60px_-24px_rgba(11,12,14,0.45)]">
           <div className="max-w-2xl mb-6">
             <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-[#FFB866] block mb-2">
               Sound familiar?
@@ -226,12 +226,12 @@ export default function CodeFixingPage() {
         </div>
       </section>
 
-      <div className="w-full h-px bg-[#DDD6C8] mb-16" />
+      <div className="w-full h-px bg-[#E5E7EB] mb-16" />
 
       <section className="mb-16" aria-labelledby="deliverables">
         <div className="text-center mb-10">
           <span className="section-index block mb-2">Deliverables</span>
-          <h2 id="deliverables" className="font-display text-2xl md:text-3xl font-bold text-[#1A1814] tracking-tight mb-3">
+          <h2 id="deliverables" className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-3">
             What you <span className="gradient-text">get back</span>
           </h2>
         </div>
@@ -242,11 +242,11 @@ export default function CodeFixingPage() {
               key={item.title}
               className="scope-entry group"
             >
-              <div className="p-3 bg-[#EFEBE3] text-[#1A1814] rounded-xl w-fit mb-4 group-hover:bg-[#1A1814] group-hover:text-white transition-colors">
+              <div className="p-3 bg-[#F1F5F9] text-[#0B0C0E] rounded-xl w-fit mb-4 group-hover:bg-[#0B0C0E] group-hover:text-white transition-colors">
                 <item.icon className="w-5 h-5" />
               </div>
-              <h3 className="font-display font-bold text-[#1A1814] mb-2">{item.title}</h3>
-              <p className="text-sm text-[#5C574E] leading-relaxed">{item.description}</p>
+              <h3 className="font-display font-bold text-[#0B0C0E] mb-2">{item.title}</h3>
+              <p className="text-sm text-[#525660] leading-relaxed">{item.description}</p>
             </div>
           ))}
         </div>
@@ -255,10 +255,10 @@ export default function CodeFixingPage() {
       <section id="pricing" className="mb-16 scroll-mt-24" aria-labelledby="pricing-title">
         <div className="text-center mb-10">
           <span className="section-index block mb-2">Fixed quote</span>
-          <h2 id="pricing-title" className="font-display text-2xl md:text-3xl font-bold text-[#1A1814] tracking-tight mb-3">
+          <h2 id="pricing-title" className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-3">
             How <span className="gradient-text">pricing works</span>
           </h2>
-          <p className="text-sm md:text-base text-[#5C574E] max-w-xl mx-auto">
+          <p className="text-sm md:text-base text-[#525660] max-w-xl mx-auto">
             I look at the code first, then quote a fixed price for the fix. You know the cost before I start.
           </p>
         </div>
@@ -269,11 +269,11 @@ export default function CodeFixingPage() {
               key={item.step}
               className="scope-entry"
             >
-              <div className="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-[#1A1814] text-[#FFB866] font-mono text-xs font-bold mb-4">
+              <div className="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-[#0B0C0E] text-[#FFB866] font-mono text-xs font-bold mb-4">
                 {String(item.step).padStart(2, '0')}
               </div>
-              <h3 className="font-display font-bold text-[#1A1814] mb-1.5">{item.title}</h3>
-              <p className="text-sm text-[#5C574E] leading-relaxed">{item.desc}</p>
+              <h3 className="font-display font-bold text-[#0B0C0E] mb-1.5">{item.title}</h3>
+              <p className="text-sm text-[#525660] leading-relaxed">{item.desc}</p>
             </div>
           ))}
         </div>

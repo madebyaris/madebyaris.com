@@ -16,13 +16,13 @@ const frameVariants = cva(
     variants: {
       variant: {
         default:
-          'border border-[#DDD6C8] bg-[#FBF8F2] [--frame-panel-bg:#FFFFFF] [--frame-panel-border:#DDD6C8]',
+          'border border-[#E5E7EB] bg-[#F8FAFC] [--frame-panel-bg:#FFFFFF] [--frame-panel-border:#E5E7EB]',
         paper:
-          'border border-[#DDD6C8] bg-[#FBF8F2] [--frame-panel-bg:#FFFFFF] [--frame-panel-border:#DDD6C8]',
+          'border border-[#E5E7EB] bg-[#F8FAFC] [--frame-panel-bg:#FFFFFF] [--frame-panel-border:#E5E7EB]',
         obsidian:
-          'border border-white/10 bg-[#1A1814] text-white [--frame-panel-bg:#12151E] [--frame-panel-border:rgba(255,255,255,0.1)]',
+          'border border-white/10 bg-[#0B0C0E] text-white [--frame-panel-bg:#12151E] [--frame-panel-border:rgba(255,255,255,0.1)]',
         ghost:
-          'bg-transparent [--frame-panel-bg:#FFFFFF] [--frame-panel-border:#DDD6C8]',
+          'bg-transparent [--frame-panel-bg:#FFFFFF] [--frame-panel-border:#E5E7EB]',
       },
       spacing: {
         sm: '[--frame-panel-px:1rem] [--frame-panel-py:1rem]',
@@ -105,7 +105,7 @@ function FrameDescription({ className, ...props }: React.ComponentProps<'div'>) 
   return (
     <div
       data-slot="frame-description"
-      className={cn('text-xs text-[#5C574E]', className)}
+      className={cn('text-xs text-[#525660]', className)}
       {...props}
     />
   )

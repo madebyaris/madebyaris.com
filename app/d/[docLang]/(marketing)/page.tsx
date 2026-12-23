@@ -28,7 +28,7 @@ export const revalidate = 86400 // 24 hours
 const PostsFallback = () => (
   <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
     {[1, 2, 3].map((i) => (
-      <div key={i} className="animate-pulse bg-[#F3F4F6] border border-[#DDD6C8] h-80 rounded-xl" />
+      <div key={i} className="animate-pulse bg-[#F3F4F6] border border-[#E5E7EB] h-80 rounded-xl" />
     ))}
   </div>
 )
@@ -247,18 +247,18 @@ export default function HomePage() {
     <>
       <JsonLd data={structuredData} />
 
-      <section className="w-full bg-[#F4F0E7] text-[#1A1814] pt-12 sm:pt-16 pb-14 md:pb-16 overflow-x-clip">
+      <section className="page-hero-band studio-hero w-full bg-[#3A57FC] text-white pt-12 sm:pt-16 pb-14 md:pb-16 overflow-x-clip">
         <div className="max-w-[1120px] mx-auto px-5 sm:px-6 lg:px-10">
           <div className="max-w-3xl">
-            <p className="mb-5 font-mono text-[11px] uppercase tracking-[0.16em] text-[#5C574E]">
+            <p className="mb-5 font-mono text-[11px] uppercase tracking-[0.16em] text-white">
               MadeByAris · Indonesia · EU · UK · SG
             </p>
-            <h1 className="font-display text-[2.4rem] sm:text-5xl lg:text-[4.15rem] font-medium leading-[1.02] tracking-[-0.035em] text-[#1A1814] mb-6 text-balance">
+            <h1 className="font-display text-[2.4rem] sm:text-5xl lg:text-[4.15rem] font-medium leading-[1.02] tracking-[-0.035em] text-white mb-6 text-balance">
               AI Development Agency for production software, agents, and AI search
             </h1>
-            <p className="text-base sm:text-lg text-[#5C574E] leading-relaxed max-w-2xl mb-8">
+            <p className="text-base sm:text-lg text-white leading-relaxed max-w-2xl mb-8">
               MadeByAris is an AI software development agency owned by{' '}
-              <strong className="text-[#1A1814] font-semibold">Aris Setiawan</strong> (13+ years shipping software, First Cursor Ambassador in Indonesia). We build custom AI agents, LLM systems, Next.js &amp; Rust products, and GEO/SEO engineering directly with senior engineers from scoping to launch.
+              <strong className="text-white font-semibold">Aris Setiawan</strong> (13+ years shipping software, First Cursor Ambassador in Indonesia). We build custom AI agents, LLM systems, Next.js &amp; Rust products, and GEO/SEO engineering directly with senior engineers from scoping to launch.
             </p>
             <div className="flex flex-wrap items-center gap-3.5">
               <Link
@@ -275,27 +275,27 @@ export default function HomePage() {
                 <span>Get a free AI &amp; GEO audit</span>
               </Link>
             </div>
-            <p className="mt-5 text-sm text-[#5C574E]">
+            <p className="mt-5 text-sm text-white">
               Direct owner reply in 24h · 515+ GitHub stars · 100% client IP
             </p>
           </div>
 
-          <div className="mt-12 pt-6 border-t border-[#DDD6C8]">
+          <div className="mt-12 pt-6 border-t border-white/30">
             <div className="flex flex-wrap items-center gap-x-6 gap-y-2 mb-3">
               {heroTrustStack.map((item) => (
-                <span key={item} className="font-mono text-xs tracking-tight text-[#5C574E]">
+                <span key={item} className="font-mono text-xs tracking-tight text-white">
                   {item}
                 </span>
               ))}
             </div>
-            <p className="text-sm text-[#5C574E]">
+            <p className="text-sm text-white">
               Partnering with engineering leaders across Europe (EU &amp; UK), Singapore, and Indonesia.
             </p>
           </div>
         </div>
       </section>
 
-      <section className="w-full bg-[#FBF8F2] border-y border-[#DDD6C8] py-12 md:py-16" aria-labelledby="home-delivery">
+      <section className="w-full bg-[#F8FAFC] border-y border-[#E5E7EB] py-12 md:py-16" aria-labelledby="home-delivery">
         <div className="max-w-[1120px] mx-auto px-5 sm:px-6 lg:px-10">
           <h2 id="home-delivery" className="sr-only">
             Agency delivery process
@@ -305,18 +305,18 @@ export default function HomePage() {
       </section>
 
       <section
-        className="w-full bg-[#FBF8F2] py-16 md:py-20 border-y border-[#DDD6C8]"
+        className="w-full bg-[#F8FAFC] py-16 md:py-20 border-y border-[#E5E7EB]"
         aria-labelledby="home-capabilities"
       >
         <div className="max-w-[1120px] mx-auto px-5 sm:px-6 lg:px-10">
-          <div className="text-[#1A1814]">
+          <div className="text-[#0B0C0E]">
             <Reveal>
-              <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 lg:mb-12 pb-6 lg:pb-8 border-b border-[#DDD6C8]">
+              <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 lg:mb-12 pb-6 lg:pb-8 border-b border-[#E5E7EB]">
                 <div className="max-w-2xl">
                   <span className="section-index hidden lg:block mb-2">01 / Agency Capabilities</span>
                   <h2
                     id="home-capabilities"
-                    className="font-display text-3xl sm:text-4xl md:text-[2.75rem] font-bold leading-[1.08] tracking-tight text-[#1A1814]"
+                    className="font-display text-3xl sm:text-4xl md:text-[2.75rem] font-bold leading-[1.08] tracking-tight text-[#0B0C0E]"
                   >
                     <span className="lg:hidden">What I can help with</span>
                     <span className="hidden lg:block">
@@ -328,7 +328,7 @@ export default function HomePage() {
                 </div>
                 <Link
                   href="/services"
-                  className="group hidden lg:inline-flex items-center gap-2 text-sm font-bold text-[#1A1814] hover:text-[#C2410C] transition-colors shrink-0"
+                  className="group hidden lg:inline-flex items-center gap-2 text-sm font-bold text-[#0B0C0E] hover:text-[#3A57FC] transition-colors shrink-0"
                 >
                   <span>Compare all services</span>
                   <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
@@ -337,7 +337,7 @@ export default function HomePage() {
             </Reveal>
 
             <AgencyCapabilityShowcase />
-            <Link href="/services" className="mt-6 inline-flex min-h-11 items-center gap-2 font-semibold text-[#1A1814] lg:hidden">
+            <Link href="/services" className="mt-6 inline-flex min-h-11 items-center gap-2 font-semibold text-[#0B0C0E] lg:hidden">
               Compare all services <ArrowRight aria-hidden="true" className="size-4" />
             </Link>
           </div>
@@ -348,7 +348,7 @@ export default function HomePage() {
           BAND 3: DEEP MIDNIGHT-TO-COBALT OUTCOMES & TIMEZONE OVERLAP
           ================================================================ */}
       <section
-        className="w-full bg-[#161410] text-[#F4F0E7] py-16 md:py-24"
+        className="w-full bg-[#0B0C0E] text-[#FFFFFF] py-16 md:py-24"
         aria-labelledby="home-outcomes"
       >
         <div className="max-w-[1120px] mx-auto px-5 sm:px-6 lg:px-10">
@@ -391,7 +391,7 @@ export default function HomePage() {
                       <span className="font-mono text-xs uppercase tracking-[0.14em] text-[#FFB866]">
                         {item.code} · {item.tag}
                       </span>
-                      <ArrowUpRight className="h-4 w-4 text-zinc-400 group-hover:text-[#C2410C] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all" />
+                      <ArrowUpRight className="h-4 w-4 text-zinc-400 group-hover:text-[#3A57FC] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all" />
                     </div>
 
                     <div className="pb-4 mb-4 border-b border-white/10">
@@ -450,7 +450,7 @@ export default function HomePage() {
           BAND 4: CRISP WHITE ENGAGEMENT MODELS & ENGINEERING STANDARD
           ================================================================ */}
       <section
-        className="w-full bg-[#F4F0E7] py-16 md:py-24"
+        className="w-full bg-[#FFFFFF] py-16 md:py-24"
         aria-labelledby="home-engagement"
       >
         <div className="max-w-[1120px] mx-auto px-5 sm:px-6 lg:px-10">
@@ -459,11 +459,11 @@ export default function HomePage() {
               <span className="section-index block mb-2">03 / How We Engage</span>
               <h2
                 id="home-engagement"
-                className="font-display text-3xl sm:text-4xl md:text-5xl font-bold text-[#1A1814] tracking-tight mb-3"
+                className="font-display text-3xl sm:text-4xl md:text-5xl font-bold text-[#0B0C0E] tracking-tight mb-3"
               >
                 How much does a project cost?
               </h2>
-              <p className="leading-relaxed text-base text-[#5C574E]">
+              <p className="leading-relaxed text-base text-[#525660]">
                 I send you a written plan with the scope and deliverables before I bill for code.
               </p>
             </div>
@@ -478,7 +478,7 @@ export default function HomePage() {
                 <ul className="space-y-2">
                   {model.deliverables.map(item => (
                     <li key={item} className="flex gap-3">
-                      <Check aria-hidden="true" className="mt-1 size-4 shrink-0 text-[#1A1814]" />
+                      <Check aria-hidden="true" className="mt-1 size-4 shrink-0 text-[#0B0C0E]" />
                       {item}
                     </li>
                   ))}
@@ -486,7 +486,7 @@ export default function HomePage() {
                 <div>
                   <p className="text-xl font-bold">{model.price}</p>
                   <p className="text-slate-600 text-sm">{model.timeline}</p>
-                  <Link href={model.href} className="mt-4 inline-flex gap-2 items-center text-[#1A1814] font-semibold hover:underline">
+                  <Link href={model.href} className="mt-4 inline-flex gap-2 items-center text-[#0B0C0E] font-semibold hover:underline">
                     {model.ctaLabel} <ArrowUpRight className="size-4 shrink-0" />
                   </Link>
                 </div>
@@ -495,17 +495,17 @@ export default function HomePage() {
           </div>
 
           {/* 4-Pillar Engineering Standard Bar */}
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 rounded-2xl border border-[#DDD6C8] bg-[#FBF8F2] divide-y sm:divide-y-0 sm:divide-x divide-[#DDD6C8] overflow-hidden">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 rounded-2xl border border-[#E5E7EB] bg-[#F8FAFC] divide-y sm:divide-y-0 sm:divide-x divide-[#E5E7EB] overflow-hidden">
             {engineeringStandards.map((item) => (
               <div key={item.title} className="p-5 md:p-6 flex items-start gap-3.5">
-                <span className="font-mono text-xs font-bold text-[#1A1814] bg-[#EFEBE3] border border-[#E4DFD4] rounded-md px-2 py-1 shrink-0">
+                <span className="font-mono text-xs font-bold text-[#0B0C0E] bg-[#F1F5F9] border border-[#E5E7EB] rounded-md px-2 py-1 shrink-0">
                   {item.code}
                 </span>
                 <div>
-                  <p className="font-display text-sm font-bold text-[#1A1814]">
+                  <p className="font-display text-sm font-bold text-[#0B0C0E]">
                     {item.title}
                   </p>
-                  <p className="text-xs text-[#5C574E] leading-relaxed mt-0.5">
+                  <p className="text-xs text-[#525660] leading-relaxed mt-0.5">
                     {item.detail}
                   </p>
                 </div>
@@ -518,7 +518,7 @@ export default function HomePage() {
       {/* ================================================================
           BAND 5: PUBLIC OPEN-SOURCE CODE & CURSOR TEAM ENABLEMENT
           ================================================================ */}
-      <section className="w-full bg-[#FBF8F2] border-y border-[#DDD6C8] py-16 md:py-24">
+      <section className="w-full bg-[#F8FAFC] border-y border-[#E5E7EB] py-16 md:py-24">
         <div className="max-w-[1120px] mx-auto px-5 sm:px-6 lg:px-10">
           <OpenSourceProjects
             id="home-open-source"
@@ -529,7 +529,7 @@ export default function HomePage() {
 
           {/* Team Training Highlight Card */}
           <Reveal className="mt-12 md:mt-16">
-            <div className="relative overflow-hidden rounded-lg border border-[#DDD6C8] bg-[#161410] text-white p-6 sm:p-8 md:p-10 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-8">
+            <div className="relative overflow-hidden rounded-lg border border-[#E5E7EB] bg-[#0B0C0E] text-white p-6 sm:p-8 md:p-10 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-8">
               <div className="relative z-10 max-w-2xl">
                 <span className="font-mono text-xs uppercase tracking-[0.14em] text-[#FFB866] block mb-2.5">
                   04 / Team Enablement
@@ -545,7 +545,7 @@ export default function HomePage() {
               <div className="relative z-10 flex flex-col gap-3 items-start lg:items-end shrink-0">
                 <Link
                   href="/services/vibe-code-friend"
-                  className="inline-flex items-center justify-center gap-2 rounded-md bg-[#C2410C] hover:bg-[#9A3412] text-white font-semibold text-sm py-3 px-6 shadow-lg shadow-black/25 transition-all hover:-translate-y-0.5 group"
+                  className="inline-flex items-center justify-center gap-2 rounded-md bg-[#FF8800] hover:bg-[#E67600] text-[#0B0C0E] font-semibold text-sm py-3 px-6 shadow-lg shadow-black/25 transition-all hover:-translate-y-0.5 group"
                 >
                   <span>See how Cursor mentoring works</span>
                   <ArrowUpRight className="w-4 h-4 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
@@ -577,7 +577,7 @@ export default function HomePage() {
           answer: (
             <>
               <p>{answer}</p>
-              {link && <Link href={link.href} className="mt-3 inline-block text-[#1A1814] underline underline-offset-4">{link.label}</Link>}
+              {link && <Link href={link.href} className="mt-3 inline-block text-[#0B0C0E] underline underline-offset-4">{link.label}</Link>}
             </>
           ),
         }))}
@@ -586,7 +586,7 @@ export default function HomePage() {
       {/* ================================================================
           BAND 7: FINAL COBALT CTA BAND
           ================================================================ */}
-      <section className="w-full bg-[#F4F0E7] py-16 md:py-24">
+      <section className="w-full bg-[#FFFFFF] py-16 md:py-24">
         <div className="max-w-[1120px] mx-auto px-5 sm:px-6 lg:px-10">
           <CtaBand
             className="mb-0"
@@ -601,21 +601,21 @@ export default function HomePage() {
       {/* ================================================================
           BAND 8: ENGINEERING JOURNAL
           ================================================================ */}
-      <section className="w-full bg-[#FBF8F2] py-16 md:py-24 cv-auto border-t border-[#DDD6C8]">
+      <section className="w-full bg-[#F8FAFC] py-16 md:py-24 cv-auto border-t border-[#E5E7EB]">
         <div className="max-w-[1120px] mx-auto px-5 sm:px-6 lg:px-10">
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10 md:mb-12">
             <div className="max-w-2xl">
               <span className="section-index block mb-2">06 / Engineering Journal</span>
-              <h2 className="font-display md:text-4xl text-3xl font-bold text-[#1A1814] tracking-tight mb-3">
+              <h2 className="font-display md:text-4xl text-3xl font-bold text-[#0B0C0E] tracking-tight mb-3">
                 Latest engineering notes
               </h2>
-              <p className="leading-relaxed text-base text-[#5C574E]">
+              <p className="leading-relaxed text-base text-[#525660]">
                 AI agents, Cursor workflows, Next.js, headless WordPress, and technical SEO, written from production systems we ship.
               </p>
             </div>
             <Link
               href="/blog"
-              className="group inline-flex items-center gap-2 text-sm font-bold text-[#1A1814] hover:text-[#C2410C] transition-colors shrink-0"
+              className="group inline-flex items-center gap-2 text-sm font-bold text-[#0B0C0E] hover:text-[#3A57FC] transition-colors shrink-0"
             >
               <span>Read all guides</span>
               <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />

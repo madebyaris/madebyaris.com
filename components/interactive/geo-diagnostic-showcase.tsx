@@ -282,7 +282,7 @@ export function GeoDiagnosticShowcase() {
           <div className="flex items-center gap-1.5" aria-hidden="true">
             <span className="h-2.5 w-2.5 rounded-full bg-white/20" />
             <span className="h-2.5 w-2.5 rounded-full bg-white/20" />
-            <span className="h-2.5 w-2.5 rounded-full bg-[#C2410C]" />
+            <span className="h-2.5 w-2.5 rounded-full bg-[#FF8800]" />
           </div>
           <span className="inline-flex items-center gap-2 font-mono text-xs text-zinc-200">
             <span className="h-2 w-2 rounded-full bg-emerald-400 animate-pulse" />
@@ -308,7 +308,7 @@ export function GeoDiagnosticShowcase() {
                 className={cn(
                   'rounded-md px-2.5 py-1 font-mono text-[11px] font-medium transition-all cursor-pointer',
                   active
-                    ? 'bg-[#1A1814] text-white shadow-xs'
+                    ? 'bg-[#0B0C0E] text-white shadow-xs'
                     : 'text-zinc-400 hover:text-white',
                 )}
               >
@@ -335,7 +335,7 @@ export function GeoDiagnosticShowcase() {
                 className={cn(
                   'inline-flex items-center gap-2 rounded-md border px-3 py-1.5 font-mono text-[11px] font-medium transition-all cursor-pointer',
                   active
-                    ? 'border-[#C2410C] bg-[#C2410C]/15 text-white'
+                    ? 'border-[#FF8800] bg-[#FF8800]/15 text-white'
                     : 'border-white/12 bg-white/[0.03] text-zinc-300 hover:border-white/30 hover:text-white',
                 )}
               >
@@ -379,7 +379,7 @@ export function GeoDiagnosticShowcase() {
                       </span>
                     </div>
                   </div>
-                  <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-[#1A1814]/20 border border-[#1A1814]/40 text-[#FFB866]">
+                  <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-[#0B0C0E]/20 border border-[#0B0C0E]/40 text-[#FFB866]">
                     <Sparkles className="w-4 h-4" />
                   </div>
                 </div>
@@ -418,7 +418,7 @@ export function GeoDiagnosticShowcase() {
                           className={cn(
                             'h-full rounded-full',
                             row.tone === 'brand'
-                              ? 'bg-gradient-to-r from-[#1A1814] via-[#6366F1] to-[#C2410C]'
+                              ? 'bg-gradient-to-r from-[#0B0C0E] via-[#6366F1] to-[#FF8800]'
                               : row.tone === 'rival'
                                 ? 'bg-white/30'
                                 : 'bg-white/15',
@@ -465,7 +465,7 @@ export function GeoDiagnosticShowcase() {
                 </p>
               </div>
 
-              <div className="rounded-lg border border-[#1A1814]/40 bg-[#1A1814]/12 px-3.5 py-2.5">
+              <div className="rounded-lg border border-[#0B0C0E]/40 bg-[#0B0C0E]/12 px-3.5 py-2.5">
                 <p className="font-mono text-[10px] uppercase tracking-[0.12em] text-[#FFB866] mb-1">
                   Primary Cited Source [1]
                 </p>
@@ -514,10 +514,10 @@ export function GeoDiagnosticShowcase() {
         </AnimatePresence>
 
         {/* Bottom Open-Source Proof Dock: github.com/rankmyseo/skills */}
-        <div className="mt-5 rounded-xl border border-[#1A1814]/35 bg-gradient-to-r from-[#1A1814]/14 via-white/[0.03] to-[#C2410C]/10 p-5 grid grid-cols-1 lg:grid-cols-12 gap-5 items-center">
+        <div className="mt-5 rounded-xl border border-[#0B0C0E]/35 bg-gradient-to-r from-[#0B0C0E]/14 via-white/[0.03] to-[#FF8800]/10 p-5 grid grid-cols-1 lg:grid-cols-12 gap-5 items-center">
           <div className="lg:col-span-7">
             <div className="flex flex-wrap items-center gap-2 mb-2 font-mono text-[11px]">
-              <span className="inline-flex items-center gap-1.5 rounded bg-[#1A1814] px-2 py-0.5 font-semibold uppercase tracking-[0.08em] text-white">
+              <span className="inline-flex items-center gap-1.5 rounded bg-[#0B0C0E] px-2 py-0.5 font-semibold uppercase tracking-[0.08em] text-white">
                 <Terminal className="w-3 h-3" />
                 Open-Source Proof
               </span>
@@ -559,7 +559,7 @@ export function GeoDiagnosticShowcase() {
               href="https://github.com/rankmyseo/skills"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center justify-between gap-2 rounded-md bg-white/10 hover:bg-[#1A1814] border border-white/15 hover:border-[#1A1814] px-3.5 py-2 font-mono text-xs font-semibold text-white transition-colors"
+              className="inline-flex items-center justify-between gap-2 rounded-md bg-white/10 hover:bg-[#0B0C0E] border border-white/15 hover:border-[#0B0C0E] px-3.5 py-2 font-mono text-xs font-semibold text-white transition-colors"
             >
               <span>Inspect github.com/rankmyseo/skills</span>
               <ArrowUpRight className="w-3.5 h-3.5" />

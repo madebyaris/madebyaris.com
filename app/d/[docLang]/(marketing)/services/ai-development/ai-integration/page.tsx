@@ -206,7 +206,7 @@ const topics = [
 ]
 
 const linkClass =
-  'text-[#1A1814] underline decoration-[#E4DFD4] underline-offset-4 hover:text-[#C2410C] hover:decoration-[#C2410C] transition-colors font-medium'
+  'text-[#0B0C0E] underline decoration-[#E5E7EB] underline-offset-4 hover:text-[#3A57FC] hover:decoration-[#FF8800] transition-colors font-medium'
 
 const faqs: FaqItem[] = [
   {
@@ -274,18 +274,18 @@ export default function AiIntegrationPage() {
       <nav className="mb-8" aria-label="Breadcrumb">
         <ol className="flex flex-wrap items-center gap-2 font-mono text-xs uppercase tracking-[0.08em] text-[#525660]">
           <li>
-            <Link href="/services" className="hover:text-[#1A1814] transition-colors">
+            <Link href="/services" className="hover:text-[#0B0C0E] transition-colors">
               Services
             </Link>
           </li>
           <li className="text-[#CBD5E1]">/</li>
           <li>
-            <Link href="/ai-implementation" className="hover:text-[#1A1814] transition-colors">
+            <Link href="/ai-implementation" className="hover:text-[#0B0C0E] transition-colors">
               AI engineering
             </Link>
           </li>
           <li className="text-[#CBD5E1]">/</li>
-          <li className="text-[#1A1814] font-semibold">AI integration</li>
+          <li className="text-[#0B0C0E] font-semibold">AI integration</li>
         </ol>
       </nav>
 
@@ -326,7 +326,7 @@ export default function AiIntegrationPage() {
 
       <section className="mb-16 scope-intro">
         <span className="section-index block mb-2">Overview</span>
-        <h2 className="font-display text-2xl md:text-3xl font-bold text-[#1A1814] tracking-tight mb-4">
+        <h2 className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-4">
           What my AI integration services cover
         </h2>
         <p className="text-[#374151] leading-relaxed mb-4">
@@ -350,10 +350,10 @@ export default function AiIntegrationPage() {
       <section id="examples" className="mb-16 scroll-mt-32" aria-labelledby="examples-title">
         <div className="text-center mb-10">
           <span className="section-index block mb-2">Use cases</span>
-          <h2 id="examples-title" className="font-display text-2xl md:text-3xl font-bold text-[#1A1814] tracking-tight mb-3">
+          <h2 id="examples-title" className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-3">
             AI features for business <span className="gradient-text">I can add</span>
           </h2>
-          <p className="text-sm md:text-base text-[#5C574E] max-w-xl mx-auto">
+          <p className="text-sm md:text-base text-[#525660] max-w-xl mx-auto">
             Most requests fall into one of these. The details are in my guides to{' '}
             <Link href="/blog/ai-chatbot-development" className={linkClass}>
               building an AI chatbot for business
@@ -372,25 +372,25 @@ export default function AiIntegrationPage() {
               key={item.title}
               className="scope-entry group"
             >
-              <div className="p-3 bg-[#EFEBE3] text-[#1A1814] rounded-xl w-fit mb-4 group-hover:bg-[#1A1814] group-hover:text-white transition-colors">
+              <div className="p-3 bg-[#F1F5F9] text-[#0B0C0E] rounded-xl w-fit mb-4 group-hover:bg-[#0B0C0E] group-hover:text-white transition-colors">
                 <item.icon className="w-5 h-5" />
               </div>
-              <h3 className="font-display font-bold text-[#1A1814] mb-2">{item.title}</h3>
-              <p className="text-sm text-[#5C574E] leading-relaxed">{item.description}</p>
+              <h3 className="font-display font-bold text-[#0B0C0E] mb-2">{item.title}</h3>
+              <p className="text-sm text-[#525660] leading-relaxed">{item.description}</p>
             </div>
           ))}
         </div>
       </section>
 
-      <div className="w-full h-px bg-[#DDD6C8] mb-16" />
+      <div className="w-full h-px bg-[#E5E7EB] mb-16" />
 
       <section className="mb-16" aria-labelledby="stacks">
         <div className="text-center mb-10">
           <span className="section-index block mb-2">Compatibility</span>
-          <h2 id="stacks" className="font-display text-2xl md:text-3xl font-bold text-[#1A1814] tracking-tight mb-3">
+          <h2 id="stacks" className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-3">
             Add AI to an existing app <span className="gradient-text">without a rewrite</span>
           </h2>
-          <p className="text-sm md:text-base text-[#5C574E] max-w-xl mx-auto">
+          <p className="text-sm md:text-base text-[#525660] max-w-xl mx-auto">
             A common request is to integrate ChatGPT into a website. I build it so the model call runs on your server,
             answers come from your content, and each user has a usage cap.
           </p>
@@ -402,8 +402,8 @@ export default function AiIntegrationPage() {
               key={item.title}
               className="scope-entry"
             >
-              <h3 className="font-display font-bold text-[#1A1814] mb-2">{item.title}</h3>
-              <p className="text-sm text-[#5C574E] leading-relaxed">{item.description}</p>
+              <h3 className="font-display font-bold text-[#0B0C0E] mb-2">{item.title}</h3>
+              <p className="text-sm text-[#525660] leading-relaxed">{item.description}</p>
               {item.href && (
                 <Link href={item.href} className={`inline-flex items-center gap-1.5 text-sm mt-4 ${linkClass}`}>
                   {item.linkLabel}
@@ -416,7 +416,7 @@ export default function AiIntegrationPage() {
       </section>
 
       <section className="mb-16" aria-labelledby="privacy">
-        <div className="rounded-2xl bg-[#1A1814] text-white border border-white/10 p-6 md:p-10 shadow-[0_24px_60px_-24px_rgba(11,12,14,0.45)] max-w-4xl mx-auto">
+        <div className="rounded-2xl bg-[#0B0C0E] text-white border border-white/10 p-6 md:p-10 shadow-[0_24px_60px_-24px_rgba(11,12,14,0.45)] max-w-4xl mx-auto">
           <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-[#FFB866] block mb-2">
             Security &amp; governance
           </span>
@@ -434,15 +434,15 @@ export default function AiIntegrationPage() {
         </div>
       </section>
 
-      <div className="w-full h-px bg-[#DDD6C8] mb-16" />
+      <div className="w-full h-px bg-[#E5E7EB] mb-16" />
 
       <section className="mb-16" aria-labelledby="cost">
         <div className="text-center mb-10">
           <span className="section-index block mb-2">Unit economics</span>
-          <h2 id="cost" className="font-display text-2xl md:text-3xl font-bold text-[#1A1814] tracking-tight mb-3">
+          <h2 id="cost" className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-3">
             Cost control for <span className="gradient-text">generative AI integration</span>
           </h2>
-          <p className="text-sm md:text-base text-[#5C574E] max-w-xl mx-auto">
+          <p className="text-sm md:text-base text-[#525660] max-w-xl mx-auto">
             Generative AI integration services get expensive when every click calls a model. Plain code handles what it can,
             and the model runs only on the step that needs it.
           </p>
@@ -454,11 +454,11 @@ export default function AiIntegrationPage() {
               key={item.title}
               className="scope-entry group"
             >
-              <div className="p-3 bg-[#EFEBE3] text-[#1A1814] rounded-xl w-fit mb-4 group-hover:bg-[#1A1814] group-hover:text-white transition-colors">
+              <div className="p-3 bg-[#F1F5F9] text-[#0B0C0E] rounded-xl w-fit mb-4 group-hover:bg-[#0B0C0E] group-hover:text-white transition-colors">
                 <item.icon className="w-5 h-5" />
               </div>
-              <h3 className="font-display font-bold text-[#1A1814] mb-2">{item.title}</h3>
-              <p className="text-sm text-[#5C574E] leading-relaxed">{item.description}</p>
+              <h3 className="font-display font-bold text-[#0B0C0E] mb-2">{item.title}</h3>
+              <p className="text-sm text-[#525660] leading-relaxed">{item.description}</p>
             </div>
           ))}
         </div>
@@ -466,7 +466,7 @@ export default function AiIntegrationPage() {
 
       <section className="mb-16 scope-intro" aria-labelledby="evaluation">
         <span className="section-index block mb-2">Quality gates</span>
-        <h2 id="evaluation" className="font-display text-2xl md:text-3xl font-bold text-[#1A1814] tracking-tight mb-4">
+        <h2 id="evaluation" className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-4">
           Testing AI answers before launch
         </h2>
         <p className="text-[#374151] leading-relaxed mb-4">
@@ -479,15 +479,15 @@ export default function AiIntegrationPage() {
         </p>
       </section>
 
-      <div className="w-full h-px bg-[#DDD6C8] mb-16" />
+      <div className="w-full h-px bg-[#E5E7EB] mb-16" />
 
       <section className="mb-16" aria-labelledby="process">
         <div className="text-center mb-10">
           <span className="section-index block mb-2">Delivery process</span>
-          <h2 id="process" className="font-display text-2xl md:text-3xl font-bold text-[#1A1814] tracking-tight mb-3">
+          <h2 id="process" className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-3">
             How an AI integration <span className="gradient-text">rolls out</span>
           </h2>
-          <p className="text-sm md:text-base text-[#5C574E] max-w-xl mx-auto">
+          <p className="text-sm md:text-base text-[#525660] max-w-xl mx-auto">
             Small first, so you find out whether the feature pays for itself before every user has it.
           </p>
         </div>
@@ -498,11 +498,11 @@ export default function AiIntegrationPage() {
               key={item.step}
               className="scope-entry"
             >
-              <div className="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-[#1A1814] text-[#FFB866] font-mono text-xs font-bold mb-4">
+              <div className="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-[#0B0C0E] text-[#FFB866] font-mono text-xs font-bold mb-4">
                 {String(item.step).padStart(2, '0')}
               </div>
-              <h3 className="font-display font-bold text-[#1A1814] mb-1.5 text-sm">{item.title}</h3>
-              <p className="text-sm text-[#5C574E] leading-relaxed">{item.desc}</p>
+              <h3 className="font-display font-bold text-[#0B0C0E] mb-1.5 text-sm">{item.title}</h3>
+              <p className="text-sm text-[#525660] leading-relaxed">{item.desc}</p>
             </div>
           ))}
         </div>
@@ -511,28 +511,28 @@ export default function AiIntegrationPage() {
       <section className="mb-16" aria-labelledby="fit">
         <div className="text-center mb-10">
           <span className="section-index block mb-2">Qualification</span>
-          <h2 id="fit" className="font-display text-2xl md:text-3xl font-bold text-[#1A1814] tracking-tight mb-3">
+          <h2 id="fit" className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-3">
             Is adding AI worth it <span className="gradient-text">for your business?</span>
           </h2>
-          <p className="text-sm md:text-base text-[#5C574E] max-w-xl mx-auto">
+          <p className="text-sm md:text-base text-[#525660] max-w-xl mx-auto">
             If a plain feature would do the job better, I will tell you.
           </p>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-          <div className="rounded-2xl border border-[#E4DFD4] bg-[#F3F0E8]/70 p-6 md:p-7">
-            <h3 className="font-display font-bold text-[#1A1814] mb-4">Good fit</h3>
+          <div className="rounded-2xl border border-[#E5E7EB] bg-[#F1F5F9]/70 p-6 md:p-7">
+            <h3 className="font-display font-bold text-[#0B0C0E] mb-4">Good fit</h3>
             <ul className="space-y-3">
               {goodFit.map((item) => (
                 <li key={item} className="flex items-start gap-3 text-sm text-[#1F2937]">
-                  <CheckCircle2 className="w-5 h-5 text-[#1A1814] shrink-0 mt-0.5" />
+                  <CheckCircle2 className="w-5 h-5 text-[#0B0C0E] shrink-0 mt-0.5" />
                   <span>{item}</span>
                 </li>
               ))}
             </ul>
           </div>
-          <div className="rounded-2xl border border-[#DDD6C8] bg-[#FBF8F2] p-6 md:p-7">
-            <h3 className="font-display font-bold text-[#1A1814] mb-4">Look elsewhere</h3>
+          <div className="rounded-2xl border border-[#E5E7EB] bg-[#F8FAFC] p-6 md:p-7">
+            <h3 className="font-display font-bold text-[#0B0C0E] mb-4">Look elsewhere</h3>
             <ul className="space-y-3">
               {poorFit.map((item) => (
                 <li key={item} className="flex items-start gap-3 text-sm text-[#374151]">
@@ -541,7 +541,7 @@ export default function AiIntegrationPage() {
                 </li>
               ))}
             </ul>
-            <p className="text-sm text-[#5C574E] mt-5 pt-4 border-t border-[#DDD6C8]">
+            <p className="text-sm text-[#525660] mt-5 pt-4 border-t border-[#E5E7EB]">
               Starting from an idea?{' '}
               <Link href="/services/ai-development/ai-mvp" className={linkClass}>
                 See AI MVP development
@@ -556,15 +556,15 @@ export default function AiIntegrationPage() {
         </div>
       </section>
 
-      <div className="w-full h-px bg-[#DDD6C8] mb-16" />
+      <div className="w-full h-px bg-[#E5E7EB] mb-16" />
 
       <section className="mb-16" aria-labelledby="topics">
         <div className="text-center mb-10">
           <span className="section-index block mb-2">Further reading</span>
-          <h2 id="topics" className="font-display text-2xl md:text-3xl font-bold text-[#1A1814] tracking-tight mb-3">
+          <h2 id="topics" className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-3">
             AI integration guides <span className="gradient-text">and related services</span>
           </h2>
-          <p className="text-sm md:text-base text-[#5C574E] max-w-xl mx-auto">
+          <p className="text-sm md:text-base text-[#525660] max-w-xl mx-auto">
             What I have written about AI features, next to the services that put it into practice.
           </p>
         </div>
@@ -576,11 +576,11 @@ export default function AiIntegrationPage() {
               href={item.href}
               className="block scope-entry group"
             >
-              <h3 className="font-display font-bold text-[#1A1814] group-hover:text-[#C2410C] transition-colors mb-1.5 flex items-center justify-between gap-3">
+              <h3 className="font-display font-bold text-[#0B0C0E] group-hover:text-[#3A57FC] transition-colors mb-1.5 flex items-center justify-between gap-3">
                 <span>{item.title}</span>
-                <ArrowRight className="w-4 h-4 text-[#64748B] group-hover:text-[#C2410C] group-hover:translate-x-1 transition-all shrink-0" />
+                <ArrowRight className="w-4 h-4 text-[#64748B] group-hover:text-[#3A57FC] group-hover:translate-x-1 transition-all shrink-0" />
               </h3>
-              <p className="text-sm text-[#5C574E] leading-relaxed">{item.description}</p>
+              <p className="text-sm text-[#525660] leading-relaxed">{item.description}</p>
             </Link>
           ))}
         </div>

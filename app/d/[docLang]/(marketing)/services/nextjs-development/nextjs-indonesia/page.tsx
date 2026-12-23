@@ -136,7 +136,7 @@ const structuredData = buildPageGraph({
 })
 
 const linkClass =
-  'text-[#1A1814] underline decoration-[#E4DFD4] underline-offset-4 hover:text-[#C2410C] hover:decoration-[#C2410C] transition-colors font-medium'
+  'text-[#0B0C0E] underline decoration-[#E5E7EB] underline-offset-4 hover:text-[#3A57FC] hover:decoration-[#FF8800] transition-colors font-medium'
 
 export default function NextjsIndonesiaPage() {
   return (
@@ -146,18 +146,18 @@ export default function NextjsIndonesiaPage() {
       <nav className="mb-8" aria-label="Breadcrumb">
         <ol className="flex flex-wrap items-center gap-2 font-mono text-xs uppercase tracking-[0.08em] text-[#525660]">
           <li>
-            <Link href="/services" className="hover:text-[#1A1814] transition-colors">
+            <Link href="/services" className="hover:text-[#0B0C0E] transition-colors">
               Layanan
             </Link>
           </li>
           <li className="text-[#CBD5E1]">/</li>
           <li>
-            <Link href="/services/nextjs-development" className="hover:text-[#1A1814] transition-colors">
+            <Link href="/services/nextjs-development" className="hover:text-[#0B0C0E] transition-colors">
               Next.js Development
             </Link>
           </li>
           <li className="text-[#CBD5E1]">/</li>
-          <li className="text-[#1A1814] font-semibold">Next.js Indonesia</li>
+          <li className="text-[#0B0C0E] font-semibold">Next.js Indonesia</li>
         </ol>
       </nav>
 
@@ -193,7 +193,7 @@ export default function NextjsIndonesiaPage() {
 
       <section className="mb-16 scope-intro">
         <span className="section-index block mb-2">Ringkasan</span>
-        <h2 className="font-display text-2xl md:text-3xl font-bold text-[#1A1814] tracking-tight mb-4">
+        <h2 className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-4">
           Apa yang kamu dapat dari jasa pembuatan website Next.js ini
         </h2>
         <p className="text-[#374151] leading-relaxed">
@@ -205,7 +205,7 @@ export default function NextjsIndonesiaPage() {
       </section>
 
       <section className="mb-16 max-w-3xl mx-auto">
-        <div className="rounded-2xl bg-[#1A1814] text-white border border-white/10 p-6 md:p-8 shadow-[0_24px_60px_-24px_rgba(11,12,14,0.45)]">
+        <div className="rounded-2xl bg-[#0B0C0E] text-white border border-white/10 p-6 md:p-8 shadow-[0_24px_60px_-24px_rgba(11,12,14,0.45)]">
           <div className="flex items-center gap-2.5 mb-3">
             <HelpCircle className="w-5 h-5 text-[#FFB866]" />
             <h2 className="font-display text-xl md:text-2xl font-bold text-white">Apa itu Next.js?</h2>
@@ -219,29 +219,29 @@ export default function NextjsIndonesiaPage() {
         </div>
       </section>
 
-      <div className="w-full h-px bg-[#DDD6C8] mb-16" />
+      <div className="w-full h-px bg-[#E5E7EB] mb-16" />
 
       <section className="mb-16 max-w-3xl mx-auto">
         <div className="text-center mb-8">
           <span className="section-index block mb-2">Kapan cocok</span>
-          <h2 className="font-display text-2xl md:text-3xl font-bold text-[#1A1814] tracking-tight mb-3">
+          <h2 className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-3">
             Kapan kamu butuh <span className="gradient-text">jasa Next.js</span>
           </h2>
-          <p className="text-sm md:text-base text-[#5C574E]">
+          <p className="text-sm md:text-base text-[#525660]">
             Biasanya orang menghubungi saya karena salah satu masalah ini.
           </p>
         </div>
-        <div className="rounded-2xl border border-[#E4DFD4] bg-[#F3F0E8]/70 p-6 md:p-7">
+        <div className="rounded-2xl border border-[#E5E7EB] bg-[#F1F5F9]/70 p-6 md:p-7">
           <ul className="space-y-3.5">
             {pains.map((item) => (
               <li key={item} className="flex items-start gap-3 text-sm text-[#1F2937]">
-                <CheckCircle2 className="w-5 h-5 text-[#1A1814] shrink-0 mt-0.5" />
+                <CheckCircle2 className="w-5 h-5 text-[#0B0C0E] shrink-0 mt-0.5" />
                 <span>{item}</span>
               </li>
             ))}
           </ul>
         </div>
-        <p className="text-sm text-[#5C574E] mt-5 text-center">
+        <p className="text-sm text-[#525660] mt-5 text-center">
           Sedang menimbang pindah dari WordPress? Baca dulu{' '}
           <Link href="/blog/migrasi-wordpress-ke-nextjs-bisnis" className={linkClass}>
             panduan migrasi WordPress ke Next.js untuk bisnis
@@ -250,12 +250,12 @@ export default function NextjsIndonesiaPage() {
         </p>
       </section>
 
-      <div className="w-full h-px bg-[#DDD6C8] mb-16" />
+      <div className="w-full h-px bg-[#E5E7EB] mb-16" />
 
       <section className="mb-16" aria-labelledby="outcomes-title">
         <div className="text-center mb-10">
           <span className="section-index block mb-2">Hasil utama</span>
-          <h2 id="outcomes-title" className="font-display text-2xl md:text-3xl font-bold text-[#1A1814] tracking-tight mb-3">
+          <h2 id="outcomes-title" className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-3">
             Hasil yang <span className="gradient-text">kamu rasakan</span>
           </h2>
         </div>
@@ -266,15 +266,15 @@ export default function NextjsIndonesiaPage() {
               key={item.title}
               className="scope-entry group"
             >
-              <div className="p-3 bg-[#EFEBE3] text-[#1A1814] rounded-xl w-fit mb-4 group-hover:bg-[#1A1814] group-hover:text-white transition-colors">
+              <div className="p-3 bg-[#F1F5F9] text-[#0B0C0E] rounded-xl w-fit mb-4 group-hover:bg-[#0B0C0E] group-hover:text-white transition-colors">
                 <item.icon className="w-5 h-5" />
               </div>
-              <h3 className="font-display font-bold text-[#1A1814] mb-2">{item.title}</h3>
-              <p className="text-sm text-[#5C574E] leading-relaxed">{item.description}</p>
+              <h3 className="font-display font-bold text-[#0B0C0E] mb-2">{item.title}</h3>
+              <p className="text-sm text-[#525660] leading-relaxed">{item.description}</p>
             </div>
           ))}
         </div>
-        <p className="text-sm text-[#5C574E] mt-6 text-center">
+        <p className="text-sm text-[#525660] mt-6 text-center">
           Detail soal SEO teknis ada di halaman{' '}
           <Link href="/services/nextjs-development/nextjs-seo" className={linkClass}>
             layanan Next.js SEO (bahasa Inggris)
@@ -286,16 +286,16 @@ export default function NextjsIndonesiaPage() {
       <section className="mb-16" aria-labelledby="services-title">
         <div className="text-center mb-10">
           <span className="section-index block mb-2">Jenis website</span>
-          <h2 id="services-title" className="font-display text-2xl md:text-3xl font-bold text-[#1A1814] tracking-tight mb-3">
+          <h2 id="services-title" className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-3">
             Website yang <span className="gradient-text">bisa saya buatkan</span>
           </h2>
         </div>
 
-        <div className="rounded-2xl border border-[#DDD6C8] bg-white p-6 md:p-7">
+        <div className="rounded-2xl border border-[#E5E7EB] bg-white p-6 md:p-7">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
             {services.map((item) => (
-              <div key={item} className="flex items-center gap-3 p-4 bg-[#FBF8F2] border border-[#DDD6C8] rounded-xl">
-                <CheckCircle2 className="w-5 h-5 text-[#1A1814] shrink-0" />
+              <div key={item} className="flex items-center gap-3 p-4 bg-[#F8FAFC] border border-[#E5E7EB] rounded-xl">
+                <CheckCircle2 className="w-5 h-5 text-[#0B0C0E] shrink-0" />
                 <span className="text-sm text-[#1F2937] font-medium">{item}</span>
               </div>
             ))}
@@ -303,12 +303,12 @@ export default function NextjsIndonesiaPage() {
         </div>
       </section>
 
-      <div className="w-full h-px bg-[#DDD6C8] mb-16" />
+      <div className="w-full h-px bg-[#E5E7EB] mb-16" />
 
       <section className="mb-16" aria-labelledby="process-title">
         <div className="text-center mb-10">
           <span className="section-index block mb-2">Alur kerja</span>
-          <h2 id="process-title" className="font-display text-2xl md:text-3xl font-bold text-[#1A1814] tracking-tight mb-3">
+          <h2 id="process-title" className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-3">
             Cara <span className="gradient-text">kerja saya</span>
           </h2>
         </div>
@@ -319,11 +319,11 @@ export default function NextjsIndonesiaPage() {
               key={item.step}
               className="scope-entry"
             >
-              <div className="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-[#1A1814] text-[#FFB866] font-mono text-xs font-bold mb-4">
+              <div className="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-[#0B0C0E] text-[#FFB866] font-mono text-xs font-bold mb-4">
                 {String(item.step).padStart(2, '0')}
               </div>
-              <h3 className="font-display font-bold text-[#1A1814] mb-1.5 text-sm">{item.title}</h3>
-              <p className="text-xs text-[#5C574E] leading-relaxed">{item.desc}</p>
+              <h3 className="font-display font-bold text-[#0B0C0E] mb-1.5 text-sm">{item.title}</h3>
+              <p className="text-xs text-[#525660] leading-relaxed">{item.desc}</p>
             </div>
           ))}
         </div>

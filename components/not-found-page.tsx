@@ -22,15 +22,15 @@ export function NotFoundPageContent({
   return (
     <div className="py-10 md:py-16 max-w-3xl mx-auto">
       <div className="flex items-start gap-4 mb-8">
-        <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-[#EFEBE3] border border-[#E4DFD4] text-[#1A1814]">
+        <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-[#F1F5F9] border border-[#E5E7EB] text-[#0B0C0E]">
           <FileQuestion className="h-6 w-6" aria-hidden />
         </span>
         <div>
-          <p className="font-mono text-xs uppercase tracking-[0.14em] text-[#1A1814] mb-1">404</p>
-          <h1 className="font-display text-2xl md:text-3xl font-bold text-[#1A1814] tracking-tight">
+          <p className="font-mono text-xs uppercase tracking-[0.14em] text-[#0B0C0E] mb-1">404</p>
+          <h1 className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight">
             This page is not here
           </h1>
-          <p className="mt-3 text-base text-[#5C574E] leading-relaxed">
+          <p className="mt-3 text-base text-[#525660] leading-relaxed">
             The link may be outdated or the URL might be mistyped. Try one of the main sections below,
             or read a recent post from the blog.
           </p>
@@ -43,10 +43,10 @@ export function NotFoundPageContent({
             <li key={href}>
               <Link
                 href={href}
-                className="flex items-center justify-between rounded-xl border border-[#DDD6C8] bg-white px-4 py-3 text-sm font-medium text-[#1A1814] hover:border-[#1A1814] hover:text-[#1A1814] transition-colors"
+                className="flex items-center justify-between rounded-xl border border-[#E5E7EB] bg-white px-4 py-3 text-sm font-medium text-[#0B0C0E] hover:border-[#0B0C0E] hover:text-[#0B0C0E] transition-colors"
               >
                 {label}
-                <ArrowRight className="h-4 w-4 text-[#6B7280]" aria-hidden />
+                <ArrowRight className="h-4 w-4 text-[#525660]" aria-hidden />
               </Link>
             </li>
           ))}
@@ -55,7 +55,7 @@ export function NotFoundPageContent({
 
       {recentPosts.length > 0 && (
         <section aria-labelledby="recent-posts-heading" className="mb-10">
-          <h2 id="recent-posts-heading" className="font-display text-lg font-bold text-[#1A1814] mb-4">
+          <h2 id="recent-posts-heading" className="font-display text-lg font-bold text-[#0B0C0E] mb-4">
             Recent from the blog
           </h2>
           <ul className="space-y-3">
@@ -63,13 +63,13 @@ export function NotFoundPageContent({
               <li key={post.id}>
                 <a
                   href={`/blog/${post.slug}`}
-                  className="block rounded-xl border border-[#DDD6C8] bg-white px-4 py-3 hover:border-[#1A1814] transition-colors group"
+                  className="block rounded-xl border border-[#E5E7EB] bg-white px-4 py-3 hover:border-[#0B0C0E] transition-colors group"
                 >
                   <span
-                    className="font-medium text-[#1A1814] group-hover:text-[#C2410C] line-clamp-2"
+                    className="font-medium text-[#0B0C0E] group-hover:text-[#3A57FC] line-clamp-2"
                     dangerouslySetInnerHTML={{ __html: post.title.rendered }}
                   />
-                  <span className="mt-1 block text-xs text-[#6B7280]">
+                  <span className="mt-1 block text-xs text-[#525660]">
                     {new Date(post.date).toLocaleDateString('en-US', {
                       year: 'numeric',
                       month: 'short',
@@ -82,7 +82,7 @@ export function NotFoundPageContent({
           </ul>
           <Link
             href="/blog"
-            className="inline-flex items-center gap-2 mt-4 text-sm font-semibold text-[#1A1814] hover:text-[#C2410C]"
+            className="inline-flex items-center gap-2 mt-4 text-sm font-semibold text-[#0B0C0E] hover:text-[#3A57FC]"
           >
             View all posts
             <ArrowRight className="h-4 w-4" aria-hidden />

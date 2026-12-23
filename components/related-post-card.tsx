@@ -36,7 +36,7 @@ export function RelatedPostCard({ post }: RelatedPostCardProps) {
               {(post.categories as unknown as Category[]).slice(0, 2).map((category) => (
                 <span
                   key={category.id}
-                  className="inline-flex items-center px-2.5 py-0.5 rounded-md bg-[#EFEBE3] text-[#1A1814] text-xs font-medium border border-[#E4DFD4]"
+                  className="inline-flex items-center px-2.5 py-0.5 rounded-md bg-[#F1F5F9] text-[#0B0C0E] text-xs font-medium border border-[#E5E7EB]"
                 >
                   {category.name}
                 </span>
@@ -45,17 +45,17 @@ export function RelatedPostCard({ post }: RelatedPostCardProps) {
           )}
 
           <h3
-            className="text-lg font-semibold mb-2 line-clamp-2 text-[#1A1814] group-hover:text-[#C2410C] transition-colors tracking-tight"
+            className="text-lg font-semibold mb-2 line-clamp-2 text-[#0B0C0E] group-hover:text-[#3A57FC] transition-colors tracking-tight"
             dangerouslySetInnerHTML={{ __html: post.title.rendered }}
           />
 
           <div
-            className="text-sm text-[#5C574E] mb-4 line-clamp-2 leading-relaxed flex-grow"
+            className="text-sm text-[#525660] mb-4 line-clamp-2 leading-relaxed flex-grow"
             dangerouslySetInnerHTML={{ __html: post.excerpt.rendered }}
           />
 
-          <div className="mt-auto pt-4 border-t border-[#DDD6C8]">
-            <span className="inline-flex items-center text-sm font-semibold text-[#1A1814] group-hover:text-[#C2410C] transition-colors">
+          <div className="mt-auto pt-4 border-t border-[#E5E7EB]">
+            <span className="inline-flex items-center text-sm font-semibold text-[#0B0C0E] group-hover:text-[#3A57FC] transition-colors">
               Read Article
               <ArrowRight className="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform" />
             </span>

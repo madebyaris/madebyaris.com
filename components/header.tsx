@@ -105,8 +105,8 @@ export function Header() {
   return (
     <header
       className={cn(
-        'sticky top-0 z-50 w-full border-b bg-[#F4F0E7]/95 text-[#1A1814] backdrop-blur-md',
-        scrolled ? 'border-[#DDD6C8]' : 'border-transparent'
+        'site-header sticky top-0 z-50 w-full border-b bg-[#3A57FC] text-white',
+        scrolled ? 'border-white/20' : 'border-transparent'
       )}
     >
       <div className="max-w-[1120px] mx-auto px-5 sm:px-6 lg:px-10 h-16 flex items-center justify-between gap-6">
@@ -123,7 +123,7 @@ export function Header() {
                 className="object-contain"
               />
             </div>
-            <span className="font-display text-[15px] font-medium tracking-tight text-[#1A1814]">
+            <span className="font-display text-[15px] font-medium tracking-tight text-white">
               madebyaris
             </span>
           </div>
@@ -131,7 +131,7 @@ export function Header() {
 
         <nav
           aria-label="Primary navigation"
-          className="hidden lg:flex items-center gap-x-7 text-[13.5px] font-medium text-[#5C574E]"
+          className="hidden lg:flex items-center gap-x-7 text-[13.5px] font-medium text-white"
         >
           {navigationItems.map((item) => {
             const isActive =
@@ -147,7 +147,7 @@ export function Header() {
                 onOpen={() => openDropdown(item.href)}
                 onClose={closeDropdown}
                 onCloseImmediate={closeDropdownImmediate}
-                variant="light"
+                variant="cobalt"
               />
             ) : (
               <Link
@@ -155,14 +155,14 @@ export function Header() {
                 href={item.href}
                 className={cn(
                   'relative py-2 transition-colors duration-150',
-                  isActive ? 'text-[#1A1814]' : 'hover:text-[#1A1814]'
+                  isActive ? 'text-white' : 'hover:text-white'
                 )}
               >
                 {item.label}
                 {isActive && (
                   <span
                     aria-hidden="true"
-                    className="absolute left-0 right-0 -bottom-[1px] h-px bg-[#1A1814]"
+                    className="absolute left-0 right-0 -bottom-[1px] h-px bg-white"
                   />
                 )}
               </Link>
@@ -181,7 +181,7 @@ export function Header() {
         </div>
 
         <button
-          className="lg:hidden p-2 rounded-md border border-[#DDD6C8] bg-[#FBF8F2] text-[#1A1814]"
+          className="lg:hidden p-2 rounded-md border border-white/55 bg-transparent text-white"
           onClick={() => setIsOpen(!isOpen)}
           aria-label="Toggle menu"
           aria-expanded={isOpen}

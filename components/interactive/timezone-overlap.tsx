@@ -100,13 +100,13 @@ export function TimezoneOverlap({
       className={
         isDark
           ? 'rounded-2xl border border-white/12 bg-white/[0.04] p-6 md:p-7 text-white'
-          : 'rounded-2xl border border-[#DDD6C8] bg-white p-6 md:p-7 text-[#1A1814] shadow-xs'
+          : 'rounded-2xl border border-[#E5E7EB] bg-white p-6 md:p-7 text-[#0B0C0E] shadow-xs'
       }
     >
       {/* Header Row */}
       <div
         className={`flex flex-wrap items-center justify-between gap-4 pb-5 border-b ${
-          isDark ? 'border-white/10' : 'border-[#DDD6C8]'
+          isDark ? 'border-white/10' : 'border-[#E5E7EB]'
         }`}
       >
         <div className="flex items-center gap-3">
@@ -114,7 +114,7 @@ export function TimezoneOverlap({
             className={`flex h-9 w-9 items-center justify-center rounded-lg border shrink-0 ${
               isDark
                 ? 'border-[#FFB866]/40 bg-[#FFB866]/10 text-[#FFB866]'
-                : 'border-[#E4DFD4] bg-[#EFEBE3] text-[#1A1814]'
+                : 'border-[#E5E7EB] bg-[#F1F5F9] text-[#0B0C0E]'
             }`}
           >
             <Globe className="h-4 w-4" />
@@ -122,7 +122,7 @@ export function TimezoneOverlap({
           <div>
             <p
               className={`font-mono text-[10.5px] uppercase tracking-[0.14em] ${
-                isDark ? 'text-[#FFB866]' : 'text-[#1A1814]'
+                isDark ? 'text-[#FFB866]' : 'text-[#0B0C0E]'
               }`}
             >
               Live Global Studio Hours
@@ -141,12 +141,12 @@ export function TimezoneOverlap({
           className={`inline-flex items-center gap-2 rounded-full border px-3.5 py-1.5 font-mono text-[11px] ${
             isDark
               ? 'border-white/15 bg-white/[0.06] text-white'
-              : 'border-[#DDD6C8] bg-[#FBF8F2] text-[#1A1814]'
+              : 'border-[#E5E7EB] bg-[#F8FAFC] text-[#0B0C0E]'
           }`}
         >
           <span
             className={`h-2 w-2 rounded-full ${
-              isWorkingNow ? 'bg-emerald-400 animate-pulse' : 'bg-[#C2410C]'
+              isWorkingNow ? 'bg-emerald-400 animate-pulse' : 'bg-[#FF8800]'
             }`}
           />
           {isEuOverlapNow
@@ -169,11 +169,11 @@ export function TimezoneOverlap({
 
           const cardClass = isDark
             ? isPrimary
-              ? 'border-[#1A1814]/80 bg-[#1A1814]/20 text-white shadow-[inset_0_1px_0_rgba(255,255,255,0.12)]'
-              : 'border-white/10 bg-[#1A1814]/65 text-white'
+              ? 'border-[#0B0C0E]/80 bg-[#0B0C0E]/20 text-white shadow-[inset_0_1px_0_rgba(255,255,255,0.12)]'
+              : 'border-white/10 bg-[#0B0C0E]/65 text-white'
             : isPrimary
-              ? 'border-[#1A1814] bg-[#1A1814] text-white'
-              : 'border-[#DDD6C8] bg-[#FBF8F2] text-[#1A1814]'
+              ? 'border-[#0B0C0E] bg-[#0B0C0E] text-white'
+              : 'border-[#E5E7EB] bg-[#F8FAFC] text-[#0B0C0E]'
 
           return (
             <div
@@ -187,7 +187,7 @@ export function TimezoneOverlap({
                       ? 'text-[#FFB866]'
                       : isDark
                         ? 'text-[#FFB866]'
-                        : 'text-[#6B7280]'
+                        : 'text-[#525660]'
                   }`}
                 >
                   {city.zoneLabel}
@@ -207,7 +207,7 @@ export function TimezoneOverlap({
               </p>
               <p
                 className={`mt-2 text-xs font-semibold ${
-                  isPrimary || isDark ? 'text-white' : 'text-[#1A1814]'
+                  isPrimary || isDark ? 'text-white' : 'text-[#0B0C0E]'
                 }`}
               >
                 {city.label}
@@ -218,7 +218,7 @@ export function TimezoneOverlap({
                     ? 'text-white/80'
                     : isDark
                       ? 'text-zinc-400'
-                      : 'text-[#6B7280]'
+                      : 'text-[#525660]'
                 }`}
               >
                 {city.role}
@@ -231,16 +231,16 @@ export function TimezoneOverlap({
       {/* Visual 24-hour sync rail */}
       <div
         className={`mt-5 pt-4 border-t ${
-          isDark ? 'border-white/10' : 'border-[#DDD6C8]'
+          isDark ? 'border-white/10' : 'border-[#E5E7EB]'
         }`}
       >
         <div
           className={`flex flex-wrap items-center justify-between gap-2 text-[10.5px] font-mono uppercase tracking-[0.1em] mb-2.5 ${
-            isDark ? 'text-zinc-400' : 'text-[#6B7280]'
+            isDark ? 'text-zinc-400' : 'text-[#525660]'
           }`}
         >
           <span>00:00 WIB</span>
-          <span className={isDark ? 'text-[#FFB866]' : 'text-[#1A1814] font-semibold'}>
+          <span className={isDark ? 'text-[#FFB866]' : 'text-[#0B0C0E] font-semibold'}>
             Shared EU/UK morning call slot: 14:00 to 17:00 WIB (08:00 to 12:00 EU)
           </span>
           <span>23:00 WIB</span>
@@ -262,13 +262,13 @@ export function TimezoneOverlap({
                   isNow
                     ? isDark
                       ? 'bg-white'
-                      : 'bg-[#1A1814]'
+                      : 'bg-[#0B0C0E]'
                     : isOverlap
-                      ? 'bg-[#C2410C]'
+                      ? 'bg-[#FF8800]'
                       : isDesk
                         ? isDark
                           ? 'bg-white/30'
-                          : 'bg-[#1A1814]/40'
+                          : 'bg-[#0B0C0E]/40'
                         : 'bg-transparent'
                 }`}
               />

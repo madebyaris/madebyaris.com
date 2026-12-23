@@ -184,7 +184,7 @@ export default function JasaPengembanganProdukPage() {
           <>
             <Link
               href={contactHref('product')}
-              className="inline-flex items-center justify-center gap-2 rounded-md bg-[#C2410C] hover:bg-[#9A3412] text-white font-bold text-sm px-6 py-3.5 shadow-[0_12px_28px_-10px_rgba(0,0,0,0.4)] transition-all hover:-translate-y-0.5 group"
+              className="inline-flex items-center justify-center gap-2 rounded-md bg-[#FF8800] hover:bg-[#E67600] text-[#0B0C0E] font-bold text-sm px-6 py-3.5 shadow-[0_12px_28px_-10px_rgba(0,0,0,0.4)] transition-all hover:-translate-y-0.5 group"
             >
               <span>Kirim ide aplikasi kamu</span>
               <ArrowUpRight className="w-4 h-4 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
@@ -215,13 +215,13 @@ export default function JasaPengembanganProdukPage() {
       </PageHero>
 
       {/* Band 1: White: Produk yang kami bangun */}
-      <section className="w-full bg-[#F4F0E7] py-16 md:py-24" aria-labelledby="yang-kami-bangun">
+      <section className="w-full bg-[#FFFFFF] py-16 md:py-24" aria-labelledby="yang-kami-bangun">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <div className="max-w-2xl mb-10 md:mb-12">
             <span className="section-index block mb-2">01 / Produk digital</span>
             <h2
               id="yang-kami-bangun"
-              className="font-display text-3xl sm:text-4xl font-bold text-[#1A1814] tracking-tight mb-3"
+              className="font-display text-3xl sm:text-4xl font-bold text-[#0B0C0E] tracking-tight mb-3"
             >
               Produk yang kami bangun
             </h2>
@@ -233,17 +233,17 @@ export default function JasaPengembanganProdukPage() {
                 key={item.title}
                 className="scope-entry flex flex-col"
               >
-                <div className="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-[#EFEBE3] border border-[#E4DFD4] text-[#1A1814] mb-4">
+                <div className="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-[#F1F5F9] border border-[#E5E7EB] text-[#0B0C0E] mb-4">
                   <item.icon className="w-5 h-5" />
                 </div>
-                <h3 className="font-display text-lg font-bold text-[#1A1814] tracking-tight mb-2">
+                <h3 className="font-display text-lg font-bold text-[#0B0C0E] tracking-tight mb-2">
                   {item.title}
                 </h3>
-                <p className="text-sm text-[#5C574E] leading-relaxed mb-5 flex-grow">{item.body}</p>
+                <p className="text-sm text-[#525660] leading-relaxed mb-5 flex-grow">{item.body}</p>
                 {item.href && item.cta && (
                   <Link
                     href={item.href}
-                    className="group inline-flex items-center gap-1.5 text-sm font-semibold text-[#1A1814] hover:text-[#C2410C] transition-colors mt-auto pt-4 border-t border-[#DDD6C8]"
+                    className="group inline-flex items-center gap-1.5 text-sm font-semibold text-[#0B0C0E] hover:text-[#3A57FC] transition-colors mt-auto pt-4 border-t border-[#E5E7EB]"
                   >
                     <span>{item.cta}</span>
                     <ArrowRight className="w-4 h-4 group-hover:translate-x-0.5 transition-transform" />
@@ -327,17 +327,17 @@ export default function JasaPengembanganProdukPage() {
       </section>
 
       {/* Band 3: Subtle Gray: Layanan spesialis */}
-      <section className="w-full bg-[#FBF8F2] border-y border-[#DDD6C8] py-16 md:py-24" aria-labelledby="spesialisasi">
+      <section className="w-full bg-[#F8FAFC] border-y border-[#E5E7EB] py-16 md:py-24" aria-labelledby="spesialisasi">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <div className="max-w-2xl mb-10 md:mb-12">
             <span className="section-index block mb-2">03 / Layanan terpisah</span>
             <h2
               id="spesialisasi"
-              className="font-display text-3xl sm:text-4xl font-bold text-[#1A1814] tracking-tight mb-3"
+              className="font-display text-3xl sm:text-4xl font-bold text-[#0B0C0E] tracking-tight mb-3"
             >
               Layanan spesialis yang bisa dipesan terpisah
             </h2>
-            <p className="text-base text-[#5C574E] leading-relaxed">
+            <p className="text-base text-[#525660] leading-relaxed">
               Kamu tidak harus membangun produk dari nol. Setiap layanan di bawah ini bisa diambil sebagai proyek terpisah.
             </p>
           </div>
@@ -351,12 +351,12 @@ export default function JasaPengembanganProdukPage() {
               >
                 <div>
                   <div className="flex items-start justify-between gap-3 mb-2">
-                    <h3 className="font-display text-lg font-bold text-[#1A1814] tracking-tight group-hover:text-[#C2410C] transition-colors">
+                    <h3 className="font-display text-lg font-bold text-[#0B0C0E] tracking-tight group-hover:text-[#3A57FC] transition-colors">
                       {item.title}
                     </h3>
-                    <ArrowUpRight className="w-4 h-4 text-[#6B7280] group-hover:text-[#C2410C] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all shrink-0 mt-1" />
+                    <ArrowUpRight className="w-4 h-4 text-[#525660] group-hover:text-[#3A57FC] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all shrink-0 mt-1" />
                   </div>
-                  <p className="text-sm text-[#5C574E] leading-relaxed">{item.body}</p>
+                  <p className="text-sm text-[#525660] leading-relaxed">{item.body}</p>
                 </div>
               </Link>
             ))}
@@ -365,7 +365,7 @@ export default function JasaPengembanganProdukPage() {
       </section>
 
       {/* Band 4: White: Open source */}
-      <section className="w-full bg-[#F4F0E7] py-16 md:py-24">
+      <section className="w-full bg-[#FFFFFF] py-16 md:py-24">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <OpenSourceProjects
             eyebrow="Open Source · Kode Publik"
@@ -379,7 +379,7 @@ export default function JasaPengembanganProdukPage() {
       </section>
 
       {/* Band 5: Subtle Gray: FAQ */}
-      <section className="w-full bg-[#FBF8F2] border-y border-[#DDD6C8] py-16 md:py-24">
+      <section className="w-full bg-[#F8FAFC] border-y border-[#E5E7EB] py-16 md:py-24">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <Faq
             id="pengembangan-produk-faq"
@@ -391,7 +391,7 @@ export default function JasaPengembanganProdukPage() {
       </section>
 
       {/* Band 6: White: CTA Band */}
-      <section className="w-full bg-[#F4F0E7] py-16 md:py-24">
+      <section className="w-full bg-[#FFFFFF] py-16 md:py-24">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <CtaBand
             className="mb-0"

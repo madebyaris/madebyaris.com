@@ -18,10 +18,10 @@ interface OpenSourceProjectsProps {
 }
 
 const STACK_DOT: Record<string, string> = {
-  Rust: 'bg-[#C2410C]',
-  'Rust, Tauri': 'bg-[#C2410C]',
-  'Agent Skills': 'bg-[#C2410C]',
-  TypeScript: 'bg-[#1A1814]',
+  Rust: 'bg-[#FF8800]',
+  'Rust, Tauri': 'bg-[#FF8800]',
+  'Agent Skills': 'bg-[#FF8800]',
+  TypeScript: 'bg-[#0B0C0E]',
   Shell: 'bg-emerald-500',
 }
 
@@ -45,19 +45,19 @@ export function OpenSourceProjects({
             <span className="section-index block mb-2">{eyebrow}</span>
             <h2
               id={id}
-              className="font-display text-3xl sm:text-4xl font-bold text-[#1A1814] tracking-tight mb-3"
+              className="font-display text-3xl sm:text-4xl font-bold text-[#0B0C0E] tracking-tight mb-3"
             >
               {title}
             </h2>
-            <p className="text-base text-[#5C574E] leading-relaxed">{intro}</p>
+            <p className="text-base text-[#525660] leading-relaxed">{intro}</p>
           </div>
 
-          <div className="inline-flex items-center gap-3 self-start md:self-auto rounded-lg border border-[#DDD6C8] bg-white px-4 py-2.5 font-mono text-xs text-[#1A1814] shadow-xs shrink-0">
-            <GitBranch className="w-3.5 h-3.5 text-[#1A1814]" />
+          <div className="inline-flex items-center gap-3 self-start md:self-auto rounded-lg border border-[#E5E7EB] bg-white px-4 py-2.5 font-mono text-xs text-[#0B0C0E] shadow-xs shrink-0">
+            <GitBranch className="w-3.5 h-3.5 text-[#0B0C0E]" />
             <span className="font-medium">{projects.length} {reposLabel}</span>
             <span className="text-[#D1D5DB]">|</span>
-            <span className="inline-flex items-center gap-1 font-bold text-[#1A1814]">
-              <Star className="w-3.5 h-3.5 text-[#C2410C] fill-[#C2410C]" />
+            <span className="inline-flex items-center gap-1 font-bold text-[#0B0C0E]">
+              <Star className="w-3.5 h-3.5 text-[#3A57FC] fill-[#FF8800]" />
               {totalStars}+
             </span>
           </div>
@@ -79,14 +79,14 @@ export function OpenSourceProjects({
                   <div className="flex items-start justify-between gap-4 mb-4">
                     <div className="min-w-0">
                       <div className="flex flex-wrap items-center gap-2 mb-1.5">
-                        <span className="font-mono text-xs font-bold text-[#1A1814]">
+                        <span className="font-mono text-xs font-bold text-[#0B0C0E]">
                           0{idx + 1}
                         </span>
-                        <span className="font-mono text-xs text-[#6B7280] truncate">
+                        <span className="font-mono text-xs text-[#525660] truncate">
                           {project.ownerLabel}/{project.repo}
                         </span>
                         {idx < 2 && (
-                          <span className="rounded bg-[#EFEBE3] border border-[#E4DFD4] px-1.5 py-0.5 font-mono text-xs font-semibold uppercase tracking-[0.08em] text-[#1A1814]">
+                          <span className="rounded bg-[#F1F5F9] border border-[#E5E7EB] px-1.5 py-0.5 font-mono text-xs font-semibold uppercase tracking-[0.08em] text-[#0B0C0E]">
                             Popular
                           </span>
                         )}
@@ -96,32 +96,32 @@ export function OpenSourceProjects({
                           </span>
                         )}
                       </div>
-                      <h3 className="font-display text-lg sm:text-xl font-bold text-[#1A1814] tracking-tight group-hover:text-[#C2410C] transition-colors">
+                      <h3 className="font-display text-lg sm:text-xl font-bold text-[#0B0C0E] tracking-tight group-hover:text-[#3A57FC] transition-colors">
                         {project.name}
                       </h3>
                     </div>
 
-                    <div className="flex h-9 w-9 items-center justify-center rounded-lg border border-[#DDD6C8] bg-white text-[#5C574E] shrink-0 group-hover:border-[#1A1814] group-hover:bg-[#1A1814] group-hover:text-white transition-all">
+                    <div className="flex h-9 w-9 items-center justify-center rounded-lg border border-[#E5E7EB] bg-white text-[#525660] shrink-0 group-hover:border-[#0B0C0E] group-hover:bg-[#0B0C0E] group-hover:text-white transition-all">
                       <ArrowUpRight className="w-4 h-4 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
                     </div>
                   </div>
 
-                  <p className="text-sm text-[#5C574E] leading-relaxed mb-6">
+                  <p className="text-sm text-[#525660] leading-relaxed mb-6">
                     {project.blurb}
                   </p>
                 </div>
 
-                <div className="flex items-center justify-between gap-3 pt-4 border-t border-[#DDD6C8] font-mono text-xs">
-                  <span className="inline-flex items-center gap-2 px-2.5 py-1 rounded-md bg-white border border-[#DDD6C8] text-[#1F2937] font-medium">
+                <div className="flex items-center justify-between gap-3 pt-4 border-t border-[#E5E7EB] font-mono text-xs">
+                  <span className="inline-flex items-center gap-2 px-2.5 py-1 rounded-md bg-white border border-[#E5E7EB] text-[#1F2937] font-medium">
                     <span
                       className={`h-2 w-2 rounded-full ${
-                        STACK_DOT[project.stack] ?? 'bg-[#1A1814]'
+                        STACK_DOT[project.stack] ?? 'bg-[#0B0C0E]'
                       }`}
                     />
                     {project.stack}
                   </span>
-                  <span className="inline-flex items-center gap-1.5 text-[#1A1814] font-semibold tabular-nums">
-                    <Star className="w-3.5 h-3.5 text-[#C2410C] fill-[#C2410C]" />
+                  <span className="inline-flex items-center gap-1.5 text-[#0B0C0E] font-semibold tabular-nums">
+                    <Star className="w-3.5 h-3.5 text-[#3A57FC] fill-[#FF8800]" />
                     {project.stars} {starsLabel}
                   </span>
                 </div>

@@ -32,7 +32,7 @@ export const jetbrainsMono = JetBrains_Mono({
 
 export function documentBodyClassName() {
   return cn(
-    'min-h-screen bg-[#F4F0E7] text-[#1A1814] antialiased selection:bg-[#1A1814] selection:text-[#F4F0E7]',
+    'min-h-screen bg-[#FFFFFF] text-[#0B0C0E] antialiased selection:bg-[#0B0C0E] selection:text-[#FFFFFF]',
     plusJakarta.variable,
     spaceGrotesk.variable,
     jetbrainsMono.variable,
@@ -50,7 +50,7 @@ export function SiteChrome({ children }: { children: React.ReactNode }) {
         Skip to content
       </a>
 
-      <div className="min-h-screen flex flex-col bg-[#F4F0E7] text-[#1A1814] relative">
+      <div className="min-h-screen flex flex-col bg-[#FFFFFF] text-[#0B0C0E] relative">
         <Header />
         <SiteMain>{children}</SiteMain>
         <Footer />

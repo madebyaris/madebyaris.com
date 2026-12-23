@@ -46,7 +46,7 @@ const legalLinks = [
 
 export function Footer() {
   return (
-    <footer className="relative w-full bg-[#161410] text-[#F4F0E7] overflow-hidden">
+    <footer className="relative w-full bg-[#0B0C0E] text-[#FFFFFF] overflow-hidden">
       <div className="relative z-10 max-w-[1120px] mx-auto px-5 sm:px-6 lg:px-10 py-16 md:py-20">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 pb-12 mb-12 border-b border-white/10 items-start">
           <div className="lg:col-span-7 flex flex-col gap-4">
@@ -62,23 +62,23 @@ export function Footer() {
               </div>
               <p className="font-display text-2xl font-medium tracking-tight">madebyaris</p>
             </div>
-            <p className="text-sm sm:text-base text-[#C9C2B4] max-w-xl leading-relaxed">
+            <p className="text-sm sm:text-base text-[#CBD5E1] max-w-xl leading-relaxed">
               Owned and led by Aris Setiawan, partnering with European, UK, Singaporean, and Indonesian teams on custom AI agents, full-stack products, and AI search engineering.
             </p>
           </div>
 
           <div className="lg:col-span-5 lg:justify-self-end w-full lg:max-w-sm">
-            <p className="font-mono text-[11px] uppercase tracking-[0.16em] text-[#C9C2B4] mb-2">
+            <p className="font-mono text-[11px] uppercase tracking-[0.16em] text-[#CBD5E1] mb-2">
               Studio local time · WIB (UTC+7)
             </p>
-            <LiveClock className="text-2xl sm:text-3xl text-[#F4F0E7]" />
-            <p className="mt-3 text-sm text-[#C9C2B4]">Available for new builds. Reply within 24 hours.</p>
+            <LiveClock className="text-2xl sm:text-3xl text-[#FFFFFF]" />
+            <p className="mt-3 text-sm text-[#CBD5E1]">Available for new builds. Reply within 24 hours.</p>
           </div>
         </div>
 
         <div className="grid grid-cols-2 lg:grid-cols-12 gap-x-8 gap-y-10 pb-12">
           <div className="lg:col-span-2 flex flex-col gap-2.5">
-            <h2 className="font-mono text-[11px] font-medium text-[#C9C2B4] uppercase tracking-[0.16em] mb-1">
+            <h2 className="font-mono text-[11px] font-medium text-[#CBD5E1] uppercase tracking-[0.16em] mb-1">
               Pages
             </h2>
             {navigationLinks.map((link) => (
@@ -93,7 +93,7 @@ export function Footer() {
           </div>
 
           <div className="lg:col-span-4 flex flex-col gap-2.5">
-            <h2 className="font-mono text-[11px] font-medium text-[#C9C2B4] uppercase tracking-[0.16em] mb-1">
+            <h2 className="font-mono text-[11px] font-medium text-[#CBD5E1] uppercase tracking-[0.16em] mb-1">
               Services
             </h2>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-2.5">
@@ -110,7 +110,7 @@ export function Footer() {
           </div>
 
           <div className="lg:col-span-2 flex flex-col gap-2.5">
-            <h2 className="font-mono text-[11px] font-medium text-[#C9C2B4] uppercase tracking-[0.16em] mb-1">
+            <h2 className="font-mono text-[11px] font-medium text-[#CBD5E1] uppercase tracking-[0.16em] mb-1">
               Profiles
             </h2>
             {socialLinks.map((link) => (
@@ -122,13 +122,13 @@ export function Footer() {
                 className="text-sm text-[#E8E1D4] hover:text-white transition-colors inline-flex items-center gap-1.5 w-fit"
               >
                 <span>{link.name}</span>
-                <ArrowUpRight className="w-3.5 h-3.5 text-[#C9C2B4]" />
+                <ArrowUpRight className="w-3.5 h-3.5 text-[#CBD5E1]" />
               </a>
             ))}
           </div>
 
           <div className="col-span-2 lg:col-span-4">
-            <h2 className="font-mono text-[11px] font-medium text-[#C9C2B4] uppercase tracking-[0.16em] mb-3">
+            <h2 className="font-mono text-[11px] font-medium text-[#CBD5E1] uppercase tracking-[0.16em] mb-3">
               Start a conversation
             </h2>
             <p className="text-sm text-[#E8E1D4] leading-relaxed mb-5">
@@ -145,7 +145,7 @@ export function Footer() {
         </div>
 
         <div className="pt-8 border-t border-white/10 flex flex-col sm:flex-row justify-between items-center gap-4">
-          <p className="font-mono text-xs text-[#C9C2B4]">
+          <p className="font-mono text-xs text-[#CBD5E1]">
             &copy; {new Date().getFullYear()} MadeByAris · Aris Setiawan · Sidoarjo, Indonesia
           </p>
           <nav
@@ -156,7 +156,7 @@ export function Footer() {
               <Link
                 key={link.name}
                 href={link.href}
-                className="font-mono text-xs text-[#C9C2B4] hover:text-white transition-colors"
+                className="font-mono text-xs text-[#CBD5E1] hover:text-white transition-colors"
               >
                 {link.name}
               </Link>

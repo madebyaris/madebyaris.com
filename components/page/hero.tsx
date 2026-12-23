@@ -30,7 +30,7 @@ export function PageHero({
 
   return (
     <section
-      className={`page-hero-band relative overflow-hidden bg-[#F4F0E7] text-[#1A1814] ${
+      className={`page-hero-band relative overflow-hidden bg-[#3A57FC] text-white ${
         isRailBreakout
           ? 'page-hero-breakout w-[100vw] left-1/2 -translate-x-1/2 mb-14 md:mb-16'
           : 'w-full'
@@ -41,7 +41,7 @@ export function PageHero({
         <div className={artwork ? 'grid items-end gap-10 lg:grid-cols-[1.4fr_1fr] lg:gap-16' : 'max-w-3xl'}>
           <div className="min-w-0">
             {eyebrow && (
-              <p className="mb-5 font-mono text-[11px] uppercase tracking-[0.16em] text-[#5C574E]">
+              <p className="mb-5 font-mono text-[11px] uppercase tracking-[0.16em] text-white">
                 {eyebrow.label}
               </p>
             )}
@@ -50,23 +50,23 @@ export function PageHero({
               {accent && (
                 <>
                   {' '}
-                  <span className="text-[#5C574E]">{accent}</span>
+                  <span className="text-white">{accent}</span>
                 </>
               )}
             </h1>
             {children && (
-              <div className="mt-6 max-w-2xl text-base sm:text-lg leading-relaxed text-[#5C574E] [&_a]:text-[#1A1814] [&_a]:underline [&_a]:underline-offset-4 [&_a:hover]:text-[#C2410C]">
+              <div className="mt-6 max-w-2xl text-base sm:text-lg leading-relaxed text-white [&_a]:text-white [&_a]:underline [&_a]:underline-offset-4 [&_a:hover]:text-white">
                 {children}
               </div>
             )}
             {actions && <div className="mt-8 flex flex-wrap items-center gap-3">{actions}</div>}
           </div>
-          {artwork && <div className="min-w-0 text-[#1A1814]">{artwork}</div>}
+          {artwork && <div className="min-w-0 text-white">{artwork}</div>}
         </div>
       </div>
 
       {bottomStrip && (
-        <div className="relative z-10 border-t border-[#DDD6C8]">
+        <div className="relative z-10 border-t border-white/30">
           <div className="max-w-[1120px] mx-auto px-5 sm:px-6 lg:px-10 py-4">
             {bottomStrip}
           </div>

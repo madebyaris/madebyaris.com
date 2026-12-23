@@ -37,7 +37,7 @@ export const metadata: Metadata = buildPageMetadata({
   ],
 })
 
-const linkClass = 'text-[#1A1814] underline decoration-[#1A1814]/35 underline-offset-4 hover:text-[#C2410C] hover:decoration-[#C2410C] transition-colors'
+const linkClass = 'text-[#0B0C0E] underline decoration-[#0B0C0E]/35 underline-offset-4 hover:text-[#3A57FC] hover:decoration-[#FF8800] transition-colors'
 
 const workItems = [
   {
@@ -171,12 +171,12 @@ export default function JasaWooCommercePage() {
       <JsonLd data={structuredData} />
 
       <nav className="mb-6" aria-label="Breadcrumb">
-        <ol className="flex flex-wrap items-center gap-1.5 text-sm text-[#5C574E]">
-          <li><Link href="/services" className="hover:text-[#1A1814] transition-colors">Layanan</Link></li>
+        <ol className="flex flex-wrap items-center gap-1.5 text-sm text-[#525660]">
+          <li><Link href="/services" className="hover:text-[#0B0C0E] transition-colors">Layanan</Link></li>
           <li aria-hidden="true" className="text-[#9CA3AF]">/</li>
-          <li><Link href="/services/wordpress" className="hover:text-[#1A1814] transition-colors">WordPress</Link></li>
+          <li><Link href="/services/wordpress" className="hover:text-[#0B0C0E] transition-colors">WordPress</Link></li>
           <li aria-hidden="true" className="text-[#9CA3AF]">/</li>
-          <li className="font-medium text-[#1A1814]" aria-current="page">Jasa WooCommerce</li>
+          <li className="font-medium text-[#0B0C0E]" aria-current="page">Jasa WooCommerce</li>
         </ol>
       </nav>
 
@@ -213,10 +213,10 @@ export default function JasaWooCommercePage() {
       </PageHero>
 
       <section className="mb-16 scope-intro">
-        <h2 className="font-display text-2xl md:text-3xl font-bold text-[#1A1814] tracking-tight mb-4">
+        <h2 className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-4">
           Kapan toko online kamu butuh developer WooCommerce
         </h2>
-        <p className="text-[#5C574E] leading-relaxed">
+        <p className="text-[#525660] leading-relaxed">
           Kamu butuh developer saat plugin bawaan belum sepenuhnya sesuai kebutuhan, alur checkout perlu disesuaikan, atau toko makin
           lambat saat katalog bertambah. Saya baca kodenya, cari penyebabnya, lalu perbaiki di salinan staging. WooCommerce
           berjalan di atas WordPress. Untuk pekerjaan di luar toko, lihat{' '}
@@ -229,7 +229,7 @@ export default function JasaWooCommercePage() {
 
       <section className="mb-16" aria-labelledby="yang-saya-kerjakan">
         <div className="text-center mb-10">
-          <h2 id="yang-saya-kerjakan" className="font-display text-2xl md:text-3xl font-bold text-[#1A1814] tracking-tight mb-3">
+          <h2 id="yang-saya-kerjakan" className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-3">
             Yang saya kerjakan di WooCommerce
           </h2>
         </div>
@@ -240,18 +240,18 @@ export default function JasaWooCommercePage() {
               key={item.title}
               className="scope-entry"
             >
-              <h3 className="font-display font-semibold text-[#1A1814] mb-2">{item.title}</h3>
-              <div className="text-sm text-[#5C574E] leading-relaxed">{item.body}</div>
+              <h3 className="font-display font-semibold text-[#0B0C0E] mb-2">{item.title}</h3>
+              <div className="text-sm text-[#525660] leading-relaxed">{item.body}</div>
             </div>
           ))}
         </div>
       </section>
 
-      <div className="w-full h-px bg-[#DDD6C8] mb-16" />
+      <div className="w-full h-px bg-[#E5E7EB] mb-16" />
 
       <section className="mb-16" aria-labelledby="langkah-pembuatan">
         <div className="text-center mb-10">
-          <h2 id="langkah-pembuatan" className="font-display text-2xl md:text-3xl font-bold text-[#1A1814] tracking-tight mb-3">
+          <h2 id="langkah-pembuatan" className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-3">
             Dari nol sampai live: langkah pembuatan toko
           </h2>
         </div>
@@ -260,37 +260,37 @@ export default function JasaWooCommercePage() {
           {processSteps.map((item) => (
             <div
               key={item.step}
-              className="rounded-2xl border border-[#DDD6C8] bg-[#FBF8F2] hover:border-[#1A1814] transition-colors p-6 text-center"
+              className="rounded-2xl border border-[#E5E7EB] bg-[#F8FAFC] hover:border-[#0B0C0E] transition-colors p-6 text-center"
             >
-              <div className="w-10 h-10 rounded-xl bg-[#EFEBE3] border border-[#E4DFD4] text-[#1A1814] font-mono font-bold text-sm flex items-center justify-center mx-auto mb-4">
+              <div className="w-10 h-10 rounded-xl bg-[#F1F5F9] border border-[#E5E7EB] text-[#0B0C0E] font-mono font-bold text-sm flex items-center justify-center mx-auto mb-4">
                 {String(item.step).padStart(2, '0')}
               </div>
-              <h3 className="font-display font-semibold text-[#1A1814] mb-1.5">{item.title}</h3>
-              <p className="text-sm text-[#5C574E] leading-relaxed">{item.desc}</p>
+              <h3 className="font-display font-semibold text-[#0B0C0E] mb-1.5">{item.title}</h3>
+              <p className="text-sm text-[#525660] leading-relaxed">{item.desc}</p>
             </div>
           ))}
         </div>
       </section>
 
       <section className="mb-16 scope-intro" aria-labelledby="toko-lambat">
-        <h2 id="toko-lambat" className="font-display text-2xl md:text-3xl font-bold text-[#1A1814] tracking-tight mb-4">
+        <h2 id="toko-lambat" className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-4">
           Toko WooCommerce lambat: yang saya cek dulu
         </h2>
-        <p className="text-[#5C574E] leading-relaxed mb-6">
+        <p className="text-[#525660] leading-relaxed mb-6">
           Halaman cart, checkout, dan akun berubah untuk setiap pembeli, jadi page cache tidak bisa membantu di sana. Halaman itu
           bergantung pada PHP dan database yang cepat. Berikut yang saya cek dulu:
         </p>
-        <div className="rounded-2xl border border-[#DDD6C8] bg-white p-6 md:p-7 mb-6">
+        <div className="rounded-2xl border border-[#E5E7EB] bg-white p-6 md:p-7 mb-6">
           <ul className="space-y-3">
             {speedChecks.map((item) => (
-              <li key={item} className="flex items-start gap-3 text-sm text-[#5C574E]">
-                <CheckCircle2 className="w-5 h-5 text-[#1A1814] shrink-0" />
+              <li key={item} className="flex items-start gap-3 text-sm text-[#525660]">
+                <CheckCircle2 className="w-5 h-5 text-[#0B0C0E] shrink-0" />
                 {item}
               </li>
             ))}
           </ul>
         </div>
-        <p className="text-[#5C574E] leading-relaxed">
+        <p className="text-[#525660] leading-relaxed">
           Untuk kecepatan bagian lain website, lihat{' '}
           <Link href="/services/wordpress/optimization" className={linkClass}>
             optimasi kecepatan WordPress
@@ -300,14 +300,14 @@ export default function JasaWooCommercePage() {
       </section>
 
       <section className="mb-16 max-w-3xl mx-auto" aria-labelledby="cara-bekerja">
-        <h2 id="cara-bekerja" className="font-display text-2xl md:text-3xl font-bold text-[#1A1814] tracking-tight mb-4">
+        <h2 id="cara-bekerja" className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-4">
           Cara saya bekerja di toko yang sedang jalan
         </h2>
-        <div className="rounded-2xl border border-[#DDD6C8] bg-white p-6 md:p-7">
+        <div className="rounded-2xl border border-[#E5E7EB] bg-white p-6 md:p-7">
           <ul className="space-y-3">
             {liveStoreSteps.map((item) => (
-              <li key={item} className="flex items-start gap-3 text-sm text-[#5C574E]">
-                <CheckCircle2 className="w-5 h-5 text-[#1A1814] shrink-0" />
+              <li key={item} className="flex items-start gap-3 text-sm text-[#525660]">
+                <CheckCircle2 className="w-5 h-5 text-[#0B0C0E] shrink-0" />
                 {item}
               </li>
             ))}
@@ -316,10 +316,10 @@ export default function JasaWooCommercePage() {
       </section>
 
       <section className="mb-16 scope-intro">
-        <h2 className="font-display text-2xl md:text-3xl font-bold text-[#1A1814] tracking-tight mb-4">
+        <h2 className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-4">
           Contoh toko yang pernah saya kerjakan
         </h2>
-        <p className="text-[#5C574E] leading-relaxed">
+        <p className="text-[#525660] leading-relaxed">
           Sebagian besar proyek WooCommerce saya terikat NDA, jadi nama klien tidak saya tampilkan. Salah satunya adalah sebuah
           toko perlengkapan bayi.
         </p>
@@ -327,28 +327,28 @@ export default function JasaWooCommercePage() {
 
       <section className="mb-16" aria-labelledby="cocok">
         <div className="text-center mb-10">
-          <h2 id="cocok" className="font-display text-2xl md:text-3xl font-bold text-[#1A1814] tracking-tight mb-3">
+          <h2 id="cocok" className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-3">
             Cocok dan kurang cocok
           </h2>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-          <div className="rounded-2xl border border-[#DDD6C8] bg-white p-6 md:p-7">
-            <h3 className="font-display font-semibold text-[#1A1814] mb-4">Cocok kalau:</h3>
+          <div className="rounded-2xl border border-[#E5E7EB] bg-white p-6 md:p-7">
+            <h3 className="font-display font-semibold text-[#0B0C0E] mb-4">Cocok kalau:</h3>
             <ul className="space-y-3">
               {goodFit.map((item) => (
-                <li key={item} className="flex items-start gap-3 text-sm text-[#5C574E]">
+                <li key={item} className="flex items-start gap-3 text-sm text-[#525660]">
                   <CheckCircle2 className="w-5 h-5 text-emerald-600 shrink-0" />
                   {item}
                 </li>
               ))}
             </ul>
           </div>
-          <div className="rounded-2xl border border-[#DDD6C8] bg-white p-6 md:p-7">
-            <h3 className="font-display font-semibold text-[#1A1814] mb-4">Kurang cocok kalau:</h3>
+          <div className="rounded-2xl border border-[#E5E7EB] bg-white p-6 md:p-7">
+            <h3 className="font-display font-semibold text-[#0B0C0E] mb-4">Kurang cocok kalau:</h3>
             <ul className="space-y-3">
               {poorFit.map((item) => (
-                <li key={item} className="flex items-start gap-3 text-sm text-[#5C574E]">
+                <li key={item} className="flex items-start gap-3 text-sm text-[#525660]">
                   <XCircle className="w-5 h-5 text-[#9CA3AF] shrink-0" />
                   {item}
                 </li>
@@ -367,7 +367,7 @@ export default function JasaWooCommercePage() {
         primary={{ href: contactHref('wordpress'), label: 'Kirim kebutuhan toko kamu' }}
       />
 
-      <p className="text-center text-sm text-[#5C574E] mb-16 max-w-lg mx-auto">
+      <p className="text-center text-sm text-[#525660] mb-16 max-w-lg mx-auto">
         Butuh perawatan rutin setelah toko live? Lihat{' '}
         <Link href="/services/wordpress/maintenance" className={linkClass}>
           maintenance WordPress

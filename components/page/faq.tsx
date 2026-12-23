@@ -18,24 +18,24 @@ export function Faq({
   subtitle,
 }: FaqProps) {
   const accordion = (
-    <div className="border-t border-[#1A1814] divide-y divide-[#DDD6C8] border-b border-[#DDD6C8]">
+    <div className="border-t border-[#0B0C0E] divide-y divide-[#E5E7EB] border-b border-[#E5E7EB]">
       {faqs.map((faq, index) => (
         <details
           key={faq.question}
           className="faq-item py-5 md:py-6"
         >
-          <summary className="cursor-pointer list-none text-base sm:text-lg font-medium hover:text-[#C2410C] text-[#1A1814] flex items-center justify-between gap-4">
+          <summary className="cursor-pointer list-none text-base sm:text-lg font-medium hover:text-[#3A57FC] text-[#0B0C0E] flex items-center justify-between gap-4">
             <span className="flex items-baseline gap-3">
-              <span className="font-mono text-xs text-[#5C574E] tabular-nums">
+              <span className="font-mono text-xs text-[#525660] tabular-nums">
                 {String(index + 1).padStart(2, '0')}
               </span>
               <span>{faq.question}</span>
             </span>
-            <span aria-hidden="true" className="faq-toggle text-[#1A1814] text-xl leading-none shrink-0 transition-transform duration-200">
+            <span aria-hidden="true" className="faq-toggle text-[#0B0C0E] text-xl leading-none shrink-0 transition-transform duration-200">
               +
             </span>
           </summary>
-          <div className="mt-4 pl-7 max-w-prose text-base text-[#5C574E] leading-relaxed">
+          <div className="mt-4 pl-7 max-w-prose text-base text-[#525660] leading-relaxed">
             {faq.answer}
           </div>
         </details>
@@ -49,12 +49,12 @@ export function Faq({
         <div className="mb-8">
           <h2
             id={id}
-            className="font-display text-2xl md:text-3xl font-medium text-[#1A1814] tracking-[-0.03em]"
+            className="font-display text-2xl md:text-3xl font-medium text-[#0B0C0E] tracking-[-0.03em]"
           >
             {title}
           </h2>
           {subtitle && (
-            <p className="mt-2 text-sm sm:text-base text-[#5C574E] leading-relaxed">
+            <p className="mt-2 text-sm sm:text-base text-[#525660] leading-relaxed">
               {subtitle}
             </p>
           )}
@@ -70,12 +70,12 @@ export function Faq({
         <div className="lg:col-span-4 lg:sticky lg:top-24">
           <h2
             id={id}
-            className="font-display text-2xl sm:text-3xl font-medium text-[#1A1814] tracking-[-0.03em] mb-3"
+            className="font-display text-2xl sm:text-3xl font-medium text-[#0B0C0E] tracking-[-0.03em] mb-3"
           >
             {title}
           </h2>
           {subtitle && (
-            <p className="text-sm sm:text-base text-[#5C574E] leading-relaxed">
+            <p className="text-sm sm:text-base text-[#525660] leading-relaxed">
               {subtitle}
             </p>
           )}

@@ -155,18 +155,18 @@ export default function VercelDeploymentPage() {
       <nav className="mb-8" aria-label="Breadcrumb">
         <ol className="flex flex-wrap items-center gap-2 font-mono text-xs uppercase tracking-[0.08em] text-[#525660]">
           <li>
-            <Link href="/services" className="hover:text-[#1A1814] transition-colors">
+            <Link href="/services" className="hover:text-[#0B0C0E] transition-colors">
               Services
             </Link>
           </li>
           <li className="text-[#CBD5E1]">/</li>
           <li>
-            <Link href="/services/nextjs-development" className="hover:text-[#1A1814] transition-colors">
+            <Link href="/services/nextjs-development" className="hover:text-[#0B0C0E] transition-colors">
               Next.js Development
             </Link>
           </li>
           <li className="text-[#CBD5E1]">/</li>
-          <li className="text-[#1A1814] font-semibold">Vercel</li>
+          <li className="text-[#0B0C0E] font-semibold">Vercel</li>
         </ol>
       </nav>
 
@@ -206,7 +206,7 @@ export default function VercelDeploymentPage() {
 
       <section className="mb-16 scope-intro">
         <span className="section-index block mb-2">Cost breakdown</span>
-        <h2 className="font-display text-2xl md:text-3xl font-bold text-[#1A1814] tracking-tight mb-4">
+        <h2 className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-4">
           What drives Vercel pricing for Next.js
         </h2>
         <p className="text-[#374151] leading-relaxed">
@@ -224,20 +224,20 @@ export default function VercelDeploymentPage() {
               key={item.title}
               className="scope-entry group"
             >
-              <div className="p-3 bg-[#EFEBE3] text-[#1A1814] rounded-xl w-fit mb-4 group-hover:bg-[#1A1814] group-hover:text-white transition-colors">
+              <div className="p-3 bg-[#F1F5F9] text-[#0B0C0E] rounded-xl w-fit mb-4 group-hover:bg-[#0B0C0E] group-hover:text-white transition-colors">
                 <item.icon className="w-5 h-5" />
               </div>
-              <h3 className="font-display font-bold text-[#1A1814] mb-2">{item.title}</h3>
-              <p className="text-sm text-[#5C574E] leading-relaxed">{item.description}</p>
+              <h3 className="font-display font-bold text-[#0B0C0E] mb-2">{item.title}</h3>
+              <p className="text-sm text-[#525660] leading-relaxed">{item.description}</p>
             </div>
           ))}
         </div>
       </section>
 
-      <div className="w-full h-px bg-[#DDD6C8] mb-16" />
+      <div className="w-full h-px bg-[#E5E7EB] mb-16" />
 
       <section className="mb-16 max-w-3xl mx-auto">
-        <div className="rounded-2xl bg-[#1A1814] text-white border border-white/10 p-6 md:p-8 shadow-[0_24px_60px_-24px_rgba(11,12,14,0.45)]">
+        <div className="rounded-2xl bg-[#0B0C0E] text-white border border-white/10 p-6 md:p-8 shadow-[0_24px_60px_-24px_rgba(11,12,14,0.45)]">
           <div className="flex items-center gap-2.5 mb-3">
             <Zap className="w-5 h-5 text-[#FFB866]" />
             <h2 className="font-display text-xl md:text-2xl font-bold text-white">How I cut ISR writes on this site</h2>
@@ -262,25 +262,25 @@ export default function VercelDeploymentPage() {
       <section className="mb-16" aria-labelledby="fit-title">
         <div className="text-center mb-10">
           <span className="section-index block mb-2">Qualification</span>
-          <h2 id="fit-title" className="font-display text-2xl md:text-3xl font-bold text-[#1A1814] tracking-tight mb-3">
+          <h2 id="fit-title" className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-3">
             Vercel cost optimization: <span className="gradient-text">worth it for you?</span>
           </h2>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-          <div className="rounded-2xl border border-[#E4DFD4] bg-[#F3F0E8]/70 p-6 md:p-7">
-            <h3 className="font-display font-bold text-[#1A1814] mb-4">Good fit</h3>
+          <div className="rounded-2xl border border-[#E5E7EB] bg-[#F1F5F9]/70 p-6 md:p-7">
+            <h3 className="font-display font-bold text-[#0B0C0E] mb-4">Good fit</h3>
             <ul className="space-y-3">
               {goodFit.map((item) => (
                 <li key={item} className="flex items-start gap-3 text-sm text-[#1F2937]">
-                  <CheckCircle2 className="w-5 h-5 text-[#1A1814] shrink-0 mt-0.5" />
+                  <CheckCircle2 className="w-5 h-5 text-[#0B0C0E] shrink-0 mt-0.5" />
                   <span>{item}</span>
                 </li>
               ))}
             </ul>
           </div>
-          <div className="rounded-2xl border border-[#DDD6C8] bg-[#FBF8F2] p-6 md:p-7">
-            <h3 className="font-display font-bold text-[#1A1814] mb-4">Probably not worth it</h3>
+          <div className="rounded-2xl border border-[#E5E7EB] bg-[#F8FAFC] p-6 md:p-7">
+            <h3 className="font-display font-bold text-[#0B0C0E] mb-4">Probably not worth it</h3>
             <ul className="space-y-3">
               {poorFit.map((item) => (
                 <li key={item} className="flex items-start gap-3 text-sm text-[#374151]">
@@ -293,21 +293,21 @@ export default function VercelDeploymentPage() {
         </div>
       </section>
 
-      <div className="w-full h-px bg-[#DDD6C8] mb-16" />
+      <div className="w-full h-px bg-[#E5E7EB] mb-16" />
 
       <section className="mb-16" aria-labelledby="outcomes-title">
         <div className="text-center mb-10">
           <span className="section-index block mb-2">Deliverables</span>
-          <h2 id="outcomes-title" className="font-display text-2xl md:text-3xl font-bold text-[#1A1814] tracking-tight mb-3">
+          <h2 id="outcomes-title" className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-3">
             What you <span className="gradient-text">get</span>
           </h2>
         </div>
 
-        <div className="rounded-2xl border border-[#DDD6C8] bg-white p-6 md:p-7">
+        <div className="rounded-2xl border border-[#E5E7EB] bg-white p-6 md:p-7">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
             {outcomes.map((item) => (
-              <div key={item} className="flex items-center gap-3 p-4 bg-[#FBF8F2] border border-[#DDD6C8] rounded-xl">
-                <CheckCircle2 className="w-5 h-5 text-[#1A1814] shrink-0" />
+              <div key={item} className="flex items-center gap-3 p-4 bg-[#F8FAFC] border border-[#E5E7EB] rounded-xl">
+                <CheckCircle2 className="w-5 h-5 text-[#0B0C0E] shrink-0" />
                 <span className="text-sm text-[#1F2937] font-medium">{item}</span>
               </div>
             ))}
@@ -318,7 +318,7 @@ export default function VercelDeploymentPage() {
       <section className="mb-16" aria-labelledby="process-title">
         <div className="text-center mb-10">
           <span className="section-index block mb-2">Workflow</span>
-          <h2 id="process-title" className="font-display text-2xl md:text-3xl font-bold text-[#1A1814] tracking-tight mb-3">
+          <h2 id="process-title" className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-3">
             How the <span className="gradient-text">review runs</span>
           </h2>
         </div>
@@ -329,11 +329,11 @@ export default function VercelDeploymentPage() {
               key={item.step}
               className="scope-entry"
             >
-              <div className="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-[#1A1814] text-[#FFB866] font-mono text-xs font-bold mb-4">
+              <div className="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-[#0B0C0E] text-[#FFB866] font-mono text-xs font-bold mb-4">
                 {String(item.step).padStart(2, '0')}
               </div>
-              <h3 className="font-display font-bold text-[#1A1814] mb-1.5">{item.title}</h3>
-              <p className="text-sm text-[#5C574E] leading-relaxed">{item.desc}</p>
+              <h3 className="font-display font-bold text-[#0B0C0E] mb-1.5">{item.title}</h3>
+              <p className="text-sm text-[#525660] leading-relaxed">{item.desc}</p>
             </div>
           ))}
         </div>

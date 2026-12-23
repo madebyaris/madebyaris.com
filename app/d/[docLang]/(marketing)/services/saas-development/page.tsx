@@ -149,7 +149,7 @@ const topics = [
 ]
 
 const linkClass =
-  'text-[#1A1814] underline decoration-[#E4DFD4] underline-offset-4 hover:text-[#C2410C] hover:decoration-[#C2410C] transition-colors font-medium'
+  'text-[#0B0C0E] underline decoration-[#E5E7EB] underline-offset-4 hover:text-[#3A57FC] hover:decoration-[#FF8800] transition-colors font-medium'
 const darkLinkClass =
   'text-[#FFB866] underline decoration-[#FFB866]/40 underline-offset-4 hover:text-white hover:decoration-white transition-colors font-medium'
 
@@ -217,12 +217,12 @@ export default function SaasDevelopmentPage() {
       <nav className="mb-8" aria-label="Breadcrumb">
         <ol className="flex flex-wrap items-center gap-2 font-mono text-xs uppercase tracking-[0.08em] text-[#525660]">
           <li>
-            <Link href="/services" className="hover:text-[#1A1814] transition-colors">
+            <Link href="/services" className="hover:text-[#0B0C0E] transition-colors">
               Services
             </Link>
           </li>
           <li className="text-[#CBD5E1]">/</li>
-          <li className="text-[#1A1814] font-semibold">SaaS development</li>
+          <li className="text-[#0B0C0E] font-semibold">SaaS development</li>
         </ol>
       </nav>
 
@@ -260,7 +260,7 @@ export default function SaasDevelopmentPage() {
 
       <section className="mb-16 scope-intro">
         <span className="section-index block mb-2">Direct engineering</span>
-        <h2 className="font-display text-2xl md:text-3xl font-bold text-[#1A1814] tracking-tight mb-4">
+        <h2 className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-4">
           Looking for a SaaS development company?
         </h2>
         <p className="text-[#374151] leading-relaxed mb-4">
@@ -278,10 +278,10 @@ export default function SaasDevelopmentPage() {
       <section id="running-cost" className="mb-16 scroll-mt-32" aria-labelledby="cost-areas">
         <div className="text-center mb-10">
           <span className="section-index block mb-2">Infrastructure efficiency</span>
-          <h2 id="cost-areas" className="font-display text-2xl md:text-3xl font-bold text-[#1A1814] tracking-tight mb-3">
+          <h2 id="cost-areas" className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-3">
             Where the running cost <span className="gradient-text">of a SaaS goes</span>
           </h2>
-          <p className="text-sm md:text-base text-[#5C574E] max-w-xl mx-auto">
+          <p className="text-sm md:text-base text-[#525660] max-w-xl mx-auto">
             Four lines make up most monthly bills. Here is how I keep each one small.
           </p>
         </div>
@@ -292,11 +292,11 @@ export default function SaasDevelopmentPage() {
               key={item.title}
               className="scope-entry group"
             >
-              <div className="p-3 bg-[#EFEBE3] text-[#1A1814] rounded-xl w-fit mb-4 group-hover:bg-[#1A1814] group-hover:text-white transition-colors">
+              <div className="p-3 bg-[#F1F5F9] text-[#0B0C0E] rounded-xl w-fit mb-4 group-hover:bg-[#0B0C0E] group-hover:text-white transition-colors">
                 <item.icon className="w-5 h-5" />
               </div>
-              <h3 className="font-display font-bold text-[#1A1814] mb-2">{item.title}</h3>
-              <p className="text-sm text-[#5C574E] leading-relaxed">
+              <h3 className="font-display font-bold text-[#0B0C0E] mb-2">{item.title}</h3>
+              <p className="text-sm text-[#525660] leading-relaxed">
                 {item.title === 'Database' ? (
                   <>
                     <Link href="/services/php-development/database-solutions" className={linkClass}>
@@ -311,7 +311,7 @@ export default function SaasDevelopmentPage() {
             </div>
           ))}
         </div>
-        <p className="text-sm text-[#5C574E] mt-6 text-center">
+        <p className="text-sm text-[#525660] mt-6 text-center">
           Caching does most of the work. I explain how it behaves in{' '}
           <Link href="/blog/nextjs-cache-on-vercel" className={linkClass}>
             Next.js caching on Vercel
@@ -320,11 +320,11 @@ export default function SaasDevelopmentPage() {
         </p>
       </section>
 
-      <div className="w-full h-px bg-[#DDD6C8] mb-16" />
+      <div className="w-full h-px bg-[#E5E7EB] mb-16" />
 
       <section className="mb-16 scope-intro" aria-labelledby="scale">
         <span className="section-index block mb-2">Architecture</span>
-        <h2 id="scale" className="font-display text-2xl md:text-3xl font-bold text-[#1A1814] tracking-tight mb-4">
+        <h2 id="scale" className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-4">
           Scale from zero without a rewrite
         </h2>
         <p className="text-[#374151] leading-relaxed mb-4">
@@ -336,18 +336,18 @@ export default function SaasDevelopmentPage() {
           Steady background work is different. A worker that runs all day is often cheaper on a small VPS, so I split the
           two when the numbers say so. I compare the options for your app and write the expected monthly cost into the plan.
         </p>
-        <div className="rounded-2xl border border-[#DDD6C8] bg-white p-6 md:p-7">
-          <h3 className="font-display font-bold text-[#1A1814] mb-4">A typical low-cost setup</h3>
+        <div className="rounded-2xl border border-[#E5E7EB] bg-white p-6 md:p-7">
+          <h3 className="font-display font-bold text-[#0B0C0E] mb-4">A typical low-cost setup</h3>
           <ul className="space-y-3">
             {stack.map((item) => (
               <li key={item} className="flex items-start gap-3 text-sm text-[#1F2937]">
-                <CheckCircle2 className="w-5 h-5 text-[#1A1814] shrink-0 mt-0.5" />
+                <CheckCircle2 className="w-5 h-5 text-[#0B0C0E] shrink-0 mt-0.5" />
                 <span>{item}</span>
               </li>
             ))}
           </ul>
         </div>
-        <p className="text-sm text-[#5C574E] mt-4">
+        <p className="text-sm text-[#525660] mt-4">
           More on each option: how I keep a{' '}
           <Link href="/services/nextjs-development/vercel" className={linkClass}>
             Next.js bill on Vercel in check
@@ -362,24 +362,24 @@ export default function SaasDevelopmentPage() {
 
       <section className="mb-16 scope-intro" aria-labelledby="ai-cost">
         <span className="section-index block mb-2">AI unit economics</span>
-        <h2 id="ai-cost" className="font-display text-2xl md:text-3xl font-bold text-[#1A1814] tracking-tight mb-4">
+        <h2 id="ai-cost" className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-4">
           AI features that do not eat your margin
         </h2>
         <p className="text-[#374151] leading-relaxed mb-6">
           AI can turn into the biggest line on a SaaS bill, because every model call is paid per token. I add AI where it
           saves your users time and keep these rules in the code.
         </p>
-        <div className="rounded-2xl border border-[#DDD6C8] bg-white p-6 md:p-7">
+        <div className="rounded-2xl border border-[#E5E7EB] bg-white p-6 md:p-7">
           <ul className="space-y-3">
             {aiRules.map((item) => (
               <li key={item} className="flex items-start gap-3 text-sm text-[#1F2937]">
-                <CheckCircle2 className="w-5 h-5 text-[#C2410C] shrink-0 mt-0.5" />
+                <CheckCircle2 className="w-5 h-5 text-[#3A57FC] shrink-0 mt-0.5" />
                 <span>{item}</span>
               </li>
             ))}
           </ul>
         </div>
-        <p className="text-sm text-[#5C574E] mt-4">
+        <p className="text-sm text-[#525660] mt-4">
           How I wire models into existing products is on my{' '}
           <Link href="/services/ai-development/ai-integration" className={linkClass}>
             AI integration page
@@ -388,30 +388,30 @@ export default function SaasDevelopmentPage() {
         </p>
       </section>
 
-      <div className="w-full h-px bg-[#DDD6C8] mb-16" />
+      <div className="w-full h-px bg-[#E5E7EB] mb-16" />
 
       <section className="mb-16" aria-labelledby="deliverables">
         <div className="text-center mb-10">
           <span className="section-index block mb-2">Deliverables</span>
-          <h2 id="deliverables" className="font-display text-2xl md:text-3xl font-bold text-[#1A1814] tracking-tight mb-3">
+          <h2 id="deliverables" className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-3">
             SaaS development services: <span className="gradient-text">what you get</span>
           </h2>
-          <p className="text-sm md:text-base text-[#5C574E] max-w-xl mx-auto">
+          <p className="text-sm md:text-base text-[#525660] max-w-xl mx-auto">
             The parts every SaaS needs before the first customer pays. The plan lists which ones your version one includes.
           </p>
         </div>
 
-        <div className="rounded-2xl border border-[#DDD6C8] bg-white p-6 md:p-7">
+        <div className="rounded-2xl border border-[#E5E7EB] bg-white p-6 md:p-7">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
             {deliverables.map((item) => (
-              <div key={item} className="flex items-center gap-3 p-4 bg-[#FBF8F2] border border-[#DDD6C8] rounded-xl">
-                <CheckCircle2 className="w-5 h-5 text-[#1A1814] shrink-0" />
+              <div key={item} className="flex items-center gap-3 p-4 bg-[#F8FAFC] border border-[#E5E7EB] rounded-xl">
+                <CheckCircle2 className="w-5 h-5 text-[#0B0C0E] shrink-0" />
                 <span className="text-sm text-[#1F2937] font-medium">{item}</span>
               </div>
             ))}
           </div>
         </div>
-        <p className="text-sm text-[#5C574E] mt-5 text-center max-w-2xl mx-auto">
+        <p className="text-sm text-[#525660] mt-5 text-center max-w-2xl mx-auto">
           I build with Cursor and AI-assisted development, which shortens the time spent on routine code. I review every
           change myself, so the codebase stays readable for the next developer.
         </p>
@@ -419,7 +419,7 @@ export default function SaasDevelopmentPage() {
 
       <section className="mb-16 scope-intro" aria-labelledby="saas-cost">
         <span className="section-index block mb-2">Pricing model</span>
-        <h2 id="saas-cost" className="font-display text-2xl md:text-3xl font-bold text-[#1A1814] tracking-tight mb-4">
+        <h2 id="saas-cost" className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-4">
           SaaS development cost: build cost and running cost
         </h2>
         <p className="text-[#374151] leading-relaxed mb-4">
@@ -441,10 +441,10 @@ export default function SaasDevelopmentPage() {
         </p>
       </section>
 
-      <div className="w-full h-px bg-[#DDD6C8] mb-16" />
+      <div className="w-full h-px bg-[#E5E7EB] mb-16" />
 
       <section className="mb-16" aria-labelledby="proof">
-        <div className="rounded-2xl bg-[#1A1814] text-white border border-white/10 p-6 md:p-10 shadow-[0_24px_60px_-24px_rgba(11,12,14,0.45)]">
+        <div className="rounded-2xl bg-[#0B0C0E] text-white border border-white/10 p-6 md:p-10 shadow-[0_24px_60px_-24px_rgba(11,12,14,0.45)]">
           <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-[#FFB866] block mb-2">
             Production proof
           </span>
@@ -488,25 +488,25 @@ export default function SaasDevelopmentPage() {
       <section className="mb-16" aria-labelledby="fit">
         <div className="text-center mb-10">
           <span className="section-index block mb-2">Qualification</span>
-          <h2 id="fit" className="font-display text-2xl md:text-3xl font-bold text-[#1A1814] tracking-tight mb-3">
+          <h2 id="fit" className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-3">
             Is custom SaaS development <span className="gradient-text">right for you?</span>
           </h2>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-          <div className="rounded-2xl border border-[#E4DFD4] bg-[#F3F0E8]/70 p-6 md:p-7">
-            <h3 className="font-display font-bold text-[#1A1814] mb-4">Good fit</h3>
+          <div className="rounded-2xl border border-[#E5E7EB] bg-[#F1F5F9]/70 p-6 md:p-7">
+            <h3 className="font-display font-bold text-[#0B0C0E] mb-4">Good fit</h3>
             <ul className="space-y-3">
               {goodFit.map((item) => (
                 <li key={item} className="flex items-start gap-3 text-sm text-[#1F2937]">
-                  <CheckCircle2 className="w-5 h-5 text-[#1A1814] shrink-0 mt-0.5" />
+                  <CheckCircle2 className="w-5 h-5 text-[#0B0C0E] shrink-0 mt-0.5" />
                   <span>{item}</span>
                 </li>
               ))}
             </ul>
           </div>
-          <div className="rounded-2xl border border-[#DDD6C8] bg-[#FBF8F2] p-6 md:p-7">
-            <h3 className="font-display font-bold text-[#1A1814] mb-4">Look elsewhere</h3>
+          <div className="rounded-2xl border border-[#E5E7EB] bg-[#F8FAFC] p-6 md:p-7">
+            <h3 className="font-display font-bold text-[#0B0C0E] mb-4">Look elsewhere</h3>
             <ul className="space-y-3">
               {poorFit.map((item) => (
                 <li key={item} className="flex items-start gap-3 text-sm text-[#374151]">
@@ -517,7 +517,7 @@ export default function SaasDevelopmentPage() {
             </ul>
           </div>
         </div>
-        <p className="text-sm text-[#5C574E] mt-5 text-center">
+        <p className="text-sm text-[#525660] mt-5 text-center">
           Building a product where the AI feature is the whole point? Start with{' '}
           <Link href="/services/ai-development/ai-mvp" className={linkClass}>
             AI MVP development
@@ -526,12 +526,12 @@ export default function SaasDevelopmentPage() {
         </p>
       </section>
 
-      <div className="w-full h-px bg-[#DDD6C8] mb-16" />
+      <div className="w-full h-px bg-[#E5E7EB] mb-16" />
 
       <section className="mb-16" aria-labelledby="process">
         <div className="text-center mb-10">
           <span className="section-index block mb-2">Delivery process</span>
-          <h2 id="process" className="font-display text-2xl md:text-3xl font-bold text-[#1A1814] tracking-tight mb-3">
+          <h2 id="process" className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-3">
             From scoping call <span className="gradient-text">to launch</span>
           </h2>
         </div>
@@ -542,11 +542,11 @@ export default function SaasDevelopmentPage() {
               key={item.step}
               className="scope-entry"
             >
-              <div className="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-[#1A1814] text-[#FFB866] font-mono text-xs font-bold mb-4">
+              <div className="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-[#0B0C0E] text-[#FFB866] font-mono text-xs font-bold mb-4">
                 {String(item.step).padStart(2, '0')}
               </div>
-              <h3 className="font-display font-bold text-[#1A1814] mb-1.5 text-sm">{item.title}</h3>
-              <p className="text-xs text-[#5C574E] leading-relaxed">{item.desc}</p>
+              <h3 className="font-display font-bold text-[#0B0C0E] mb-1.5 text-sm">{item.title}</h3>
+              <p className="text-xs text-[#525660] leading-relaxed">{item.desc}</p>
             </div>
           ))}
         </div>
@@ -555,7 +555,7 @@ export default function SaasDevelopmentPage() {
       <section className="mb-16" aria-labelledby="topics">
         <div className="text-center mb-10">
           <span className="section-index block mb-2">Further reading</span>
-          <h2 id="topics" className="font-display text-2xl md:text-3xl font-bold text-[#1A1814] tracking-tight mb-3">
+          <h2 id="topics" className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-3">
             SaaS guides <span className="gradient-text">and related services</span>
           </h2>
         </div>
@@ -567,11 +567,11 @@ export default function SaasDevelopmentPage() {
               href={item.href}
               className="block scope-entry group"
             >
-              <h3 className="font-display font-bold text-[#1A1814] group-hover:text-[#C2410C] transition-colors mb-1.5 flex items-center justify-between gap-3">
+              <h3 className="font-display font-bold text-[#0B0C0E] group-hover:text-[#3A57FC] transition-colors mb-1.5 flex items-center justify-between gap-3">
                 <span>{item.title}</span>
-                <ArrowRight className="w-4 h-4 text-[#64748B] group-hover:text-[#C2410C] group-hover:translate-x-1 transition-all shrink-0" />
+                <ArrowRight className="w-4 h-4 text-[#64748B] group-hover:text-[#3A57FC] group-hover:translate-x-1 transition-all shrink-0" />
               </h3>
-              <p className="text-sm text-[#5C574E] leading-relaxed">{item.description}</p>
+              <p className="text-sm text-[#525660] leading-relaxed">{item.description}</p>
             </Link>
           ))}
         </div>

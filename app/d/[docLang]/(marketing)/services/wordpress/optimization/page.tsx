@@ -141,7 +141,7 @@ const structuredData = buildPageGraph({
   },
 })
 
-const linkClass = 'text-[#1A1814] underline decoration-[#1A1814]/35 underline-offset-4 hover:text-[#C2410C] hover:decoration-[#C2410C] transition-colors'
+const linkClass = 'text-[#0B0C0E] underline decoration-[#0B0C0E]/35 underline-offset-4 hover:text-[#3A57FC] hover:decoration-[#FF8800] transition-colors'
 
 export default function WordPressOptimizationPage() {
   return (
@@ -150,12 +150,12 @@ export default function WordPressOptimizationPage() {
 
       {/* Breadcrumb */}
       <nav className="mb-6" aria-label="Breadcrumb">
-        <ol className="flex flex-wrap items-center gap-1.5 text-sm text-[#5C574E]">
-          <li><Link href="/services" className="hover:text-[#1A1814] transition-colors">Services</Link></li>
+        <ol className="flex flex-wrap items-center gap-1.5 text-sm text-[#525660]">
+          <li><Link href="/services" className="hover:text-[#0B0C0E] transition-colors">Services</Link></li>
           <li aria-hidden="true" className="text-[#9CA3AF]">/</li>
-          <li><Link href="/services/wordpress" className="hover:text-[#1A1814] transition-colors">WordPress</Link></li>
+          <li><Link href="/services/wordpress" className="hover:text-[#0B0C0E] transition-colors">WordPress</Link></li>
           <li aria-hidden="true" className="text-[#9CA3AF]">/</li>
-          <li className="font-medium text-[#1A1814]" aria-current="page">Optimization</li>
+          <li className="font-medium text-[#0B0C0E]" aria-current="page">Optimization</li>
         </ol>
       </nav>
 
@@ -192,13 +192,13 @@ export default function WordPressOptimizationPage() {
 
       {/* Answer first */}
       <section className="mb-16 scope-intro">
-        <h2 className="font-display text-2xl md:text-3xl font-bold text-[#1A1814] tracking-tight mb-4">
+        <h2 className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-4">
           What a WordPress speed optimization service does
         </h2>
-        <p className="text-[#5C574E] leading-relaxed mb-4">
+        <p className="text-[#525660] leading-relaxed mb-4">
           A WordPress speed optimization service finds why your pages load slowly and fixes those causes first. I measure your key pages, trace the delay to hosting, plugins, images, the database, or the theme, and fix it on a staging copy. Then I push the changes live and show you the before and after numbers. Installing another caching plugin is rarely enough on its own.
         </p>
-        <p className="text-[#5C574E] leading-relaxed">
+        <p className="text-[#525660] leading-relaxed">
           If hosting is the bottleneck, read{' '}
           <Link href="/blog/how-to-pick-vps-for-wordpress" className={linkClass}>
             how to pick a VPS for WordPress
@@ -210,14 +210,14 @@ export default function WordPressOptimizationPage() {
       {/* Causes Section */}
       <section className="mb-16">
         <div className="text-center mb-10">
-          <div className="inline-flex items-center gap-2 rounded-md border border-[#E4DFD4] bg-[#EFEBE3] px-3 py-1 mb-4">
-            <Gauge className="w-3.5 h-3.5 text-[#1A1814]" />
-            <span className="font-mono text-[11px] font-semibold tracking-[0.12em] uppercase text-[#1A1814]">Common causes</span>
+          <div className="inline-flex items-center gap-2 rounded-md border border-[#E5E7EB] bg-[#F1F5F9] px-3 py-1 mb-4">
+            <Gauge className="w-3.5 h-3.5 text-[#0B0C0E]" />
+            <span className="font-mono text-[11px] font-semibold tracking-[0.12em] uppercase text-[#0B0C0E]">Common causes</span>
           </div>
-          <h2 className="font-display text-2xl md:text-3xl font-bold text-[#1A1814] tracking-tight mb-3">
+          <h2 className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-3">
             Why your WordPress site <span className="gradient-text">is slow</span>
           </h2>
-          <p className="text-sm text-[#5C574E] max-w-xl mx-auto">
+          <p className="text-sm text-[#525660] max-w-xl mx-auto">
             Most slow sites have one or two of these. I fix the one that costs you the most first.
           </p>
         </div>
@@ -228,25 +228,25 @@ export default function WordPressOptimizationPage() {
               key={item.title}
               className="scope-entry group"
             >
-              <div className="p-3 bg-[#EFEBE3] text-[#1A1814] rounded-xl w-fit mb-4 group-hover:bg-[#1A1814] group-hover:text-white transition-colors">
+              <div className="p-3 bg-[#F1F5F9] text-[#0B0C0E] rounded-xl w-fit mb-4 group-hover:bg-[#0B0C0E] group-hover:text-white transition-colors">
                 <item.icon className="w-5 h-5" />
               </div>
-              <h3 className="font-display font-semibold text-[#1A1814] mb-2">{item.title}</h3>
-              <p className="text-sm text-[#5C574E] leading-relaxed">{item.description}</p>
+              <h3 className="font-display font-semibold text-[#0B0C0E] mb-2">{item.title}</h3>
+              <p className="text-sm text-[#525660] leading-relaxed">{item.description}</p>
             </div>
           ))}
         </div>
       </section>
 
-      <div className="w-full h-px bg-[#DDD6C8] mb-16" />
+      <div className="w-full h-px bg-[#E5E7EB] mb-16" />
 
       {/* Fit */}
       <section className="mb-16">
         <div className="text-center mb-10">
-          <h2 className="font-display text-2xl md:text-3xl font-bold text-[#1A1814] tracking-tight mb-3">
+          <h2 className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-3">
             Is a speed fix <span className="gradient-text">worth it for you?</span>
           </h2>
-          <p className="text-sm text-[#5C574E] max-w-xl mx-auto">
+          <p className="text-sm text-[#525660] max-w-xl mx-auto">
             Sometimes the honest answer is a rebuild. See{' '}
             <Link href="/blog/wordpress-vs-nextjs-when-worth-it" className={linkClass}>
               WordPress vs Next.js: when it’s worth it
@@ -256,22 +256,22 @@ export default function WordPressOptimizationPage() {
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-          <div className="rounded-2xl border border-[#DDD6C8] bg-white p-6 md:p-7">
-            <h3 className="font-display font-semibold text-[#1A1814] mb-4">Good fit</h3>
+          <div className="rounded-2xl border border-[#E5E7EB] bg-white p-6 md:p-7">
+            <h3 className="font-display font-semibold text-[#0B0C0E] mb-4">Good fit</h3>
             <ul className="space-y-3">
               {goodFit.map((item) => (
-                <li key={item} className="flex items-start gap-3 text-sm text-[#5C574E]">
+                <li key={item} className="flex items-start gap-3 text-sm text-[#525660]">
                   <CheckCircle2 className="w-5 h-5 text-emerald-600 shrink-0" />
                   {item}
                 </li>
               ))}
             </ul>
           </div>
-          <div className="rounded-2xl border border-[#DDD6C8] bg-white p-6 md:p-7">
-            <h3 className="font-display font-semibold text-[#1A1814] mb-4">Probably not worth it</h3>
+          <div className="rounded-2xl border border-[#E5E7EB] bg-white p-6 md:p-7">
+            <h3 className="font-display font-semibold text-[#0B0C0E] mb-4">Probably not worth it</h3>
             <ul className="space-y-3">
               {poorFit.map((item) => (
-                <li key={item} className="flex items-start gap-3 text-sm text-[#5C574E]">
+                <li key={item} className="flex items-start gap-3 text-sm text-[#525660]">
                   <XCircle className="w-5 h-5 text-[#9CA3AF] shrink-0" />
                   {item}
                 </li>
@@ -281,26 +281,26 @@ export default function WordPressOptimizationPage() {
         </div>
       </section>
 
-      <div className="w-full h-px bg-[#DDD6C8] mb-16" />
+      <div className="w-full h-px bg-[#E5E7EB] mb-16" />
 
       {/* Security hardening */}
       <section className="mb-16 max-w-3xl mx-auto">
         <div className="flex items-center gap-3 mb-4">
-          <div className="p-3 bg-[#EFEBE3] text-[#1A1814] rounded-xl">
+          <div className="p-3 bg-[#F1F5F9] text-[#0B0C0E] rounded-xl">
             <Shield className="w-5 h-5" />
           </div>
-          <h2 className="font-display text-2xl md:text-3xl font-bold text-[#1A1814] tracking-tight">
+          <h2 className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight">
             WordPress security hardening
           </h2>
         </div>
-        <p className="text-[#5C574E] leading-relaxed mb-6">
+        <p className="text-[#525660] leading-relaxed mb-6">
           Outdated plugins and weak admin logins are the most common ways into a WordPress site. While I am working on speed, I close those gaps so a break-in is much harder:
         </p>
-        <div className="rounded-2xl border border-[#DDD6C8] bg-white p-6 md:p-7">
+        <div className="rounded-2xl border border-[#E5E7EB] bg-white p-6 md:p-7">
           <ul className="space-y-3">
             {hardening.map((item) => (
-              <li key={item} className="flex items-start gap-3 text-sm text-[#5C574E]">
-                <CheckCircle2 className="w-5 h-5 text-[#1A1814] shrink-0" />
+              <li key={item} className="flex items-start gap-3 text-sm text-[#525660]">
+                <CheckCircle2 className="w-5 h-5 text-[#0B0C0E] shrink-0" />
                 {item}
               </li>
             ))}
@@ -311,7 +311,7 @@ export default function WordPressOptimizationPage() {
       {/* Process Section */}
       <section className="mb-16">
         <div className="text-center mb-10">
-          <h2 className="font-display text-2xl md:text-3xl font-bold text-[#1A1814] tracking-tight mb-3">
+          <h2 className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-3">
             How the speed fix <span className="gradient-text">works</span>
           </h2>
         </div>
@@ -320,17 +320,17 @@ export default function WordPressOptimizationPage() {
           {processSteps.map((item) => (
             <div
               key={item.step}
-              className="rounded-2xl border border-[#DDD6C8] bg-[#FBF8F2] hover:border-[#1A1814] transition-colors p-6 text-center"
+              className="rounded-2xl border border-[#E5E7EB] bg-[#F8FAFC] hover:border-[#0B0C0E] transition-colors p-6 text-center"
             >
-              <div className="w-10 h-10 rounded-xl bg-[#EFEBE3] border border-[#E4DFD4] text-[#1A1814] font-mono font-bold text-sm flex items-center justify-center mx-auto mb-4">
+              <div className="w-10 h-10 rounded-xl bg-[#F1F5F9] border border-[#E5E7EB] text-[#0B0C0E] font-mono font-bold text-sm flex items-center justify-center mx-auto mb-4">
                 {String(item.step).padStart(2, '0')}
               </div>
-              <h3 className="font-display font-semibold text-[#1A1814] mb-1.5">{item.title}</h3>
-              <p className="text-sm text-[#5C574E] leading-relaxed">{item.desc}</p>
+              <h3 className="font-display font-semibold text-[#0B0C0E] mb-1.5">{item.title}</h3>
+              <p className="text-sm text-[#525660] leading-relaxed">{item.desc}</p>
             </div>
           ))}
         </div>
-        <p className="text-sm text-[#5C574E] text-center mt-6">
+        <p className="text-sm text-[#525660] text-center mt-6">
           Still slow after all of it? A{' '}
           <Link href="/services/wordpress/headless-development" className={linkClass}>
             headless WordPress front end
