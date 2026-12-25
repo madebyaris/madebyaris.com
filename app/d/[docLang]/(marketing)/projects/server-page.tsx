@@ -25,15 +25,6 @@ export const projects = [
     category: "Agency"
   },
   {
-    id: 3,
-    title: "Picastock",
-    description: "High-performance stock photo marketplace with advanced search capabilities and user content management.",
-    logo: "/images/clients/picastock.png",
-    tags: ["Next.js", "Laravel", "MySQL"],
-    link: "https://picastock.com",
-    category: "Marketplace"
-  },
-  {
     id: 4,
     title: "Canvas Garment",
     description: "E-commerce platform for custom garments with real-time design previews and order management.",
@@ -41,33 +32,6 @@ export const projects = [
     tags: ["React", "Node.js", "PostgreSQL"],
     link: "https://canvasgarment.com",
     category: "E-commerce"
-  },
-  {
-    id: 5,
-    title: "Bacakomik",
-    description: "Digital comic reading platform with subscription system and content delivery network integration.",
-    logo: "/images/clients/bacakomik.png",
-    tags: ["Next.js", "GraphQL", "MongoDB"],
-    link: "https://bacakomik.co",
-    category: "Entertainment"
-  },
-  {
-    id: 6,
-    title: "Mary Jardin",
-    description: "Luxury florist e-commerce website with custom order management and delivery tracking system.",
-    logo: "/images/clients/maryjardin.png",
-    tags: ["WordPress", "WooCommerce", "React"],
-    link: "https://maryjardin.com",
-    category: "E-commerce"
-  },
-  {
-    id: 7,
-    title: "Ortensia Village",
-    description: "Property development website with virtual tours and booking management system.",
-    logo: "/images/clients/ortensia-village.png",
-    tags: ["Next.js", "Three.js", "Prisma"],
-    link: "https://ortensiavillage.com",
-    category: "Real Estate"
   },
   {
     id: 8,
@@ -154,7 +118,7 @@ export const projects = [
 
 const pageTitle = 'AI Systems, Open Source & Client Projects'
 const pageDescription =
-  'Public AI and Rust open-source tools, anonymized AI architectures, and 16 live client web apps shipped by Aris Setiawan over 13+ years.'
+  'Public AI and Rust open-source tools, anonymized AI architectures, and 12 live client web apps shipped by Aris Setiawan over 13+ years.'
 
 const pageGraph = buildPageGraph({
   path: '/projects',

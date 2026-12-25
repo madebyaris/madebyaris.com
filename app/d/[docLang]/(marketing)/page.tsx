@@ -24,6 +24,8 @@ import {
 import { TimezoneOverlap } from '@/components/interactive/timezone-overlap'
 import { AgencyHeroVisual, HeroStagger } from '@/components/interactive/agency-hero-visual'
 import { AgencyCapabilityShowcase } from '@/components/interactive/agency-capability-showcase'
+import { AgentRunHero, AgentRunDetail } from '@/components/visuals/artifacts/agent-run'
+import { ServicePosters } from '@/components/visuals/service-posters'
 
 export const revalidate = 86400 // 24 hours
 
@@ -254,8 +256,9 @@ export default function HomePage() {
           ================================================================ */}
       <section className="w-full bg-[#3A57FC] text-white pt-12 sm:pt-16 pb-16 md:pb-24 overflow-x-clip">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
-          {/* Editorial Hero Copy Block */}
-          <div className="max-w-4xl">
+          {/* Editorial Hero Copy Block + AgentRun visual */}
+          <div className="grid items-start gap-10 lg:grid-cols-[1.6fr_1fr] lg:gap-12">
+          <div className="min-w-0">
             <HeroStagger delay={0}>
               <div className="inline-flex flex-wrap items-center gap-2 rounded-full bg-white/12 border border-white/20 px-3.5 py-1 mb-6">
                 <span className="h-2 w-2 rounded-full bg-[#FF8800] animate-pulse" />
@@ -272,7 +275,7 @@ export default function HomePage() {
             </HeroStagger>
 
             <HeroStagger delay={0.05}>
-              <p className="font-display text-[2.5rem] sm:text-5xl lg:text-[4.25rem] font-bold leading-[1.03] tracking-[-0.03em] text-white mb-6">
+              <p className="font-display text-[2.5rem] sm:text-5xl lg:text-[3.3rem] xl:text-[3.9rem] font-bold leading-[1.03] tracking-[-0.03em] text-white mb-6">
                 AI Development Agency
                 <br />
                 for production software,
@@ -338,6 +341,21 @@ export default function HomePage() {
                 </div>
               </div>
             </HeroStagger>
+            <div className="max-w-sm lg:hidden">
+              <AgentRunDetail locale="en" subject="eval-gate.ts" />
+            </div>
+          </div>
+
+          <aside className="relative hidden min-w-0 lg:block" aria-label="Example agent run">
+            <div aria-hidden="true" className="pointer-events-none absolute -left-14 top-16 h-px w-20 bg-white/30" />
+            <div aria-hidden="true" className="pointer-events-none absolute -left-10 top-40 h-px w-16 bg-white/20" />
+            <div className="relative translate-x-5 -rotate-2 opacity-95">
+              <AgentRunHero locale="en" subject="agent-run.ts" />
+            </div>
+            <div className="relative z-10 -mt-14 w-[88%] -rotate-1">
+              <AgentRunDetail locale="en" subject="eval-gate.ts" />
+            </div>
+          </aside>
           </div>
 
           {/* Centered Floating Signature Gradient-Bezel Interactive Agency Control Center */}
@@ -500,6 +518,15 @@ export default function HomePage() {
           {/* Live Timezone Sync (Native dark glass card integrated into the dark gradient band) */}
           <Reveal delay={0.04}>
             <TimezoneOverlap theme="dark" />
+          </Reveal>
+        </div>
+      </section>
+
+      <section className="w-full bg-[#F8FAFC] border-b border-[#E5E7EB] py-14 md:py-20" aria-labelledby="home-service-posters">
+        <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
+          <h2 id="home-service-posters" className="sr-only">Services</h2>
+          <Reveal>
+            <ServicePosters ids={['nextjs', 'wordpress', 'seo']} />
           </Reveal>
         </div>
       </section>

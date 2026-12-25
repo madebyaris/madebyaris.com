@@ -8,6 +8,8 @@ import { OpenSourceProjects } from '@/components/page/open-source-projects'
 import { JsonLd } from '@/components/seo/json-ld'
 import { buildPageGraph, type FaqItem } from '@/lib/seo'
 import { contactHref } from '@/lib/contact-services'
+import { visualsForPath } from '@/components/visuals/hero-artifact'
+import { ArtifactPanel } from '@/components/visuals/artifact-panel'
 
 export interface SpecialistOffer {
   title: string
@@ -48,6 +50,7 @@ export interface SpecialistLandingProps {
   ctaTitle: string
   ctaBody: string
   ctaLabel: string
+  visual?: { hero: ReactNode; detail: ReactNode; tone?: 'cobalt' | 'amber' | 'midnight' }
 }
 
 const labels = {
@@ -85,6 +88,10 @@ const linkClass =
 export function SpecialistLanding(props: SpecialistLandingProps) {
   const locale = props.locale ?? 'en'
   const t = labels[locale]
+  const pathVisual = visualsForPath(props.path, locale, props.breadcrumbName)
+  const heroVisual = props.visual?.hero ?? pathVisual.hero
+  const detailVisual = props.visual?.detail ?? pathVisual.detail
+  const panelTone = props.visual?.tone ?? pathVisual.tone
   const structuredData = buildPageGraph({
     inLanguage: locale,
     path: props.path,
@@ -123,6 +130,7 @@ export function SpecialistLanding(props: SpecialistLandingProps) {
       </nav>
 
       <PageHero
+        visual={heroVisual}
         eyebrow={props.eyebrow}
         title={props.title}
         accent={props.accent}
@@ -171,7 +179,9 @@ export function SpecialistLanding(props: SpecialistLandingProps) {
 
       {/* Deliverables Grid */}
       <section className="mb-16" aria-labelledby="what-i-do">
-        <div className="mb-10 max-w-2xl">
+        <div className="grid gap-10 lg:grid-cols-12 items-start">
+        <div className="lg:col-span-7 min-w-0">
+        <div className="mb-8 max-w-2xl">
           <span className="section-index block mb-2">{t.scopeIndex}</span>
           <h2
             id="what-i-do"
@@ -180,7 +190,7 @@ export function SpecialistLanding(props: SpecialistLandingProps) {
             {props.offersTitle}
           </h2>
         </div>
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
           {props.offers.map((item, idx) => (
             <div
               key={item.title}
@@ -210,6 +220,11 @@ export function SpecialistLanding(props: SpecialistLandingProps) {
         {props.sourceNote && (
           <p className="font-mono text-xs text-[#6B7280] mt-4">{props.sourceNote}</p>
         )}
+        </div>
+        <div className="lg:col-span-5 lg:sticky lg:top-24 min-w-0">
+          <ArtifactPanel tone={panelTone}>{detailVisual}</ArtifactPanel>
+        </div>
+        </div>
       </section>
 
       {props.proof && (

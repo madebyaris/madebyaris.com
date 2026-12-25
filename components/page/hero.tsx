@@ -1,4 +1,4 @@
-import { StackDrawing } from './stack-drawing'
+import { HeroArtifact } from '@/components/visuals/hero-artifact'
 import type { ReactNode } from 'react'
 
 interface PageHeroProps {
@@ -27,7 +27,7 @@ export function PageHero({
   const isObsidian = variant === 'obsidian'
   const isRailBreakout = variant === 'card'
 
-  const artwork = visual ?? (actions && eyebrow?.icon && <StackDrawing icon={eyebrow.icon} />)
+  const artwork = visual ?? (actions && eyebrow?.icon && (<HeroArtifact label={eyebrow.label} title={typeof title === 'string' ? title : undefined} icon={eyebrow.icon} />))
 
   return (
     <section
