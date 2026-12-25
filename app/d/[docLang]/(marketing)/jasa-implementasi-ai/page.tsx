@@ -239,7 +239,7 @@ export default function JasaImplementasiAiPage() {
           <div>
             <p className="section-index mb-2">Contoh</p>
             <h2 className="font-display text-2xl md:text-3xl font-bold tracking-tight text-[#0B0C0E]">Diperiksa sebelum sampai ke pengguna Anda</h2>
-            <p className="mt-3 max-w-xl text-base leading-relaxed text-[#4B5563]">Tes eval emas berjalan di CI dan batas biaya keras menghentikan setiap run, jadi prompt buruk menggagalkan satu cek, bukan membuat tagihan kejutan.</p>
+            <p className="mt-3 max-w-xl text-base leading-relaxed text-[#4B5563]">Tes eval emas berjalan di CI dan batas biaya keras menghentikan setiap run. Prompt buruk menggagalkan satu cek sebelum tagihan membengkak.</p>
           </div>
           <ArtifactPanel tone="midnight">
             <DetailByKind kind="agent" locale="id" subject="Jasa AI & konsultan AI Indonesia" />

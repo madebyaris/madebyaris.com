@@ -1,6 +1,6 @@
 export function AgentBudgetScene() {
   return (
-    <svg viewBox="0 0 400 260" preserveAspectRatio="xMidYMid slice" className="h-full w-full" aria-hidden="true">
+    <svg viewBox="0 0 400 260" preserveAspectRatio="xMidYMid meet" className="h-full w-full" aria-hidden="true">
       <line x1="10" y1="216" x2="390" y2="216" stroke="white" strokeOpacity="0.45" strokeWidth="3" />
       {[30, 95, 160, 225, 290, 355].map((x, i) => (
         <rect key={x} x={x} y="222" width="52" height="22" rx="6" fill={i % 2 ? '#FFAC51' : 'white'} fillOpacity={i % 2 ? 1 : 0.25} />

@@ -80,7 +80,7 @@ export default function ContactPage() {
 
             <div className="lg:col-span-5 space-y-6">
               <div className="flex items-center gap-4 rounded-2xl border border-[#E5E7EB] bg-[#F8FAFC] p-5">
-                <Image src={arisPortrait} alt="Aris Setiawan" width={72} height={72} className="size-[72px] shrink-0 rounded-xl object-cover object-[50%_20%]" />
+                <Image data-visual src={arisPortrait} alt="Aris Setiawan" width={72} height={72} className="size-[72px] shrink-0 rounded-xl object-cover object-[50%_20%]" />
                 <div className="min-w-0">
                   <p className="font-display font-bold text-[#0B0C0E]">Aris Setiawan</p>
                   <p className="text-sm leading-snug text-[#4B5563]">Founder, MadeByAris · 13+ years shipping software</p>

@@ -15,6 +15,8 @@ import { CtaBand } from '@/components/page/cta-band'
 import { buildPageGraph, buildPageMetadata, type FaqItem } from '@/lib/seo'
 import { JsonLd } from '@/components/seo/json-ld'
 import { contactHref } from '@/lib/contact-services'
+import { DetailByKind } from '@/components/visuals/hero-artifact'
+import { ArtifactPanel } from '@/components/visuals/artifact-panel'
 
 export const revalidate = 86400 // Revalidate daily
 
@@ -179,6 +181,20 @@ export default function CodeFixingPage() {
           Fixed price, quoted after I read your repo · English or Indonesian · CET/GMT morning overlap.
         </p>
       </PageHero>
+
+      <section className="w-full bg-white py-12 md:py-16" aria-label="Example">
+        <div className="mx-auto grid max-w-[1200px] items-center gap-8 px-5 sm:px-6 lg:grid-cols-2 lg:px-10">
+          <div>
+            <p className="section-index mb-2">Example</p>
+            <h2 className="font-display text-2xl md:text-3xl font-bold tracking-tight text-[#0B0C0E]">Small changes reviewers can trust</h2>
+            <p className="mt-3 max-w-xl text-base leading-relaxed text-[#4B5563]">Each pull request carries its reason in plain words, and CI proves the tests, types, and evals pass.</p>
+          </div>
+          <ArtifactPanel tone="cobalt">
+            <DetailByKind kind="diff" locale="en" subject="Level up · Code fixing" />
+          </ArtifactPanel>
+        </div>
+      </section>
+
 
       <section className="mb-16 scope-intro">
         <span className="section-index block mb-2">Approach</span>

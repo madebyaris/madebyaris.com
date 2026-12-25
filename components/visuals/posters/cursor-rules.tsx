@@ -1,6 +1,6 @@
 export function CursorRulesScene() {
   return (
-    <svg viewBox="0 0 400 260" preserveAspectRatio="xMidYMid slice" className="h-full w-full" aria-hidden="true">
+    <svg viewBox="0 0 400 260" preserveAspectRatio="xMidYMid meet" className="h-full w-full" aria-hidden="true">
       <g fill="white" fillOpacity="0.28">
         <rect x="36" y="52" width="56" height="40" rx="8" transform="rotate(-10 64 72)" />
         <rect x="120" y="36" width="56" height="40" rx="8" transform="rotate(7 148 56)" />

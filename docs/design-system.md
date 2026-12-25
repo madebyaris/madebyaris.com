@@ -1,72 +1,111 @@
-# madebyaris.com design system
+# Design system
 
-This describes what the live site renders. Source of truth: `app/globals.css`, `app/layout.tsx`, and the shared components in `components/page/`. If this file and the code disagree, the code wins. Fix this file.
+Source of truth for madebyaris.com visuals. Rewritten 2026-12-26 with the UI density work (`docs/ui-density-plan-2026-12-26.md`). If this file and `app/globals.css` disagree, `globals.css` wins.
 
-## Look
+## Identity
 
-A frosted glass panel floating on a zinc gradient. Zinc text, one orange accent, rounded white cards, and a dark zinc-900 band for the closing CTA. Everything is light mode.
+Ahrefs-inspired, flat and editorial. Cobalt heroes, white body sections, one dark band type, orange only for action and highlights. No glassmorphism, no purple gradients, no stock 3D art. The one gradient bezel lives on the home `AgencyHeroVisual` console only.
 
-## Layout shell (`app/layout.tsx`)
+## Colour tokens
 
-- Page background: fixed zinc-400 to zinc-300 gradient with two soft white radial highlights.
-- Content sits in `main.glass-panel`, max width 1300px, `xl:rounded-[2.5rem]`, with faint vertical grid lines (`bg-zinc-950/5`).
-- Horizontal padding: `px-6 md:px-10 xl:px-12`. Pages render directly inside it. Do not add another container with its own background.
-- `<html lang="en">`. Indonesian pages and posts set `lang="id"` on their outer wrapper or `<article>`.
+Defined as CSS variables in `app/globals.css` (`:root`) and used as arbitrary values in JSX.
 
-## Color
+| Token | Value | Job |
+|---|---|---|
+| `--cobalt` | `#3A57FC` | Primary brand, hero bands, links, focus |
+| `--cobalt-hover` | `#2944E0` | Hover states on cobalt |
+| `--signal` | `#FF8800` | Primary buttons, highlights, poster accent |
+| `--signal-hover` | `#E67600` | Button hover |
+| hero orange | `#FFAC51` | Buttons and accents on cobalt |
+| `--obsidian` / `--ink` | `#0B0C0E` | Text, dark sections |
+| dark band | `#111830` | Dark feature bands, poster background |
+| CTA band | `#121A36` | Closing CTA band |
+| `--hairline` | `#E5E7EB` | Borders and dividers |
+| `--surface-subtle` | `#F8FAFC` | Alternate section background |
+| cobalt tint | `#EEF2FF` bg, `#DDE4FF` border | Chips and soft panels |
+| amber tint | `#FFF3E0` bg, `#FFD9B3` border | Warning and example highlights |
 
-| Use | Class or value |
-|---|---|
-| Headings | `text-zinc-900` |
-| Body | `text-zinc-600` (lead) and `text-zinc-500` (secondary) |
-| Accent, icons, hovers | `text-orange-500`, `hover:text-orange-500`, `bg-orange-50` |
-| Cards | `bg-white/80 backdrop-blur-sm rounded-2xl shadow-sm`, `hover:shadow-lg` |
-| Chips | `bg-zinc-100 text-zinc-600 rounded-full text-xs font-medium` |
-| CTA band | `bg-zinc-900 rounded-4xl` with a 40px grid overlay at 10% opacity |
-| Dividers | `h-px bg-linear-to-r from-transparent via-zinc-200 to-transparent opacity-60` |
+Poster cards may use tints of the above (`#E1E9FF`, `#FFAC51`). Neighbouring posters never share a background.
 
-The shadcn tokens in `@theme` (`primary`, `muted`, `background`) still exist for `components/ui/*`. Avoid them on new pages. They render as plain black and grey and drift from the look above.
+## Type
 
-## Typography
+- Sans: `--font-jakarta` (`--font-sans`).
+- Display: `--font-space` (`--font-display`), used for headings through the `font-display` class.
+- Mono: `--font-jetbrains` (`--font-mono`), used for labels, eyebrows, artifact text.
 
-- Font: Inter (`--font-inter`), system sans fallback.
-- H1: `leading-[0.95] lg:text-[4rem] text-4xl font-medium text-zinc-900 tracking-tighter`. The second line is `<span className="block gradient-text font-light">`, with `{' '}` before it so the extracted heading text keeps its space.
-- H2: `text-2xl md:text-3xl font-medium text-zinc-900 tracking-tighter`.
-- Card titles: `font-semibold text-zinc-900`.
-- Eyebrow pill: `text-xs font-semibold tracking-wider uppercase text-zinc-600` inside `bg-white/60 rounded-full`.
-- Headings use `font-medium`. Do not use `font-bold` for headings.
-- `.gradient-text` runs from zinc-600 (#52525b) to zinc-500 (#71717a). Both stay above 4.5:1 on white. Do not lighten it again.
+## Layout
 
-## Buttons
+- Content width: `max-w-[1200px]` with `px-5 sm:px-6 lg:px-10`.
+- Sections: `py-16 md:py-24` for full bands; `mb-16` rhythm inside contained templates such as `SpecialistLanding`.
+- Radius: 12px base (`--radius`), cards `rounded-2xl`, small elements `rounded-md`.
+- Page hero (`components/page/hero.tsx`, `PageHero`): cobalt band by default, `obsidian` variant `#07080C`. With artwork the grid is `lg:grid-cols-[1.55fr_1fr]`. `bottomStrip` renders the darker strip under the hero copy.
 
-- Primary: `.btn-primary`, an orange radial gradient with inset highlights. Text is zinc-900 and set by the class, so do not add `text-white`. Shape: `rounded-full py-3 px-6 text-sm font-medium`.
-- Secondary: `.btn-secondary`, a translucent grey pill.
-- On the dark CTA band: a white pill (`bg-white text-zinc-900`) for primary and `bg-white/10 text-white` for secondary.
-- Labels name the next step ("Send me your project", "Get Cursor mentoring for your team"). See `.cursor/rules/site-copy.mdc`.
+## Motion
 
-## Shared components
+- Reveal animations live in `components/motion/architectural-motion.tsx` (`Reveal`, `StaggerGroup`, `StaggerItem`), easing `[0.22, 1, 0.36, 1]`, about 0.42 to 0.45s.
+- Reduced motion: these components always render the same `motion.div` on server and client and carry `data-motion-reveal`. The `@media (prefers-reduced-motion: reduce)` block in `globals.css` forces `[data-motion-reveal]` to `opacity: 1; transform: none`. Never branch the rendered element type on `useReducedMotion()` for content wrappers: the server sends `opacity: 0` inline and React does not patch it during hydration, which left content permanently invisible. (Fixed 2026-12-26.)
+- Poster hover motion is CSS only (`.poster-move`, `.poster-move-down` in `globals.css`), 0.6s, `transform-box: fill-box`.
 
-| Component | Use |
-|---|---|
-| `components/page/hero.tsx` (`PageHero`) | Eyebrow, H1 with optional accent line, lead text, actions |
-| `components/page/faq.tsx` (`Faq`) | Native `<details>` FAQ. Pass the same `faqs` array to `buildPageGraph` so the schema matches what is visible |
-| `components/page/cta-band.tsx` (`CtaBand`) | The zinc-900 closing band with one or two links |
-| `components/related-post-card.tsx` | Post card for archives, related posts, and lists |
-| `components/copy-button.tsx` | Copy text to the clipboard, used by the rules library |
+## Visuals system
 
-Use these on new pages instead of copying the markup.
+All service visuals are "artifacts": HTML and inline SVG drawings of the actual work (a build log, a query plan, a pull request), never abstract decoration.
 
-## Blog post template (`app/blog/[slug]/page.tsx`)
+### Primitives (`components/visuals/`)
 
-- Column max width 860px inside the glass panel.
-- Breadcrumb: Home / Blog / primary category archive / title.
-- Meta row: author link to `/about`, published date, updated date when it differs, and reading time.
-- Cursor posts show a card linking to `/guides/cursor`.
-- After the content come the archive chips, the author box (facts from `authorProfile`), the CTA box, and related posts from the same primary category.
-- No social share buttons.
+- `artifact-frame.tsx`: window frame with title bar, language-aware "Example" / "Contoh" badge, `tone="light" | "dark"`, `data-visual` on the root, `aria-hidden="true"` on the whole drawing. Also exports `Bar`, `Row`, `Chip`, `Ok` helpers. Text inside artifacts is at least 12px.
+- `artifact-panel.tsx`: flat tint panel (cobalt, amber, or midnight) with the artifact overlapping its top edge. Used in page bodies.
+- `artifacts/*.tsx`: one file per artifact kind, each exporting a `Hero` and a `Detail` view and accepting `locale` and `subject` props so pages sharing a kind show different content.
+- `hero-artifact.tsx`: the registry. `pickKind(text)` maps eyebrow label plus page title to a kind (`agent`, `saas`, `build`, `query`, `api`, `render`, `diff`, `rules`, `search`, `deploy`, `cms`, `checklist`, `order`). `HeroArtifact` is the `PageHero` fallback when a page passes no `visual` but has actions and an eyebrow icon. `visualsForPath(path, locale, subject)` returns hero, detail, and panel tone for `SpecialistLanding`.
+- `StackDrawing` (`components/page/stack-drawing.tsx`) remains only for the SpaceXAI and MiniMax ambassador pages, handled inside `HeroArtifact`.
 
-## Accessibility
+### Artifact kinds
 
-- One H1 per page. `pnpm seo:check` enforces it.
-- Visible focus rings come from the browser defaults or `focus:ring-2 focus:ring-orange-500/40` on inputs.
-- Tables use `<th scope>`. Live regions (`aria-live="polite"`) announce results in client widgets such as the cost estimator.
+| Kind | File | Shows |
+|---|---|---|
+| agent | `agent-run.tsx` | Run trace with tool calls; eval gate and spend cap |
+| saas | `saas-shell.tsx` | App dashboard; tenants, plans, billing events |
+| build | `build-log.tsx` | Terminal build before and after; dev server HMR update |
+| query | `query-plan.tsx` | `EXPLAIN ANALYZE` full scan; same query on an index |
+| api | `api-exchange.tsx` | Request and typed response; validation error shape |
+| render | `render-profile.tsx` | Profiler flame bars; tree after the fix |
+| diff | `pr-diff.tsx` | Diff with review comment; CI checks |
+| rules | `rules-file.tsx` | `.cursor/rules` file in an editor; prompt to merge loop |
+| search | `search-result.tsx` | Labelled search result; schema and rich result |
+| deploy | `deploy-pipeline.tsx` | Commit, preview, production; route cache modes |
+| cms | `cms-split.tsx` | WP admin beside the live page; publish to revalidate flow |
+| checklist | `site-checklist.tsx` | Redirect map; backup, staging, launch checks |
+| order | `order-flow.tsx` | Product and checkout; order, payment, stock events |
+
+Rules for artifacts:
+
+- Values are examples. The Example badge is always visible. Never put a client name or a claimed result inside an artifact. Real numbers must already exist on the site.
+- Server components only, no new dependencies, no fake buttons.
+- Indonesian pages get Indonesian artifact text (`locale="id"`).
+- Pages that share a kind must pass different `subject` content (file names, queries, URLs).
+
+### Poster cards (`components/visuals/`)
+
+`poster-card.tsx` plus one scene per file in `posters/`, composed by `service-posters.tsx` (`ServicePosters`).
+
+- Portrait card, about 4:5. Top: service name (mono, uppercase), two-tone headline, circular arrow chip. Bottom: one SVG scene that runs off an edge.
+- One flat background per card from the palette or its tints. White text on cobalt and midnight, obsidian on orange and pale tints. Headline text must pass 4.5:1 contrast.
+- Scenes use a few large repeated shapes, palette colours only, no gradients, no small UI text, no third-party logos.
+- The whole card is one link with a visible focus ring. Headline and service name are real text. The scene is `aria-hidden` and carries `data-visual`.
+- Motion: one element moves once on hover or keyboard focus (CSS `transform` only). The still state must look lively on its own. No loops, no autoplay carousel.
+- Placement: all six on `/services` above the service list, and three (Next.js, WordPress, Technical SEO) on the home page between the outcomes band and pricing.
+
+### Where visuals go
+
+- One hero visual plus one or two body visuals per page. Not a visual in every section.
+- `SpecialistLanding` shows the detail artifact in an `ArtifactPanel` beside the offers grid (stacks below `lg`).
+- Custom service pages show the detail artifact in an "Example" section right after the hero: caption text left, panel right.
+- Legal pages, blog posts, and the ambassador pages stay as they are.
+
+## Copy and SEO guardrails
+
+These constrain visuals too. Full rules: `.cursor/rules/site-copy.mdc`.
+
+- Do not change H1 text, titles, descriptions, canonical URLs, or JSON-LD for visual work. The one allowed exception was the `/projects` count when dead client sites were removed.
+- First person, sentence case, no em or en dashes, no not-X-but-Y constructions, no invented clients or numbers.
+- CTAs name the next step. FAQ schema must match the visible FAQ.
+- `pnpm copy:check` must pass. Artifact and poster headlines are copy.

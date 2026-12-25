@@ -1,6 +1,6 @@
 export function SeoStackScene() {
   return (
-    <svg viewBox="0 0 400 260" preserveAspectRatio="xMidYMid slice" className="h-full w-full" aria-hidden="true">
+    <svg viewBox="0 0 400 260" preserveAspectRatio="xMidYMid meet" className="h-full w-full" aria-hidden="true">
       <g>
         <rect x="26" y="170" width="170" height="52" rx="10" fill="white" transform="rotate(-3 111 196)" />
         <rect x="36" y="122" width="170" height="52" rx="10" fill="white" fillOpacity="0.85" transform="rotate(2 121 148)" />

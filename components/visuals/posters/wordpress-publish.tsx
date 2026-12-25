@@ -1,6 +1,6 @@
 export function WordPressPublishScene() {
   return (
-    <svg viewBox="0 0 400 260" preserveAspectRatio="xMidYMid slice" className="h-full w-full" aria-hidden="true">
+    <svg viewBox="0 0 400 260" preserveAspectRatio="xMidYMid meet" className="h-full w-full" aria-hidden="true">
       <path d="M150 110 C 210 40, 250 60, 292 96" stroke="#3A57FC" strokeWidth="3" strokeDasharray="2 9" fill="none" strokeLinecap="round" />
       <path d="M140 160 C 200 210, 250 190, 290 150" stroke="#FF8800" strokeWidth="3" strokeDasharray="2 9" fill="none" strokeLinecap="round" />
       <g>

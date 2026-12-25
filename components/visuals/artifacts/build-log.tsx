@@ -3,7 +3,7 @@ type P = { locale?: VisualLocale; subject?: string }
 export function BuildLogHero({ locale = 'en', subject }: P) {
   const id = locale === 'id'
   return (
-    <ArtifactFrame title={subject ?? 'terminal — npm run build'} locale={locale} tone="dark">
+    <ArtifactFrame title={subject ?? 'terminal · npm run build'} locale={locale} tone="dark">
       <div className="space-y-2 font-mono text-xs leading-relaxed">
         <p className="text-zinc-400">$ npm run build <span className="text-zinc-500">· {id ? 'pengaturan lama' : 'old setup'}</span></p>
         <p className="text-[#FFB866]">✗ {id ? 'build selesai dalam' : 'built in'} 3m 12s</p>

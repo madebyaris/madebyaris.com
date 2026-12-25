@@ -1,6 +1,6 @@
 export function SketchProductScene() {
   return (
-    <svg viewBox="0 0 400 260" preserveAspectRatio="xMidYMid slice" className="h-full w-full" aria-hidden="true">
+    <svg viewBox="0 0 400 260" preserveAspectRatio="xMidYMid meet" className="h-full w-full" aria-hidden="true">
       <g fill="none" stroke="#0B0C0E" strokeOpacity="0.65" strokeWidth="3" strokeDasharray="8 6">
         <rect x="24" y="150" width="110" height="70" rx="8" />
         <rect x="44" y="104" width="110" height="70" rx="8" />

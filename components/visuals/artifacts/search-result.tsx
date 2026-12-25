@@ -17,9 +17,9 @@ export function SearchResultDetail({ locale = 'en', subject }: P) {
   return (
     <ArtifactFrame title={subject ?? 'schema.jsonld'} locale={locale}>
       <div className="font-mono text-xs leading-relaxed">
-        <p><span className="text-[#2944E0]">"@type"</span>: <span className="text-[#9A4A00]">"Product"</span>,</p>
-        <p><span className="text-[#2944E0]">"name"</span>: <span className="text-[#9A4A00]">"Example plan"</span>,</p>
-        <p><span className="text-[#2944E0]">"offers"</span>: {'{ "price": "29" }'}</p>
+        <p><span className="text-[#2944E0]">&quot;@type&quot;</span>: <span className="text-[#9A4A00]">&quot;Product&quot;</span>,</p>
+        <p><span className="text-[#2944E0]">&quot;name&quot;</span>: <span className="text-[#9A4A00]">&quot;Example plan&quot;</span>,</p>
+        <p><span className="text-[#2944E0]">&quot;offers&quot;</span>: {'{ "price": "29" }'}</p>
       </div>
       <p className="mt-3 text-xs font-semibold">★ ★ ★ ★ ★ <span className="opacity-70">(rich result)</span></p>
     </ArtifactFrame>
