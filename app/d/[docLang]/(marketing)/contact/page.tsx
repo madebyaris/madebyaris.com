@@ -1,6 +1,8 @@
 import type { Metadata } from 'next'
 import { Mail, MapPin, Clock, ArrowUpRight, Bot, Rocket, Sparkles, Check } from 'lucide-react'
 import Link from 'next/link'
+import Image from 'next/image'
+import arisPortrait from '@/public/aris.png'
 import { Suspense } from 'react'
 import { contactServices, serviceAnchor } from '@/lib/contact-services'
 import { ContactForm } from '@/components/contact-form'
@@ -77,6 +79,14 @@ export default function ContactPage() {
             </div>
 
             <div className="lg:col-span-5 space-y-6">
+              <div className="flex items-center gap-4 rounded-2xl border border-[#E5E7EB] bg-[#F8FAFC] p-5">
+                <Image src={arisPortrait} alt="Aris Setiawan" width={72} height={72} className="size-[72px] shrink-0 rounded-xl object-cover object-[50%_20%]" />
+                <div className="min-w-0">
+                  <p className="font-display font-bold text-[#0B0C0E]">Aris Setiawan</p>
+                  <p className="text-sm leading-snug text-[#4B5563]">Founder, MadeByAris · 13+ years shipping software</p>
+                  <p className="mt-1 font-mono text-xs font-semibold text-[#2944E0]">515+ GitHub stars · First Cursor Ambassador in Indonesia</p>
+                </div>
+              </div>
               <div className="border-t-2 border-[#3A57FC] py-5">
                 <h2 className="text-xl font-semibold mb-4">Helpful to include</h2>
                 <ul className="space-y-3 text-[#374151]">

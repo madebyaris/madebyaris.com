@@ -24,6 +24,8 @@ import { CtaBand } from '@/components/page/cta-band'
 import { buildPageGraph, buildPageMetadata, type FaqItem } from '@/lib/seo'
 import { JsonLd } from '@/components/seo/json-ld'
 import { contactHref } from '@/lib/contact-services'
+import { DetailByKind, HeroByKind } from '@/components/visuals/hero-artifact'
+import { ArtifactPanel } from '@/components/visuals/artifact-panel'
 
 export const revalidate = 86400 // Revalidate daily
 
@@ -290,7 +292,7 @@ export default function AiIntegrationPage() {
       </nav>
 
       <PageHero
-        visual={<HeroImage src="/images/services/ai-integration.jpg" alt="Illustration of an AI module plugging into an existing business dashboard, with documents flowing into it" />}
+        visual={<HeroByKind kind="agent" locale="en" subject="AI features for an existing product" />}
         eyebrow={{ icon: <Plug className="w-3.5 h-3.5" />, label: 'AI features for an existing product' }}
         title="AI integration services"
         accent="for the product you already run"
@@ -323,6 +325,20 @@ export default function AiIntegrationPage() {
           First Cursor Ambassador in Indonesia · MiniMax Dev Community Expert.
         </p>
       </PageHero>
+
+      <section className="w-full bg-white py-12 md:py-16" aria-label="Example">
+        <div className="mx-auto grid max-w-[1200px] items-center gap-8 px-5 sm:px-6 lg:grid-cols-2 lg:px-10">
+          <div>
+            <p className="section-index mb-2">Example</p>
+            <h2 className="font-display text-2xl md:text-3xl font-bold tracking-tight text-[#0B0C0E]">Checked before it reaches your users</h2>
+            <p className="mt-3 max-w-xl text-base leading-relaxed text-[#4B5563]">Golden evals run in CI and a hard spend cap stops each run, so a bad prompt fails a check instead of creating a surprise bill.</p>
+          </div>
+          <ArtifactPanel tone="midnight">
+            <DetailByKind kind="agent" locale="en" subject="AI features for an existing product" />
+          </ArtifactPanel>
+        </div>
+      </section>
+
 
       <section className="mb-16 scope-intro">
         <span className="section-index block mb-2">Overview</span>

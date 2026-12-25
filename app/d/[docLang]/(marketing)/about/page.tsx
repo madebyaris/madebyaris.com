@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import { ArtifactPanel } from '@/components/visuals/artifact-panel'
 import Image from 'next/image'
 import Link from 'next/link'
 import {
@@ -512,8 +513,9 @@ export default function AboutPage() {
 
           {/* Engineering Stack */}
           <div id="stack" className="scroll-mt-24">
+            <div className="grid items-start gap-10 lg:grid-cols-2 mb-10 md:mb-12">
             <Reveal>
-              <div className="max-w-2xl mb-10 md:mb-12">
+              <div className="max-w-2xl">
                 <span className="section-index block mb-2">01 / Engineering Stack</span>
                 <h2
                   id="about-skills"
@@ -526,6 +528,32 @@ export default function AboutPage() {
                 </p>
               </div>
             </Reveal>
+            <Reveal delay={0.05}>
+              <ArtifactPanel tone="cobalt">
+                <div data-visual aria-hidden="true" className="overflow-hidden rounded-xl border border-[#E5E7EB] bg-white shadow-[0_24px_50px_-24px_rgba(11,12,14,0.35)]">
+                  <div className="flex items-center gap-2 border-b border-[#E5E7EB] bg-[#F8FAFC] px-4 py-2.5">
+                    <span className="size-2.5 rounded-full bg-[#FF8800]" /><span className="size-2.5 rounded-full bg-[#FFAC51]" /><span className="size-2.5 rounded-full bg-[#3A57FC]" />
+                    <span className="font-mono text-xs font-semibold text-[#374151]">my-production-stack</span>
+                  </div>
+                  <div className="space-y-3 p-4">
+                    {([
+                      ['Interface', ['Next.js', 'React', 'WordPress']],
+                      ['Backend', ['TypeScript', 'Fastify', 'PHP', 'Rust']],
+                      ['Data', ['PostgreSQL', 'MySQL']],
+                      ['AI', ['LLM APIs', 'MCP tools', 'Evals']],
+                    ] as [string, string[]][]).map(([layer, items]) => (
+                      <div key={layer} className="flex flex-wrap items-center gap-2">
+                        <span className="w-20 shrink-0 font-mono text-xs font-bold uppercase tracking-wide text-[#2944E0]">{layer}</span>
+                        {items.map((item) => (
+                          <span key={item} className="rounded-full border border-[#E5E7EB] bg-[#F8FAFC] px-2.5 py-1 text-xs font-semibold text-[#1F2937]">{item}</span>
+                        ))}
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              </ArtifactPanel>
+            </Reveal>
+            </div>
 
             <StaggerGroup className="grid grid-cols-1 md:grid-cols-2 gap-6">
               {skillGroups.map((group) => (

@@ -25,6 +25,8 @@ import { HeroImage } from '@/components/page/hero-image'
 import { Faq } from '@/components/page/faq'
 import { CtaBand } from '@/components/page/cta-band'
 import { contactHref } from '@/lib/contact-services'
+import { DetailByKind, HeroByKind } from '@/components/visuals/hero-artifact'
+import { ArtifactPanel } from '@/components/visuals/artifact-panel'
 
 export const revalidate = 86400
 
@@ -213,7 +215,7 @@ export default function WordPressServicesPage() {
       <JsonLd data={structuredData} />
 
       <PageHero
-        visual={<HeroImage src="/images/services/wordpress.jpg" alt="Illustration of a WordPress site layout being updated, with a security shield, maintenance tools, and a migration box" />}
+        visual={<HeroByKind kind="cms" locale="en" subject="WordPress developer" />}
         eyebrow={{ icon: <Layout className="w-3.5 h-3.5" />, label: 'WordPress developer' }}
         title="Hire a WordPress developer"
         accent="who ships"
@@ -243,6 +245,20 @@ export default function WordPressServicesPage() {
           13+ years shipping web products, including WordPress work at Hongkiat.com. This site runs on headless WordPress and Next.js.
         </p>
       </PageHero>
+
+      <section className="w-full bg-white py-12 md:py-16" aria-label="Example">
+        <div className="mx-auto grid max-w-[1200px] items-center gap-8 px-5 sm:px-6 lg:grid-cols-2 lg:px-10">
+          <div>
+            <p className="section-index mb-2">Example</p>
+            <h2 className="font-display text-2xl md:text-3xl font-bold tracking-tight text-[#0B0C0E]">Editors keep WordPress, visitors get speed</h2>
+            <p className="mt-3 max-w-xl text-base leading-relaxed text-[#4B5563]">Publish in wp-admin and the live Next.js page revalidates seconds later, with URLs and SEO intact.</p>
+          </div>
+          <ArtifactPanel tone="amber">
+            <DetailByKind kind="cms" locale="en" subject="WordPress developer" />
+          </ArtifactPanel>
+        </div>
+      </section>
+
 
       {/* Answer first */}
       <section className="mb-16 scope-intro">

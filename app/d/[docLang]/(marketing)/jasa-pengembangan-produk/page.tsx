@@ -18,6 +18,8 @@ import { OpenSourceProjects } from '@/components/page/open-source-projects'
 import { buildPageGraph, buildPageMetadata, type FaqItem } from '@/lib/seo'
 import { JsonLd } from '@/components/seo/json-ld'
 import { contactHref } from '@/lib/contact-services'
+import { DetailByKind } from '@/components/visuals/hero-artifact'
+import { ArtifactPanel } from '@/components/visuals/artifact-panel'
 
 export const revalidate = 86400 // Revalidate daily
 
@@ -213,6 +215,20 @@ export default function JasaPengembanganProdukPage() {
           Jasa pembuatan aplikasi SaaS, mobile, software Rust, commerce, dan fitur AI yang siap dipakai di produksi. Saya Aris Setiawan, AI software engineer di Indonesia dengan pengalaman 13+ tahun. Saya memimpin arsitektur setiap proyek, didukung AI agent dan partner tepercaya agar rilis lebih cepat dengan kualitas kode yang tetap terjaga.
         </p>
       </PageHero>
+
+      <section className="w-full bg-white py-12 md:py-16" aria-label="Contoh">
+        <div className="mx-auto grid max-w-[1200px] items-center gap-8 px-5 sm:px-6 lg:grid-cols-2 lg:px-10">
+          <div>
+            <p className="section-index mb-2">Contoh</p>
+            <h2 className="font-display text-2xl md:text-3xl font-bold tracking-tight text-[#0B0C0E]">Produk Anda, di cloud Anda</h2>
+            <p className="mt-3 max-w-xl text-base leading-relaxed text-[#4B5563]">Tenant, paket, dan billing terhubung ke aplikasi sejak hari pertama, dan setiap event tercatat untuk dukungan.</p>
+          </div>
+          <ArtifactPanel tone="cobalt">
+            <DetailByKind kind="saas" locale="id" subject="Jasa pembuatan aplikasi · SaaS · AI · Rust" />
+          </ArtifactPanel>
+        </div>
+      </section>
+
 
       {/* Band 1: White: Produk yang kami bangun */}
       <section className="w-full bg-white py-16 md:py-24" aria-labelledby="yang-kami-bangun">

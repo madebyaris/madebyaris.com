@@ -20,6 +20,7 @@ import { JsonLd } from '@/components/seo/json-ld'
 import { CtaBand } from '@/components/page/cta-band'
 import { Faq } from '@/components/page/faq'
 import { PageHero } from '@/components/page/hero'
+import { ServicePosters } from '@/components/visuals/service-posters'
 import { Reveal } from '@/components/motion/architectural-motion'
 
 export const revalidate = 86400
@@ -269,6 +270,10 @@ export default function ServicesPage() {
                 <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
               </Link>
             </div>
+          </Reveal>
+
+          <Reveal className="mb-10 md:mb-12">
+            <ServicePosters ids={['agent', 'product', 'nextjs', 'wordpress', 'seo', 'cursor']} />
           </Reveal>
 
           <ul className="divide-y divide-slate-300 border-y border-slate-300">

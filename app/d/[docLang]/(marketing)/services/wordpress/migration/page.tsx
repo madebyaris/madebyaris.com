@@ -19,6 +19,8 @@ import { CtaBand } from '@/components/page/cta-band'
 import { buildPageGraph, buildPageMetadata, type FaqItem } from '@/lib/seo'
 import { JsonLd } from '@/components/seo/json-ld'
 import { contactHref } from '@/lib/contact-services'
+import { DetailByKind, HeroByKind } from '@/components/visuals/hero-artifact'
+import { ArtifactPanel } from '@/components/visuals/artifact-panel'
 
 export const revalidate = 86400 // Revalidate daily
 
@@ -216,7 +218,7 @@ export default function WordPressMigrationPage() {
       </nav>
 
       <PageHero
-        visual={<HeroImage src="/images/services/wordpress.jpg" alt="Illustration of a WordPress hosting and domain migration with zero downtime and verified 301 redirects" />}
+        visual={<HeroByKind kind="checklist" locale="en" subject="Moving a WordPress site" />}
         eyebrow={{ icon: <Truck className="w-3.5 h-3.5" />, label: 'Moving a WordPress site' }}
         title="WordPress migration service"
         accent="planned around your SEO"
@@ -247,6 +249,20 @@ export default function WordPressMigrationPage() {
           13+ years building WordPress sites, themes, and plugins. I also do technical SEO and built RankMySEO, a rank tracker with daily Google ranking history.
         </p>
       </PageHero>
+
+      <section className="w-full bg-white py-12 md:py-16" aria-label="Example">
+        <div className="mx-auto grid max-w-[1200px] items-center gap-8 px-5 sm:px-6 lg:grid-cols-2 lg:px-10">
+          <div>
+            <p className="section-index mb-2">Example</p>
+            <h2 className="font-display text-2xl md:text-3xl font-bold tracking-tight text-[#0B0C0E]">Nothing breaks on launch day</h2>
+            <p className="mt-3 max-w-xl text-base leading-relaxed text-[#4B5563]">Backups, a staging copy, redirects mapped, and checks passed before the new site goes live.</p>
+          </div>
+          <ArtifactPanel tone="cobalt">
+            <DetailByKind kind="checklist" locale="en" subject="Moving a WordPress site" />
+          </ArtifactPanel>
+        </div>
+      </section>
+
 
       <section className="mb-16 scope-intro">
         <h2 className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-4">

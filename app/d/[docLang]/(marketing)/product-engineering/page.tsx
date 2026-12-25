@@ -18,6 +18,8 @@ import { OpenSourceProjects } from '@/components/page/open-source-projects'
 import { buildPageGraph, buildPageMetadata, type FaqItem } from '@/lib/seo'
 import { JsonLd } from '@/components/seo/json-ld'
 import { contactHref } from '@/lib/contact-services'
+import { DetailByKind } from '@/components/visuals/hero-artifact'
+import { ArtifactPanel } from '@/components/visuals/artifact-panel'
 
 export const revalidate = 86400 // Revalidate daily
 
@@ -211,6 +213,20 @@ export default function ProductEngineeringPage() {
           AI agents do much of the build and trusted partners join when a project needs more hands, which is how we ship fast.
         </p>
       </PageHero>
+
+      <section className="w-full bg-white py-12 md:py-16" aria-label="Example">
+        <div className="mx-auto grid max-w-[1200px] items-center gap-8 px-5 sm:px-6 lg:grid-cols-2 lg:px-10">
+          <div>
+            <p className="section-index mb-2">Example</p>
+            <h2 className="font-display text-2xl md:text-3xl font-bold tracking-tight text-[#0B0C0E]">Your product, in your cloud</h2>
+            <p className="mt-3 max-w-xl text-base leading-relaxed text-[#4B5563]">Tenants, plans, and billing wired into the app from day one, with every event logged for support.</p>
+          </div>
+          <ArtifactPanel tone="cobalt">
+            <DetailByKind kind="saas" locale="en" subject="Product engineering · Build · Remote" />
+          </ArtifactPanel>
+        </div>
+      </section>
+
 
       {/* Band 1: White: What we build */}
       <section className="w-full bg-white py-16 md:py-24" aria-labelledby="what-we-build">

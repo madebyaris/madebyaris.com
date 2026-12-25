@@ -18,6 +18,8 @@ import { CtaBand } from '@/components/page/cta-band'
 import { buildPageGraph, buildPageMetadata, type FaqItem } from '@/lib/seo'
 import { JsonLd } from '@/components/seo/json-ld'
 import { contactHref } from '@/lib/contact-services'
+import { DetailByKind, HeroByKind } from '@/components/visuals/hero-artifact'
+import { ArtifactPanel } from '@/components/visuals/artifact-panel'
 
 export const revalidate = 86400 // Revalidate daily
 
@@ -261,7 +263,7 @@ export default function JasaSeoPage() {
       </nav>
 
       <PageHero
-        visual={<HeroImage src="/images/services/seo.jpg" alt="Ilustrasi halaman hasil pencarian dengan hasil teratas ditandai, kaca pembesar, dan grafik peringkat yang naik" />}
+        visual={<HeroByKind kind="search" locale="id" subject="Jasa SEO teknis dan riset keyword" />}
         eyebrow={{ icon: <LineChart className="w-3.5 h-3.5" />, label: 'Jasa SEO teknis dan riset keyword' }}
         title="Jasa SEO"
         accent="yang dikerjakan langsung oleh developer"
@@ -292,6 +294,20 @@ export default function JasaSeoPage() {
           AI software engineer senior 13+ tahun di Sidoarjo dekat Surabaya, dan pembuat RankMySEO, rank tracker yang menyimpan riwayat peringkat Google setiap hari.
         </p>
       </PageHero>
+
+      <section className="w-full bg-white py-12 md:py-16" aria-label="Contoh">
+        <div className="mx-auto grid max-w-[1200px] items-center gap-8 px-5 sm:px-6 lg:grid-cols-2 lg:px-10">
+          <div>
+            <p className="section-index mb-2">Contoh</p>
+            <h2 className="font-display text-2xl md:text-3xl font-bold tracking-tight text-[#0B0C0E]">Markup yang bisa dibaca mesin pencari</h2>
+            <p className="mt-3 max-w-xl text-base leading-relaxed text-[#4B5563]">Judul, deskripsi, dan schema yang cocok dengan halaman itu sendiri, diperiksa dari hasil tampilannya.</p>
+          </div>
+          <ArtifactPanel tone="amber">
+            <DetailByKind kind="search" locale="id" subject="Jasa SEO teknis dan riset keyword" />
+          </ArtifactPanel>
+        </div>
+      </section>
+
 
       <section className="mb-16 scope-intro">
         <span className="section-index block mb-2">Ringkasan</span>

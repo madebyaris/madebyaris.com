@@ -24,6 +24,8 @@ import { CtaBand } from '@/components/page/cta-band'
 import { buildPageGraph, buildPageMetadata, type FaqItem } from '@/lib/seo'
 import { JsonLd } from '@/components/seo/json-ld'
 import { contactHref } from '@/lib/contact-services'
+import { DetailByKind, HeroByKind } from '@/components/visuals/hero-artifact'
+import { ArtifactPanel } from '@/components/visuals/artifact-panel'
 
 export const revalidate = 86400 // Revalidate daily
 
@@ -241,7 +243,7 @@ export default function JasaPembuatanAplikasiWebPage() {
       </nav>
 
       <PageHero
-        visual={<HeroImage src="/images/services/saas.jpg" alt="Ilustrasi dashboard aplikasi web di atas server kecil, dengan indikator pemakaian CPU yang rendah" />}
+        visual={<HeroByKind kind="saas" locale="id" subject="Jasa pembuatan aplikasi berbasis web" />}
         eyebrow={{ icon: <Globe className="w-3.5 h-3.5" />, label: 'Jasa pembuatan aplikasi berbasis web' }}
         title="Jasa pembuatan aplikasi web"
         accent="yang hemat biaya server"
@@ -271,6 +273,20 @@ export default function JasaPembuatanAplikasiWebPage() {
           AI software engineer senior 13+ tahun · First Cursor Ambassador in Indonesia · Pembuat RankMySEO.
         </p>
       </PageHero>
+
+      <section className="w-full bg-white py-12 md:py-16" aria-label="Contoh">
+        <div className="mx-auto grid max-w-[1200px] items-center gap-8 px-5 sm:px-6 lg:grid-cols-2 lg:px-10">
+          <div>
+            <p className="section-index mb-2">Contoh</p>
+            <h2 className="font-display text-2xl md:text-3xl font-bold tracking-tight text-[#0B0C0E]">Produk Anda, di cloud Anda</h2>
+            <p className="mt-3 max-w-xl text-base leading-relaxed text-[#4B5563]">Tenant, paket, dan billing terhubung ke aplikasi sejak hari pertama, dan setiap event tercatat untuk dukungan.</p>
+          </div>
+          <ArtifactPanel tone="cobalt">
+            <DetailByKind kind="saas" locale="id" subject="Jasa pembuatan aplikasi berbasis web" />
+          </ArtifactPanel>
+        </div>
+      </section>
+
 
       <section className="mb-16 scope-intro">
         <span className="section-index block mb-2">Ringkasan</span>
