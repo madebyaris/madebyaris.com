@@ -303,7 +303,7 @@ export default function AiSearchGeoAeoPage() {
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
             <div className="max-w-2xl">
-              <span className="inline-flex items-center gap-2 font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-[#FFB866] mb-2">
+              <span className="inline-flex items-center gap-2 text-xs font-semibold text-[#FFB866] mb-2">
                 Live Diagnostic Preview · RankMySEO + Agent Skills
               </span>
               <h2 className="font-display text-2xl sm:text-3xl font-bold text-white tracking-tight">
@@ -322,7 +322,7 @@ export default function AiSearchGeoAeoPage() {
       <section className="w-full bg-white py-16 md:py-24" aria-labelledby="geo-aeo-seo">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <div className="max-w-2xl mb-10 md:mb-12">
-            <span className="section-index block mb-2">01 / Three layers</span>
+            <span className="section-index block mb-2">Three layers</span>
             <h2 id="geo-aeo-seo" className="font-display text-3xl sm:text-4xl font-bold text-[#0B0C0E] tracking-tight mb-3">
               GEO, AEO, and SEO <span className="gradient-text">in one engineering practice</span>
             </h2>
@@ -371,7 +371,7 @@ export default function AiSearchGeoAeoPage() {
       >
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <div className="max-w-2xl mb-10 md:mb-12">
-            <span className="inline-flex items-center gap-2 rounded-md bg-white/10 border border-white/15 px-3 py-1 font-mono text-[11px] font-semibold uppercase tracking-[0.12em] text-[#FFB866] mb-4">
+            <span className="inline-flex items-center gap-2 rounded-md bg-white/10 border border-white/15 px-3 py-1 text-xs font-semibold text-[#FFB866] mb-4">
               Free benchmark for qualifying teams
             </span>
             <h2
@@ -392,7 +392,7 @@ export default function AiSearchGeoAeoPage() {
                 key={item.title}
                 className="rounded-2xl border border-white/12 bg-white/[0.04] hover:border-[#3A57FC]/70 p-6 md:p-7 transition-all"
               >
-                <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-[#FFB866] block mb-2.5">
+                <span className="text-xs font-semibold text-[#FFB866] block mb-2.5">
                   {String(idx + 1).padStart(2, '0')}
                 </span>
                 <h3 className="font-display text-lg font-bold text-white tracking-tight mb-2">
@@ -421,7 +421,7 @@ export default function AiSearchGeoAeoPage() {
       >
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <div className="max-w-2xl mb-10 md:mb-12">
-            <span className="section-index block mb-2">02 / Comparison</span>
+            <span className="section-index block mb-2">Comparison</span>
             <h2
               id="comparison-heading"
               className="font-display text-3xl sm:text-4xl font-bold text-[#0B0C0E] tracking-tight mb-3"
@@ -437,7 +437,7 @@ export default function AiSearchGeoAeoPage() {
           <div className="overflow-x-auto rounded-2xl border border-[#E5E7EB] bg-white shadow-xs">
             <table className="w-full text-left border-collapse text-sm">
               <thead>
-                <tr className="border-b border-[#E5E7EB] font-mono text-xs uppercase tracking-[0.08em] text-[#6B7280] bg-[#F8FAFC]">
+                <tr className="border-b border-[#E5E7EB] text-xs text-[#6B7280] bg-[#F8FAFC]">
                   <th className="p-4 md:p-5 font-semibold">Area</th>
                   <th className="p-4 md:p-5 font-bold text-[#2944E0] bg-[#EEF2FF]">
                     MadeByAris (AI Engineer + RankMySEO)
@@ -468,7 +468,7 @@ export default function AiSearchGeoAeoPage() {
       >
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <div className="max-w-2xl mb-10 md:mb-12">
-            <span className="section-index block mb-2">03 / Deliverables</span>
+            <span className="section-index block mb-2">Deliverables</span>
             <h2
               id="deliverables-heading"
               className="font-display text-3xl sm:text-4xl font-bold text-[#0B0C0E] tracking-tight mb-3"
@@ -500,7 +500,7 @@ export default function AiSearchGeoAeoPage() {
       <section className="w-full bg-white py-16 md:py-24" aria-labelledby="geo-proof">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <div className="max-w-2xl mb-10 md:mb-12">
-            <span className="section-index block mb-2">04 / Public proof</span>
+            <span className="section-index block mb-2">Public proof</span>
             <h2 id="geo-proof" className="font-display text-3xl sm:text-4xl font-bold text-[#0B0C0E] tracking-tight mb-3">
               Proof you can inspect before we talk
             </h2>
@@ -508,7 +508,6 @@ export default function AiSearchGeoAeoPage() {
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             <div className="scope-entry">
-              <span className="font-mono text-xs font-bold text-[#3A57FC] block mb-2.5">01</span>
               <h3 className="font-display text-lg font-bold text-[#0B0C0E] tracking-tight mb-2">
                 RankMySEO: the platform I built
               </h3>
@@ -531,7 +530,6 @@ export default function AiSearchGeoAeoPage() {
             </div>
 
             <div className="scope-entry">
-              <span className="font-mono text-xs font-bold text-[#3A57FC] block mb-2.5">02</span>
               <h3 className="font-display text-lg font-bold text-[#0B0C0E] tracking-tight mb-2">
                 Client search lift (anonymized under NDA)
               </h3>
@@ -543,7 +541,6 @@ export default function AiSearchGeoAeoPage() {
             </div>
 
             <div className="scope-entry">
-              <span className="font-mono text-xs font-bold text-[#3A57FC] block mb-2.5">03</span>
               <h3 className="font-display text-lg font-bold text-[#0B0C0E] tracking-tight mb-2">
                 View source on this site
               </h3>
@@ -575,7 +572,7 @@ export default function AiSearchGeoAeoPage() {
       <section className="w-full bg-[#F8FAFC] border-y border-[#E5E7EB] py-16 md:py-24" aria-labelledby="fit-heading">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <div className="max-w-2xl mb-10 md:mb-12">
-            <span className="section-index block mb-2">05 / Qualification</span>
+            <span className="section-index block mb-2">Qualification</span>
             <h2 id="fit-heading" className="font-display text-3xl sm:text-4xl font-bold text-[#0B0C0E] tracking-tight mb-3">
               Good fit and <span className="gradient-text">poor fit</span>
             </h2>

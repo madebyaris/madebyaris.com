@@ -195,6 +195,8 @@ export default function DatabaseSolutionsPage() {
         </p>
       </PageHero>
 
+      
+
       {/* Fit */}
       <section className="mb-16">
         <div className="text-center mb-10">

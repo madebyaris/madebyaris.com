@@ -23,6 +23,7 @@ import { CtaBand } from '@/components/page/cta-band'
 import { buildPageGraph, buildPageMetadata, type FaqItem } from '@/lib/seo'
 import { JsonLd } from '@/components/seo/json-ld'
 import { contactHref } from '@/lib/contact-services'
+import { HeroByKind } from '@/components/visuals/hero-artifact'
 
 export const revalidate = 86400 // Revalidate daily
 
@@ -278,7 +279,7 @@ export default function AiMvpPage() {
       <JsonLd data={structuredData} />
 
       <nav className="mb-8" aria-label="Breadcrumb">
-        <ol className="flex flex-wrap items-center gap-2 font-mono text-xs uppercase tracking-[0.08em] text-[#525660]">
+        <ol className="flex flex-wrap items-center gap-2 text-xs text-[#525660]">
           <li>
             <Link href="/services" className="hover:text-[#3A57FC] transition-colors">
               Services
@@ -296,7 +297,7 @@ export default function AiMvpPage() {
       </nav>
 
       <PageHero
-        visual={<HeroImage src="/images/services/ai-mvp.jpg" alt="Illustration of an idea turning into a stack of app screens: sign-in, an AI chat, and a dashboard" />}
+        visual={<HeroByKind kind="saas" locale="en" subject="AI product, idea to launch" />}
         eyebrow={{ icon: <Rocket className="w-3.5 h-3.5" />, label: 'AI product, idea to launch' }}
         title="AI MVP development"
         accent="from your idea to a launch-ready product"
@@ -327,6 +328,8 @@ export default function AiMvpPage() {
           Senior AI software engineer · 13+ years shipping software · UTC+7 with European morning overlap · Creator of RankMySEO.
         </p>
       </PageHero>
+
+      
 
       <section className="mb-16 scope-intro">
         <span className="section-index block mb-2">Overview</span>
@@ -458,7 +461,7 @@ export default function AiMvpPage() {
 
       <section className="mb-16" aria-labelledby="proof">
         <div className="rounded-2xl bg-[#0B0C0E] text-white border border-white/10 p-6 md:p-10 shadow-[0_24px_60px_-24px_rgba(11,12,14,0.45)]">
-          <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-[#FFB866] block mb-2">
+          <span className="text-xs font-semibold text-[#FFB866] block mb-2">
             Verified track record
           </span>
           <h2 id="proof" className="font-display text-2xl md:text-3xl font-bold text-white tracking-tight mb-6">

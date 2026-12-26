@@ -88,6 +88,7 @@ h2,
 h3,
 .font-display {
   font-family: var(--font-display);
+  text-wrap: balance;
 }
 
 *:focus {
@@ -260,11 +261,10 @@ main :is(h2, h3)[id] {
 
 .btn-primary {
   background: var(--signal) !important;
-  color: #ffffff !important;
+  color: #0b0c0e !important;
   border: 1px solid var(--signal) !important;
-  box-shadow: 0 2px 6px rgba(255, 136, 0, 0.24) !important;
   font-weight: 600;
-  transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+  transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
 }
 
 .btn-primary span,
@@ -302,11 +302,10 @@ main :is(h2, h3)[id] {
 }
 
 .btn-primary:hover {
-  background: var(--signal-hover) !important;
-  border-color: var(--signal-hover) !important;
-  color: #ffffff !important;
+  background: #ffac51 !important;
+  border-color: #ffac51 !important;
+  color: #0b0c0e !important;
   transform: translateY(-1px);
-  box-shadow: 0 10px 24px -8px rgba(255, 136, 0, 0.45) !important;
 }
 
 .btn-cobalt {
@@ -431,7 +430,22 @@ main :is(h2, h3)[id] {
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
   }
+
+  [data-motion-reveal] {
+    opacity: 1 !important;
+    transform: none !important;
+  }
 }
+
+.poster-card .poster-move,
+.poster-card .poster-move-down {
+  transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+  transform-box: fill-box;
+}
+.poster-card:hover .poster-move,
+.poster-card:focus-visible .poster-move { transform: translateX(12px); }
+.poster-card:hover .poster-move-down,
+.poster-card:focus-visible .poster-move-down { transform: translateY(8px); }
 
 .smooth-transition {
   transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);

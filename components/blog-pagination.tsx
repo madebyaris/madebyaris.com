@@ -50,7 +50,7 @@ export function BlogPagination({ currentPage, totalPages }: BlogPaginationProps)
       aria-label="Blog pagination"
       className="mt-12 flex flex-col items-center gap-4 border-t border-[#E5E7EB] pt-8 sm:flex-row sm:justify-between"
     >
-      <p className="font-mono text-xs font-medium uppercase tracking-[0.12em] text-[#525660]">
+      <p className="text-xs font-medium text-[#525660]">
         Page {currentPage} of {totalPages}
       </p>
 

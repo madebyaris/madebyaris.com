@@ -136,7 +136,7 @@ export default function JasaOptimasiReactPage() {
       ]}
       ctaTitle="Diskusikan aplikasi React kamu"
       ctaBody="Kirim link atau gambaran repo dan ceritakan bagian yang terasa lambat. Saya balas dalam 24 jam dengan beberapa pertanyaan lanjutan dan langkah pertama yang akan saya cek."
-      ctaLabel="Konsultasi optimasi React"
+      ctaLabel="Kirim aplikasi React kamu"
     />
   )
 }

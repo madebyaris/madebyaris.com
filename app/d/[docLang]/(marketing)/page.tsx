@@ -8,7 +8,6 @@ import {
   Check,
 } from 'lucide-react'
 import type { Metadata } from 'next'
-import heroProofEmblem from '@/public/images/hero-proof-emblem.png'
 import { buildPageGraph, buildPageMetadata, type FaqItem } from '@/lib/seo'
 import { JsonLd } from '@/components/seo/json-ld'
 import { HomeContent } from '@/components/home-content'
@@ -24,6 +23,8 @@ import {
 import { TimezoneOverlap } from '@/components/interactive/timezone-overlap'
 import { AgencyHeroVisual, HeroStagger } from '@/components/interactive/agency-hero-visual'
 import { AgencyCapabilityShowcase } from '@/components/interactive/agency-capability-showcase'
+import portraitHalftone from '@/public/halftone/portrait.webp'
+import { ServicePosters } from '@/components/visuals/service-posters'
 
 export const revalidate = 86400 // 24 hours
 
@@ -61,7 +62,7 @@ const faqs: (FaqItem & { link?: { href: string; label: string } })[] = [
   {
     question: 'Can your agency work smoothly with European, UK, Singapore, and Indonesian teams?',
     answer:
-      'Yes. We operate from Indonesia (WIB / UTC+7), giving full-day overlap with Singapore and Indonesia plus direct morning overlap (08:00 to 12:00 CET / 07:00 to 11:00 UK) with European engineering teams. We join your Slack, Linear, and GitHub workflows directly in English or Bahasa Indonesia.',
+      'Yes. We operate from Indonesia (WIB / UTC+7), giving full-day overlap with Singapore and Indonesia. The shared window with Europe is 14:00 to 17:00 WIB, which is 08:00 to 11:00 CET in winter and 09:00 to 12:00 CEST in summer. We join your Slack, Linear, and GitHub workflows directly in English or Bahasa Indonesia.',
   },
 ]
 
@@ -137,7 +138,7 @@ const proofMetrics = [
 const caseOutcomes = [
   {
     code: 'CASE 01',
-    tag: 'SEO & GEO ENGINEERING',
+    tag: 'SEO and GEO engineering',
     metric: '700K → 1.8M',
     metricNote: 'Google impressions / 28 days',
     title: 'Technical SEO & AI Search Overhaul',
@@ -148,7 +149,7 @@ const caseOutcomes = [
   },
   {
     code: 'CASE 02',
-    tag: 'HIGH-VOLUME AI HARNESS',
+    tag: 'High-volume AI harness',
     metric: '1,000+ / run',
     metricNote: 'Parallel LLM records processed',
     title: 'Production Batch AI Pipeline (NDA)',
@@ -159,7 +160,7 @@ const caseOutcomes = [
   },
   {
     code: 'CASE 03',
-    tag: 'PROPRIETARY AI & RUST SUITE',
+    tag: 'My own AI and Rust tools',
     metric: '515+ Stars',
     metricNote: 'Public GitHub repositories',
     title: 'Open-Source AI Agents & RankMySEO',
@@ -254,45 +255,25 @@ export default function HomePage() {
           ================================================================ */}
       <section className="w-full bg-[#3A57FC] text-white pt-12 sm:pt-16 pb-16 md:pb-24 overflow-x-clip">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
-          {/* Editorial Hero Copy Block */}
-          <div className="max-w-4xl">
+          {/* Editorial Hero Copy Block + AgentRun visual */}
+          <div className="grid items-start gap-10 lg:grid-cols-[1.6fr_1fr] lg:gap-12">
+          <div className="min-w-0">
             <HeroStagger delay={0}>
-              <div className="inline-flex flex-wrap items-center gap-2 rounded-full bg-white/12 border border-white/20 px-3.5 py-1 mb-6">
-                <span className="h-2 w-2 rounded-full bg-[#FF8800] animate-pulse" />
-                <h1
-                  style={{ fontFamily: 'var(--font-mono)' }}
-                  className="font-mono text-[11px] font-medium uppercase tracking-[0.14em] text-white/95"
-                >
+              <div className="mb-6 flex flex-wrap items-baseline gap-x-2">
+                <h1 className="text-sm font-semibold text-white">
                   AI Developer Agency Indonesia
                 </h1>
-                <span className="font-mono text-[11px] font-medium uppercase tracking-[0.14em] text-white/75">
-                  · EU · UK · SG
-                </span>
+                <span className="text-sm font-medium text-white/75">· EU · UK · SG</span>
               </div>
             </HeroStagger>
 
             <HeroStagger delay={0.05}>
-              <p className="font-display text-[2.5rem] sm:text-5xl lg:text-[4.25rem] font-bold leading-[1.03] tracking-[-0.03em] text-white mb-6">
-                AI Development Agency
+              <p className="font-display text-[clamp(1.5rem,7.7vw,3rem)] lg:text-[2.875rem] xl:text-[3.5rem] font-bold leading-[1.08] tracking-[-0.03em] text-white mb-6">
+                AI Development Agency{' '}
                 <br />
-                for production software,
+                for production software,{' '}
                 <br />
-                agents, and AI search{' '}
-                <svg
-                  aria-hidden="true"
-                  viewBox="0 0 44 40"
-                  fill="none"
-                  className="inline-block w-8 h-8 sm:w-11 sm:h-11 align-baseline -mt-2 ml-0.5"
-                >
-                  <path
-                    d="M27.5 3L30.4 13.6L41 16.5L30.4 19.4L27.5 30L24.6 19.4L14 16.5L24.6 13.6L27.5 3Z"
-                    fill="#67E8F9"
-                  />
-                  <path
-                    d="M11 21L12.7 27.3L19 29L12.7 30.7L11 37L9.3 30.7L3 29L9.3 27.3L11 21Z"
-                    fill="#A5F3FC"
-                  />
-                </svg>
+                agents, and AI search
               </p>
             </HeroStagger>
 
@@ -303,45 +284,60 @@ export default function HomePage() {
               </p>
             </HeroStagger>
 
-            {/* Signature Ahrefs Action Row: Orange Primary + Ghost White Secondary + Custom 3D Emblem Proof */}
+            {/* Action row: orange primary, ghost secondary, owner proof */}
             <HeroStagger delay={0.15}>
               <div className="flex flex-wrap items-center gap-3.5 mb-10 md:mb-12">
                 <Link
                   href={contactHref('ai-implementation')}
-                  className="inline-flex items-center justify-center gap-2 rounded-md bg-[#FF8800] hover:bg-[#E67600] text-white font-bold text-sm sm:text-[15px] px-5 sm:px-6 py-3.5 shadow-[0_12px_28px_-10px_rgba(0,0,0,0.35)] transition-all hover:-translate-y-0.5 group"
+                  className="inline-flex items-center justify-center gap-2 rounded-md bg-[#FF8800] hover:bg-[#FFAC51] text-[#0B0C0E] font-bold text-sm sm:text-[15px] px-5 sm:px-6 py-3.5 transition-all hover:-translate-y-0.5 group"
                 >
-                  <span>Book a project scoping call</span>
+                  <span>Request a scoping call</span>
                   <ArrowUpRight className="w-4 h-4 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
                 </Link>
                 <Link
                   href="/services/ai-search-geo-aeo"
                   className="inline-flex items-center justify-center gap-2 rounded-md border border-white/50 hover:border-white bg-white/8 hover:bg-white/15 text-white font-bold text-sm sm:text-[15px] px-5 sm:px-6 py-3.5 transition-all"
                 >
-                  <span>Get a free AI &amp; GEO audit</span>
+                  <span>See the free AI visibility snapshot</span>
                 </Link>
 
-                {/* Custom Glossy 3D Amber Emblem + Crisp Owner Proof */}
-                <div className="flex items-center gap-2.5 pl-1">
-                  <Image
-                    src={heroProofEmblem}
-                    alt=""
-                    aria-hidden="true"
-                    width={38}
-                    height={38}
-                    priority
-                    className="h-9 w-9 object-contain shrink-0 drop-shadow-[0_6px_14px_rgba(11,12,14,0.28)]"
-                  />
-                  <div className="text-xs leading-tight text-white/90">
-                    <p className="font-semibold text-white">Direct owner reply in 24h</p>
-                    <p className="text-white/80">515+ GitHub stars · 100% client IP</p>
-                  </div>
+                <div className="text-sm leading-snug text-white/85">
+                  <p className="font-semibold text-white">I reply within 24 hours</p>
+                  <p className="text-white/75">515+ GitHub stars · You own the code</p>
                 </div>
               </div>
             </HeroStagger>
+            <div className="mt-10 flex justify-end lg:hidden">
+              <Image
+                src={portraitHalftone}
+                alt="Aris Setiawan"
+                width={750}
+                height={1100}
+                sizes="60vw"
+                className="h-auto w-[60%]"
+              />
+            </div>
           </div>
 
-          {/* Centered Floating Signature Gradient-Bezel Interactive Agency Control Center */}
-          <AgencyHeroVisual />
+          <aside className="relative hidden min-w-0 lg:block" aria-label="Aris Setiawan">
+            <div className="translate-y-16" data-visual>
+              <Image
+                src={portraitHalftone}
+                alt="Aris Setiawan"
+                width={750}
+                height={1100}
+                priority
+                sizes="(min-width: 1024px) 412px, 60vw"
+                className="h-auto w-full"
+              />
+            </div>
+          </aside>
+          </div>
+
+          {/* Interactive Agency Control Center */}
+          <div className="mt-6 lg:mt-20">
+            <AgencyHeroVisual />
+          </div>
 
           {/* Bottom Monochrome Trust & Stack Strip Inside Cobalt Hero */}
           <div className="mt-10 md:mt-12 text-center">
@@ -371,7 +367,7 @@ export default function HomePage() {
             <Reveal>
               <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 lg:mb-12 pb-6 lg:pb-8 border-b border-[#E5E7EB]">
                 <div className="max-w-2xl">
-                  <span className="section-index hidden lg:block mb-2">01 / Agency Capabilities</span>
+                  <span className="section-index hidden lg:block mb-2">Agency Capabilities</span>
                   <h2
                     id="home-capabilities"
                     className="font-display text-3xl sm:text-4xl md:text-[2.75rem] font-bold leading-[1.08] tracking-tight text-[#0B0C0E]"
@@ -413,9 +409,7 @@ export default function HomePage() {
           <Reveal>
             <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10 md:mb-12">
               <div className="max-w-2xl">
-                <span className="font-mono text-xs uppercase tracking-[0.14em] text-[#FFB866] block mb-2.5">
-                  02 / Proven Delivery
-                </span>
+                
                 <h2
                   id="home-outcomes"
                   className="font-display text-3xl sm:text-4xl md:text-5xl font-bold leading-[1.08] tracking-tight text-white mb-4"
@@ -430,7 +424,7 @@ export default function HomePage() {
                 href="/projects"
                 className="group inline-flex items-center gap-2 text-sm font-bold text-[#FFB866] hover:text-white transition-colors shrink-0"
               >
-                <span>View portfolio &amp; GitHub</span>
+                <span>See client sites and code</span>
                 <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
               </Link>
             </div>
@@ -446,8 +440,8 @@ export default function HomePage() {
                 >
                   <div>
                     <div className="flex items-center justify-between gap-2 mb-5">
-                      <span className="font-mono text-xs uppercase tracking-[0.14em] text-[#FFB866]">
-                        {item.code} · {item.tag}
+                      <span className="text-xs text-[#FFB866]">
+                        {item.tag}
                       </span>
                       <ArrowUpRight className="h-4 w-4 text-zinc-400 group-hover:text-[#FF8800] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all" />
                     </div>
@@ -488,7 +482,7 @@ export default function HomePage() {
           <div className="grid grid-cols-2 lg:grid-cols-4 rounded-2xl border border-white/12 bg-white/[0.04] divide-y lg:divide-y-0 divide-x divide-white/10 overflow-hidden mb-8">
             {proofMetrics.map((item) => (
               <div key={item.label} className="p-5 md:p-6">
-                <p className="font-display text-2xl md:text-3xl font-bold tracking-tight text-white mb-1 tabular-nums">
+                <p className="font-display text-2xl md:text-3xl lg:text-2xl xl:text-3xl font-bold tracking-tight text-white mb-1 tabular-nums whitespace-nowrap">
                   {item.value}
                 </p>
                 <p className="text-xs font-semibold text-[#93A8FF] mb-1">{item.label}</p>
@@ -504,6 +498,15 @@ export default function HomePage() {
         </div>
       </section>
 
+      <section className="w-full bg-[#F8FAFC] border-b border-[#E5E7EB] py-14 md:py-20" aria-labelledby="home-service-posters">
+        <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
+          <h2 id="home-service-posters" className="sr-only">Services</h2>
+          <Reveal>
+            <ServicePosters ids={['nextjs', 'wordpress', 'seo']} />
+          </Reveal>
+        </div>
+      </section>
+
       {/* ================================================================
           BAND 4: CRISP WHITE ENGAGEMENT MODELS & ENGINEERING STANDARD
           ================================================================ */}
@@ -514,7 +517,7 @@ export default function HomePage() {
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <Reveal>
             <div className="max-w-2xl mb-10 md:mb-12">
-              <span className="section-index block mb-2">03 / How We Engage</span>
+              <span className="section-index block mb-2">How We Engage</span>
               <h2
                 id="home-engagement"
                 className="font-display text-3xl sm:text-4xl md:text-5xl font-bold text-[#0B0C0E] tracking-tight mb-3"
@@ -593,9 +596,7 @@ export default function HomePage() {
                 className="pointer-events-none absolute -top-24 -right-24 h-72 w-72 rounded-full bg-[radial-gradient(circle,rgba(58,87,252,0.38)_0%,transparent_70%)] blur-2xl"
               />
               <div className="relative z-10 max-w-2xl">
-                <span className="font-mono text-xs uppercase tracking-[0.14em] text-[#FFB866] block mb-2.5">
-                  04 / Team Enablement
-                </span>
+                <span className="text-sm font-semibold text-[#FFB866] block mb-2.5">Team Enablement</span>
                 <h2 className="font-display text-2xl sm:text-3xl font-bold text-white tracking-tight mb-3">
                   Level up: Cursor mentoring{' '}
                   <span className="text-[#93A8FF]">for your engineering team</span>
@@ -654,8 +655,8 @@ export default function HomePage() {
             className="mb-0"
             title="Ready to take your AI system or product to production?"
             body="Send a URL, a stalled AI pilot, or two sentences about your stack. Aris reads every inquiry directly, replies within 24 hours, and sends a written architecture plan before any code."
-            primary={{ href: contactHref('ai-implementation'), label: 'Book a scoping call' }}
-            secondary={{ href: '/services/ai-search-geo-aeo', label: 'Or request a free AI & GEO audit' }}
+            primary={{ href: contactHref('ai-implementation'), label: 'Request a scoping call' }}
+            secondary={{ href: '/services/ai-search-geo-aeo', label: 'See the free AI visibility snapshot' }}
           />
         </div>
       </section>
@@ -667,7 +668,7 @@ export default function HomePage() {
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10 md:mb-12">
             <div className="max-w-2xl">
-              <span className="section-index block mb-2">06 / Engineering Journal</span>
+              <span className="section-index block mb-2">Engineering Journal</span>
               <h2 className="font-display md:text-4xl text-3xl font-bold text-[#0B0C0E] tracking-tight mb-3">
                 Latest <span className="gradient-text">engineering notes</span>
               </h2>

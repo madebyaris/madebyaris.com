@@ -212,11 +212,13 @@ export default function ProductEngineeringPage() {
         </p>
       </PageHero>
 
+      
+
       {/* Band 1: White: What we build */}
       <section className="w-full bg-white py-16 md:py-24" aria-labelledby="what-we-build">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <div className="max-w-2xl mb-10 md:mb-12">
-            <span className="section-index block mb-2">01 / Products</span>
+            <span className="section-index block mb-2">Products</span>
             <h2
               id="what-we-build"
               className="font-display text-3xl sm:text-4xl font-bold text-[#0B0C0E] tracking-tight mb-3"
@@ -257,9 +259,7 @@ export default function ProductEngineeringPage() {
       <section className="w-full ahrefs-dark-band text-white py-16 md:py-24" aria-labelledby="how-we-ship-fast">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <div className="max-w-2xl mb-10 md:mb-12">
-            <span className="font-mono text-[11px] uppercase tracking-[0.14em] text-[#FFB866] block mb-2">
-              02 / Delivery model
-            </span>
+            <span className="text-sm font-semibold text-[#FFB866] block mb-2">Delivery model</span>
             <h2
               id="how-we-ship-fast"
               className="font-display text-3xl sm:text-4xl font-bold text-white tracking-tight mb-3"
@@ -274,7 +274,7 @@ export default function ProductEngineeringPage() {
                 key={item.title}
                 className="border-t border-white/40 py-6 transition-all"
               >
-                <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-[#FFB866] block mb-2.5">
+                <span className="text-xs font-semibold text-[#FFB866] block mb-2.5">
                   {String(idx + 1).padStart(2, '0')}
                 </span>
                 <h3 className="font-display text-lg font-bold text-white tracking-tight mb-2">
@@ -288,7 +288,7 @@ export default function ProductEngineeringPage() {
           <div className="mt-12 pt-12 border-t border-white/10" aria-labelledby="stack">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
               <div className="lg:col-span-7">
-                <span className="font-mono text-[11px] uppercase tracking-[0.14em] text-[#93A8FF] block mb-2">
+                <span className="text-xs text-[#93A8FF] block mb-2">
                   Core stack
                 </span>
                 <h2 id="stack" className="font-display text-2xl sm:text-3xl font-bold text-white tracking-tight mb-3">
@@ -328,7 +328,7 @@ export default function ProductEngineeringPage() {
       <section className="w-full bg-[#F8FAFC] border-y border-[#E5E7EB] py-16 md:py-24" aria-labelledby="specialties">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <div className="max-w-2xl mb-10 md:mb-12">
-            <span className="section-index block mb-2">03 / Focused engagements</span>
+            <span className="section-index block mb-2">Focused engagements</span>
             <h2
               id="specialties"
               className="font-display text-3xl sm:text-4xl font-bold text-[#0B0C0E] tracking-tight mb-3"

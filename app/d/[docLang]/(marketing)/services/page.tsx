@@ -20,6 +20,7 @@ import { JsonLd } from '@/components/seo/json-ld'
 import { CtaBand } from '@/components/page/cta-band'
 import { Faq } from '@/components/page/faq'
 import { PageHero } from '@/components/page/hero'
+import { ServicePosters } from '@/components/visuals/service-posters'
 import { Reveal } from '@/components/motion/architectural-motion'
 
 export const revalidate = 86400
@@ -186,7 +187,7 @@ const serviceFaqs = [
   {
     question: 'Can you work with teams across Europe, Singapore, and Indonesia?',
     answer:
-      'Yes. I work from Indonesia (UTC+7), with full-day overlap for Singapore and Indonesia and morning overlap (08:00 to 12:00 CET) for European and UK teams. Calls and mentoring run in English or Indonesian.',
+      'Yes. I work from Indonesia (UTC+7), with full-day overlap for Singapore and Indonesia. The shared window with European and UK teams is 14:00 to 17:00 WIB, which is 08:00 to 11:00 CET in winter and 09:00 to 12:00 CEST in summer. Calls and mentoring run in English or Indonesian.',
   },
 ]
 
@@ -238,7 +239,7 @@ export default function ServicesPage() {
         }
         actions={
           <Link href={contactHref('ai-implementation')} className="btn-primary rounded-md inline-flex items-center gap-3 px-5 py-3">
-            Tell me what you need built <ArrowUpRight className="size-4" />
+            Send me your project <ArrowUpRight className="size-4" />
           </Link>
         }
       >
@@ -251,7 +252,7 @@ export default function ServicesPage() {
           <Reveal>
             <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10 md:mb-12">
               <div className="max-w-2xl">
-                <span className="section-index block mb-2">01 / Build</span>
+                <span className="section-index block mb-2">Build</span>
                 <h2 className="font-display text-3xl md:text-4xl font-bold text-[#0B0C0E] tracking-tight mb-3">
                   Hire me to <span className="gradient-text">ship AI and software</span>
                 </h2>
@@ -265,10 +266,14 @@ export default function ServicesPage() {
                 href={contactHref('ai-implementation')}
                 className="group inline-flex items-center gap-2 text-sm font-bold text-[#3A57FC] hover:text-[#FF8800] transition-colors shrink-0"
               >
-                <span>Tell me what you need built</span>
+                <span>Send me your project</span>
                 <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
               </Link>
             </div>
+          </Reveal>
+
+          <Reveal className="mb-10 md:mb-12">
+            <ServicePosters ids={['agent', 'product', 'nextjs', 'wordpress', 'seo', 'cursor']} />
           </Reveal>
 
           <ul className="divide-y divide-slate-300 border-y border-slate-300">
@@ -298,9 +303,7 @@ export default function ServicesPage() {
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <Reveal>
             <div className="max-w-2xl mb-10 md:mb-12">
-              <span className="font-mono text-xs uppercase tracking-[0.14em] text-[#FFB866] block mb-2.5">
-                02 / Level Up
-              </span>
+              <span className="text-sm font-semibold text-[#FFB866] block mb-2.5">Level Up</span>
               <h2 className="font-display text-3xl md:text-4xl font-bold text-white tracking-tight mb-3">
                 Cursor &amp; AI <span className="text-[#93A8FF]">workflow coaching</span>
               </h2>
@@ -345,7 +348,7 @@ export default function ServicesPage() {
                     ))}
                   </div>
                   <span className="inline-flex items-center gap-1.5 text-sm font-bold text-[#FFB866] group-hover:text-white transition-colors">
-                    <span>See mentoring scope</span>
+                    <span>See what mentoring covers</span>
                     <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
                   </span>
                 </div>
@@ -363,7 +366,7 @@ export default function ServicesPage() {
                   <div className="p-2.5 rounded-lg border border-white/15 bg-white/10 text-[#FFB866] group-hover:bg-[#FF8800] group-hover:text-white group-hover:border-[#FF8800] transition-colors">
                     <GraduationCap className="w-5 h-5" />
                   </div>
-                  <span className="font-mono text-xs uppercase tracking-[0.12em] text-zinc-400">
+                  <span className="text-xs text-zinc-400">
                     External
                   </span>
                 </div>
@@ -375,7 +378,7 @@ export default function ServicesPage() {
                   from 1:1 mentoring.
                 </p>
               </div>
-              <div className="mt-6 pt-4 border-t border-white/10 flex items-center justify-between font-mono text-xs font-semibold uppercase tracking-[0.08em] text-white">
+              <div className="mt-6 pt-4 border-t border-white/10 flex items-center justify-between text-xs font-semibold text-white">
                 <span className="group-hover:text-[#FFB866] transition-colors">Open bootcamp</span>
                 <ArrowUpRight className="w-4 h-4 text-zinc-400 group-hover:text-[#FF8800]" />
               </div>
@@ -395,7 +398,7 @@ export default function ServicesPage() {
           <Reveal>
             <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10 md:mb-12">
               <div className="max-w-2xl">
-                <span className="section-index block mb-2">03 / CMS &amp; Headless</span>
+                <span className="section-index block mb-2">CMS &amp; Headless</span>
                 <h2 className="font-display text-3xl md:text-4xl font-bold text-[#0B0C0E] tracking-tight mb-3">
                   WordPress <span className="gradient-text">specialties</span>
                 </h2>
@@ -407,7 +410,7 @@ export default function ServicesPage() {
                 href="/services/wordpress"
                 className="group inline-flex items-center gap-2 text-sm font-bold text-[#3A57FC] hover:text-[#FF8800] transition-colors shrink-0"
               >
-                <span>View all WordPress services</span>
+                <span>See all WordPress services</span>
                 <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
               </Link>
             </div>
@@ -454,7 +457,7 @@ export default function ServicesPage() {
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <Reveal>
             <div className="max-w-2xl mb-10 md:mb-12">
-              <span className="section-index block mb-2">04 / Process</span>
+              <span className="section-index block mb-2">Process</span>
               <h2 className="font-display text-3xl md:text-4xl font-bold text-[#0B0C0E] tracking-tight mb-3">
                 How I <span className="gradient-text">work</span>
               </h2>
@@ -474,7 +477,7 @@ export default function ServicesPage() {
             ].map((item) => (
               <div key={item.step} className="p-6 md:p-7 hover:bg-white transition-colors">
                 <span className="inline-block font-mono text-xs font-bold text-[#3A57FC] bg-[#EEF2FF] border border-[#DDE4FF] rounded-md px-2 py-0.5 mb-4">
-                  STEP {item.step}
+                  Step {item.step}
                 </span>
                 <h3 className="font-display text-base font-bold text-[#0B0C0E] mb-2">
                   {item.title}

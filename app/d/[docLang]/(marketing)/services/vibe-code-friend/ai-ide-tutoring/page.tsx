@@ -129,7 +129,7 @@ export default function AiIdeTutoringPage() {
       <JsonLd data={structuredData} />
 
       <nav className="mb-8" aria-label="Breadcrumb">
-        <ol className="flex flex-wrap items-center gap-2 font-mono text-xs uppercase tracking-[0.08em] text-[#525660]">
+        <ol className="flex flex-wrap items-center gap-2 text-xs text-[#525660]">
           <li>
             <Link href="/services" className="hover:text-[#3A57FC] transition-colors">
               Services
@@ -156,7 +156,7 @@ export default function AiIdeTutoringPage() {
               href={contactHref('cursor-mentoring')}
               className="btn-primary rounded-md py-3.5 px-6 text-sm font-bold inline-flex items-center gap-2.5 group"
             >
-              <span>Book Cursor AI tutoring</span>
+              <span>Ask for Cursor AI tutoring</span>
               <ArrowUpRight className="w-4 h-4 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
             </Link>
             <Link
@@ -176,6 +176,8 @@ export default function AiIdeTutoringPage() {
           Remote, screen-shared sessions in English or Indonesian · Overlap with European mornings (CET/GMT).
         </p>
       </PageHero>
+
+      
 
       <section className="mb-16 scope-intro">
         <span className="section-index block mb-2">Overview</span>
@@ -200,7 +202,7 @@ export default function AiIdeTutoringPage() {
 
       <section className="mb-16" aria-labelledby="stuck-points">
         <div className="rounded-2xl bg-[#0B0C0E] text-white border border-white/10 p-6 md:p-10 shadow-[0_24px_60px_-24px_rgba(11,12,14,0.45)] max-w-4xl mx-auto">
-          <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-[#FFB866] block mb-2">
+          <span className="text-xs font-semibold text-[#FFB866] block mb-2">
             Sound familiar?
           </span>
           <h2 id="stuck-points" className="font-display text-2xl md:text-3xl font-bold text-white tracking-tight mb-6">
@@ -279,7 +281,7 @@ export default function AiIdeTutoringPage() {
       <CtaBand
         title="Want Cursor to work on your real code?"
         body="Tell me your stack and what you want to get better at. I’ll suggest where to start. If one of my free guides already covers it, I’ll send you that first."
-        primary={{ href: contactHref('cursor-mentoring'), label: 'Book Cursor AI tutoring' }}
+        primary={{ href: contactHref('cursor-mentoring'), label: 'Ask for Cursor AI tutoring' }}
         secondary={{ href: '/services/vibe-code-friend', label: 'See mentoring for teams' }}
       />
     </>

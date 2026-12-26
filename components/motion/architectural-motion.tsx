@@ -14,14 +14,9 @@ interface RevealProps {
 }
 
 export function Reveal({ children, className, delay = 0, y = 16 }: RevealProps) {
-  const reduced = useReducedMotion()
-
-  if (reduced) {
-    return <div className={className}>{children}</div>
-  }
-
   return (
     <motion.div
+      data-motion-reveal
       initial={{ opacity: 0, y }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, amount: 'some' }}
@@ -40,14 +35,9 @@ export function StaggerGroup({
   children: ReactNode
   className?: string
 }) {
-  const reduced = useReducedMotion()
-
-  if (reduced) {
-    return <div className={className}>{children}</div>
-  }
-
   return (
     <motion.div
+      data-motion-reveal
       initial="hidden"
       whileInView="visible"
       viewport={{ once: true, amount: 'some' }}
@@ -73,14 +63,9 @@ export function StaggerItem({
   children: ReactNode
   className?: string
 }) {
-  const reduced = useReducedMotion()
-
-  if (reduced) {
-    return <div className={className}>{children}</div>
-  }
-
   return (
     <motion.div
+      data-motion-reveal
       variants={{
         hidden: { opacity: 0, y: 14 },
         visible: {

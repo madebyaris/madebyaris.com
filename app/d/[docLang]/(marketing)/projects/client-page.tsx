@@ -19,6 +19,7 @@ const aiProjectNotes = [
       'Content teams guess which topics and headlines will work, and learn slowly because every test takes manual work.',
     built:
       'An AI system that researches a topic on its own, writes the content, runs A/B tests across versions, and uses each result to pick better next time.',
+    flow: ['Research', 'Write', 'A/B test', 'Learn'],
   },
   {
     code: '02',
@@ -27,6 +28,7 @@ const aiProjectNotes = [
       'A general model answers Indonesian legal questions from memory alone, which is too unreliable for legal work.',
     built:
       'An AI application built with input from Indonesian law lecturers and professors, so answers draw on structured expert knowledge alongside the base model.',
+    flow: ['Expert sources', 'Model', 'Grounded answer'],
   },
   {
     code: '03',
@@ -35,6 +37,7 @@ const aiProjectNotes = [
       'An AI workflow that handles a handful of records smoothly falls over when it has to process a thousand at once.',
     built:
       'The full stack, network, VPS, and LLM harness (prompts, tools, and retries) tuned to process a thousand records in a single run.',
+    flow: ['1,000 records', 'Queue', 'Result in one run'],
   },
 ]
 
@@ -127,9 +130,6 @@ export default function ClientProjectsPage() {
           <div className="mt-12 grid grid-cols-1 md:grid-cols-3 rounded-2xl border border-[#E5E7EB] bg-white divide-y md:divide-y-0 md:divide-x divide-[#E5E7EB] overflow-hidden shadow-xs">
             {whatToCheck.map((item) => (
               <div key={item.title} className="p-6">
-                <span className="inline-block font-mono text-xs font-bold text-[#3A57FC] bg-[#EEF2FF] border border-[#DDE4FF] rounded px-2 py-0.5 mb-3">
-                  CHECK {item.code}
-                </span>
                 <h2 className="font-display text-base font-bold text-[#0B0C0E] mb-1.5">
                   {item.title}
                 </h2>
@@ -150,9 +150,7 @@ export default function ClientProjectsPage() {
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <Reveal>
             <div className="max-w-2xl mb-10 md:mb-12">
-              <span className="font-mono text-xs uppercase tracking-[0.14em] text-[#FFB866] block mb-2.5">
-                02 / Client AI Architecture
-              </span>
+              <span className="text-sm font-semibold text-[#FFB866] block mb-2.5">Client AI Architecture</span>
               <h2
                 id="projects-ai-notes"
                 className="font-display text-3xl md:text-4xl font-bold text-white tracking-tight mb-3"
@@ -173,10 +171,7 @@ export default function ClientProjectsPage() {
               >
                 <div>
                   <div className="flex items-center justify-between mb-4">
-                    <span className="font-mono text-xs font-semibold text-[#FFB866]">
-                      CASE {item.code}
-                    </span>
-                    <span className="font-mono text-xs uppercase tracking-[0.12em] text-zinc-300 border border-white/15 bg-white/[0.06] rounded px-2 py-0.5">
+                    <span className="text-xs text-zinc-300 border border-white/15 bg-white/[0.06] rounded px-2 py-0.5">
                       NDA
                     </span>
                   </div>
@@ -185,16 +180,24 @@ export default function ClientProjectsPage() {
                   </h3>
                   <div className="space-y-4">
                     <div>
-                      <p className="font-mono text-xs uppercase tracking-[0.14em] text-zinc-400 mb-1">
+                      <p className="text-xs text-zinc-400 mb-1">
                         The problem
                       </p>
                       <p className="text-sm text-zinc-300 leading-relaxed">{item.problem}</p>
                     </div>
                     <div className="pt-4 border-t border-white/10">
-                      <p className="font-mono text-xs uppercase tracking-[0.14em] text-[#93A8FF] mb-1">
+                      <p className="text-xs text-[#93A8FF] mb-1">
                         What I built
                       </p>
                       <p className="text-sm text-zinc-200 leading-relaxed">{item.built}</p>
+                    </div>
+                    <div className="flex flex-wrap items-center gap-1.5 pt-1" aria-hidden="true">
+                      {item.flow.map((step, i) => (
+                        <span key={step} className="flex items-center gap-1.5">
+                          <span className="rounded-full border border-white/20 bg-white/[0.06] px-2.5 py-1 font-mono text-[11px] font-semibold text-white">{step}</span>
+                          {i < item.flow.length - 1 && <ArrowRight className="size-3 text-[#FFB866]" />}
+                        </span>
+                      ))}
                     </div>
                   </div>
                 </div>
@@ -211,7 +214,7 @@ export default function ClientProjectsPage() {
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-8">
             <div className="max-w-2xl">
-              <span className="section-index block mb-2">03 / Production Web Archive</span>
+              <span className="section-index block mb-2">Production Web Archive</span>
               <h2 className="font-display text-3xl md:text-4xl font-bold text-[#0B0C0E] tracking-tight mb-2">
                 Live client <span className="gradient-text">web products</span>
               </h2>
@@ -222,6 +225,23 @@ export default function ClientProjectsPage() {
             <span className="inline-flex self-start md:self-auto rounded-md border border-[#DDE4FF] bg-[#EEF2FF] px-3 py-1.5 font-mono text-xs font-semibold text-[#2944E0]">
               Showing {filteredProjects.length} of {projects.length}
             </span>
+          </div>
+
+          <div data-visual className="mb-10 grid overflow-hidden rounded-2xl border border-[#111830] bg-[#0B0C0E] text-white lg:grid-cols-2">
+            <div className="relative min-h-56">
+              <Image src="/images/projects/rankmyseo-home.jpg" alt="RankMySEO homepage" width={1200} height={714} className="absolute inset-0 h-full w-full object-cover object-top" sizes="(max-width: 1024px) 100vw, 560px" />
+            </div>
+            <div className="flex flex-col p-7 md:p-9">
+              <p className="text-xs font-bold text-[#FFB866]">Featured · In-house AI SaaS</p>
+              <h3 className="font-display mt-3 text-3xl font-bold tracking-tight">RankMySEO</h3>
+              <p className="mt-3 text-sm leading-relaxed text-zinc-300">
+                My own product for Google rank tracking and AI search visibility: weekly rank checks, on-page audits, Search Console data, and competitor tracking in one dashboard.
+              </p>
+              <p className="mt-4 font-mono text-xs text-zinc-400">Next.js · TypeScript · AI search tracking</p>
+              <a href="https://rankmyseo.com" target="_blank" rel="noopener noreferrer" className="mt-auto inline-flex items-center gap-1.5 pt-6 text-sm font-bold text-[#FFB866] hover:underline underline-offset-4">
+                Visit RankMySEO <ArrowUpRight className="size-4" />
+              </a>
+            </div>
           </div>
 
           {/* Animated Category Filter Rail */}
@@ -252,24 +272,24 @@ export default function ClientProjectsPage() {
             })}
           </div>
 
-          <ul className="divide-y divide-slate-300 border-y border-slate-300">
+          <ul className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {filteredProjects.map(project => (
-              <li key={project.id}>
+              <li key={project.id} className="h-full">
                 <a href={project.link} aria-label={`Visit site: ${project.title} (opens in a new tab)`} target="_blank" rel="noopener noreferrer"
-                  className="group grid gap-5 sm:gap-8 grid-cols-[1fr_auto] sm:grid-cols-[9rem_1fr_auto] items-center py-7">
-                  <div className="flex items-center sm:justify-center">
+                  className="group flex h-full flex-col overflow-hidden rounded-2xl border border-[#E5E7EB] bg-white transition-all duration-300 hover:-translate-y-1 hover:border-[#B9C6FF] hover:shadow-[0_24px_50px_-28px_rgba(11,12,14,0.35)] focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-[#FF8800]">
+                  <span data-visual className="flex h-36 items-center justify-center border-b border-[#E5E7EB] bg-[#F8FAFC] p-6">
                     {project.logo ? (
-                      <Image src={project.logo} alt="" width={144} height={80} className="object-contain max-h-16" />
+                      <Image src={project.logo} alt="" width={180} height={80} className="max-h-20 w-auto object-contain" />
                     ) : <Briefcase aria-hidden="true" />}
-                  </div>
-                  <div className="col-span-2 sm:col-span-1">
-                    <p className="text-sm text-[#2944E0]">{project.category}</p>
-                    <h3 className="text-2xl font-bold tracking-tight group-hover:underline">{project.title}</h3>
-                    <p className="text-[#41495B] max-w-2xl mt-1">{project.description}</p>
-                    <p className="text-sm mt-3 text-slate-600">{project.tags.join(' · ')}</p>
-                  </div>
-                  <span className="col-start-2 row-start-1 sm:col-start-3 flex items-center gap-1 text-sm font-semibold text-[#2944E0]">
-                    Visit site <ArrowUpRight className="size-4" />
+                  </span>
+                  <span className="flex flex-1 flex-col p-5">
+                    <span className="text-xs font-semibold text-[#2944E0]">{project.category}</span>
+                    <span className="mt-1.5 font-display text-xl font-bold tracking-tight group-hover:underline underline-offset-4">{project.title}</span>
+                    <span className="mt-1.5 text-sm leading-relaxed text-[#41495B]">{project.description}</span>
+                    <span className="mt-auto pt-4 font-mono text-xs text-slate-500">{project.tags.join(' · ')}</span>
+                    <span className="inline-flex items-center gap-1 pt-3 text-sm font-semibold text-[#2944E0]">
+                      Visit site <ArrowUpRight className="size-4" />
+                    </span>
                   </span>
                 </a>
               </li>

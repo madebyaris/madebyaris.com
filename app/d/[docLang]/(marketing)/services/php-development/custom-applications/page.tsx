@@ -164,6 +164,8 @@ export default function CustomApplicationsPage() {
         </p>
       </PageHero>
 
+      
+
       {/* Answer first */}
       <section className="mb-16 scope-intro">
         <h2 className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-4">

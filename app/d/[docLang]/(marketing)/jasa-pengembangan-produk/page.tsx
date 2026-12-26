@@ -214,11 +214,13 @@ export default function JasaPengembanganProdukPage() {
         </p>
       </PageHero>
 
+      
+
       {/* Band 1: White: Produk yang kami bangun */}
       <section className="w-full bg-white py-16 md:py-24" aria-labelledby="yang-kami-bangun">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <div className="max-w-2xl mb-10 md:mb-12">
-            <span className="section-index block mb-2">01 / Produk digital</span>
+            <span className="section-index block mb-2">Produk digital</span>
             <h2
               id="yang-kami-bangun"
               className="font-display text-3xl sm:text-4xl font-bold text-[#0B0C0E] tracking-tight mb-3"
@@ -259,9 +261,7 @@ export default function JasaPengembanganProdukPage() {
       <section className="w-full ahrefs-dark-band text-white py-16 md:py-24" aria-labelledby="cara-cepat">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <div className="max-w-2xl mb-10 md:mb-12">
-            <span className="font-mono text-[11px] uppercase tracking-[0.14em] text-[#FFB866] block mb-2">
-              02 / Cara pengerjaan
-            </span>
+            <span className="text-sm font-semibold text-[#FFB866] block mb-2">Cara pengerjaan</span>
             <h2
               id="cara-cepat"
               className="font-display text-3xl sm:text-4xl font-bold text-white tracking-tight mb-3"
@@ -276,7 +276,7 @@ export default function JasaPengembanganProdukPage() {
                 key={item.title}
                 className="border-t border-white/40 py-6 transition-all"
               >
-                <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-[#FFB866] block mb-2.5">
+                <span className="text-xs font-semibold text-[#FFB866] block mb-2.5">
                   {String(idx + 1).padStart(2, '0')}
                 </span>
                 <h3 className="font-display text-lg font-bold text-white tracking-tight mb-2">
@@ -290,7 +290,7 @@ export default function JasaPengembanganProdukPage() {
           <div className="mt-12 pt-12 border-t border-white/10" aria-labelledby="stack">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
               <div className="lg:col-span-7">
-                <span className="font-mono text-[11px] uppercase tracking-[0.14em] text-[#93A8FF] block mb-2">
+                <span className="text-xs text-[#93A8FF] block mb-2">
                   Stack inti
                 </span>
                 <h2 id="stack" className="font-display text-2xl sm:text-3xl font-bold text-white tracking-tight mb-3">
@@ -330,7 +330,7 @@ export default function JasaPengembanganProdukPage() {
       <section className="w-full bg-[#F8FAFC] border-y border-[#E5E7EB] py-16 md:py-24" aria-labelledby="spesialisasi">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <div className="max-w-2xl mb-10 md:mb-12">
-            <span className="section-index block mb-2">03 / Layanan terpisah</span>
+            <span className="section-index block mb-2">Layanan terpisah</span>
             <h2
               id="spesialisasi"
               className="font-display text-3xl sm:text-4xl font-bold text-[#0B0C0E] tracking-tight mb-3"
@@ -395,11 +395,11 @@ export default function JasaPengembanganProdukPage() {
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <CtaBand
             className="mb-0"
-            badge="Diskusi langsung · Balas dalam 24 jam"
+            badge="Saya balas dalam 24 jam"
             title="Diskusikan ide produk kamu"
             body="Ceritakan produk yang ingin kamu bangun, siapa penggunanya, dan target waktunya. Saya balas dalam 24 jam dengan beberapa pertanyaan lanjutan, atau jawaban jujur jika proyek ini kurang pas saya kerjakan."
             primary={{ href: contactHref('product'), label: 'Kirim ide produk kamu' }}
-            secondary={{ href: '/product-engineering', label: 'English version' }}
+            secondary={{ href: '/product-engineering', label: 'Read this in English' }}
           />
         </div>
       </section>

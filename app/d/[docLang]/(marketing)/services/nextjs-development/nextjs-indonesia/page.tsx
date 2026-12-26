@@ -144,7 +144,7 @@ export default function NextjsIndonesiaPage() {
       <JsonLd data={structuredData} />
 
       <nav className="mb-8" aria-label="Breadcrumb">
-        <ol className="flex flex-wrap items-center gap-2 font-mono text-xs uppercase tracking-[0.08em] text-[#525660]">
+        <ol className="flex flex-wrap items-center gap-2 text-xs text-[#525660]">
           <li>
             <Link href="/services" className="hover:text-[#3A57FC] transition-colors">
               Layanan
@@ -190,6 +190,8 @@ export default function NextjsIndonesiaPage() {
           Indonesia.
         </p>
       </PageHero>
+
+      
 
       <section className="mb-16 scope-intro">
         <span className="section-index block mb-2">Ringkasan</span>
@@ -332,7 +334,7 @@ export default function NextjsIndonesiaPage() {
       <Faq id="nextjs-id-faq" title="Pertanyaan soal jasa pembuatan website Next.js" faqs={faqs} />
 
       <CtaBand
-        badge="Diskusi langsung · Balas dalam 24 jam"
+        badge="Saya balas dalam 24 jam"
         title="Ceritakan website yang kamu butuhkan"
         body="Kirim tujuan website, link website lama kalau ada, dan target waktunya. Saya balas dengan pertanyaan lanjutan atau gambaran scope. Kalau Next.js kurang cocok untuk kebutuhan kamu, saya bilang terus terang."
         primary={{ href: contactHref('nextjs'), label: 'Kirim kebutuhan website kamu' }}

@@ -132,7 +132,7 @@ export default function CodeFixingPage() {
       <JsonLd data={structuredData} />
 
       <nav className="mb-8" aria-label="Breadcrumb">
-        <ol className="flex flex-wrap items-center gap-2 font-mono text-xs uppercase tracking-[0.08em] text-[#525660]">
+        <ol className="flex flex-wrap items-center gap-2 text-xs text-[#525660]">
           <li>
             <Link href="/services" className="hover:text-[#3A57FC] transition-colors">
               Services
@@ -180,6 +180,8 @@ export default function CodeFixingPage() {
         </p>
       </PageHero>
 
+      
+
       <section className="mb-16 scope-intro">
         <span className="section-index block mb-2">Approach</span>
         <h2 className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-4">
@@ -200,7 +202,7 @@ export default function CodeFixingPage() {
       <section className="mb-16" aria-labelledby="symptoms">
         <div className="rounded-2xl bg-[#0B0C0E] text-white border border-white/10 p-6 md:p-10 shadow-[0_24px_60px_-24px_rgba(11,12,14,0.45)]">
           <div className="max-w-2xl mb-6">
-            <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-[#FFB866] block mb-2">
+            <span className="text-xs font-semibold text-[#FFB866] block mb-2">
               Sound familiar?
             </span>
             <h2 id="symptoms" className="font-display text-2xl md:text-3xl font-bold text-white tracking-tight mb-2">

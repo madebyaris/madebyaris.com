@@ -20,6 +20,7 @@ import { CtaBand } from '@/components/page/cta-band'
 import { buildPageGraph, buildPageMetadata, type FaqItem } from '@/lib/seo'
 import { JsonLd } from '@/components/seo/json-ld'
 import { contactHref } from '@/lib/contact-services'
+import { HeroByKind } from '@/components/visuals/hero-artifact'
 
 export const revalidate = 86400 // Revalidate daily
 
@@ -212,11 +213,11 @@ export default function WooCommerceDevelopmentPage() {
       <JsonLd data={structuredData} />
 
       <PageHero
-        visual={<HeroImage src="/images/services/wordpress.jpg" alt="Illustration of a custom WooCommerce storefront with product catalog, checkout flow, and staging safety checks" />}
+        visual={<HeroByKind kind="order" locale="en" subject="WooCommerce developer" />}
         breadcrumb={
           <div className="flex flex-wrap items-center justify-between gap-4">
             <nav aria-label="Breadcrumb">
-              <ol className="flex flex-wrap items-center gap-1.5 font-mono text-xs uppercase tracking-[0.08em] text-white/75">
+              <ol className="flex flex-wrap items-center gap-1.5 text-xs text-white/75">
                 <li>
                   <Link href="/services" className="hover:text-white transition-colors">
                     Services
@@ -276,6 +277,8 @@ export default function WooCommerceDevelopmentPage() {
           13+ years building WordPress themes, plugins, and PHP apps, including WordPress performance work at Hongkiat.com.
         </p>
       </PageHero>
+
+      
 
       <section className="mb-16 scope-intro">
         <h2 className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-4">

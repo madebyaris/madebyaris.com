@@ -1,4 +1,4 @@
-import { StackDrawing } from './stack-drawing'
+import { HeroArtifact } from '@/components/visuals/hero-artifact'
 import type { ReactNode } from 'react'
 
 interface PageHeroProps {
@@ -7,6 +7,7 @@ interface PageHeroProps {
   accent?: ReactNode
   children?: ReactNode
   visual?: ReactNode
+  artworkClassName?: string
   actions?: ReactNode
   variant?: 'card' | 'cobalt' | 'obsidian'
   breadcrumb?: ReactNode
@@ -19,19 +20,23 @@ export function PageHero({
   accent,
   children,
   visual,
+  artworkClassName,
   actions,
   variant = 'card',
   breadcrumb,
   bottomStrip,
 }: PageHeroProps) {
   const isObsidian = variant === 'obsidian'
+  // Long titles beside artwork would run to five lines at the full size.
+  const titleLength = [title, accent].reduce<number>((n, part) => n + (typeof part === 'string' ? part.length : 0), 0)
+  const titleSize = titleLength > 44 ? 'text-[clamp(1.875rem,3.7vw,3.1rem)]' : 'text-[clamp(2.125rem,4.6vw,3.8rem)]'
   const isRailBreakout = variant === 'card'
 
-  const artwork = visual ?? (actions && eyebrow?.icon && <StackDrawing icon={eyebrow.icon} />)
+  const artwork = visual ?? (actions && eyebrow?.icon && (<HeroArtifact label={eyebrow.label} title={typeof title === 'string' ? title : undefined} icon={eyebrow.icon} />))
 
   return (
     <section
-      className={`page-hero-band relative overflow-hidden text-white ${
+      className={`page-hero-band relative ${artworkClassName ? 'overflow-visible' : 'overflow-hidden'} text-white ${
         isObsidian ? 'bg-[#07080C]' : 'bg-[#3A57FC]'
       } ${
         isRailBreakout
@@ -53,7 +58,7 @@ export function PageHero({
                 {eyebrow.label}
               </div>
             )}
-            <h1 className="text-[clamp(2.125rem,4.6vw,3.8rem)] text-balance leading-[1.04] font-bold tracking-[-0.045em] [overflow-wrap:anywhere]">
+            <h1 className={`${titleSize} text-balance leading-[1.04] font-bold tracking-[-0.045em] [overflow-wrap:anywhere]`}>
               {title}
               {accent && (
                 <>
@@ -69,7 +74,7 @@ export function PageHero({
             )}
             {actions && <div className="mt-7 flex flex-wrap items-center gap-3">{actions}</div>}
           </div>
-          {artwork}
+          {artwork && <div className={`min-w-0 ${artworkClassName ?? ''}`}>{artwork}</div>}
         </div>
       </div>
 

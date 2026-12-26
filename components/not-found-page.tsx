@@ -1,5 +1,7 @@
 import Link from 'next/link'
+import Image from 'next/image'
 import { ArrowRight, FileQuestion } from 'lucide-react'
+import eyesHalftone from '@/public/halftone/eyes.webp'
 import { getPosts, type ProcessedPost } from '@/lib/wordpress'
 import { NotFoundRunnerMount } from '@/components/not-found-runner-mount'
 
@@ -26,7 +28,7 @@ export function NotFoundPageContent({
           <FileQuestion className="h-6 w-6" aria-hidden />
         </span>
         <div>
-          <p className="font-mono text-xs uppercase tracking-[0.14em] text-[#3A57FC] mb-1">404</p>
+          <p className="text-xs text-[#3A57FC] mb-1">404</p>
           <h1 className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight">
             This page is not here
           </h1>
@@ -35,6 +37,17 @@ export function NotFoundPageContent({
             or read a recent post from the blog.
           </p>
         </div>
+      </div>
+
+      <div data-visual className="mb-10 overflow-hidden rounded-lg bg-[#FFF8EE]">
+        <Image
+          src={eyesHalftone}
+          alt=""
+          width={960}
+          height={600}
+          sizes="(min-width: 768px) 768px, 100vw"
+          className="h-44 w-full object-cover object-[50%_38%] sm:h-52"
+        />
       </div>
 
       <nav aria-label="Main sections" className="mb-10">

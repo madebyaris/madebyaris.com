@@ -322,14 +322,14 @@ export default async function BlogPost({ params }: BlogPostPageProps) {
         <article lang={isIndonesian ? 'id' : undefined}>
           <header className="mb-10">
             <div className="mb-5 flex flex-wrap items-center gap-2" lang="en">
-              <span className="inline-flex items-center rounded bg-[#0B0C0E] px-2.5 py-1 font-mono text-[10px] font-semibold uppercase tracking-[0.12em] text-white">
+              <span className="inline-flex items-center rounded bg-[#0B0C0E] px-2.5 py-1 text-xs font-semibold text-white">
                 {isIndonesian ? 'ID' : 'EN'}
               </span>
               {archivedCategories.map((c) => (
                 <Link
                   key={c.id}
                   href={blogCategoryPath(c.slug)}
-                  className="inline-flex items-center rounded-md border border-[#DDE4FF] bg-[#F3F5FF] px-2.5 py-1 font-mono text-[10px] font-semibold uppercase tracking-[0.08em] text-[#2944E0] hover:border-[#3A57FC] hover:bg-[#3A57FC] hover:text-white transition-colors"
+                  className="inline-flex items-center rounded-md border border-[#DDE4FF] bg-[#F3F5FF] px-2.5 py-1 text-xs font-semibold text-[#2944E0] hover:border-[#3A57FC] hover:bg-[#3A57FC] hover:text-white transition-colors"
                 >
                   {c.name}
                 </Link>
@@ -420,11 +420,11 @@ export default async function BlogPost({ params }: BlogPostPageProps) {
                 className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#0B0C0E]/85 via-[#0B0C0E]/20 to-transparent"
               />
               <div className="absolute bottom-4 left-5 right-5 flex items-center justify-between gap-3" lang="en">
-                <span className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-[#0B0C0E]/80 px-3 py-1 font-mono text-[11px] uppercase tracking-[0.12em] text-white backdrop-blur-md">
+                <span className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-[#0B0C0E]/80 px-3 py-1 text-xs text-white backdrop-blur-md">
                   <span className="h-1.5 w-1.5 rounded-full bg-[#FF8800]" />
                   {category?.name ?? 'Engineering'}
                 </span>
-                <span className="font-mono text-[11px] uppercase tracking-[0.12em] text-zinc-200">
+                <span className="text-xs text-zinc-200">
                   madebyaris.com
                 </span>
               </div>
@@ -440,7 +440,7 @@ export default async function BlogPost({ params }: BlogPostPageProps) {
               className="mt-12 pt-8 border-t border-[#E5E7EB] flex flex-wrap items-center gap-2"
               lang="en"
             >
-              <span className="font-mono text-xs uppercase tracking-[0.12em] text-[#6B7280] mr-1">
+              <span className="text-xs text-[#6B7280] mr-1">
                 More on
               </span>
               {archivedCategories.map((c) => (
@@ -550,7 +550,7 @@ export default async function BlogPost({ params }: BlogPostPageProps) {
             </h2>
             <Link
               href={categoryCopy && category ? blogCategoryPath(category.slug) : '/blog'}
-              className="inline-flex items-center gap-1.5 font-mono text-xs font-semibold uppercase tracking-[0.08em] text-[#3A57FC] hover:text-[#FF8800] transition-colors"
+              className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#3A57FC] hover:text-[#FF8800] transition-colors"
             >
               Browse all posts
               <ArrowUpRight className="h-3.5 w-3.5" />
@@ -603,11 +603,11 @@ export default async function BlogPost({ params }: BlogPostPageProps) {
                             className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#0B0C0E]/80 via-[#0B0C0E]/15 to-transparent"
                           />
                           <div className="absolute bottom-3 left-3.5 right-3.5 flex items-center justify-between gap-2">
-                            <span className="inline-flex items-center gap-1.5 rounded-full bg-[#0B0C0E]/80 backdrop-blur-md border border-white/15 px-2.5 py-0.5 font-mono text-[10px] uppercase tracking-[0.12em] text-white">
+                            <span className="inline-flex items-center gap-1.5 rounded-full bg-[#0B0C0E]/80 backdrop-blur-md border border-white/15 px-2.5 py-0.5 text-xs text-white">
                               <span className="h-1.5 w-1.5 rounded-full bg-[#FF8800]" />
                               {relatedBadgeCategory}
                             </span>
-                            <span className="font-mono text-[10px] uppercase tracking-[0.12em] text-zinc-300">
+                            <span className="text-xs text-zinc-300">
                               madebyaris
                             </span>
                           </div>
@@ -617,13 +617,13 @@ export default async function BlogPost({ params }: BlogPostPageProps) {
 
                     <div className="p-6 flex flex-col flex-grow">
                       <div className="mb-3 flex flex-wrap items-center gap-1.5">
-                        <span className="inline-flex items-center px-2 py-0.5 rounded bg-[#0B0C0E] text-white font-mono text-[10px] font-semibold uppercase tracking-wider">
+                        <span className="inline-flex items-center px-2 py-0.5 rounded bg-[#0B0C0E] text-white text-xs font-semibold">
                           {isRelatedIndo ? 'ID' : 'EN'}
                         </span>
                         {relatedCategories.slice(0, 2).map((c) => (
                           <span
                             key={c.id}
-                            className="inline-flex items-center px-2.5 py-0.5 rounded-md border border-[#DDE4FF] bg-[#F3F5FF] font-mono text-[10px] font-semibold uppercase tracking-[0.06em] text-[#2944E0]"
+                            className="inline-flex items-center px-2.5 py-0.5 rounded-md border border-[#DDE4FF] bg-[#F3F5FF] text-xs font-semibold text-[#2944E0]"
                           >
                             {c.name}
                           </span>
@@ -640,7 +640,7 @@ export default async function BlogPost({ params }: BlogPostPageProps) {
                         dangerouslySetInnerHTML={{ __html: relatedPost.excerpt.rendered }}
                       />
 
-                      <div className="mt-auto pt-4 border-t border-[#E5E7EB] flex items-center justify-between font-mono text-[11px] font-semibold uppercase tracking-[0.08em] text-[#0B0C0E]">
+                      <div className="mt-auto pt-4 border-t border-[#E5E7EB] flex items-center justify-between text-xs font-semibold text-[#0B0C0E]">
                         <span className="group-hover:text-[#3A57FC] transition-colors">
                           Read article
                         </span>

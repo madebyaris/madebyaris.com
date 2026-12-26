@@ -19,6 +19,7 @@ import { UpworkIcon } from '@/components/icons/upwork'
 import { OpenSourceProjects } from '@/components/page/open-source-projects'
 import { CtaBand } from '@/components/page/cta-band'
 import arisPortrait from '@/public/aris.png'
+import faceHalftone from '@/public/halftone/face.webp'
 import { JsonLd } from '@/components/seo/json-ld'
 import { buildPageGraph, buildPageMetadata } from '@/lib/seo'
 import { contactHref } from '@/lib/contact-services'
@@ -385,7 +386,7 @@ export default function AboutPage() {
                   href={contactHref('ai-implementation')}
                   className="inline-flex items-center justify-center gap-2 rounded-md bg-[#FF8800] hover:bg-[#E67600] text-white font-bold text-sm px-6 py-3.5 shadow-[0_12px_28px_-10px_rgba(0,0,0,0.35)] transition-all hover:-translate-y-0.5 group"
                 >
-                  <span>Tell me what you need</span>
+                  <span>Send me your project</span>
                   <ArrowUpRight className="w-4 h-4 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
                 </Link>
                 <Link
@@ -452,10 +453,7 @@ export default function AboutPage() {
                         Founder · MadeByAris (since 2015)
                       </p>
                     </div>
-                    <span className="inline-flex items-center gap-1.5 rounded-md bg-white/10 border border-white/15 px-2.5 py-1 font-mono text-xs uppercase tracking-[0.1em] text-emerald-400 shrink-0">
-                      <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" />
-                      Available
-                    </span>
+                    
                   </div>
                   <div className="flex flex-wrap gap-1.5 font-mono text-xs text-zinc-200">
                     <span className="px-2.5 py-1 rounded bg-white/10">AI Agents</span>
@@ -474,7 +472,7 @@ export default function AboutPage() {
             aria-label="About page sections"
             className="mt-12 pt-6 border-t border-white/15 flex flex-wrap items-center justify-between gap-3"
           >
-            <span className="font-mono text-xs uppercase tracking-[0.14em] text-white/70">
+            <span className="text-xs text-white/70">
               On this page
             </span>
             <div className="flex flex-wrap gap-2">
@@ -504,7 +502,7 @@ export default function AboutPage() {
               <blockquote className="font-display text-2xl md:text-3xl font-semibold text-[#0B0C0E] italic leading-relaxed tracking-tight mb-3">
                 &ldquo;The greatest purpose&rdquo;
               </blockquote>
-              <p className="font-mono text-xs font-semibold uppercase tracking-[0.14em] text-[#3A57FC]">
+              <p className="text-xs font-semibold text-[#3A57FC]">
                 The line I work by
               </p>
             </div>
@@ -512,9 +510,10 @@ export default function AboutPage() {
 
           {/* Engineering Stack */}
           <div id="stack" className="scroll-mt-24">
+            <div className="grid items-start gap-10 lg:grid-cols-2 mb-10 md:mb-12">
             <Reveal>
-              <div className="max-w-2xl mb-10 md:mb-12">
-                <span className="section-index block mb-2">01 / Engineering Stack</span>
+              <div className="max-w-2xl">
+                <span className="section-index block mb-2">Engineering Stack</span>
                 <h2
                   id="about-skills"
                   className="font-display text-3xl md:text-4xl font-bold text-[#0B0C0E] tracking-tight mb-3"
@@ -526,6 +525,19 @@ export default function AboutPage() {
                 </p>
               </div>
             </Reveal>
+            <Reveal delay={0.05}>
+              <div data-visual className="overflow-hidden rounded-lg bg-[#FFF8EE]">
+                <Image
+                  src={faceHalftone}
+                  alt="Aris Setiawan"
+                  width={480}
+                  height={570}
+                  sizes="(min-width: 1024px) 540px, 100vw"
+                  className="h-auto w-full"
+                />
+              </div>
+            </Reveal>
+            </div>
 
             <StaggerGroup className="grid grid-cols-1 md:grid-cols-2 gap-6">
               {skillGroups.map((group) => (
@@ -591,9 +603,7 @@ export default function AboutPage() {
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <Reveal>
             <div className="max-w-2xl mb-10 md:mb-12">
-              <span className="font-mono text-xs uppercase tracking-[0.14em] text-[#FFB866] block mb-2.5">
-                03 / Operating Process
-              </span>
+              <span className="text-sm font-semibold text-[#FFB866] block mb-2.5">Operating Process</span>
               <h2
                 id="about-process"
                 className="font-display text-3xl md:text-4xl font-bold text-white tracking-tight mb-3"
@@ -611,7 +621,7 @@ export default function AboutPage() {
             {howIWork.map((item) => (
               <div key={item.step} className="p-6 md:p-7 hover:bg-white/[0.04] transition-colors">
                 <span className="font-mono text-xs font-semibold text-[#FFB866] block mb-4">
-                  STEP {item.step}
+                  Step {item.step}
                 </span>
                 <h3 className="font-display text-base font-bold text-white mb-2">
                   {item.title}
@@ -634,7 +644,7 @@ export default function AboutPage() {
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <Reveal>
             <div className="max-w-2xl mb-10">
-              <span className="section-index block mb-2">04 / Career History</span>
+              <span className="section-index block mb-2">Career History</span>
               <h2
                 id="about-history"
                 className="font-display text-3xl md:text-4xl font-bold text-[#0B0C0E] tracking-tight mb-3"
@@ -661,7 +671,7 @@ export default function AboutPage() {
             title="Need an AI engineer who can own the whole build?"
             body="Send a few lines about the system, your stack, or your team. I read every request myself, reply within 24 hours, and tell you plainly whether I'm the right fit. English or Indonesian."
             primary={{ href: contactHref('ai-implementation'), label: 'Send me your project' }}
-            secondary={{ href: '/services', label: 'Compare services first' }}
+            secondary={{ href: '/services', label: 'Compare services' }}
           />
         </div>
       </section>

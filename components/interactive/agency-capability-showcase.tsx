@@ -7,7 +7,6 @@ import { ArrowRight, Check, Plus } from 'lucide-react'
 
 interface CapabilityTrack {
   id: string
-  code: string
   title: string
   mobileTitle: string
   mobileIntro: string
@@ -15,6 +14,7 @@ interface CapabilityTrack {
   primaryLink: { href: string; label: string }
   secondaryLink: { href: string; label: string }
   badge: string
+  linkLabel: string
   panelTitle: string
   panelSubtitle: string
   metrics: { label: string; value: string }[]
@@ -25,7 +25,6 @@ interface CapabilityTrack {
 const CAPABILITIES: CapabilityTrack[] = [
   {
     id: 'ai-agents',
-    code: '01',
     title: 'Custom AI & Agents',
     mobileTitle: 'Custom AI agents',
     mobileIntro: 'I connect agents to your tools and data, test their answers, and set a limit on what each customer can spend.',
@@ -33,7 +32,8 @@ const CAPABILITIES: CapabilityTrack[] = [
       'Take an AI pilot to production, or ship custom agents, RAG search, and MCP tools directly inside your repo.',
     primaryLink: { href: '/ai-implementation', label: 'AI Engineering' },
     secondaryLink: { href: '/services/ai-development/ai-integration', label: 'AI Integration' },
-    badge: 'PRODUCTION AI',
+    badge: 'Production AI',
+    linkLabel: 'See AI engineering',
     panelTitle: 'Production AI Harness & Agents',
     panelSubtitle: 'Built with evals, structured logging, fallback routing, and hard spend caps.',
     metrics: [
@@ -50,7 +50,6 @@ const CAPABILITIES: CapabilityTrack[] = [
   },
   {
     id: 'geo-seo',
-    code: '02',
     title: 'AI Search (GEO & AEO) & SEO',
     mobileTitle: 'AI search and SEO',
     mobileIntro: 'I check where AI assistants mention your brand, fix pages that search engines miss, and track changes in Search Console.',
@@ -58,7 +57,8 @@ const CAPABILITIES: CapabilityTrack[] = [
       'Get your brand cited in ChatGPT, Gemini, Perplexity, and Google AI Overviews with schema and code fixes.',
     primaryLink: { href: '/services/ai-search-geo-aeo', label: 'AI Search (GEO & AEO)' },
     secondaryLink: { href: '/services/seo', label: 'Technical SEO' },
-    badge: 'SEARCH & AI CITATION',
+    badge: 'Search and AI citation',
+    linkLabel: 'See AI search work',
     panelTitle: 'Entity Schema, llms.txt & RankMySEO',
     panelSubtitle: 'We ship technical SEO directly in your codebase and verify gains in Search Console.',
     metrics: [
@@ -75,7 +75,6 @@ const CAPABILITIES: CapabilityTrack[] = [
   },
   {
     id: 'product-saas',
-    code: '03',
     title: 'AI SaaS & Product Builds',
     mobileTitle: 'SaaS and Rust apps',
     mobileIntro: 'I build subscription apps with sign-in and billing, plus desktop tools in Rust. You get a written plan before I start.',
@@ -83,7 +82,8 @@ const CAPABILITIES: CapabilityTrack[] = [
       'End-to-end SaaS platforms, AI MVPs, and Rust CLI or Tauri desktop tools with clean architecture and clear bills.',
     primaryLink: { href: '/product-engineering', label: 'Product Engineering' },
     secondaryLink: { href: '/services/saas-development', label: 'SaaS Development' },
-    badge: 'END-TO-END BUILD',
+    badge: 'End-to-end build',
+    linkLabel: 'See product engineering',
     panelTitle: 'Multi-Tenant SaaS & Rust Systems',
     panelSubtitle: 'Auth, billing, database modeling, and AI layers engineered as one coherent system.',
     metrics: [
@@ -100,7 +100,6 @@ const CAPABILITIES: CapabilityTrack[] = [
   },
   {
     id: 'web-cursor',
-    code: '04',
     title: 'Next.js, Headless WP & Cursor',
     mobileTitle: 'Next.js and Cursor',
     mobileIntro: 'I move your site to Next.js while your editors keep using WordPress. I also coach teams on reviewing code written with Cursor.',
@@ -108,7 +107,8 @@ const CAPABILITIES: CapabilityTrack[] = [
       'High-speed Next.js App Router sites, headless WordPress migrations, and Cursor workflows for in-house teams.',
     primaryLink: { href: '/services/nextjs-development', label: 'Next.js Development' },
     secondaryLink: { href: '/services/vibe-code-friend', label: 'Cursor Team Mentoring' },
-    badge: 'WEB & TEAM ENABLEMENT',
+    badge: 'Web and team enablement',
+    linkLabel: 'See Next.js development',
     panelTitle: 'Modern Web & AI-Native Engineering',
     panelSubtitle: 'Keep editorial teams on WordPress while shipping fast Next.js frontends and clean AI PRs.',
     metrics: [
@@ -245,18 +245,10 @@ function DesktopServices() {
         })}
       </div>
 
-      {/* Right 7 cols: Signature Ahrefs Gradient Showcase Stage */}
+      {/* Right 7 cols: flat dark showcase stage */}
       <div role="region" aria-labelledby={`service-${active.id}`} className="lg:col-span-7 flex">
-        <div className="w-full rounded-2xl p-5 sm:p-7 bg-gradient-to-br from-[#8B5CF6] via-[#5B6CFF] to-[#3A57FC] text-white flex flex-col justify-between shadow-xl">
-          <div className="flex items-center justify-between gap-3 mb-4">
-            <span className="font-mono text-[11px] uppercase tracking-[0.14em] text-white/90">
-              {active.code} / {active.badge}
-            </span>
-            <span className="inline-flex items-center gap-1.5 rounded-full bg-white/15 px-3 py-1 font-mono text-[10px] text-white">
-              <span className="h-1.5 w-1.5 rounded-full bg-[#FFB866]" />
-              Founder-led architecture
-            </span>
-          </div>
+        <div className="w-full rounded-lg bg-[#111830] p-5 text-white flex flex-col justify-between sm:p-7">
+          <p className="mb-4 text-sm font-semibold text-[#FFB866]">{active.badge}</p>
 
           <AnimatePresence mode="wait">
             <motion.div
@@ -265,7 +257,7 @@ function DesktopServices() {
               animate={{ opacity: 1, y: 0 }}
               exit={reduced ? undefined : { opacity: 0, y: -8 }}
               transition={{ duration: 0.25 }}
-              className="rounded-xl bg-white text-[#0B0C0E] p-5 sm:p-6 shadow-2xl flex-1 flex flex-col justify-between"
+              className="rounded-lg bg-white p-5 text-[#0B0C0E] flex flex-1 flex-col justify-between sm:p-6"
             >
               <div>
                 <div className="flex items-start justify-between gap-3 mb-4">
@@ -277,27 +269,16 @@ function DesktopServices() {
                       {active.panelSubtitle}
                     </p>
                   </div>
-                  <span className="font-mono text-xs font-bold text-[#3A57FC] bg-[#EEF2FF] border border-[#DDE4FF] rounded-md px-2.5 py-1 shrink-0">
-                    TRACK {active.code}
-                  </span>
                 </div>
 
-                {/* 3 Metric KPI Tiles */}
-                <div className="grid grid-cols-3 gap-2.5 mb-5">
+                <dl className="mb-5 divide-y divide-[#E5E7EB] border-y border-[#E5E7EB]">
                   {active.metrics.map((m) => (
-                    <div
-                      key={m.label}
-                      className="rounded-lg bg-[#F8FAFC] border border-[#E5E7EB] p-3"
-                    >
-                      <p className="font-mono text-[10px] uppercase tracking-[0.1em] text-[#6B7280]">
-                        {m.label}
-                      </p>
-                      <p className="font-display text-sm sm:text-base font-bold text-[#0B0C0E] mt-0.5">
-                        {m.value}
-                      </p>
+                    <div key={m.label} className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1 py-2.5">
+                      <dt className="text-sm text-[#4B5563]">{m.label}</dt>
+                      <dd className="font-display text-sm font-bold text-[#0B0C0E] sm:text-base">{m.value}</dd>
                     </div>
                   ))}
-                </div>
+                </dl>
 
                 {/* Key Deliverables */}
                 <ul className="space-y-2.5 mb-5">
@@ -315,21 +296,12 @@ function DesktopServices() {
 
               {/* Stack Chips + Action */}
               <div className="pt-4 border-t border-[#E5E7EB] flex flex-wrap items-center justify-between gap-3">
-                <div className="flex flex-wrap gap-1.5">
-                  {active.stack.map((tech) => (
-                    <span
-                      key={tech}
-                      className="rounded-md bg-[#F3F5FF] border border-[#DDE4FF] px-2.5 py-1 font-mono text-[10.5px] font-medium text-[#2944E0]"
-                    >
-                      {tech}
-                    </span>
-                  ))}
-                </div>
+                <p className="text-sm text-[#4B5563]">{active.stack.join(' · ')}</p>
                 <Link
                   href={active.primaryLink.href}
                   className="inline-flex items-center gap-1.5 text-xs font-bold text-[#3A57FC] hover:text-[#FF8800] transition-colors"
                 >
-                  <span>Explore service</span>
+                  <span>{active.linkLabel}</span>
                   <ArrowRight className="w-3.5 h-3.5" />
                 </Link>
               </div>

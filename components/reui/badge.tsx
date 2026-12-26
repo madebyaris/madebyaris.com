@@ -21,7 +21,7 @@ const reuiBadgeVariants = cva(
       size: {
         xs: 'rounded-md px-2 py-0.5 text-[10px] tracking-[0.08em]',
         sm: 'rounded-md px-2.5 py-1 text-[11px] tracking-[0.06em]',
-        pill: 'rounded-full px-3 py-1 text-[11px] uppercase tracking-[0.12em]',
+        pill: 'rounded-full px-3 py-1 text-xs',
       },
     },
     defaultVariants: {

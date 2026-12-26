@@ -18,6 +18,7 @@ import { CtaBand } from '@/components/page/cta-band'
 import { buildPageGraph, buildPageMetadata, type FaqItem } from '@/lib/seo'
 import { JsonLd } from '@/components/seo/json-ld'
 import { contactHref } from '@/lib/contact-services'
+import { HeroByKind } from '@/components/visuals/hero-artifact'
 
 export const revalidate = 86400 // Revalidate daily
 
@@ -239,7 +240,7 @@ export default function SeoServicesPage() {
       <JsonLd data={structuredData} />
 
       <nav className="mb-8" aria-label="Breadcrumb">
-        <ol className="flex flex-wrap items-center gap-2 font-mono text-xs uppercase tracking-[0.08em] text-[#525660]">
+        <ol className="flex flex-wrap items-center gap-2 text-xs text-[#525660]">
           <li>
             <Link href="/services" className="hover:text-[#3A57FC] transition-colors">
               Services
@@ -251,7 +252,7 @@ export default function SeoServicesPage() {
       </nav>
 
       <PageHero
-        visual={<HeroImage src="/images/services/seo.jpg" alt="Illustration of a search results page with the top result highlighted, a magnifying glass, and a rising ranking chart" />}
+        visual={<HeroByKind kind="search" locale="en" subject="SEO audits, research, and fixes" />}
         eyebrow={{ icon: <LineChart className="w-3.5 h-3.5" />, label: 'SEO audits, research, and fixes' }}
         title="Technical SEO services"
         accent="from the developer who fixes them"
@@ -281,6 +282,8 @@ export default function SeoServicesPage() {
           Senior AI software engineer · Creator of RankMySEO · Grew one client site from 700K to 1.8M Google impressions per 28 days.
         </p>
       </PageHero>
+
+      
 
       <section className="mb-16 scope-intro">
         <span className="section-index block mb-2">Overview</span>
@@ -355,7 +358,7 @@ export default function SeoServicesPage() {
 
       <section className="mb-16" aria-labelledby="proof">
         <div className="rounded-2xl bg-[#0B0C0E] text-white border border-white/10 p-6 md:p-10 shadow-[0_24px_60px_-24px_rgba(11,12,14,0.45)]">
-          <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-[#FFB866] block mb-2">
+          <span className="text-xs font-semibold text-[#FFB866] block mb-2">
             Verified track record
           </span>
           <h2 id="proof" className="font-display text-2xl md:text-3xl font-bold text-white tracking-tight mb-6">
@@ -364,7 +367,7 @@ export default function SeoServicesPage() {
           <div className="space-y-6">
             <div className="rounded-xl border border-white/10 bg-white/[0.04] p-6">
               <h3 className="font-display font-bold text-white mb-1">Client results</h3>
-              <p className="text-xs font-mono uppercase tracking-wider text-white/60 mb-4">
+              <p className="text-xs text-white/60 mb-4">
                 I keep client names private to protect their data.
               </p>
               <ul className="space-y-4">

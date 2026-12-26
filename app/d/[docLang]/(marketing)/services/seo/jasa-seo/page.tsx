@@ -18,6 +18,7 @@ import { CtaBand } from '@/components/page/cta-band'
 import { buildPageGraph, buildPageMetadata, type FaqItem } from '@/lib/seo'
 import { JsonLd } from '@/components/seo/json-ld'
 import { contactHref } from '@/lib/contact-services'
+import { HeroByKind } from '@/components/visuals/hero-artifact'
 
 export const revalidate = 86400 // Revalidate daily
 
@@ -243,7 +244,7 @@ export default function JasaSeoPage() {
       <JsonLd data={structuredData} />
 
       <nav className="mb-8" aria-label="Breadcrumb">
-        <ol className="flex flex-wrap items-center gap-2 font-mono text-xs uppercase tracking-[0.08em] text-[#525660]">
+        <ol className="flex flex-wrap items-center gap-2 text-xs text-[#525660]">
           <li>
             <Link href="/services" className="hover:text-[#3A57FC] transition-colors">
               Layanan
@@ -261,7 +262,7 @@ export default function JasaSeoPage() {
       </nav>
 
       <PageHero
-        visual={<HeroImage src="/images/services/seo.jpg" alt="Ilustrasi halaman hasil pencarian dengan hasil teratas ditandai, kaca pembesar, dan grafik peringkat yang naik" />}
+        visual={<HeroByKind kind="search" locale="id" subject="Jasa SEO teknis dan riset keyword" />}
         eyebrow={{ icon: <LineChart className="w-3.5 h-3.5" />, label: 'Jasa SEO teknis dan riset keyword' }}
         title="Jasa SEO"
         accent="yang dikerjakan langsung oleh developer"
@@ -292,6 +293,8 @@ export default function JasaSeoPage() {
           AI software engineer senior 13+ tahun di Sidoarjo dekat Surabaya, dan pembuat RankMySEO, rank tracker yang menyimpan riwayat peringkat Google setiap hari.
         </p>
       </PageHero>
+
+      
 
       <section className="mb-16 scope-intro">
         <span className="section-index block mb-2">Ringkasan</span>
@@ -368,7 +371,7 @@ export default function JasaSeoPage() {
 
       <section className="mb-16" aria-labelledby="bukti">
         <div className="rounded-2xl bg-[#0B0C0E] text-white border border-white/10 p-6 md:p-10 shadow-[0_24px_60px_-24px_rgba(11,12,14,0.45)]">
-          <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-[#FFB866] block mb-2">
+          <span className="text-xs font-semibold text-[#FFB866] block mb-2">
             Rekam jejak
           </span>
           <h2 id="bukti" className="font-display text-2xl md:text-3xl font-bold text-white tracking-tight mb-6">
@@ -377,7 +380,7 @@ export default function JasaSeoPage() {
           <div className="space-y-6">
             <div className="rounded-xl border border-white/10 bg-white/[0.04] p-6">
               <h3 className="font-display font-bold text-white mb-1">Hasil untuk klien</h3>
-              <p className="text-xs font-mono uppercase tracking-wider text-white/60 mb-4">
+              <p className="text-xs text-white/60 mb-4">
                 Nama klien saya rahasiakan untuk melindungi data mereka.
               </p>
               <ul className="space-y-4">
@@ -544,7 +547,7 @@ export default function JasaSeoPage() {
       <Faq id="jasa-seo-faq" title="Pertanyaan soal jasa SEO" faqs={faqs} />
 
       <CtaBand
-        badge="Diskusi langsung · Balas dalam 24 jam"
+        badge="Saya balas dalam 24 jam"
         title="Mau tahu apa yang menahan peringkat website kamu?"
         body="Kirim URL dan ceritakan apa yang berubah belakangan ini. Saya balas dengan tiga hal pertama yang akan saya cek dan harga untuk auditnya. Kalau SEO kamu ternyata sudah baik, saya bilang terus terang."
         primary={{ href: contactHref('seo'), label: 'Kirim website kamu untuk diaudit' }}

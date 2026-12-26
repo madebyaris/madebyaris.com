@@ -79,7 +79,7 @@ export function BlogListingView({ posts, currentPage, totalPages }: BlogListingV
             title="Rather have me do it?"
             body="Hire me to build it, or bring me in to coach your team on Cursor. I reply within 24 hours and tell you plainly whether I'm the right fit."
             primary={{ href: contactHref('ai-implementation'), label: 'Send me your project' }}
-            secondary={{ href: '/services/vibe-code-friend', label: 'Or get Cursor mentoring' }}
+            secondary={{ href: '/services/vibe-code-friend', label: 'Get Cursor mentoring for your team' }}
           />
         </div>
       </section>

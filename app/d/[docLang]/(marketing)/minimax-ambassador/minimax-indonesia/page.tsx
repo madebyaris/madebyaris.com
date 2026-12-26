@@ -163,7 +163,7 @@ export default function MiniMaxIndonesiaPage() {
         <div className="text-center mb-10">
           <div className="inline-flex items-center gap-2 rounded-md border border-[#FE604A]/25 bg-[#FEF2F2] px-3 py-1 mb-4">
             <BookOpen className="w-3.5 h-3.5 text-[#F6433D]" />
-            <span className="font-mono text-[11px] font-semibold tracking-[0.12em] uppercase text-[#DC0F12]">Kenapa MiniMax AI</span>
+            <span className="text-xs font-semibold text-[#DC0F12]">Kenapa MiniMax AI</span>
           </div>
           <h2 className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-3">
             MiniMax AI untuk workflow <span className="gradient-text-minimax">coding</span>
@@ -330,7 +330,7 @@ export default function MiniMaxIndonesiaPage() {
       </section>
 
       <CtaBand
-        badge="Diskusi langsung · Balas dalam 24 jam"
+        badge="Saya balas dalam 24 jam"
         title="Mau membangun fitur AI dengan MiniMax?"
         body="Ceritakan use-case kamu. Saya balas dengan rencana integrasi dan hal yang perlu diuji dulu, sebelum kamu memutuskan apa pun."
         primary={{ href: contactHref('ai'), label: 'Diskusikan fitur AI kamu' }}

@@ -13,6 +13,7 @@ import { CtaBand } from '@/components/page/cta-band'
 import { buildPageGraph, buildPageMetadata, type FaqItem } from '@/lib/seo'
 import { JsonLd } from '@/components/seo/json-ld'
 import { contactHref } from '@/lib/contact-services'
+import { HeroByKind } from '@/components/visuals/hero-artifact'
 
 export const revalidate = 86400 // Revalidate daily
 
@@ -181,7 +182,7 @@ export default function JasaWooCommercePage() {
       </nav>
 
       <PageHero
-        visual={<HeroImage src="/images/services/wordpress.jpg" alt="Ilustrasi tata letak toko online WooCommerce yang sedang disiapkan, dengan ikon keranjang belanja dan checkout" />}
+        visual={<HeroByKind kind="order" locale="id" subject="Jasa WooCommerce developer Indonesia" />}
         eyebrow={{ icon: <ShoppingCart className="w-3.5 h-3.5" />, label: 'Jasa WooCommerce developer Indonesia' }}
         title="Jasa pembuatan website ecommerce dengan WooCommerce,"
         accent="dites di staging dulu"
@@ -211,6 +212,8 @@ export default function JasaWooCommercePage() {
           </Link>
         </p>
       </PageHero>
+
+      
 
       <section className="mb-16 scope-intro">
         <h2 className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-4">
@@ -361,7 +364,7 @@ export default function JasaWooCommercePage() {
       <Faq id="jasa-woocommerce-faq" title="Pertanyaan soal jasa WooCommerce" faqs={faqs} />
 
       <CtaBand
-        badge="Diskusi langsung · Balas dalam 24 jam"
+        badge="Saya balas dalam 24 jam"
         title="Ceritakan toko online yang kamu butuhkan"
         body="Kirim link toko atau ceritakan toko yang ingin kamu buat. Setelah konsultasi gratis, saya balas dengan scope, cara saya mengujinya, dan harganya."
         primary={{ href: contactHref('wordpress'), label: 'Kirim kebutuhan toko kamu' }}

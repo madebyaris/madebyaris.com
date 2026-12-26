@@ -210,12 +210,14 @@ export default function VibeCodeFriendPage() {
         </p>
       </PageHero>
 
+      
+
       {/* Band 1: White: Answer first */}
       <section className="w-full bg-white py-16 md:py-24" aria-labelledby="what-mentoring-looks-like">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
             <div className="lg:col-span-7">
-              <span className="section-index block mb-2">01 / Overview</span>
+              <span className="section-index block mb-2">Overview</span>
               <h2
                 id="what-mentoring-looks-like"
                 className="font-display text-3xl sm:text-4xl font-bold text-[#0B0C0E] tracking-tight mb-5"
@@ -239,7 +241,7 @@ export default function VibeCodeFriendPage() {
             </div>
 
             <div className="lg:col-span-5 rounded-2xl border border-[#DDE4FF] bg-[#F3F5FF] p-6 md:p-7">
-              <span className="font-mono text-[11px] font-bold uppercase tracking-[0.14em] text-[#2944E0] block mb-3">
+              <span className="text-xs font-bold text-[#2944E0] block mb-3">
                 Sound familiar?
               </span>
               <h3 className="font-display text-xl font-bold text-[#0B0C0E] tracking-tight mb-4">
@@ -262,7 +264,7 @@ export default function VibeCodeFriendPage() {
       <section className="w-full bg-[#F8FAFC] border-y border-[#E5E7EB] py-16 md:py-24" aria-labelledby="outcomes-heading">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <div className="max-w-2xl mb-10 md:mb-12">
-            <span className="section-index block mb-2">02 / Outcomes</span>
+            <span className="section-index block mb-2">Outcomes</span>
             <h2
               id="outcomes-heading"
               className="font-display text-3xl sm:text-4xl font-bold text-[#0B0C0E] tracking-tight mb-3"
@@ -301,9 +303,7 @@ export default function VibeCodeFriendPage() {
       <section className="w-full ahrefs-dark-band text-white py-16 md:py-24" aria-labelledby="rollout-heading">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <div className="max-w-2xl mb-10 md:mb-12">
-            <span className="font-mono text-[11px] uppercase tracking-[0.14em] text-[#FFB866] block mb-2">
-              03 / Rollout cadence
-            </span>
+            <span className="text-sm font-semibold text-[#FFB866] block mb-2">Rollout cadence</span>
             <h2
               id="rollout-heading"
               className="font-display text-3xl sm:text-4xl font-bold text-white tracking-tight mb-3"
@@ -335,7 +335,7 @@ export default function VibeCodeFriendPage() {
       <section className="w-full bg-[#F8FAFC] border-y border-[#E5E7EB] py-16 md:py-24" aria-labelledby="formats-heading">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <div className="max-w-2xl mb-10 md:mb-12">
-            <span className="section-index block mb-2">04 / Smaller formats</span>
+            <span className="section-index block mb-2">Smaller formats</span>
             <h2
               id="formats-heading"
               className="font-display text-3xl sm:text-4xl font-bold text-[#0B0C0E] tracking-tight mb-3"
@@ -395,7 +395,7 @@ export default function VibeCodeFriendPage() {
             title="Start with one repo and two developers"
             body="Tell me your team size, your stack, and what’s going wrong with Cursor today. I’ll reply with how I’d run the first sessions. If your team doesn’t need mentoring yet, I’ll say so."
             primary={{ href: contactHref('cursor-mentoring'), label: 'Get Cursor mentoring for your team' }}
-            secondary={{ href: '/ai-implementation', label: 'Or hire me to build it' }}
+            secondary={{ href: '/ai-implementation', label: 'Hire me to build it' }}
           />
         </div>
       </section>
