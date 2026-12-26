@@ -8,7 +8,6 @@ import {
   Check,
 } from 'lucide-react'
 import type { Metadata } from 'next'
-import heroProofEmblem from '@/public/images/hero-proof-emblem.png'
 import { buildPageGraph, buildPageMetadata, type FaqItem } from '@/lib/seo'
 import { JsonLd } from '@/components/seo/json-ld'
 import { HomeContent } from '@/components/home-content'
@@ -260,16 +259,11 @@ export default function HomePage() {
           <div className="grid items-start gap-10 lg:grid-cols-[1.6fr_1fr] lg:gap-12">
           <div className="min-w-0">
             <HeroStagger delay={0}>
-              <div className="inline-flex flex-wrap items-center gap-2 rounded-full bg-white/12 border border-white/20 px-3.5 py-1 mb-6">
-                <h1
-                  style={{ fontFamily: 'var(--font-mono)' }}
-                  className="font-mono text-[11px] font-medium uppercase tracking-[0.14em] text-white/95"
-                >
+              <div className="mb-6 flex flex-wrap items-baseline gap-x-2">
+                <h1 className="text-sm font-semibold text-white">
                   AI Developer Agency Indonesia
                 </h1>
-                <span className="font-mono text-[11px] font-medium uppercase tracking-[0.14em] text-white/75">
-                  · EU · UK · SG
-                </span>
+                <span className="text-sm font-medium text-white/75">· EU · UK · SG</span>
               </div>
             </HeroStagger>
 
@@ -279,22 +273,7 @@ export default function HomePage() {
                 <br />
                 for production software,
                 <br />
-                agents, and AI search{' '}
-                <svg
-                  aria-hidden="true"
-                  viewBox="0 0 44 40"
-                  fill="none"
-                  className="inline-block w-8 h-8 sm:w-11 sm:h-11 align-baseline -mt-2 ml-0.5"
-                >
-                  <path
-                    d="M27.5 3L30.4 13.6L41 16.5L30.4 19.4L27.5 30L24.6 19.4L14 16.5L24.6 13.6L27.5 3Z"
-                    fill="#67E8F9"
-                  />
-                  <path
-                    d="M11 21L12.7 27.3L19 29L12.7 30.7L11 37L9.3 30.7L3 29L9.3 27.3L11 21Z"
-                    fill="#A5F3FC"
-                  />
-                </svg>
+                agents, and AI search
               </p>
             </HeroStagger>
 
@@ -305,7 +284,7 @@ export default function HomePage() {
               </p>
             </HeroStagger>
 
-            {/* Signature Ahrefs Action Row: Orange Primary + Ghost White Secondary + Custom 3D Emblem Proof */}
+            {/* Action row: orange primary, ghost secondary, owner proof */}
             <HeroStagger delay={0.15}>
               <div className="flex flex-wrap items-center gap-3.5 mb-10 md:mb-12">
                 <Link
@@ -322,21 +301,9 @@ export default function HomePage() {
                   <span>Get a free AI &amp; GEO audit</span>
                 </Link>
 
-                {/* Custom Glossy 3D Amber Emblem + Crisp Owner Proof */}
-                <div className="flex items-center gap-2.5 pl-1">
-                  <Image
-                    src={heroProofEmblem}
-                    alt=""
-                    aria-hidden="true"
-                    width={38}
-                    height={38}
-                    priority
-                    className="h-9 w-9 object-contain shrink-0 drop-shadow-[0_6px_14px_rgba(11,12,14,0.28)]"
-                  />
-                  <div className="text-xs leading-tight text-white/90">
-                    <p className="font-semibold text-white">Direct owner reply in 24h</p>
-                    <p className="text-white/80">515+ GitHub stars · 100% client IP</p>
-                  </div>
+                <div className="text-sm leading-snug text-white/85">
+                  <p className="font-semibold text-white">Direct owner reply in 24h</p>
+                  <p className="text-white/75">515+ GitHub stars · 100% client IP</p>
                 </div>
               </div>
             </HeroStagger>
