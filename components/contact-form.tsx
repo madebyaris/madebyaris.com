@@ -1,12 +1,12 @@
 'use client'
 
-import { useRef, useState, useSyncExternalStore, useTransition } from 'react'
-import { useSearchParams } from 'next/navigation'
+import { useState, useSyncExternalStore, useTransition } from 'react'
+import { useRouter, useSearchParams } from 'next/navigation'
 import { sendContactEmail } from '@/app/actions/contact'
+import { readFirstPage } from '@/lib/first-page'
 import { contactServices, serviceAnchor } from '@/lib/contact-services'
 import {
   ArrowUpRight,
-  CheckCircle2,
   AlertCircle,
   Loader2,
   ChevronDown,
@@ -28,8 +28,8 @@ function subscribeToFragment(notify: () => void) {
 }
 
 export function ContactForm() {
-  const formRef = useRef<HTMLFormElement>(null)
   const searchParams = useSearchParams()
+  const router = useRouter()
   const hash = useSyncExternalStore(subscribeToFragment, () => window.location.hash, () => '')
   // Keep published links with ?service= working.
   const initialService = contactServices.find(s => `#${serviceAnchor(s.id)}` === hash)?.id
@@ -39,12 +39,11 @@ export function ContactForm() {
   const [choice, setChoice] = useState<{ from: string; value: string } | null>(null)
   const selectedService = choice?.from === initialService ? choice.value : initialService
   const [error, setError] = useState<string | null>(null)
-  const [success, setSuccess] = useState(false)
   const [isPending, startTransition] = useTransition()
 
   async function handleSubmit(formData: FormData) {
     setError(null)
-    setSuccess(false)
+    formData.set('firstPage', readFirstPage())
 
     startTransition(async () => {
       const result = await sendContactEmail(formData)
@@ -54,14 +53,13 @@ export function ContactForm() {
         return
       }
 
-      setSuccess(true)
-      formRef.current?.reset()
-      setChoice(null)
+      // Its page view is how submissions are counted.
+      router.push('/contact/sent')
     })
   }
 
   return (
-    <form ref={formRef} action={handleSubmit} className="space-y-6">
+    <form action={handleSubmit} className="space-y-6">
       <div className="space-y-2">
         <label htmlFor="service" className={labelClass}>
           What do you need?
@@ -138,16 +136,6 @@ export function ContactForm() {
           <AlertCircle />
           <ReuiAlertTitle>Could not send your request</ReuiAlertTitle>
           <ReuiAlertDescription>{error}</ReuiAlertDescription>
-        </ReuiAlert>
-      )}
-
-      {success && (
-        <ReuiAlert variant="success">
-          <CheckCircle2 />
-          <ReuiAlertTitle>Request received</ReuiAlertTitle>
-          <ReuiAlertDescription>
-            Got it. I&apos;ll reply within 24 hours with questions or next steps.
-          </ReuiAlertDescription>
         </ReuiAlert>
       )}
 

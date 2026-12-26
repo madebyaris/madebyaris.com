@@ -71,13 +71,13 @@ export function CursorCostEstimator() {
         </div>
 
         <div className="rounded-2xl bg-[#0B0C0E] border border-white/10 p-6 text-white" aria-live="polite">
-          <p className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-[#93A8FF] mb-2">Suggested plan</p>
+          <p className="text-xs font-semibold text-[#93A8FF] mb-2">Suggested plan</p>
           <p className="font-display text-2xl font-bold tracking-tight mb-1">
             {plan.name} <span className="text-white/60 text-base font-normal">{usd.format(plan.monthlyUsd)} per person a month</span>
           </p>
           <p className="text-sm text-white/65 mb-6">{plan.usage} usage. The allowance refreshes weekly.</p>
 
-          <p className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-white/55 mb-1">
+          <p className="text-xs font-semibold text-white/55 mb-1">
             {seats === 1 ? 'Monthly cost' : `Monthly cost for ${seats} people on ${plan.name}`}
           </p>
           <p className="font-display text-4xl font-bold tracking-tighter text-[#FFB866] mb-6">{usd.format(individualTotal)}</p>

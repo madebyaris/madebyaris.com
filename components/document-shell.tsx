@@ -30,12 +30,14 @@ export const jetbrainsMono = JetBrains_Mono({
   weight: ['400', '500', '600'],
 })
 
+/** Font variable classes must sit on <html>: :root tokens in globals.css resolve there. */
+export function documentFontClassName() {
+  return cn(plusJakarta.variable, spaceGrotesk.variable, jetbrainsMono.variable)
+}
+
 export function documentBodyClassName() {
   return cn(
     'min-h-screen bg-white text-[#0B0C0E] antialiased selection:bg-[#3A57FC] selection:text-white',
-    plusJakarta.variable,
-    spaceGrotesk.variable,
-    jetbrainsMono.variable,
     'font-sans',
   )
 }
@@ -71,7 +73,7 @@ export function DocumentShell({
   children: React.ReactNode
 }) {
   return (
-    <html lang={docLang} data-scroll-behavior="smooth" suppressHydrationWarning>
+    <html lang={docLang} data-scroll-behavior="smooth" suppressHydrationWarning className={documentFontClassName()}>
       <body suppressHydrationWarning className={documentBodyClassName()}>
         <SiteChrome>{children}</SiteChrome>
       </body>

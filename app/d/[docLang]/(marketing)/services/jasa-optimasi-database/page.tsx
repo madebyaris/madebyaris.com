@@ -132,7 +132,7 @@ export default function JasaOptimasiDatabasePage() {
       ]}
       ctaTitle="Diskusikan masalah database kamu"
       ctaBody="Ceritakan query atau halaman yang lambat serta database yang kamu pakai. Saya balas dalam 24 jam dengan beberapa pertanyaan lanjutan dan hal pertama yang akan saya ukur."
-      ctaLabel="Konsultasi optimasi database"
+      ctaLabel="Kirim query lambat kamu"
     />
   )
 }

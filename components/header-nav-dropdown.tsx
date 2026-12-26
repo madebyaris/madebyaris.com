@@ -22,7 +22,7 @@ type MegaMenuGroup = {
 const SERVICES_MEGA_COLUMNS: MegaMenuGroup[][] = [
   [
     {
-      heading: 'AI ENGINEERING',
+      heading: 'AI engineering',
       items: [
         {
           href: '/ai-implementation',
@@ -56,7 +56,7 @@ const SERVICES_MEGA_COLUMNS: MegaMenuGroup[][] = [
   ],
   [
     {
-      heading: 'PRODUCT & WEB',
+      heading: 'Product and web',
       items: [
         {
           href: '/product-engineering',
@@ -76,7 +76,7 @@ const SERVICES_MEGA_COLUMNS: MegaMenuGroup[][] = [
       ],
     },
     {
-      heading: 'SPECIALIST TRACKS',
+      heading: 'Specialist tracks',
       items: [
         {
           href: '/services/fastify-development',
@@ -93,7 +93,7 @@ const SERVICES_MEGA_COLUMNS: MegaMenuGroup[][] = [
   ],
   [
     {
-      heading: 'CMS, DATA & SEO',
+      heading: 'CMS, data and SEO',
       items: [
         {
           href: '/services/wordpress',
@@ -113,7 +113,7 @@ const SERVICES_MEGA_COLUMNS: MegaMenuGroup[][] = [
       ],
     },
     {
-      heading: 'LEGACY & QUALITY',
+      heading: 'Legacy and quality',
       items: [
         {
           href: '/services/php-development',
@@ -130,7 +130,7 @@ const SERVICES_MEGA_COLUMNS: MegaMenuGroup[][] = [
   ],
   [
     {
-      heading: 'POPULAR TRACKS',
+      heading: 'Popular pages',
       items: [
         { href: '/services', label: 'All Services Overview' },
         { href: '/guides/cursor', label: 'Cursor Setup Guide' },
@@ -142,7 +142,7 @@ const SERVICES_MEGA_COLUMNS: MegaMenuGroup[][] = [
       ],
     },
     {
-      heading: 'BAHASA INDONESIA',
+      heading: 'Bahasa Indonesia',
       items: [
         { href: '/jasa-implementasi-ai', label: 'Jasa Implementasi AI' },
         { href: '/jasa-pengembangan-produk', label: 'Jasa Pengembangan Produk' },
@@ -298,7 +298,7 @@ export function HeaderNavDropdown({
                           key={group.heading}
                           className={cn(groupIndex > 0 && 'pt-5 border-t border-[#E5E7EB]')}
                         >
-                          <p className="font-mono text-[11px] font-semibold uppercase tracking-[0.12em] text-[#6B7280] mb-4">
+                          <p className="text-xs font-semibold text-[#6B7280] mb-4">
                             {group.heading}
                           </p>
                           <ul className={cn(isCompactColumn ? 'space-y-2.5' : 'space-y-4')}>

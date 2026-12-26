@@ -26,6 +26,7 @@ import { CtaBand } from '@/components/page/cta-band'
 import { buildPageGraph, buildPageMetadata, type FaqItem } from '@/lib/seo'
 import { JsonLd } from '@/components/seo/json-ld'
 import { contactHref } from '@/lib/contact-services'
+import { HeroByKind } from '@/components/visuals/hero-artifact'
 
 export const revalidate = 86400 // Revalidate daily
 
@@ -330,7 +331,7 @@ export default function JasaWordPressPage() {
       </nav>
 
       <PageHero
-        visual={<HeroImage src="/images/services/wordpress.jpg" alt="Ilustrasi tata letak website WordPress yang sedang diperbarui, dengan perisai keamanan, alat perawatan, dan kotak migrasi" />}
+        visual={<HeroByKind kind="cms" locale="id" subject="Jasa WordPress developer Indonesia" />}
         eyebrow={{ icon: <Layout className="w-3.5 h-3.5" />, label: 'Jasa WordPress developer Indonesia' }}
         title="Jasa pembuatan website WordPress"
         accent="yang ringan dan mudah dikelola tim kamu"
@@ -363,6 +364,8 @@ export default function JasaWordPressPage() {
           ini sendiri berjalan di headless WordPress plus Next.js.
         </p>
       </PageHero>
+
+      
 
       <section className="mb-16 scope-intro">
         <h2 className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-4">
@@ -646,7 +649,7 @@ export default function JasaWordPressPage() {
       <Faq id="jasa-wordpress-faq" title="Pertanyaan soal jasa WordPress" faqs={faqs} />
 
       <CtaBand
-        badge="Diskusi langsung · Balas dalam 24 jam"
+        badge="Saya balas dalam 24 jam"
         title="Ceritakan website WordPress yang kamu butuhkan"
         body="Kirim tujuan website, link website lama kalau ada, dan kendala yang sedang dihadapi. Saya balas dengan pertanyaan lanjutan atau gambaran scope. Kalau tema jadi sudah cukup untuk kebutuhan kamu, saya bilang terus terang."
         primary={{ href: contactHref('wordpress'), label: 'Kirim kebutuhan website kamu' }}

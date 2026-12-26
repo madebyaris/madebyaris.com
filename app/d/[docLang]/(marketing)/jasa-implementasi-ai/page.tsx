@@ -232,11 +232,13 @@ export default function JasaImplementasiAiPage() {
         </p>
       </PageHero>
 
+      
+
       {/* Band 1: White: Yang saya kerjakan */}
       <section className="w-full bg-white py-16 md:py-24" aria-labelledby="yang-saya-kerjakan">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <div className="max-w-2xl mb-10 md:mb-12">
-            <span className="section-index block mb-2">01 / Ruang lingkup</span>
+            <span className="section-index block mb-2">Ruang lingkup</span>
             <h2
               id="yang-saya-kerjakan"
               className="font-display text-3xl sm:text-4xl font-bold text-[#0B0C0E] tracking-tight mb-3"
@@ -272,9 +274,7 @@ export default function JasaImplementasiAiPage() {
       >
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <div className="max-w-2xl mb-10 md:mb-12">
-            <span className="font-mono text-[11px] uppercase tracking-[0.14em] text-[#FFB866] block mb-2">
-              02 / Catatan produksi
-            </span>
+            <span className="text-sm font-semibold text-[#FFB866] block mb-2">Catatan produksi</span>
             <h2
               id="catatan-proyek"
               className="font-display text-3xl sm:text-4xl font-bold text-white tracking-tight mb-3 scroll-mt-24"
@@ -292,7 +292,7 @@ export default function JasaImplementasiAiPage() {
                 key={item.title}
                 className="border-t border-white/40 py-6 transition-all flex flex-col"
               >
-                <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-[#FFB866] mb-3">
+                <span className="text-xs font-semibold text-[#FFB866] mb-3">
                   Catatan {String(idx + 1).padStart(2, '0')}
                 </span>
                 <h3 className="font-display text-lg font-bold text-white tracking-tight mb-5">
@@ -300,13 +300,13 @@ export default function JasaImplementasiAiPage() {
                 </h3>
                 <div className="space-y-4 mt-auto">
                   <div>
-                    <p className="font-mono text-[11px] uppercase tracking-[0.12em] text-[#93A8FF] mb-1.5">
+                    <p className="text-xs text-[#93A8FF] mb-1.5">
                       Masalahnya
                     </p>
                     <p className="text-sm text-zinc-300 leading-relaxed">{item.problem}</p>
                   </div>
                   <div className="pt-4 border-t border-white/10">
-                    <p className="font-mono text-[11px] uppercase tracking-[0.12em] text-emerald-400 mb-1.5">
+                    <p className="text-xs text-emerald-400 mb-1.5">
                       Yang saya bangun
                     </p>
                     <p className="text-sm text-zinc-200 leading-relaxed">{item.built}</p>
@@ -325,7 +325,7 @@ export default function JasaImplementasiAiPage() {
       >
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <div className="max-w-2xl mb-10 md:mb-12">
-            <span className="section-index block mb-2">03 / IT dan pengadaan</span>
+            <span className="section-index block mb-2">IT dan pengadaan</span>
             <h2
               id="pertanyaan-pengadaan"
               className="font-display text-3xl sm:text-4xl font-bold text-[#0B0C0E] tracking-tight mb-3"
@@ -360,7 +360,7 @@ export default function JasaImplementasiAiPage() {
       <section className="w-full bg-white py-16 md:py-24" aria-labelledby="cocok">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <div className="max-w-2xl mb-10 md:mb-12">
-            <span className="section-index block mb-2">04 / Kecocokan proyek</span>
+            <span className="section-index block mb-2">Kecocokan proyek</span>
             <h2 id="cocok" className="font-display text-3xl sm:text-4xl font-bold text-[#0B0C0E] tracking-tight mb-3">
               Cocok dan kurang cocok
             </h2>
@@ -410,11 +410,11 @@ export default function JasaImplementasiAiPage() {
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <CtaBand
             className="mb-0"
-            badge="Diskusi langsung · Balas dalam 24 jam"
+            badge="Saya balas dalam 24 jam"
             title="Ceritakan kebutuhan AI perusahaan kamu"
             body="Kirim gambaran singkat mengenai kondisi pilot saat ini, kendala utamanya, dan siapa penggunanya. Saya balas dengan beberapa pertanyaan lanjutan, atau jawaban jujur jika proyek ini kurang pas saya kerjakan."
             primary={{ href: contactHref('ai-implementation'), label: 'Kirim kebutuhan AI perusahaan kamu' }}
-            secondary={{ href: '/ai-implementation', label: 'English version' }}
+            secondary={{ href: '/ai-implementation', label: 'Read this in English' }}
           />
         </div>
       </section>

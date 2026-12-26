@@ -72,7 +72,7 @@ export function Faq({
           <span className="section-index block mb-2">FAQ</span>
           <h2
             id={id}
-            className="font-display text-2xl sm:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-3"
+            className="font-display text-2xl sm:text-3xl lg:text-2xl xl:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-3"
           >
             {title}
           </h2>

@@ -203,7 +203,7 @@ export default function NextjsDevelopmentPage() {
       <JsonLd data={structuredData} />
 
       <nav className="mb-8" aria-label="Breadcrumb">
-        <ol className="flex flex-wrap items-center gap-2 font-mono text-xs uppercase tracking-[0.08em] text-[#525660]">
+        <ol className="flex flex-wrap items-center gap-2 text-xs text-[#525660]">
           <li>
             <Link href="/services" className="hover:text-[#3A57FC] transition-colors">
               Services
@@ -246,6 +246,8 @@ export default function NextjsDevelopmentPage() {
           13+ years · Senior AI software engineer · First Cursor Ambassador in Indonesia · UTC+7 with European morning overlap
         </p>
       </PageHero>
+
+      
 
       <section className="mb-16 scope-intro">
         <span className="section-index block mb-2">Direct engineering</span>
@@ -380,7 +382,7 @@ export default function NextjsDevelopmentPage() {
         </div>
 
         <div className="mt-6 rounded-2xl bg-[#0B0C0E] text-white border border-white/10 p-6 md:p-8 shadow-[0_24px_60px_-24px_rgba(11,12,14,0.45)]">
-          <p className="font-mono text-xs uppercase tracking-[0.14em] text-[#93A8FF] text-center mb-5">
+          <p className="text-xs text-[#93A8FF] text-center mb-5">
             Stack I use most
           </p>
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-3">

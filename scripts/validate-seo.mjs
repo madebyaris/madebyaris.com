@@ -104,7 +104,9 @@ for (const file of files) {
   if (!canonical && !isErrorPage) report(route, 'missing canonical')
   if (canonical && canonicalUrl?.origin !== PROD) report(route, `canonical not on production host: ${canonical}`)
   if (h1Count !== 1) report(route, `${h1Count} <h1> elements`)
-  if (isErrorPage !== noindex) report(route, isErrorPage ? 'missing noindex on error page' : 'noindex')
+  // The contact thank-you page is noindexed on purpose: its page views count form submissions.
+  const wantsNoindex = isErrorPage || route === '/d/en/contact/sent'
+  if (wantsNoindex !== noindex) report(route, wantsNoindex ? 'missing noindex' : 'noindex')
 
   const blocks = [...html.matchAll(/<script type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)].map((m) => m[1])
   if (!blocks.length) report(route, 'no JSON-LD')

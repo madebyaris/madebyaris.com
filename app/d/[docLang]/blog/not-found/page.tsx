@@ -43,7 +43,7 @@ export default async function BlogNotFoundPage() {
             <FileQuestion className="h-6 w-6" aria-hidden />
           </span>
           <div>
-            <span className="inline-flex items-center gap-2 rounded-md bg-[#0B0C0E] px-2.5 py-1 font-mono text-[10px] font-semibold uppercase tracking-[0.12em] text-white mb-3">
+            <span className="inline-flex items-center gap-2 rounded-md bg-[#0B0C0E] px-2.5 py-1 text-xs font-semibold text-white mb-3">
               <span className="h-1.5 w-1.5 rounded-full bg-[#FF8800]" />
               404 · Page not found
             </span>
@@ -88,7 +88,7 @@ export default async function BlogNotFoundPage() {
             </h2>
             <Link
               href="/blog"
-              className="inline-flex items-center gap-1.5 font-mono text-xs font-semibold uppercase tracking-[0.08em] text-[#3A57FC] hover:text-[#FF8800] transition-colors"
+              className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#3A57FC] hover:text-[#FF8800] transition-colors"
             >
               Browse all posts
               <ArrowUpRight className="h-3.5 w-3.5" aria-hidden />
@@ -158,7 +158,7 @@ export default async function BlogNotFoundPage() {
       >
         <h2
           id="not-found-runner-heading"
-          className="font-mono text-xs font-semibold uppercase tracking-[0.12em] text-[#525660] mb-3"
+          className="text-xs font-semibold text-[#525660] mb-3"
         >
           While you are here
         </h2>

@@ -24,6 +24,7 @@ import { CtaBand } from '@/components/page/cta-band'
 import { buildPageGraph, buildPageMetadata, type FaqItem } from '@/lib/seo'
 import { JsonLd } from '@/components/seo/json-ld'
 import { contactHref } from '@/lib/contact-services'
+import { HeroByKind } from '@/components/visuals/hero-artifact'
 
 export const revalidate = 86400 // Revalidate daily
 
@@ -223,7 +224,7 @@ export default function JasaPembuatanAplikasiWebPage() {
       <JsonLd data={structuredData} />
 
       <nav className="mb-8" aria-label="Breadcrumb">
-        <ol className="flex flex-wrap items-center gap-2 font-mono text-xs uppercase tracking-[0.08em] text-[#525660]">
+        <ol className="flex flex-wrap items-center gap-2 text-xs text-[#525660]">
           <li>
             <Link href="/services" className="hover:text-[#3A57FC] transition-colors">
               Layanan
@@ -241,7 +242,7 @@ export default function JasaPembuatanAplikasiWebPage() {
       </nav>
 
       <PageHero
-        visual={<HeroImage src="/images/services/saas.jpg" alt="Ilustrasi dashboard aplikasi web di atas server kecil, dengan indikator pemakaian CPU yang rendah" />}
+        visual={<HeroByKind kind="saas" locale="id" subject="Jasa pembuatan aplikasi berbasis web" />}
         eyebrow={{ icon: <Globe className="w-3.5 h-3.5" />, label: 'Jasa pembuatan aplikasi berbasis web' }}
         title="Jasa pembuatan aplikasi web"
         accent="yang hemat biaya server"
@@ -271,6 +272,8 @@ export default function JasaPembuatanAplikasiWebPage() {
           AI software engineer senior 13+ tahun · First Cursor Ambassador in Indonesia · Pembuat RankMySEO.
         </p>
       </PageHero>
+
+      
 
       <section className="mb-16 scope-intro">
         <span className="section-index block mb-2">Ringkasan</span>
@@ -432,7 +435,7 @@ export default function JasaPembuatanAplikasiWebPage() {
 
       <section className="mb-16 max-w-3xl mx-auto" aria-labelledby="bukti">
         <div className="rounded-2xl bg-[#0B0C0E] text-white border border-white/10 p-6 md:p-8 shadow-[0_24px_60px_-24px_rgba(11,12,14,0.45)]">
-          <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-[#FFB866] block mb-2">
+          <span className="text-xs font-semibold text-[#FFB866] block mb-2">
             Bukti nyata
           </span>
           <h2 id="bukti" className="font-display text-2xl md:text-3xl font-bold text-white tracking-tight mb-4">
@@ -548,7 +551,7 @@ export default function JasaPembuatanAplikasiWebPage() {
       <Faq id="aplikasi-web-faq" title="Pertanyaan soal jasa pembuatan aplikasi web" faqs={faqs} />
 
       <CtaBand
-        badge="Diskusi langsung · Balas dalam 24 jam"
+        badge="Saya balas dalam 24 jam"
         title="Ceritakan aplikasi yang kamu butuhkan"
         body="Kirim gambaran singkat: masalah yang mau diselesaikan, siapa penggunanya, dan target waktunya. Saya balas dengan pertanyaan lanjutan atau gambaran awal stack dan biaya servernya. Kalau aplikasi siap pakai yang sudah ada ternyata cukup, saya bilang terus terang."
         primary={{ href: contactHref('saas'), label: 'Kirim ide aplikasi kamu' }}

@@ -116,7 +116,7 @@ export default function JasaFastifyPage() {
       ]}
       ctaTitle="Diskusikan API Node.js kamu"
       ctaBody="Ceritakan fungsi API kamu dan kendala utamanya. Saya balas dalam 24 jam dengan beberapa pertanyaan lanjutan dan langkah pertama yang akan saya benahi."
-      ctaLabel="Konsultasi jasa Fastify"
+      ctaLabel="Ceritakan API kamu"
     />
   )
 }

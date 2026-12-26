@@ -25,6 +25,7 @@ import { CtaBand } from '@/components/page/cta-band'
 import { buildPageGraph, buildPageMetadata, type FaqItem } from '@/lib/seo'
 import { JsonLd } from '@/components/seo/json-ld'
 import { contactHref } from '@/lib/contact-services'
+import { HeroByKind } from '@/components/visuals/hero-artifact'
 
 export const revalidate = 86400 // Revalidate daily
 
@@ -254,7 +255,7 @@ export default function WordPressRedesignPage() {
       </nav>
 
       <PageHero
-        visual={<HeroImage src="/images/services/wordpress.jpg" alt="Illustration of a WordPress site redesign preserving existing URLs, redirects, and search rankings" />}
+        visual={<HeroByKind kind="checklist" locale="en" subject="WordPress redesign" />}
         eyebrow={{ icon: <Palette className="w-3.5 h-3.5" />, label: 'WordPress redesign' }}
         title="WordPress website redesign services"
         accent="that protect your SEO"
@@ -285,6 +286,8 @@ export default function WordPressRedesignPage() {
           13+ years shipping web products. I build WordPress themes and plugins and do technical SEO, from redirects to Search Console.
         </p>
       </PageHero>
+
+      
 
       <section className="mb-16 scope-intro">
         <h2 className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-4">

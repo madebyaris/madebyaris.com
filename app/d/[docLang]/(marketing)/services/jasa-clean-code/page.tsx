@@ -1,6 +1,6 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
-import { Sparkles } from 'lucide-react'
+import { Zap } from 'lucide-react'
 import { SpecialistLanding } from '@/components/page/specialist-landing'
 import { buildPageMetadata, type FaqItem } from '@/lib/seo'
 
@@ -59,7 +59,7 @@ export default function JasaCleanCodePage() {
       description={pageDescription}
       serviceType="Codebase cleanup and AI coding standards"
       breadcrumbName="Clean code"
-      eyebrow={{ icon: <Sparkles className="w-4 h-4 text-[#FFB866]" />, label: 'Clean code untuk tim dan AI' }}
+      eyebrow={{ icon: <Zap className="w-4 h-4 text-[#FFB866]" />, label: 'Clean code untuk tim dan AI' }}
       title="Clean code yang bisa diikuti tim"
       accent="dan AI agent kamu"
       intro={
@@ -139,7 +139,7 @@ export default function JasaCleanCodePage() {
       ]}
       ctaTitle="Diskusikan kondisi repo kamu"
       ctaBody="Ceritakan stack codebase kamu dan bagian yang paling sering bermasalah. Saya balas dalam 24 jam dengan beberapa pertanyaan lanjutan dan prioritas perbaikan yang saya sarankan."
-      ctaLabel="Konsultasi clean code"
+      ctaLabel="Kirim repo kamu"
     />
   )
 }

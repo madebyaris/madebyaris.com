@@ -279,13 +279,7 @@ export function GeoDiagnosticShowcase() {
       {/* Top App Window Bar */}
       <div className="relative z-10 flex flex-wrap items-center justify-between gap-4 px-5 sm:px-7 py-4 border-b border-white/10 bg-white/[0.025]">
         <div className="flex items-center gap-3">
-          <div className="flex items-center gap-1.5" aria-hidden="true">
-            <span className="h-2.5 w-2.5 rounded-full bg-white/20" />
-            <span className="h-2.5 w-2.5 rounded-full bg-white/20" />
-            <span className="h-2.5 w-2.5 rounded-full bg-[#FF8800]" />
-          </div>
           <span className="inline-flex items-center gap-2 font-mono text-xs text-zinc-200">
-            <span className="h-2 w-2 rounded-full bg-emerald-400 animate-pulse" />
             rankmyseo · ai-visibility &amp; agent-readiness monitor
           </span>
         </div>
@@ -322,7 +316,7 @@ export function GeoDiagnosticShowcase() {
       {/* Prompt Scenario Selector Strip */}
       <div className="relative z-10 flex flex-wrap items-center justify-between gap-3 px-5 sm:px-7 py-3.5 border-b border-white/10 bg-white/[0.015]">
         <div className="flex flex-wrap items-center gap-2">
-          <span className="font-mono text-[10.5px] uppercase tracking-[0.14em] text-zinc-400 mr-1">
+          <span className="text-xs text-zinc-400 mr-1">
             Inspect query:
           </span>
           {SCENARIOS.map((item) => {
@@ -367,7 +361,7 @@ export function GeoDiagnosticShowcase() {
               <div>
                 <div className="flex items-start justify-between gap-3 mb-4">
                   <div>
-                    <p className="font-mono text-[10.5px] uppercase tracking-[0.14em] text-[#93A8FF]">
+                    <p className="text-xs text-[#93A8FF]">
                       AI Citation Share
                     </p>
                     <div className="flex items-baseline gap-2.5 mt-1">
@@ -447,7 +441,7 @@ export function GeoDiagnosticShowcase() {
             {/* Center (4 cols): Prompt & Extracted AI Citation Preview */}
             <div className="lg:col-span-4 rounded-xl border border-white/10 bg-white/[0.035] p-5 flex flex-col justify-between">
               <div>
-                <p className="font-mono text-[10.5px] uppercase tracking-[0.14em] text-[#FFB866] mb-2.5 flex items-center gap-1.5">
+                <p className="text-xs text-[#FFB866] mb-2.5 flex items-center gap-1.5">
                   <Globe className="w-3.5 h-3.5" />
                   Buyer Prompt Checked
                 </p>
@@ -457,7 +451,7 @@ export function GeoDiagnosticShowcase() {
                   </p>
                 </div>
 
-                <p className="font-mono text-[10.5px] uppercase tracking-[0.14em] text-zinc-400 mb-2">
+                <p className="text-xs text-zinc-400 mb-2">
                   Generated Answer &amp; Source Attribution
                 </p>
                 <p className="text-xs sm:text-[13px] text-zinc-300 leading-relaxed mb-4">
@@ -466,7 +460,7 @@ export function GeoDiagnosticShowcase() {
               </div>
 
               <div className="rounded-lg border border-[#3A57FC]/40 bg-[#3A57FC]/12 px-3.5 py-2.5">
-                <p className="font-mono text-[10px] uppercase tracking-[0.12em] text-[#93A8FF] mb-1">
+                <p className="text-xs text-[#93A8FF] mb-1">
                   Primary Cited Source [1]
                 </p>
                 <p className="font-mono text-xs text-white truncate flex items-center gap-1.5">
@@ -480,7 +474,7 @@ export function GeoDiagnosticShowcase() {
             <div className="lg:col-span-3 rounded-xl border border-white/10 bg-white/[0.035] p-5 flex flex-col justify-between">
               <div>
                 <div className="flex items-center justify-between gap-2 mb-4">
-                  <p className="font-mono text-[10.5px] uppercase tracking-[0.14em] text-[#93A8FF] flex items-center gap-1.5">
+                  <p className="text-xs text-[#93A8FF] flex items-center gap-1.5">
                     <FileCode2 className="w-3.5 h-3.5" />
                     Code Signals
                   </p>
@@ -517,7 +511,7 @@ export function GeoDiagnosticShowcase() {
         <div className="mt-5 rounded-xl border border-[#3A57FC]/35 bg-gradient-to-r from-[#3A57FC]/14 via-white/[0.03] to-[#FF8800]/10 p-5 grid grid-cols-1 lg:grid-cols-12 gap-5 items-center">
           <div className="lg:col-span-7">
             <div className="flex flex-wrap items-center gap-2 mb-2 font-mono text-[11px]">
-              <span className="inline-flex items-center gap-1.5 rounded bg-[#3A57FC] px-2 py-0.5 font-semibold uppercase tracking-[0.08em] text-white">
+              <span className="inline-flex items-center gap-1.5 rounded bg-[#3A57FC] px-2 py-0.5 font-semibold text-white">
                 <Terminal className="w-3 h-3" />
                 Open-Source Proof
               </span>
@@ -541,7 +535,7 @@ export function GeoDiagnosticShowcase() {
           </div>
 
           <div className="lg:col-span-5 flex flex-col gap-2.5 rounded-xl border border-white/12 bg-black/50 p-4">
-            <div className="flex items-center justify-between gap-2 font-mono text-[10.5px] uppercase tracking-[0.12em] text-zinc-400">
+            <div className="flex items-center justify-between gap-2 text-xs text-zinc-400">
               <span>Install in Cursor or Claude Code</span>
               <button
                 type="button"

@@ -224,7 +224,7 @@ export default function TermsOfServicePage() {
         title="Questions about these terms?"
         body="Email me or use the contact form. I reply within 24 hours and answer questions about these terms in plain language."
         primary={{ href: '/contact', label: 'Ask me about these terms' }}
-        secondary={{ href: '/privacy-policy', label: 'Privacy Policy' }}
+        secondary={{ href: '/privacy-policy', label: 'Read the privacy policy' }}
       />
     </>
   )

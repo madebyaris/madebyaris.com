@@ -149,7 +149,7 @@ export default function AgencyIndonesiaPage() {
       <JsonLd data={structuredData} />
 
       <nav className="mb-8" aria-label="Breadcrumb">
-        <ol className="flex flex-wrap items-center gap-2 font-mono text-xs uppercase tracking-[0.08em] text-[#525660]">
+        <ol className="flex flex-wrap items-center gap-2 text-xs text-[#525660]">
           <li>
             <Link href="/services" className="hover:text-[#3A57FC] transition-colors">
               Layanan
@@ -195,6 +195,8 @@ export default function AgencyIndonesiaPage() {
           development dan co-founder Raja Kreatif Asia.
         </p>
       </PageHero>
+
+      
 
       <section className="mb-16 scope-intro">
         <span className="section-index block mb-2">Model kerja</span>
@@ -335,11 +337,11 @@ export default function AgencyIndonesiaPage() {
       <Faq id="agency-id-faq" title="Pertanyaan sebelum memilih agensi Next.js" faqs={faqs} />
 
       <CtaBand
-        badge="Diskusi langsung · Balas dalam 24 jam"
+        badge="Saya balas dalam 24 jam"
         title="Kirim brief, saya balas dengan scope"
         body="Ceritakan tujuan proyek, sistem yang sudah ada, dan target waktunya. Saya balas dengan pertanyaan lanjutan atau gambaran scope. Kalau proyek ini lebih cocok untuk agensi besar, saya akan bilang terus terang."
         primary={{ href: contactHref('nextjs'), label: 'Kirim brief proyek kamu' }}
-        secondary={{ href: '/services/nextjs-development', label: 'Versi bahasa Inggris' }}
+        secondary={{ href: '/services/nextjs-development', label: 'Baca dalam bahasa Inggris' }}
       />
     </div>
   )

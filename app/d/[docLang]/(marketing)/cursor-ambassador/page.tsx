@@ -166,6 +166,8 @@ export default function CursorAmbassadorPage() {
         </p>
       </PageHero>
 
+      
+
       {/* Answer first */}
       <section className="mb-16 scope-intro">
         <h2 className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-4">
@@ -240,7 +242,7 @@ export default function CursorAmbassadorPage() {
         title="Bought Cursor seats, but the PRs got worse?"
         body="I’ll set up project rules and a review habit on one of your real repos, then help the rest of the team adopt it. English or Indonesian."
         primary={{ href: '/services/vibe-code-friend', label: 'See Cursor mentoring' }}
-        secondary={{ href: contactHref('nextjs'), label: 'Or hire me to build it' }}
+        secondary={{ href: contactHref('nextjs'), label: 'Hire me to build it' }}
       />
     </>
   )

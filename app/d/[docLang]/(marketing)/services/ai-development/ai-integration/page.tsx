@@ -24,6 +24,7 @@ import { CtaBand } from '@/components/page/cta-band'
 import { buildPageGraph, buildPageMetadata, type FaqItem } from '@/lib/seo'
 import { JsonLd } from '@/components/seo/json-ld'
 import { contactHref } from '@/lib/contact-services'
+import { HeroByKind } from '@/components/visuals/hero-artifact'
 
 export const revalidate = 86400 // Revalidate daily
 
@@ -272,7 +273,7 @@ export default function AiIntegrationPage() {
       <JsonLd data={structuredData} />
 
       <nav className="mb-8" aria-label="Breadcrumb">
-        <ol className="flex flex-wrap items-center gap-2 font-mono text-xs uppercase tracking-[0.08em] text-[#525660]">
+        <ol className="flex flex-wrap items-center gap-2 text-xs text-[#525660]">
           <li>
             <Link href="/services" className="hover:text-[#3A57FC] transition-colors">
               Services
@@ -290,7 +291,7 @@ export default function AiIntegrationPage() {
       </nav>
 
       <PageHero
-        visual={<HeroImage src="/images/services/ai-integration.jpg" alt="Illustration of an AI module plugging into an existing business dashboard, with documents flowing into it" />}
+        visual={<HeroByKind kind="agent" locale="en" subject="AI features for an existing product" />}
         eyebrow={{ icon: <Plug className="w-3.5 h-3.5" />, label: 'AI features for an existing product' }}
         title="AI integration services"
         accent="for the product you already run"
@@ -323,6 +324,8 @@ export default function AiIntegrationPage() {
           First Cursor Ambassador in Indonesia · MiniMax Dev Community Expert.
         </p>
       </PageHero>
+
+      
 
       <section className="mb-16 scope-intro">
         <span className="section-index block mb-2">Overview</span>
@@ -417,7 +420,7 @@ export default function AiIntegrationPage() {
 
       <section className="mb-16" aria-labelledby="privacy">
         <div className="rounded-2xl bg-[#0B0C0E] text-white border border-white/10 p-6 md:p-10 shadow-[0_24px_60px_-24px_rgba(11,12,14,0.45)] max-w-4xl mx-auto">
-          <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-[#FFB866] block mb-2">
+          <span className="text-xs font-semibold text-[#FFB866] block mb-2">
             Security &amp; governance
           </span>
           <h2 id="privacy" className="font-display text-2xl md:text-3xl font-bold text-white tracking-tight mb-4">

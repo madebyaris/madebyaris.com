@@ -110,7 +110,7 @@ export default function JasaVitePage() {
       ]}
       ctaTitle="Diskusikan setup build kamu"
       ctaBody="Ceritakan setup yang kamu pakai sekarang dan kendala utamanya. Saya balas dalam 24 jam dengan beberapa pertanyaan lanjutan, atau jawaban jujur apakah Vite langkah yang paling tepat."
-      ctaLabel="Konsultasi migrasi Vite"
+      ctaLabel="Kirim setup build kamu"
     />
   )
 }

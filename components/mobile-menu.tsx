@@ -52,7 +52,7 @@ export default function MobileMenu({
           >
             <div>
               <div className="flex items-center justify-between pb-6 mb-6 border-b border-[#E5E7EB]">
-                <span className="font-mono text-xs uppercase tracking-[0.14em] text-[#6B7280]">
+                <span className="text-xs text-[#6B7280]">
                   Navigation
                 </span>
                 <button
@@ -140,15 +140,12 @@ export default function MobileMenu({
             </div>
 
             <div className="pt-8 mt-8 border-t border-[#E5E7EB] space-y-3">
-              <p className="font-mono text-[11px] uppercase tracking-[0.12em] text-[#6B7280]">
-                UTC+7 · EU / SG / ID
-              </p>
               <Link
                 href={contactHref('ai-implementation')}
                 onClick={onClose}
-                className="btn-primary rounded-md py-3.5 px-6 text-sm font-bold flex items-center justify-center gap-2 w-full"
+                className="rounded-md bg-[#FF8800] hover:bg-[#FFAC51] text-[#0B0C0E] py-3.5 px-6 text-sm font-semibold flex items-center justify-center gap-2 w-full transition-colors"
               >
-                <span>Start a project</span>
+                <span>Send me your project</span>
                 <ArrowUpRight className="w-4 h-4" />
               </Link>
             </div>
