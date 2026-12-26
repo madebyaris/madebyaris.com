@@ -33,47 +33,48 @@ function getVisiblePages(currentPage: number, totalPages: number): Array<number 
 }
 
 function buildBlogPageHref(page: number): string {
-  return page <= 1 ? '/blog' : `/blog?page=${page}`}
+  return page <= 1 ? '/blog' : `/blog?page=${page}`
+}
 
 export function BlogPagination({ currentPage, totalPages }: BlogPaginationProps) {
- if (totalPages <= 1) {
- return null
- }
+  if (totalPages <= 1) {
+    return null
+  }
 
- const visiblePages = getVisiblePages(currentPage, totalPages)
- const hasPreviousPage = currentPage > 1
- const hasNextPage = currentPage < totalPages
+  const visiblePages = getVisiblePages(currentPage, totalPages)
+  const hasPreviousPage = currentPage > 1
+  const hasNextPage = currentPage < totalPages
 
- return (
- <nav
- aria-label="Blog pagination"
- className="mt-12 flex flex-col items-center gap-4 border-t border-[#E5E7EB] pt-8 sm:flex-row sm:justify-between"
- >
- <p className=" text-xs font-medium text-[#525660]">
- Page {currentPage} of {totalPages}
- </p>
+  return (
+    <nav
+      aria-label="Blog pagination"
+      className="mt-12 flex flex-col items-center gap-4 border-t border-[#E5E7EB] pt-8 sm:flex-row sm:justify-between"
+    >
+      <p className="text-xs font-medium text-[#525660]">
+        Page {currentPage} of {totalPages}
+      </p>
 
- <div className="flex flex-wrap items-center justify-center gap-2">
- {hasPreviousPage ? (
- <Link
- href={buildBlogPageHref(currentPage - 1)}
- className="inline-flex items-center gap-1.5 rounded-lg border border-[#E5E7EB] bg-white px-4 py-2 text-sm font-semibold text-[#0B0C0E] transition-colors hover:border-[#3A57FC] hover:bg-[#F3F5FF] hover:text-[#3A57FC]"
- >
- <ChevronLeft className="h-4 w-4" />
- Previous
- </Link>
- ) : (
- <span className="inline-flex items-center gap-1.5 rounded-lg border border-[#E5E7EB] bg-[#F8FAFC] px-4 py-2 text-sm font-medium text-[#9CA3AF]">
- <ChevronLeft className="h-4 w-4" />
- Previous
- </span>
- )}
+      <div className="flex flex-wrap items-center justify-center gap-2">
+        {hasPreviousPage ? (
+          <Link
+            href={buildBlogPageHref(currentPage - 1)}
+            className="inline-flex items-center gap-1.5 rounded-lg border border-[#E5E7EB] bg-white px-4 py-2 text-sm font-semibold text-[#0B0C0E] transition-colors hover:border-[#3A57FC] hover:bg-[#F3F5FF] hover:text-[#3A57FC]"
+          >
+            <ChevronLeft className="h-4 w-4" />
+            Previous
+          </Link>
+        ) : (
+          <span className="inline-flex items-center gap-1.5 rounded-lg border border-[#E5E7EB] bg-[#F8FAFC] px-4 py-2 text-sm font-medium text-[#9CA3AF]">
+            <ChevronLeft className="h-4 w-4" />
+            Previous
+          </span>
+        )}
 
- <div className="flex items-center gap-1.5">
- {visiblePages.map((page, index) =>
- page === 'ellipsis' ? (
- <span
- key={`ellipsis-${index}`}
+        <div className="flex items-center gap-1.5">
+          {visiblePages.map((page, index) =>
+            page === 'ellipsis' ? (
+              <span
+                key={`ellipsis-${index}`}
                 className="px-2 font-mono text-sm font-medium text-[#6B7280]"
                 aria-hidden="true"
               >

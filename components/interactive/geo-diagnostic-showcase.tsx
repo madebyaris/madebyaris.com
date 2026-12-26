@@ -350,64 +350,64 @@ export function GeoDiagnosticShowcase() {
         <AnimatePresence mode="wait">
           <motion.div
             key={`${scenario.id}-${engine}`}
- initial={{ opacity: 0, y: 6 }}
- animate={{ opacity: 1, y: 0 }}
- exit={{ opacity: 0, y: -4 }}
- transition={{ duration: 0.2 }}
- className="grid grid-cols-1 lg:grid-cols-12 gap-5"
- >
- {/* Left (5 cols): AI Visibility & Competitor Citation Share */}
- <div className="lg:col-span-5 rounded-xl border border-white/10 bg-white/[0.035] p-5 flex flex-col justify-between">
- <div>
- <div className="flex items-start justify-between gap-3 mb-4">
- <div>
- <p className=" text-xs text-[#93A8FF]">
- AI Citation Share
- </p>
- <div className="flex items-baseline gap-2.5 mt-1">
- <span className="font-display text-4xl font-bold tracking-tight text-white tabular-nums">
- {metrics.share}%
- </span>
- <span className="inline-flex items-center rounded bg-emerald-500/15 border border-emerald-400/30 px-2 py-0.5 text-xs font-semibold text-emerald-300">
- {metrics.delta}
- </span>
- </div>
- </div>
- <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-[#3A57FC]/20 border border-[#3A57FC]/40 text-[#93A8FF]">
- <Sparkles className="w-4 h-4" />
- </div>
- </div>
+            initial={{ opacity: 0, y: 6 }}
+            animate={{ opacity: 1, y: 0 }}
+            exit={{ opacity: 0, y: -4 }}
+            transition={{ duration: 0.2 }}
+            className="grid grid-cols-1 lg:grid-cols-12 gap-5"
+          >
+            {/* Left (5 cols): AI Visibility & Competitor Citation Share */}
+            <div className="lg:col-span-5 rounded-xl border border-white/10 bg-white/[0.035] p-5 flex flex-col justify-between">
+              <div>
+                <div className="flex items-start justify-between gap-3 mb-4">
+                  <div>
+                    <p className="text-xs text-[#93A8FF]">
+                      AI Citation Share
+                    </p>
+                    <div className="flex items-baseline gap-2.5 mt-1">
+                      <span className="font-display text-4xl font-bold tracking-tight text-white tabular-nums">
+                        {metrics.share}%
+                      </span>
+                      <span className="inline-flex items-center rounded bg-emerald-500/15 border border-emerald-400/30 px-2 py-0.5 font-mono text-[10.5px] font-semibold text-emerald-300">
+                        {metrics.delta}
+                      </span>
+                    </div>
+                  </div>
+                  <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-[#3A57FC]/20 border border-[#3A57FC]/40 text-[#93A8FF]">
+                    <Sparkles className="w-4 h-4" />
+                  </div>
+                </div>
 
- <p className=" text-xs text-zinc-300 mb-5 pb-4 border-b border-white/10">
- {metrics.rankLabel}
- </p>
+                <p className="font-mono text-[11px] text-zinc-300 mb-5 pb-4 border-b border-white/10">
+                  {metrics.rankLabel}
+                </p>
 
- {/* Competitor Share Bars */}
- <div className="space-y-3.5">
- {metrics.competitors.map((row) => (
- <div key={row.label}>
- <div className="flex items-center justify-between gap-2 text-xs mb-1.5">
- <span
- className={cn(
- 'truncate',
- row.tone === 'brand' ? 'text-white font-semibold' : 'text-zinc-400',
- )}
- >
- {row.label}
- </span>
- <span
- className={cn(
- ' text-xs tabular-nums shrink-0',
- row.tone === 'brand' ? 'text-[#FFB866] font-bold' : 'text-zinc-400',
- )}
- >
- {row.pct}%
- </span>
- </div>
- <div className="h-2 w-full rounded-full bg-white/[0.07] overflow-hidden">
- <motion.div
- initial={{ width: 0 }}
- animate={{ width:`${row.pct}%` }}
+                {/* Competitor Share Bars */}
+                <div className="space-y-3.5">
+                  {metrics.competitors.map((row) => (
+                    <div key={row.label}>
+                      <div className="flex items-center justify-between gap-2 text-xs mb-1.5">
+                        <span
+                          className={cn(
+                            'truncate',
+                            row.tone === 'brand' ? 'text-white font-semibold' : 'text-zinc-400',
+                          )}
+                        >
+                          {row.label}
+                        </span>
+                        <span
+                          className={cn(
+                            'font-mono text-[11px] tabular-nums shrink-0',
+                            row.tone === 'brand' ? 'text-[#FFB866] font-bold' : 'text-zinc-400',
+                          )}
+                        >
+                          {row.pct}%
+                        </span>
+                      </div>
+                      <div className="h-2 w-full rounded-full bg-white/[0.07] overflow-hidden">
+                        <motion.div
+                          initial={{ width: 0 }}
+                          animate={{ width: `${row.pct}%` }}
                           transition={{ duration: 0.45, ease: [0.22, 1, 0.36, 1] }}
                           className={cn(
                             'h-full rounded-full',

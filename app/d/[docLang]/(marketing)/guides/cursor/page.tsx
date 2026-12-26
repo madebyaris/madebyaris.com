@@ -158,120 +158,120 @@ export default async function CursorGuidePage() {
             {startHere && (
               <Link
                 href={`/blog/${startHere.slug}`}
- className="inline-flex items-center justify-center gap-2 rounded-md bg-[#FF8800] hover:bg-[#E67600] text-white font-bold text-sm px-6 py-3.5 shadow-[0_12px_28px_-10px_rgba(0,0,0,0.35)] transition-all hover:-translate-y-0.5 group"
- >
- <span>Start with the beginner tutorial</span>
- <ArrowRight className="w-4 h-4 group-hover:translate-x-0.5 transition-transform" />
- </Link>
- )}
- <a
- href="#rules"
- className="inline-flex items-center justify-center gap-2 rounded-md border border-white/45 hover:border-white bg-white/10 hover:bg-white/18 text-white font-semibold text-sm px-6 py-3.5 transition-all"
- >
- <span>Copy my project rules</span>
- <FileCode2 className="w-4 h-4" />
- </a>
- </>
- }
- bottomStrip={
- <nav aria-label="On this page" className="flex flex-wrap items-center gap-x-6 gap-y-2 text-xs">
- <span className="text-white/60 ">Jump to</span>
- {jumpLinks.map((item) => (
- <a
- key={item.href}
- href={item.href}
- className="text-white/90 hover:text-[#FFB866] transition-colors"
- >
- {item.label}
- </a>
- ))}
- </nav>
- }
- >
- <p>
- Cursor works on a real repo when three things are in place: half a page of project rules, a plan in chat before the
- agent writes anything, and a human review of every diff. This page puts my posts on each step in order, with the rules
- I commit and a cost estimate for your team.
- </p>
- </PageHero>
+                className="inline-flex items-center justify-center gap-2 rounded-md bg-[#FF8800] hover:bg-[#E67600] text-white font-bold text-sm px-6 py-3.5 shadow-[0_12px_28px_-10px_rgba(0,0,0,0.35)] transition-all hover:-translate-y-0.5 group"
+              >
+                <span>Start with the beginner tutorial</span>
+                <ArrowRight className="w-4 h-4 group-hover:translate-x-0.5 transition-transform" />
+              </Link>
+            )}
+            <a
+              href="#rules"
+              className="inline-flex items-center justify-center gap-2 rounded-md border border-white/45 hover:border-white bg-white/10 hover:bg-white/18 text-white font-semibold text-sm px-6 py-3.5 transition-all"
+            >
+              <span>Copy my project rules</span>
+              <FileCode2 className="w-4 h-4" />
+            </a>
+          </>
+        }
+        bottomStrip={
+          <nav aria-label="On this page" className="flex flex-wrap items-center gap-x-6 gap-y-2 font-mono text-xs">
+            <span className="text-white/60">Jump to</span>
+            {jumpLinks.map((item) => (
+              <a
+                key={item.href}
+                href={item.href}
+                className="text-white/90 hover:text-[#FFB866] transition-colors"
+              >
+                {item.label}
+              </a>
+            ))}
+          </nav>
+        }
+      >
+        <p>
+          Cursor works on a real repo when three things are in place: half a page of project rules, a plan in chat before the
+          agent writes anything, and a human review of every diff. This page puts my posts on each step in order, with the rules
+          I commit and a cost estimate for your team.
+        </p>
+      </PageHero>
 
- {/* Band 1: White: The loop */}
- <section className="w-full bg-white py-16 md:py-24 scroll-mt-24" id="loop" aria-labelledby="loop-heading">
- <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
- <div className="max-w-2xl mb-10 md:mb-12">
- <span className="section-index block mb-2">Daily workflow</span>
- <h2
- id="loop-heading"
- className="font-display text-3xl sm:text-4xl font-bold text-[#0B0C0E] tracking-tight mb-3"
- >
- The loop I run on client work
- </h2>
- </div>
+      {/* Band 1: White: The loop */}
+      <section className="w-full bg-white py-16 md:py-24 scroll-mt-24" id="loop" aria-labelledby="loop-heading">
+        <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
+          <div className="max-w-2xl mb-10 md:mb-12">
+            <span className="section-index block mb-2">Daily workflow</span>
+            <h2
+              id="loop-heading"
+              className="font-display text-3xl sm:text-4xl font-bold text-[#0B0C0E] tracking-tight mb-3"
+            >
+              The loop I run on client work
+            </h2>
+          </div>
 
- <ol className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
- {loop.map((item, index) => (
- <li key={item.step}>
- <Link
- href={item.href}
- className="group flex flex-col justify-between h-full scope-entry"
- >
- <div>
- <div className="flex items-center justify-between mb-4">
- <span className="rounded-md bg-[#EEF2FF] border border-[#DDE4FF] px-2.5 py-1 text-xs font-bold text-[#3A57FC]">
- Step 0{index + 1}
- </span>
- <ArrowRight className="w-4 h-4 text-[#6B7280] group-hover:text-[#3A57FC] group-hover:translate-x-0.5 transition-all" />
- </div>
- <h3 className="font-display text-lg font-bold text-[#0B0C0E] tracking-tight mb-2 group-hover:text-[#3A57FC] transition-colors">
- {item.step}
- </h3>
- <p className="text-sm text-[#4B5563] leading-relaxed">{item.text}</p>
- </div>
- </Link>
- </li>
- ))}
- </ol>
- </div>
- </section>
+          <ol className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+            {loop.map((item, index) => (
+              <li key={item.step}>
+                <Link
+                  href={item.href}
+                  className="group flex flex-col justify-between h-full scope-entry"
+                >
+                  <div>
+                    <div className="flex items-center justify-between mb-4">
+                      <span className="rounded-md bg-[#EEF2FF] border border-[#DDE4FF] px-2.5 py-1 font-mono text-xs font-bold text-[#3A57FC]">
+                        Step 0{index + 1}
+                      </span>
+                      <ArrowRight className="w-4 h-4 text-[#6B7280] group-hover:text-[#3A57FC] group-hover:translate-x-0.5 transition-all" />
+                    </div>
+                    <h3 className="font-display text-lg font-bold text-[#0B0C0E] tracking-tight mb-2 group-hover:text-[#3A57FC] transition-colors">
+                      {item.step}
+                    </h3>
+                    <p className="text-sm text-[#4B5563] leading-relaxed">{item.text}</p>
+                  </div>
+                </Link>
+              </li>
+            ))}
+          </ol>
+        </div>
+      </section>
 
- {/* Band 2: Subtle Gray: Reading order */}
- <section
- id="reading-order"
- className="w-full bg-[#F8FAFC] border-y border-[#E5E7EB] py-16 md:py-24 scroll-mt-24"
- aria-labelledby="reading-order-heading"
- >
- <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
- <div className="max-w-2xl mb-10 md:mb-12">
- <span className="section-index block mb-2">Curated index</span>
- <h2
- id="reading-order-heading"
- className="font-display text-3xl sm:text-4xl font-bold text-[#0B0C0E] tracking-tight mb-3"
- >
- Reading order
- </h2>
- <p className="text-base text-[#4B5563]">
- {posts.length} posts, grouped by where you are.{' '}
- <Link href={blogCategoryPath(cursorHub.categorySlug)} className={linkClass}>
- See them newest first
- </Link>
- .
- </p>
- </div>
+      {/* Band 2: Subtle Gray: Reading order */}
+      <section
+        id="reading-order"
+        className="w-full bg-[#F8FAFC] border-y border-[#E5E7EB] py-16 md:py-24 scroll-mt-24"
+        aria-labelledby="reading-order-heading"
+      >
+        <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
+          <div className="max-w-2xl mb-10 md:mb-12">
+            <span className="section-index block mb-2">Curated index</span>
+            <h2
+              id="reading-order-heading"
+              className="font-display text-3xl sm:text-4xl font-bold text-[#0B0C0E] tracking-tight mb-3"
+            >
+              Reading order
+            </h2>
+            <p className="text-base text-[#4B5563]">
+              {posts.length} posts, grouped by where you are.{' '}
+              <Link href={blogCategoryPath(cursorHub.categorySlug)} className={linkClass}>
+                See them newest first
+              </Link>
+              .
+            </p>
+          </div>
 
- <div className="space-y-12">
- {groups.map((group) => (
- <div key={group.title} lang={group.title === 'Bahasa Indonesia' ? 'id' : undefined}>
- <div className="mb-5">
- <h3 className="font-display text-xl font-bold text-[#0B0C0E] tracking-tight mb-1">
- {group.title}
- </h3>
- <p className="text-sm text-[#4B5563]">{group.summary}</p>
- </div>
- <ul className="grid grid-cols-1 md:grid-cols-2 gap-6">
- {group.posts.map((post) => (
- <li key={post.id}>
- <Link
- href={`/blog/${post.slug}`}
+          <div className="space-y-12">
+            {groups.map((group) => (
+              <div key={group.title} lang={group.title === 'Bahasa Indonesia' ? 'id' : undefined}>
+                <div className="mb-5">
+                  <h3 className="font-display text-xl font-bold text-[#0B0C0E] tracking-tight mb-1">
+                    {group.title}
+                  </h3>
+                  <p className="text-sm text-[#4B5563]">{group.summary}</p>
+                </div>
+                <ul className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                  {group.posts.map((post) => (
+                    <li key={post.id}>
+                      <Link
+                        href={`/blog/${post.slug}`}
                         className="group flex h-full items-start gap-3.5 rounded-2xl border border-[#E5E7EB] bg-white hover:border-[#3A57FC] p-6 transition-all"
                       >
                         <ArrowRight className="w-4 h-4 text-[#3A57FC] mt-1 shrink-0 group-hover:translate-x-0.5 transition-transform" />
@@ -337,56 +337,56 @@ export default async function CursorGuidePage() {
                     Download
                   </a>
                   <Link href={rule.sourcePath} className={`${linkClass} text-xs`}>
- Why each line is there
- </Link>
- </div>
- </article>
- ))}
- </div>
- </div>
- </section>
+                    Why each line is there
+                  </Link>
+                </div>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
 
- {/* Band 4: Subtle Gray: Cursor vs Copilot */}
- <section
- id="comparison"
- className="w-full bg-[#F8FAFC] border-y border-[#E5E7EB] py-16 md:py-24 scroll-mt-24"
- aria-labelledby="comparison-heading"
- >
- <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
- <div className="max-w-2xl mb-10 md:mb-12">
- <span className="section-index block mb-2">Tool split</span>
- <div className="flex items-center gap-2.5 mb-3">
- <Scale className="w-6 h-6 text-[#3A57FC] shrink-0" />
- <h2
- id="comparison-heading"
- className="font-display text-3xl sm:text-4xl font-bold text-[#0B0C0E] tracking-tight"
- >
- Cursor or Copilot: which job goes where
- </h2>
- </div>
- <p className="text-base text-[#4B5563] leading-relaxed">
- I pick the tool for the job in front of me. This is the split I use on client work.
- </p>
- </div>
+      {/* Band 4: Subtle Gray: Cursor vs Copilot */}
+      <section
+        id="comparison"
+        className="w-full bg-[#F8FAFC] border-y border-[#E5E7EB] py-16 md:py-24 scroll-mt-24"
+        aria-labelledby="comparison-heading"
+      >
+        <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
+          <div className="max-w-2xl mb-10 md:mb-12">
+            <span className="section-index block mb-2">Tool split</span>
+            <div className="flex items-center gap-2.5 mb-3">
+              <Scale className="w-6 h-6 text-[#3A57FC] shrink-0" />
+              <h2
+                id="comparison-heading"
+                className="font-display text-3xl sm:text-4xl font-bold text-[#0B0C0E] tracking-tight"
+              >
+                Cursor or Copilot: which job goes where
+              </h2>
+            </div>
+            <p className="text-base text-[#4B5563] leading-relaxed">
+              I pick the tool for the job in front of me. This is the split I use on client work.
+            </p>
+          </div>
 
- <div className="overflow-x-auto rounded-2xl border border-[#E5E7EB] bg-white shadow-xs">
- <table className="w-full text-sm text-left">
- <thead className=" text-xs text-[#6B7280] bg-[#F8FAFC] border-b border-[#E5E7EB]">
- <tr>
- <th scope="col" className="px-5 py-4 font-semibold">The job</th>
- <th scope="col" className="px-5 py-4 font-semibold">I use</th>
- <th scope="col" className="px-5 py-4 font-semibold">Why</th>
- </tr>
- </thead>
- <tbody className="divide-y divide-[#E5E7EB]">
- {cursorComparison.picks.map((row) => (
- <tr key={row.job}>
- <th scope="row" className="px-5 py-4 font-semibold text-[#0B0C0E] align-top">
- {row.job}
- </th>
- <td className="px-5 py-4 align-top">
- <span
- className={`inline-flex rounded-md px-2.5 py-0.5 font-mono text-xs font-semibold ${
+          <div className="overflow-x-auto rounded-2xl border border-[#E5E7EB] bg-white shadow-xs">
+            <table className="w-full text-sm text-left">
+              <thead className="text-xs text-[#6B7280] bg-[#F8FAFC] border-b border-[#E5E7EB]">
+                <tr>
+                  <th scope="col" className="px-5 py-4 font-semibold">The job</th>
+                  <th scope="col" className="px-5 py-4 font-semibold">I use</th>
+                  <th scope="col" className="px-5 py-4 font-semibold">Why</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-[#E5E7EB]">
+                {cursorComparison.picks.map((row) => (
+                  <tr key={row.job}>
+                    <th scope="row" className="px-5 py-4 font-semibold text-[#0B0C0E] align-top">
+                      {row.job}
+                    </th>
+                    <td className="px-5 py-4 align-top">
+                      <span
+                        className={`inline-flex rounded-md px-2.5 py-0.5 font-mono text-xs font-semibold ${
                           row.pick === 'Cursor'
                             ? 'bg-[#3A57FC] text-white'
                             : 'bg-[#F8FAFC] border border-[#E5E7EB] text-[#4B5563]'
