@@ -36,7 +36,7 @@ export function ApiExchangeHero({ locale = 'en' }: P) {
 }`}</pre>
         </div>
 
-        <p className="mt-5 border-t border-white/10 pt-3 font-sans text-xs text-zinc-500">
+        <p className="mt-5 border-t border-white/10 pt-3 font-sans text-xs text-zinc-400">
           {id ? 'Contoh keluaran' : 'Example output'}
         </p>
       </div>
