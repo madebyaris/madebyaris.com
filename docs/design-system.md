@@ -46,8 +46,20 @@ Watch out: the unlayered `img { display: block }` rule in `globals.css` beats Ta
 ## Buttons
 
 - Primary: solid orange, dark text, 6px radius, no shadow glow.
-- Header "Start a project": solid `#FFAC51` with dark text on cobalt and obsidian headers, solid `#FF8800` on white; 40px high, `px-5`, `text-sm` semibold; focus ring white on dark headers, cobalt on white.
-- The top-bar "Book a call" is a plain underlined text link so it never competes with "Start a project".
+- Header "Send me your project": solid `#FFAC51` with dark text on cobalt and obsidian headers, solid `#FF8800` on white; 40px high, `px-5`, `text-sm` semibold; focus ring white on dark headers, cobalt on white.
+- The top-bar "Request a scoping call" is a plain underlined text link so it never competes with the header button.
+
+Wording (every button opens a form or a page; nothing on the site books a calendar slot):
+
+- Form buttons say what the reader sends: "Send me your project", "Send me your repo", "Kirim repo kamu". Never "Book" or "Start a project".
+- The one call request is "Request a scoping call".
+- Links to another page start with "See" or "Read" and name the destination ("See AI engineering"), so the link text also tells search engines what the page is about. No "Explore", "Read details", or "Learn more".
+- The line beside a closing button is "I reply within 24 hours" / "Saya balas dalam 24 jam".
+
+## Headings
+
+- `text-wrap: balance` is set on `h1`, `h2`, `h3`, and `.font-display` in `globals.css`.
+- A headline with forced line breaks must be sized so each line fits its column at 390, 1024, and 1440. Measure with the real fonts loaded.
 
 ## Layout
 

@@ -267,28 +267,28 @@ export default function ContactPage() {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {[
               {
-                code: '01',
                 title: 'Take an AI pilot or feature to production',
                 description:
                   'AI agents, chatbots, MCP servers, and LLM harnesses wired into your real stack with evals, logging, and spend caps.',
                 icon: Bot,
                 href: '/ai-implementation',
+                cta: 'See AI engineering',
               },
               {
-                code: '02',
                 title: 'Build a full-stack product or web app',
                 description:
                   'SaaS, Next.js, React, Vite, Fastify, Rust tooling, database tuning, or headless WordPress built for speed and clean SEO.',
                 icon: Rocket,
                 href: '/product-engineering',
+                cta: 'See product engineering',
               },
               {
-                code: '03',
                 title: 'Train your engineering team on Cursor',
                 description:
                   'Project rules and a review habit on one real repo, so AI-written code stops breaking your PRs.',
                 icon: Sparkles,
                 href: '/services/vibe-code-friend',
+                cta: 'See Cursor mentoring',
               },
             ].map((service) => (
               <Link
@@ -301,9 +301,6 @@ export default function ContactPage() {
                     <div className="p-2.5 bg-[#EEF2FF] border border-[#DDE4FF] rounded-lg text-[#3A57FC] group-hover:border-[#3A57FC] group-hover:bg-[#3A57FC] group-hover:text-white transition-all">
                       <service.icon className="w-5 h-5" />
                     </div>
-                    <span className="font-mono text-xs font-bold text-[#6B7280] group-hover:text-[#3A57FC] transition-colors">
-                      {service.code}
-                    </span>
                   </div>
                   <h3 className="font-display text-lg font-bold text-[#0B0C0E] mb-2 group-hover:text-[#3A57FC] transition-colors">
                     {service.title}
@@ -313,7 +310,7 @@ export default function ContactPage() {
                   </p>
                 </div>
                 <div className="mt-6 flex items-center justify-between border-t border-[#E5E7EB] pt-4 text-sm font-semibold text-[#0B0C0E]">
-                  <span className="group-hover:text-[#3A57FC] transition-colors">Read details</span>
+                  <span className="group-hover:text-[#3A57FC] transition-colors">{service.cta}</span>
                   <ArrowUpRight className="w-4 h-4 text-[#6B7280] group-hover:text-[#FF8800] transition-colors" />
                 </div>
               </Link>
@@ -331,8 +328,8 @@ export default function ContactPage() {
             className="mb-0"
             title="Have a site, a repo, or just an idea?"
             body="Send whatever you have. A URL and two sentences is enough for me to tell you what it would take."
-            primary={{ href: '#contact-form', label: 'Start my project request' }}
-            secondary={{ href: '/services', label: 'Compare services first' }}
+            primary={{ href: '#contact-form', label: 'Fill in the project form' }}
+            secondary={{ href: '/services', label: 'Compare services' }}
           />
         </div>
       </section>

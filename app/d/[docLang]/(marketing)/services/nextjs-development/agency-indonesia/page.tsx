@@ -337,11 +337,11 @@ export default function AgencyIndonesiaPage() {
       <Faq id="agency-id-faq" title="Pertanyaan sebelum memilih agensi Next.js" faqs={faqs} />
 
       <CtaBand
-        badge="Diskusi langsung · Balas dalam 24 jam"
+        badge="Saya balas dalam 24 jam"
         title="Kirim brief, saya balas dengan scope"
         body="Ceritakan tujuan proyek, sistem yang sudah ada, dan target waktunya. Saya balas dengan pertanyaan lanjutan atau gambaran scope. Kalau proyek ini lebih cocok untuk agensi besar, saya akan bilang terus terang."
         primary={{ href: contactHref('nextjs'), label: 'Kirim brief proyek kamu' }}
-        secondary={{ href: '/services/nextjs-development', label: 'Versi bahasa Inggris' }}
+        secondary={{ href: '/services/nextjs-development', label: 'Baca dalam bahasa Inggris' }}
       />
     </div>
   )

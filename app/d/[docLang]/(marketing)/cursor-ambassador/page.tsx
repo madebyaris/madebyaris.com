@@ -242,7 +242,7 @@ export default function CursorAmbassadorPage() {
         title="Bought Cursor seats, but the PRs got worse?"
         body="I’ll set up project rules and a review habit on one of your real repos, then help the rest of the team adopt it. English or Indonesian."
         primary={{ href: '/services/vibe-code-friend', label: 'See Cursor mentoring' }}
-        secondary={{ href: contactHref('nextjs'), label: 'Or hire me to build it' }}
+        secondary={{ href: contactHref('nextjs'), label: 'Hire me to build it' }}
       />
     </>
   )

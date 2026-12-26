@@ -14,6 +14,7 @@ interface CapabilityTrack {
   primaryLink: { href: string; label: string }
   secondaryLink: { href: string; label: string }
   badge: string
+  linkLabel: string
   panelTitle: string
   panelSubtitle: string
   metrics: { label: string; value: string }[]
@@ -32,6 +33,7 @@ const CAPABILITIES: CapabilityTrack[] = [
     primaryLink: { href: '/ai-implementation', label: 'AI Engineering' },
     secondaryLink: { href: '/services/ai-development/ai-integration', label: 'AI Integration' },
     badge: 'Production AI',
+    linkLabel: 'See AI engineering',
     panelTitle: 'Production AI Harness & Agents',
     panelSubtitle: 'Built with evals, structured logging, fallback routing, and hard spend caps.',
     metrics: [
@@ -56,6 +58,7 @@ const CAPABILITIES: CapabilityTrack[] = [
     primaryLink: { href: '/services/ai-search-geo-aeo', label: 'AI Search (GEO & AEO)' },
     secondaryLink: { href: '/services/seo', label: 'Technical SEO' },
     badge: 'Search and AI citation',
+    linkLabel: 'See AI search work',
     panelTitle: 'Entity Schema, llms.txt & RankMySEO',
     panelSubtitle: 'We ship technical SEO directly in your codebase and verify gains in Search Console.',
     metrics: [
@@ -80,6 +83,7 @@ const CAPABILITIES: CapabilityTrack[] = [
     primaryLink: { href: '/product-engineering', label: 'Product Engineering' },
     secondaryLink: { href: '/services/saas-development', label: 'SaaS Development' },
     badge: 'End-to-end build',
+    linkLabel: 'See product engineering',
     panelTitle: 'Multi-Tenant SaaS & Rust Systems',
     panelSubtitle: 'Auth, billing, database modeling, and AI layers engineered as one coherent system.',
     metrics: [
@@ -104,6 +108,7 @@ const CAPABILITIES: CapabilityTrack[] = [
     primaryLink: { href: '/services/nextjs-development', label: 'Next.js Development' },
     secondaryLink: { href: '/services/vibe-code-friend', label: 'Cursor Team Mentoring' },
     badge: 'Web and team enablement',
+    linkLabel: 'See Next.js development',
     panelTitle: 'Modern Web & AI-Native Engineering',
     panelSubtitle: 'Keep editorial teams on WordPress while shipping fast Next.js frontends and clean AI PRs.',
     metrics: [
@@ -296,7 +301,7 @@ function DesktopServices() {
                   href={active.primaryLink.href}
                   className="inline-flex items-center gap-1.5 text-xs font-bold text-[#3A57FC] hover:text-[#FF8800] transition-colors"
                 >
-                  <span>Explore service</span>
+                  <span>{active.linkLabel}</span>
                   <ArrowRight className="w-3.5 h-3.5" />
                 </Link>
               </div>

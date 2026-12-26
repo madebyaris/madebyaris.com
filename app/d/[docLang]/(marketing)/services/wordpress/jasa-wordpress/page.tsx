@@ -649,7 +649,7 @@ export default function JasaWordPressPage() {
       <Faq id="jasa-wordpress-faq" title="Pertanyaan soal jasa WordPress" faqs={faqs} />
 
       <CtaBand
-        badge="Diskusi langsung · Balas dalam 24 jam"
+        badge="Saya balas dalam 24 jam"
         title="Ceritakan website WordPress yang kamu butuhkan"
         body="Kirim tujuan website, link website lama kalau ada, dan kendala yang sedang dihadapi. Saya balas dengan pertanyaan lanjutan atau gambaran scope. Kalau tema jadi sudah cukup untuk kebutuhan kamu, saya bilang terus terang."
         primary={{ href: contactHref('wordpress'), label: 'Kirim kebutuhan website kamu' }}

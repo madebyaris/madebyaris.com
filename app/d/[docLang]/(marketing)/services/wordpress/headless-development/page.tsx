@@ -170,7 +170,7 @@ export default function HeadlessWordPressPage() {
               href="/blog/headless-wordpress-with-nextjs"
               className="btn-secondary inline-flex items-center gap-2 rounded-md py-3.5 px-6 text-sm font-semibold group"
             >
-              <span>Read how I wire it</span>
+              <span>Read how I connect WordPress and Next.js</span>
               <ArrowRight className="w-4 h-4 group-hover:translate-x-0.5 transition-transform" />
             </Link>
           </>

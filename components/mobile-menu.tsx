@@ -145,7 +145,7 @@ export default function MobileMenu({
                 onClick={onClose}
                 className="rounded-md bg-[#FF8800] hover:bg-[#FFAC51] text-[#0B0C0E] py-3.5 px-6 text-sm font-semibold flex items-center justify-center gap-2 w-full transition-colors"
               >
-                <span>Start a project</span>
+                <span>Send me your project</span>
                 <ArrowUpRight className="w-4 h-4" />
               </Link>
             </div>

@@ -156,7 +156,7 @@ export default function AiIdeTutoringPage() {
               href={contactHref('cursor-mentoring')}
               className="btn-primary rounded-md py-3.5 px-6 text-sm font-bold inline-flex items-center gap-2.5 group"
             >
-              <span>Book Cursor AI tutoring</span>
+              <span>Ask for Cursor AI tutoring</span>
               <ArrowUpRight className="w-4 h-4 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
             </Link>
             <Link
@@ -281,7 +281,7 @@ export default function AiIdeTutoringPage() {
       <CtaBand
         title="Want Cursor to work on your real code?"
         body="Tell me your stack and what you want to get better at. I’ll suggest where to start. If one of my free guides already covers it, I’ll send you that first."
-        primary={{ href: contactHref('cursor-mentoring'), label: 'Book Cursor AI tutoring' }}
+        primary={{ href: contactHref('cursor-mentoring'), label: 'Ask for Cursor AI tutoring' }}
         secondary={{ href: '/services/vibe-code-friend', label: 'See mentoring for teams' }}
       />
     </>

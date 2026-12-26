@@ -364,7 +364,7 @@ export default function JasaWooCommercePage() {
       <Faq id="jasa-woocommerce-faq" title="Pertanyaan soal jasa WooCommerce" faqs={faqs} />
 
       <CtaBand
-        badge="Diskusi langsung · Balas dalam 24 jam"
+        badge="Saya balas dalam 24 jam"
         title="Ceritakan toko online yang kamu butuhkan"
         body="Kirim link toko atau ceritakan toko yang ingin kamu buat. Setelah konsultasi gratis, saya balas dengan scope, cara saya mengujinya, dan harganya."
         primary={{ href: contactHref('wordpress'), label: 'Kirim kebutuhan toko kamu' }}

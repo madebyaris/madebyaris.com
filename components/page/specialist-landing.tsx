@@ -60,7 +60,7 @@ const labels = {
     seeAll: 'See all product engineering',
     seeAllHref: '/product-engineering',
     stepPrefix: 'STEP',
-    ctaBadge: 'Direct founder inquiry · 24h reply',
+    ctaBadge: 'I reply within 24 hours',
   },
   id: {
     home: 'Layanan',
@@ -69,7 +69,7 @@ const labels = {
     seeAll: 'Lihat semua pengembangan produk',
     seeAllHref: '/jasa-pengembangan-produk',
     stepPrefix: 'TAHAP',
-    ctaBadge: 'Diskusi langsung · Balas dalam 24 jam',
+    ctaBadge: 'Saya balas dalam 24 jam',
   },
 } as const
 

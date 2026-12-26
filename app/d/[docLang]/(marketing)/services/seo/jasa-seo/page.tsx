@@ -547,7 +547,7 @@ export default function JasaSeoPage() {
       <Faq id="jasa-seo-faq" title="Pertanyaan soal jasa SEO" faqs={faqs} />
 
       <CtaBand
-        badge="Diskusi langsung · Balas dalam 24 jam"
+        badge="Saya balas dalam 24 jam"
         title="Mau tahu apa yang menahan peringkat website kamu?"
         body="Kirim URL dan ceritakan apa yang berubah belakangan ini. Saya balas dengan tiga hal pertama yang akan saya cek dan harga untuk auditnya. Kalau SEO kamu ternyata sudah baik, saya bilang terus terang."
         primary={{ href: contactHref('seo'), label: 'Kirim website kamu untuk diaudit' }}

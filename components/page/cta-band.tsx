@@ -22,7 +22,7 @@ export function CtaBand({
   body,
   primary,
   secondary,
-  badge = 'Direct founder inquiry · 24h reply',
+  badge = 'I reply within 24 hours',
   className = 'mb-8',
 }: CtaBandProps) {
   return (

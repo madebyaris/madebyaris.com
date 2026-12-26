@@ -386,7 +386,7 @@ export default function AboutPage() {
                   href={contactHref('ai-implementation')}
                   className="inline-flex items-center justify-center gap-2 rounded-md bg-[#FF8800] hover:bg-[#E67600] text-white font-bold text-sm px-6 py-3.5 shadow-[0_12px_28px_-10px_rgba(0,0,0,0.35)] transition-all hover:-translate-y-0.5 group"
                 >
-                  <span>Tell me what you need</span>
+                  <span>Send me your project</span>
                   <ArrowUpRight className="w-4 h-4 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
                 </Link>
                 <Link
@@ -671,7 +671,7 @@ export default function AboutPage() {
             title="Need an AI engineer who can own the whole build?"
             body="Send a few lines about the system, your stack, or your team. I read every request myself, reply within 24 hours, and tell you plainly whether I'm the right fit. English or Indonesian."
             primary={{ href: contactHref('ai-implementation'), label: 'Send me your project' }}
-            secondary={{ href: '/services', label: 'Compare services first' }}
+            secondary={{ href: '/services', label: 'Compare services' }}
           />
         </div>
       </section>

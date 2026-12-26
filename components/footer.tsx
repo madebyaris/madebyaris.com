@@ -60,7 +60,7 @@ export function Footer() {
             href={contactHref('ai-implementation')}
             className="inline-flex h-11 items-center gap-2 rounded-md bg-[#FFAC51] px-6 text-sm font-semibold whitespace-nowrap text-[#0B0C0E] transition-colors hover:bg-[#FFC689] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
           >
-            <span>Start a project</span>
+            <span>Send me your project</span>
             <ArrowUpRight className="h-4 w-4" />
           </Link>
         </div>

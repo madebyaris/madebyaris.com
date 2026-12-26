@@ -410,11 +410,11 @@ export default function JasaImplementasiAiPage() {
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <CtaBand
             className="mb-0"
-            badge="Diskusi langsung · Balas dalam 24 jam"
+            badge="Saya balas dalam 24 jam"
             title="Ceritakan kebutuhan AI perusahaan kamu"
             body="Kirim gambaran singkat mengenai kondisi pilot saat ini, kendala utamanya, dan siapa penggunanya. Saya balas dengan beberapa pertanyaan lanjutan, atau jawaban jujur jika proyek ini kurang pas saya kerjakan."
             primary={{ href: contactHref('ai-implementation'), label: 'Kirim kebutuhan AI perusahaan kamu' }}
-            secondary={{ href: '/ai-implementation', label: 'English version' }}
+            secondary={{ href: '/ai-implementation', label: 'Read this in English' }}
           />
         </div>
       </section>

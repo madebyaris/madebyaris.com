@@ -185,7 +185,7 @@ export function Header() {
             href={contactHref('ai-implementation')}
             className="inline-flex items-center gap-1 underline underline-offset-4 decoration-white/40 hover:decoration-white text-zinc-200 hover:text-white text-xs font-medium transition-colors shrink-0"
           >
-            <span>Book a call</span>
+            <span>Request a scoping call</span>
             <ArrowUpRight className="w-3 h-3" />
           </Link>
         </div>
@@ -270,7 +270,7 @@ export function Header() {
                   : 'bg-[#FF8800] hover:bg-[#FFAC51] focus-visible:outline-[#3A57FC]'
               )}
             >
-              <span>Start a project</span>
+              <span>Send me your project</span>
               <ArrowUpRight className="w-4 h-4 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
             </Link>
           </div>

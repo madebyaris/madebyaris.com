@@ -239,7 +239,7 @@ export default function ServicesPage() {
         }
         actions={
           <Link href={contactHref('ai-implementation')} className="btn-primary rounded-md inline-flex items-center gap-3 px-5 py-3">
-            Tell me what you need built <ArrowUpRight className="size-4" />
+            Send me your project <ArrowUpRight className="size-4" />
           </Link>
         }
       >
@@ -266,7 +266,7 @@ export default function ServicesPage() {
                 href={contactHref('ai-implementation')}
                 className="group inline-flex items-center gap-2 text-sm font-bold text-[#3A57FC] hover:text-[#FF8800] transition-colors shrink-0"
               >
-                <span>Tell me what you need built</span>
+                <span>Send me your project</span>
                 <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
               </Link>
             </div>
@@ -348,7 +348,7 @@ export default function ServicesPage() {
                     ))}
                   </div>
                   <span className="inline-flex items-center gap-1.5 text-sm font-bold text-[#FFB866] group-hover:text-white transition-colors">
-                    <span>See mentoring scope</span>
+                    <span>See what mentoring covers</span>
                     <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
                   </span>
                 </div>
@@ -410,7 +410,7 @@ export default function ServicesPage() {
                 href="/services/wordpress"
                 className="group inline-flex items-center gap-2 text-sm font-bold text-[#3A57FC] hover:text-[#FF8800] transition-colors shrink-0"
               >
-                <span>View all WordPress services</span>
+                <span>See all WordPress services</span>
                 <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
               </Link>
             </div>

@@ -256,7 +256,7 @@ export default function MiniMaxAmbassadorPage() {
             href="/minimax-ambassador/minimax-indonesia"
             className="btn-primary inline-flex items-center gap-2.5 rounded-md py-3.5 px-6 text-sm font-bold shrink-0 group"
           >
-            <span>Baca panduannya</span>
+            <span>Baca panduan MiniMax Indonesia</span>
             <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
           </Link>
         </div>

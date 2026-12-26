@@ -551,7 +551,7 @@ export default function JasaPembuatanAplikasiWebPage() {
       <Faq id="aplikasi-web-faq" title="Pertanyaan soal jasa pembuatan aplikasi web" faqs={faqs} />
 
       <CtaBand
-        badge="Diskusi langsung · Balas dalam 24 jam"
+        badge="Saya balas dalam 24 jam"
         title="Ceritakan aplikasi yang kamu butuhkan"
         body="Kirim gambaran singkat: masalah yang mau diselesaikan, siapa penggunanya, dan target waktunya. Saya balas dengan pertanyaan lanjutan atau gambaran awal stack dan biaya servernya. Kalau aplikasi siap pakai yang sudah ada ternyata cukup, saya bilang terus terang."
         primary={{ href: contactHref('saas'), label: 'Kirim ide aplikasi kamu' }}

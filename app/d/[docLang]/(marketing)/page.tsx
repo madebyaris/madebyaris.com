@@ -268,10 +268,10 @@ export default function HomePage() {
             </HeroStagger>
 
             <HeroStagger delay={0.05}>
-              <p className="font-display text-[2.5rem] sm:text-5xl lg:text-[3.3rem] xl:text-[3.9rem] font-bold leading-[1.03] tracking-[-0.03em] text-white mb-6">
-                AI Development Agency
+              <p className="font-display text-[clamp(1.5rem,7.7vw,3rem)] lg:text-[2.875rem] xl:text-[3.5rem] font-bold leading-[1.08] tracking-[-0.03em] text-white mb-6">
+                AI Development Agency{' '}
                 <br />
-                for production software,
+                for production software,{' '}
                 <br />
                 agents, and AI search
               </p>
@@ -291,19 +291,19 @@ export default function HomePage() {
                   href={contactHref('ai-implementation')}
                   className="inline-flex items-center justify-center gap-2 rounded-md bg-[#FF8800] hover:bg-[#FFAC51] text-[#0B0C0E] font-bold text-sm sm:text-[15px] px-5 sm:px-6 py-3.5 transition-all hover:-translate-y-0.5 group"
                 >
-                  <span>Book a project scoping call</span>
+                  <span>Request a scoping call</span>
                   <ArrowUpRight className="w-4 h-4 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
                 </Link>
                 <Link
                   href="/services/ai-search-geo-aeo"
                   className="inline-flex items-center justify-center gap-2 rounded-md border border-white/50 hover:border-white bg-white/8 hover:bg-white/15 text-white font-bold text-sm sm:text-[15px] px-5 sm:px-6 py-3.5 transition-all"
                 >
-                  <span>Get a free AI &amp; GEO audit</span>
+                  <span>See the free AI visibility snapshot</span>
                 </Link>
 
                 <div className="text-sm leading-snug text-white/85">
-                  <p className="font-semibold text-white">Direct owner reply in 24h</p>
-                  <p className="text-white/75">515+ GitHub stars · 100% client IP</p>
+                  <p className="font-semibold text-white">I reply within 24 hours</p>
+                  <p className="text-white/75">515+ GitHub stars · You own the code</p>
                 </div>
               </div>
             </HeroStagger>
@@ -424,7 +424,7 @@ export default function HomePage() {
                 href="/projects"
                 className="group inline-flex items-center gap-2 text-sm font-bold text-[#FFB866] hover:text-white transition-colors shrink-0"
               >
-                <span>View portfolio &amp; GitHub</span>
+                <span>See client sites and code</span>
                 <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
               </Link>
             </div>
@@ -655,8 +655,8 @@ export default function HomePage() {
             className="mb-0"
             title="Ready to take your AI system or product to production?"
             body="Send a URL, a stalled AI pilot, or two sentences about your stack. Aris reads every inquiry directly, replies within 24 hours, and sends a written architecture plan before any code."
-            primary={{ href: contactHref('ai-implementation'), label: 'Book a scoping call' }}
-            secondary={{ href: '/services/ai-search-geo-aeo', label: 'Or request a free AI & GEO audit' }}
+            primary={{ href: contactHref('ai-implementation'), label: 'Request a scoping call' }}
+            secondary={{ href: '/services/ai-search-geo-aeo', label: 'See the free AI visibility snapshot' }}
           />
         </div>
       </section>

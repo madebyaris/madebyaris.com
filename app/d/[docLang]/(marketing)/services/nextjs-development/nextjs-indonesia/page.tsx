@@ -334,7 +334,7 @@ export default function NextjsIndonesiaPage() {
       <Faq id="nextjs-id-faq" title="Pertanyaan soal jasa pembuatan website Next.js" faqs={faqs} />
 
       <CtaBand
-        badge="Diskusi langsung · Balas dalam 24 jam"
+        badge="Saya balas dalam 24 jam"
         title="Ceritakan website yang kamu butuhkan"
         body="Kirim tujuan website, link website lama kalau ada, dan target waktunya. Saya balas dengan pertanyaan lanjutan atau gambaran scope. Kalau Next.js kurang cocok untuk kebutuhan kamu, saya bilang terus terang."
         primary={{ href: contactHref('nextjs'), label: 'Kirim kebutuhan website kamu' }}

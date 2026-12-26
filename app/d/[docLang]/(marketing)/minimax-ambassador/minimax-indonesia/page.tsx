@@ -330,7 +330,7 @@ export default function MiniMaxIndonesiaPage() {
       </section>
 
       <CtaBand
-        badge="Diskusi langsung · Balas dalam 24 jam"
+        badge="Saya balas dalam 24 jam"
         title="Mau membangun fitur AI dengan MiniMax?"
         body="Ceritakan use-case kamu. Saya balas dengan rencana integrasi dan hal yang perlu diuji dulu, sebelum kamu memutuskan apa pun."
         primary={{ href: contactHref('ai'), label: 'Diskusikan fitur AI kamu' }}

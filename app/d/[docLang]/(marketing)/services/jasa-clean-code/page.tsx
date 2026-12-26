@@ -139,7 +139,7 @@ export default function JasaCleanCodePage() {
       ]}
       ctaTitle="Diskusikan kondisi repo kamu"
       ctaBody="Ceritakan stack codebase kamu dan bagian yang paling sering bermasalah. Saya balas dalam 24 jam dengan beberapa pertanyaan lanjutan dan prioritas perbaikan yang saya sarankan."
-      ctaLabel="Konsultasi clean code"
+      ctaLabel="Kirim repo kamu"
     />
   )
 }
