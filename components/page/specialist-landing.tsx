@@ -59,7 +59,7 @@ const labels = {
     related: 'Related:',
     seeAll: 'See all product engineering',
     seeAllHref: '/product-engineering',
-    stepPrefix: 'STEP',
+    stepPrefix: 'Step',
     ctaBadge: 'I reply within 24 hours',
   },
   id: {
@@ -68,7 +68,7 @@ const labels = {
     related: 'Layanan terkait:',
     seeAll: 'Lihat semua pengembangan produk',
     seeAllHref: '/jasa-pengembangan-produk',
-    stepPrefix: 'TAHAP',
+    stepPrefix: 'Tahap',
     ctaBadge: 'Saya balas dalam 24 jam',
   },
 } as const
@@ -143,7 +143,7 @@ export function SpecialistLanding(props: SpecialistLandingProps) {
           <div className="lg:col-span-4">
             <h2
               id="signs"
-              className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight"
+              className="font-display text-2xl md:text-3xl lg:text-2xl xl:text-3xl font-bold text-[#0B0C0E] tracking-tight"
             >
               {props.signsTitle}
             </h2>

@@ -28,7 +28,7 @@ export function NotFoundPageContent({
           <FileQuestion className="h-6 w-6" aria-hidden />
         </span>
         <div>
-          <p className="font-mono text-xs uppercase tracking-[0.14em] text-[#3A57FC] mb-1">404</p>
+          <p className="text-xs text-[#3A57FC] mb-1">404</p>
           <h1 className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight">
             This page is not here
           </h1>

@@ -51,34 +51,34 @@ export function CursorCostEstimator() {
                       ? 'bg-[#EEF2FF] border-[#3A57FC]/40'
                       : 'bg-[#F8FAFC] border-[#E5E7EB] hover:bg-white'
                   }`}
-                >
-                  <input
-                    type="radio"
-                    name="usage"
-                    value={option.value}
-                    checked={usage === option.value}
-                    onChange={() => setUsage(option.value)}
-                    className="mt-1 accent-[#3A57FC]"
-                  />
-                  <span>
-                    <span className="block text-sm font-medium text-[#0B0C0E]">{option.label}</span>
-                    <span className="block text-xs text-[#6B7280]">{option.hint}</span>
-                  </span>
-                </label>
-              ))}
-            </div>
-          </fieldset>
-        </div>
+ >
+ <input
+ type="radio"
+ name="usage"
+ value={option.value}
+ checked={usage === option.value}
+ onChange={() => setUsage(option.value)}
+ className="mt-1 accent-[#3A57FC]"
+ />
+ <span>
+ <span className="block text-sm font-medium text-[#0B0C0E]">{option.label}</span>
+ <span className="block text-xs text-[#6B7280]">{option.hint}</span>
+ </span>
+ </label>
+ ))}
+ </div>
+ </fieldset>
+ </div>
 
-        <div className="rounded-2xl bg-[#0B0C0E] border border-white/10 p-6 text-white" aria-live="polite">
-          <p className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-[#93A8FF] mb-2">Suggested plan</p>
-          <p className="font-display text-2xl font-bold tracking-tight mb-1">
-            {plan.name} <span className="text-white/60 text-base font-normal">{usd.format(plan.monthlyUsd)} per person a month</span>
-          </p>
-          <p className="text-sm text-white/65 mb-6">{plan.usage} usage. The allowance refreshes weekly.</p>
+ <div className="rounded-2xl bg-[#0B0C0E] border border-white/10 p-6 text-white" aria-live="polite">
+ <p className=" text-xs font-semibold text-[#93A8FF] mb-2">Suggested plan</p>
+ <p className="font-display text-2xl font-bold tracking-tight mb-1">
+ {plan.name} <span className="text-white/60 text-base font-normal">{usd.format(plan.monthlyUsd)} per person a month</span>
+ </p>
+ <p className="text-sm text-white/65 mb-6">{plan.usage} usage. The allowance refreshes weekly.</p>
 
-          <p className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-white/55 mb-1">
-            {seats === 1 ? 'Monthly cost' : `Monthly cost for ${seats} people on ${plan.name}`}
+ <p className=" text-xs font-semibold text-white/55 mb-1">
+ {seats === 1 ? 'Monthly cost' :`Monthly cost for ${seats} people on ${plan.name}`}
           </p>
           <p className="font-display text-4xl font-bold tracking-tighter text-[#FFB866] mb-6">{usd.format(individualTotal)}</p>
 

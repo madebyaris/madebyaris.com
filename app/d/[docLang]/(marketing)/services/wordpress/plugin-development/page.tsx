@@ -218,7 +218,7 @@ export default function PluginDevelopmentPage() {
         <div className="text-center mb-10">
           <div className="inline-flex items-center gap-2 rounded-md border border-[#DDE4FF] bg-[#EEF2FF] px-3 py-1 mb-4">
             <Puzzle className="w-3.5 h-3.5 text-[#3A57FC]" />
-            <span className="font-mono text-[11px] font-semibold tracking-[0.12em] uppercase text-[#3A57FC]">What changes for you</span>
+            <span className="text-xs font-semibold text-[#3A57FC]">What changes for you</span>
           </div>
           <h2 className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-3">
             What a WordPress plugin developer <span className="gradient-text">should deliver</span>

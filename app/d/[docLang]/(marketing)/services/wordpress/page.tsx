@@ -269,7 +269,7 @@ export default function WordPressServicesPage() {
         <div className="text-center mb-10">
           <div className="inline-flex items-center gap-2 rounded-md border border-[#DDE4FF] bg-[#EEF2FF] px-3 py-1 mb-4">
             <Code2 className="w-3.5 h-3.5 text-[#3A57FC]" />
-            <span className="font-mono text-[11px] font-semibold tracking-[0.12em] uppercase text-[#3A57FC]">What I build</span>
+            <span className="text-xs font-semibold text-[#3A57FC]">What I build</span>
           </div>
           <h2 className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-3">
             WordPress developer for hire: <span className="gradient-text">pick the job</span>
@@ -360,7 +360,7 @@ export default function WordPressServicesPage() {
         <div className="text-center mb-10">
           <div className="inline-flex items-center gap-2 rounded-md border border-[#DDE4FF] bg-[#EEF2FF] px-3 py-1 mb-4">
             <ShieldCheck className="w-3.5 h-3.5 text-[#3A57FC]" />
-            <span className="font-mono text-[11px] font-semibold tracking-[0.12em] uppercase text-[#3A57FC]">Proof you can check</span>
+            <span className="text-xs font-semibold text-[#3A57FC]">Proof you can check</span>
           </div>
           <h2 className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-3">
             Why trust me with <span className="gradient-text">your WordPress site</span>

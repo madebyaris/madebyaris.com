@@ -217,7 +217,7 @@ export default function PhpDevelopmentPage() {
         <div className="text-center mb-10">
           <div className="inline-flex items-center gap-2 rounded-md border border-[#DDE4FF] bg-[#EEF2FF] px-3 py-1 mb-4">
             <Code2 className="w-3.5 h-3.5 text-[#3A57FC]" />
-            <span className="font-mono text-[11px] font-semibold tracking-[0.12em] uppercase text-[#3A57FC]">Four kinds of PHP work</span>
+            <span className="text-xs font-semibold text-[#3A57FC]">Four kinds of PHP work</span>
           </div>
           <h2 className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-3">
             Pick the job that <span className="gradient-text">matches yours</span>
@@ -263,7 +263,7 @@ export default function PhpDevelopmentPage() {
         <div className="text-center mb-10">
           <div className="inline-flex items-center gap-2 rounded-md border border-[#DDE4FF] bg-[#EEF2FF] px-3 py-1 mb-4">
             <History className="w-3.5 h-3.5 text-[#3A57FC]" />
-            <span className="font-mono text-[11px] font-semibold tracking-[0.12em] uppercase text-[#3A57FC]">Track record</span>
+            <span className="text-xs font-semibold text-[#3A57FC]">Track record</span>
           </div>
           <h2 className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-3">
             13+ years of PHP work <span className="gradient-text">you can check</span>
@@ -279,7 +279,7 @@ export default function PhpDevelopmentPage() {
               key={item.year}
               className="scope-entry"
             >
-              <p className="font-mono text-xs font-bold uppercase tracking-[0.08em] text-[#3A57FC] mb-2">{item.year}</p>
+              <p className="text-xs font-bold text-[#3A57FC] mb-2">{item.year}</p>
               <p className="text-sm text-[#4B5563] leading-relaxed">{item.text}</p>
             </div>
           ))}

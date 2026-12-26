@@ -138,7 +138,7 @@ const proofMetrics = [
 const caseOutcomes = [
   {
     code: 'CASE 01',
-    tag: 'SEO & GEO ENGINEERING',
+    tag: 'SEO and GEO engineering',
     metric: '700K → 1.8M',
     metricNote: 'Google impressions / 28 days',
     title: 'Technical SEO & AI Search Overhaul',
@@ -149,7 +149,7 @@ const caseOutcomes = [
   },
   {
     code: 'CASE 02',
-    tag: 'HIGH-VOLUME AI HARNESS',
+    tag: 'High-volume AI harness',
     metric: '1,000+ / run',
     metricNote: 'Parallel LLM records processed',
     title: 'Production Batch AI Pipeline (NDA)',
@@ -160,7 +160,7 @@ const caseOutcomes = [
   },
   {
     code: 'CASE 03',
-    tag: 'PROPRIETARY AI & RUST SUITE',
+    tag: 'My own AI and Rust tools',
     metric: '515+ Stars',
     metricNote: 'Public GitHub repositories',
     title: 'Open-Source AI Agents & RankMySEO',
@@ -440,8 +440,8 @@ export default function HomePage() {
                 >
                   <div>
                     <div className="flex items-center justify-between gap-2 mb-5">
-                      <span className="font-mono text-xs uppercase tracking-[0.14em] text-[#FFB866]">
-                        {item.code} · {item.tag}
+                      <span className="text-xs text-[#FFB866]">
+                        {item.tag}
                       </span>
                       <ArrowUpRight className="h-4 w-4 text-zinc-400 group-hover:text-[#FF8800] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all" />
                     </div>
@@ -482,7 +482,7 @@ export default function HomePage() {
           <div className="grid grid-cols-2 lg:grid-cols-4 rounded-2xl border border-white/12 bg-white/[0.04] divide-y lg:divide-y-0 divide-x divide-white/10 overflow-hidden mb-8">
             {proofMetrics.map((item) => (
               <div key={item.label} className="p-5 md:p-6">
-                <p className="font-display text-2xl md:text-3xl font-bold tracking-tight text-white mb-1 tabular-nums">
+                <p className="font-display text-2xl md:text-3xl lg:text-2xl xl:text-3xl font-bold tracking-tight text-white mb-1 tabular-nums whitespace-nowrap">
                   {item.value}
                 </p>
                 <p className="text-xs font-semibold text-[#93A8FF] mb-1">{item.label}</p>

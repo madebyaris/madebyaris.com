@@ -27,6 +27,9 @@ export function PageHero({
   bottomStrip,
 }: PageHeroProps) {
   const isObsidian = variant === 'obsidian'
+  // Long titles beside artwork would run to five lines at the full size.
+  const titleLength = [title, accent].reduce<number>((n, part) => n + (typeof part === 'string' ? part.length : 0), 0)
+  const titleSize = titleLength > 44 ? 'text-[clamp(1.875rem,3.7vw,3.1rem)]' : 'text-[clamp(2.125rem,4.6vw,3.8rem)]'
   const isRailBreakout = variant === 'card'
 
   const artwork = visual ?? (actions && eyebrow?.icon && (<HeroArtifact label={eyebrow.label} title={typeof title === 'string' ? title : undefined} icon={eyebrow.icon} />))
@@ -55,7 +58,7 @@ export function PageHero({
                 {eyebrow.label}
               </div>
             )}
-            <h1 className="text-[clamp(2.125rem,4.6vw,3.8rem)] text-balance leading-[1.04] font-bold tracking-[-0.045em] [overflow-wrap:anywhere]">
+            <h1 className={`${titleSize} text-balance leading-[1.04] font-bold tracking-[-0.045em] [overflow-wrap:anywhere]`}>
               {title}
               {accent && (
                 <>

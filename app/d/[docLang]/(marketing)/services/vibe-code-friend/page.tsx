@@ -241,7 +241,7 @@ export default function VibeCodeFriendPage() {
             </div>
 
             <div className="lg:col-span-5 rounded-2xl border border-[#DDE4FF] bg-[#F3F5FF] p-6 md:p-7">
-              <span className="font-mono text-[11px] font-bold uppercase tracking-[0.14em] text-[#2944E0] block mb-3">
+              <span className="text-xs font-bold text-[#2944E0] block mb-3">
                 Sound familiar?
               </span>
               <h3 className="font-display text-xl font-bold text-[#0B0C0E] tracking-tight mb-4">

@@ -276,7 +276,7 @@ export default function JasaPengembanganProdukPage() {
                 key={item.title}
                 className="border-t border-white/40 py-6 transition-all"
               >
-                <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-[#FFB866] block mb-2.5">
+                <span className="text-xs font-semibold text-[#FFB866] block mb-2.5">
                   {String(idx + 1).padStart(2, '0')}
                 </span>
                 <h3 className="font-display text-lg font-bold text-white tracking-tight mb-2">
@@ -290,7 +290,7 @@ export default function JasaPengembanganProdukPage() {
           <div className="mt-12 pt-12 border-t border-white/10" aria-labelledby="stack">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
               <div className="lg:col-span-7">
-                <span className="font-mono text-[11px] uppercase tracking-[0.14em] text-[#93A8FF] block mb-2">
+                <span className="text-xs text-[#93A8FF] block mb-2">
                   Stack inti
                 </span>
                 <h2 id="stack" className="font-display text-2xl sm:text-3xl font-bold text-white tracking-tight mb-3">

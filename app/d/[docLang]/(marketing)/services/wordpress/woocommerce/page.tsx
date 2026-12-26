@@ -217,7 +217,7 @@ export default function WooCommerceDevelopmentPage() {
         breadcrumb={
           <div className="flex flex-wrap items-center justify-between gap-4">
             <nav aria-label="Breadcrumb">
-              <ol className="flex flex-wrap items-center gap-1.5 font-mono text-xs uppercase tracking-[0.08em] text-white/75">
+              <ol className="flex flex-wrap items-center gap-1.5 text-xs text-white/75">
                 <li>
                   <Link href="/services" className="hover:text-white transition-colors">
                     Services

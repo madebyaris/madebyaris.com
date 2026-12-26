@@ -366,7 +366,7 @@ export default function ServicesPage() {
                   <div className="p-2.5 rounded-lg border border-white/15 bg-white/10 text-[#FFB866] group-hover:bg-[#FF8800] group-hover:text-white group-hover:border-[#FF8800] transition-colors">
                     <GraduationCap className="w-5 h-5" />
                   </div>
-                  <span className="font-mono text-xs uppercase tracking-[0.12em] text-zinc-400">
+                  <span className="text-xs text-zinc-400">
                     External
                   </span>
                 </div>
@@ -378,7 +378,7 @@ export default function ServicesPage() {
                   from 1:1 mentoring.
                 </p>
               </div>
-              <div className="mt-6 pt-4 border-t border-white/10 flex items-center justify-between font-mono text-xs font-semibold uppercase tracking-[0.08em] text-white">
+              <div className="mt-6 pt-4 border-t border-white/10 flex items-center justify-between text-xs font-semibold text-white">
                 <span className="group-hover:text-[#FFB866] transition-colors">Open bootcamp</span>
                 <ArrowUpRight className="w-4 h-4 text-zinc-400 group-hover:text-[#FF8800]" />
               </div>
@@ -477,7 +477,7 @@ export default function ServicesPage() {
             ].map((item) => (
               <div key={item.step} className="p-6 md:p-7 hover:bg-white transition-colors">
                 <span className="inline-block font-mono text-xs font-bold text-[#3A57FC] bg-[#EEF2FF] border border-[#DDE4FF] rounded-md px-2 py-0.5 mb-4">
-                  STEP {item.step}
+                  Step {item.step}
                 </span>
                 <h3 className="font-display text-base font-bold text-[#0B0C0E] mb-2">
                   {item.title}

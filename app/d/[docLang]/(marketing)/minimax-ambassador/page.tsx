@@ -182,7 +182,7 @@ export default function MiniMaxAmbassadorPage() {
         <div className="text-center mb-10">
           <div className="inline-flex items-center gap-2 rounded-md border border-[#FE604A]/25 bg-[#FEF2F2] px-3 py-1 mb-4">
             <Sparkles className="w-3.5 h-3.5 text-[#F6433D]" />
-            <span className="font-mono text-[11px] font-semibold tracking-[0.12em] uppercase text-[#DC0F12]">What I focus on</span>
+            <span className="text-xs font-semibold text-[#DC0F12]">What I focus on</span>
           </div>
           <h2 className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight mb-3">
             How I approach <span className="gradient-text-minimax">the role</span>
@@ -242,7 +242,7 @@ export default function MiniMaxAmbassadorPage() {
       <section className="mb-16">
         <div className="rounded-2xl border border-[#E5E7EB] bg-[#F8FAFC] hover:border-[#3A57FC] transition-colors p-6 md:p-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
           <div>
-            <span className="inline-flex items-center gap-1.5 rounded-md border border-[#FE604A]/25 bg-white px-2.5 py-0.5 font-mono text-[11px] font-semibold uppercase tracking-[0.1em] text-[#DC0F12] mb-3">
+            <span className="inline-flex items-center gap-1.5 rounded-md border border-[#FE604A]/25 bg-white px-2.5 py-0.5 text-xs font-semibold text-[#DC0F12] mb-3">
               Bahasa Indonesia
             </span>
             <h2 className="font-display text-xl md:text-2xl font-bold text-[#0B0C0E] tracking-tight mb-2">

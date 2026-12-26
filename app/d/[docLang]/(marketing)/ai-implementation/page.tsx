@@ -330,7 +330,7 @@ export default function AiImplementationPage() {
                 key={item.title}
                 className="border-t border-white/40 py-6 transition-all flex flex-col"
               >
-                <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-[#FFB866] mb-3">
+                <span className="text-xs font-semibold text-[#FFB866] mb-3">
                   Note {String(idx + 1).padStart(2, '0')}
                 </span>
                 <h3 className="font-display text-lg font-bold text-white tracking-tight mb-5">
@@ -338,13 +338,13 @@ export default function AiImplementationPage() {
                 </h3>
                 <div className="space-y-4 mt-auto">
                   <div>
-                    <p className="font-mono text-[11px] uppercase tracking-[0.12em] text-[#93A8FF] mb-1.5">
+                    <p className="text-xs text-[#93A8FF] mb-1.5">
                       The problem
                     </p>
                     <p className="text-sm text-zinc-300 leading-relaxed">{item.problem}</p>
                   </div>
                   <div className="pt-4 border-t border-white/10">
-                    <p className="font-mono text-[11px] uppercase tracking-[0.12em] text-emerald-400 mb-1.5">
+                    <p className="text-xs text-emerald-400 mb-1.5">
                       What I built
                     </p>
                     <p className="text-sm text-zinc-200 leading-relaxed">{item.built}</p>

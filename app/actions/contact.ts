@@ -26,6 +26,9 @@ export async function sendContactEmail(formData: FormData) {
     const email = formData.get('email')
     const message = formData.get('message')
     const serviceLabel = contactServiceLabel(formData.get('service')?.toString()) ?? 'Not specified'
+    // Sent by the form itself; accept only a site path with an optional referrer host.
+    const firstPageRaw = formData.get('firstPage')?.toString() ?? ''
+    const firstPage = /^\/[\w\-./%]{0,200}( \(from [\w.-]{1,100}\))?$/.test(firstPageRaw) ? firstPageRaw : 'Unknown'
 
     // Validate required fields
     if (!name || !email || !message) {
@@ -60,7 +63,7 @@ export async function sendContactEmail(formData: FormData) {
       from: 'Contact Form <onboarding@resend.dev>',
       to: recipients,
       subject: `New project: ${serviceLabel} from ${name}`,
-      text: `Service: ${serviceLabel}\nName: ${name}\nEmail: ${email}\nMessage: ${message}`,
+      text: `Service: ${serviceLabel}\nName: ${name}\nEmail: ${email}\nFirst page visited: ${firstPage}\nMessage: ${message}`,
       replyTo: email.toString()
     })
 

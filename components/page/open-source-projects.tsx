@@ -69,52 +69,52 @@ export function OpenSourceProjects({
         {projects.map((project, idx) => {
           return (
             <StaggerItem key={`${project.ownerLabel}/${project.repo}`} className="h-full">
-              <Link
-                href={project.repoUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="group relative flex flex-col justify-between h-full scope-entry"
-              >
-                <div>
-                  <div className="flex items-start justify-between gap-4 mb-4">
-                    <div className="min-w-0">
-                      <div className="flex flex-wrap items-center gap-2 mb-1.5">
-                        <span className="font-mono text-xs font-bold text-[#3A57FC]">
-                          0{idx + 1}
-                        </span>
-                        <span className="font-mono text-xs text-[#6B7280] truncate">
-                          {project.ownerLabel}/{project.repo}
-                        </span>
-                        {idx < 2 && (
-                          <span className="rounded bg-[#EEF2FF] border border-[#DDE4FF] px-1.5 py-0.5 font-mono text-xs font-semibold uppercase tracking-[0.08em] text-[#2944E0]">
-                            Popular
-                          </span>
-                        )}
-                        {project.repo === 'skills' && (
-                          <span className="rounded bg-[#FFF4E5] border border-[#FFD8A8] px-1.5 py-0.5 font-mono text-xs font-semibold uppercase tracking-[0.08em] text-[#B45309]">
-                            SEO · GEO · AEO
-                          </span>
-                        )}
-                      </div>
-                      <h3 className="font-display text-lg sm:text-xl font-bold text-[#0B0C0E] tracking-tight group-hover:text-[#3A57FC] transition-colors">
-                        {project.name}
-                      </h3>
-                    </div>
+ <Link
+ href={project.repoUrl}
+ target="_blank"
+ rel="noopener noreferrer"
+ className="group relative flex flex-col justify-between h-full scope-entry"
+ >
+ <div>
+ <div className="flex items-start justify-between gap-4 mb-4">
+ <div className="min-w-0">
+ <div className="flex flex-wrap items-center gap-2 mb-1.5">
+ <span className=" text-xs font-bold text-[#3A57FC]">
+ 0{idx + 1}
+ </span>
+ <span className=" text-xs text-[#6B7280] truncate">
+ {project.ownerLabel}/{project.repo}
+ </span>
+ {idx < 2 && (
+ <span className="rounded bg-[#EEF2FF] border border-[#DDE4FF] px-1.5 py-0.5 text-xs font-semibold text-[#2944E0]">
+ Popular
+ </span>
+ )}
+ {project.repo === 'skills' && (
+ <span className="rounded bg-[#FFF4E5] border border-[#FFD8A8] px-1.5 py-0.5 text-xs font-semibold text-[#B45309]">
+ SEO · GEO · AEO
+ </span>
+ )}
+ </div>
+ <h3 className="font-display text-lg sm:text-xl font-bold text-[#0B0C0E] tracking-tight group-hover:text-[#3A57FC] transition-colors">
+ {project.name}
+ </h3>
+ </div>
 
-                    <div className="flex h-9 w-9 items-center justify-center rounded-lg border border-[#E5E7EB] bg-white text-[#4B5563] shrink-0 group-hover:border-[#3A57FC] group-hover:bg-[#3A57FC] group-hover:text-white transition-all">
-                      <ArrowUpRight className="w-4 h-4 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
-                    </div>
-                  </div>
+ <div className="flex h-9 w-9 items-center justify-center rounded-lg border border-[#E5E7EB] bg-white text-[#4B5563] shrink-0 group-hover:border-[#3A57FC] group-hover:bg-[#3A57FC] group-hover:text-white transition-all">
+ <ArrowUpRight className="w-4 h-4 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
+ </div>
+ </div>
 
-                  <p className="text-sm text-[#4B5563] leading-relaxed mb-6">
-                    {project.blurb}
-                  </p>
-                </div>
+ <p className="text-sm text-[#4B5563] leading-relaxed mb-6">
+ {project.blurb}
+ </p>
+ </div>
 
-                <div className="flex items-center justify-between gap-3 pt-4 border-t border-[#E5E7EB] font-mono text-xs">
-                  <span className="inline-flex items-center gap-2 px-2.5 py-1 rounded-md bg-white border border-[#E5E7EB] text-[#1F2937] font-medium">
-                    <span
-                      className={`h-2 w-2 rounded-full ${
+ <div className="flex items-center justify-between gap-3 pt-4 border-t border-[#E5E7EB] text-xs">
+ <span className="inline-flex items-center gap-2 px-2.5 py-1 rounded-md bg-white border border-[#E5E7EB] text-[#1F2937] font-medium">
+ <span
+ className={`h-2 w-2 rounded-full ${
                         STACK_DOT[project.stack] ?? 'bg-[#3A57FC]'
                       }`}
                     />

@@ -472,7 +472,7 @@ export default function AboutPage() {
             aria-label="About page sections"
             className="mt-12 pt-6 border-t border-white/15 flex flex-wrap items-center justify-between gap-3"
           >
-            <span className="font-mono text-xs uppercase tracking-[0.14em] text-white/70">
+            <span className="text-xs text-white/70">
               On this page
             </span>
             <div className="flex flex-wrap gap-2">
@@ -502,7 +502,7 @@ export default function AboutPage() {
               <blockquote className="font-display text-2xl md:text-3xl font-semibold text-[#0B0C0E] italic leading-relaxed tracking-tight mb-3">
                 &ldquo;The greatest purpose&rdquo;
               </blockquote>
-              <p className="font-mono text-xs font-semibold uppercase tracking-[0.14em] text-[#3A57FC]">
+              <p className="text-xs font-semibold text-[#3A57FC]">
                 The line I work by
               </p>
             </div>
@@ -621,7 +621,7 @@ export default function AboutPage() {
             {howIWork.map((item) => (
               <div key={item.step} className="p-6 md:p-7 hover:bg-white/[0.04] transition-colors">
                 <span className="font-mono text-xs font-semibold text-[#FFB866] block mb-4">
-                  STEP {item.step}
+                  Step {item.step}
                 </span>
                 <h3 className="font-display text-base font-bold text-white mb-2">
                   {item.title}

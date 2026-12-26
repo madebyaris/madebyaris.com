@@ -52,7 +52,7 @@ export default function MobileMenu({
           >
             <div>
               <div className="flex items-center justify-between pb-6 mb-6 border-b border-[#E5E7EB]">
-                <span className="font-mono text-xs uppercase tracking-[0.14em] text-[#6B7280]">
+                <span className="text-xs text-[#6B7280]">
                   Navigation
                 </span>
                 <button

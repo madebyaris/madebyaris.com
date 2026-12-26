@@ -303,7 +303,7 @@ export default function AiSearchGeoAeoPage() {
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
             <div className="max-w-2xl">
-              <span className="inline-flex items-center gap-2 font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-[#FFB866] mb-2">
+              <span className="inline-flex items-center gap-2 text-xs font-semibold text-[#FFB866] mb-2">
                 Live Diagnostic Preview · RankMySEO + Agent Skills
               </span>
               <h2 className="font-display text-2xl sm:text-3xl font-bold text-white tracking-tight">
@@ -371,7 +371,7 @@ export default function AiSearchGeoAeoPage() {
       >
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <div className="max-w-2xl mb-10 md:mb-12">
-            <span className="inline-flex items-center gap-2 rounded-md bg-white/10 border border-white/15 px-3 py-1 font-mono text-[11px] font-semibold uppercase tracking-[0.12em] text-[#FFB866] mb-4">
+            <span className="inline-flex items-center gap-2 rounded-md bg-white/10 border border-white/15 px-3 py-1 text-xs font-semibold text-[#FFB866] mb-4">
               Free benchmark for qualifying teams
             </span>
             <h2
@@ -392,7 +392,7 @@ export default function AiSearchGeoAeoPage() {
                 key={item.title}
                 className="rounded-2xl border border-white/12 bg-white/[0.04] hover:border-[#3A57FC]/70 p-6 md:p-7 transition-all"
               >
-                <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-[#FFB866] block mb-2.5">
+                <span className="text-xs font-semibold text-[#FFB866] block mb-2.5">
                   {String(idx + 1).padStart(2, '0')}
                 </span>
                 <h3 className="font-display text-lg font-bold text-white tracking-tight mb-2">
@@ -437,7 +437,7 @@ export default function AiSearchGeoAeoPage() {
           <div className="overflow-x-auto rounded-2xl border border-[#E5E7EB] bg-white shadow-xs">
             <table className="w-full text-left border-collapse text-sm">
               <thead>
-                <tr className="border-b border-[#E5E7EB] font-mono text-xs uppercase tracking-[0.08em] text-[#6B7280] bg-[#F8FAFC]">
+                <tr className="border-b border-[#E5E7EB] text-xs text-[#6B7280] bg-[#F8FAFC]">
                   <th className="p-4 md:p-5 font-semibold">Area</th>
                   <th className="p-4 md:p-5 font-bold text-[#2944E0] bg-[#EEF2FF]">
                     MadeByAris (AI Engineer + RankMySEO)

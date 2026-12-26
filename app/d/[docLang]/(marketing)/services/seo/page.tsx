@@ -240,7 +240,7 @@ export default function SeoServicesPage() {
       <JsonLd data={structuredData} />
 
       <nav className="mb-8" aria-label="Breadcrumb">
-        <ol className="flex flex-wrap items-center gap-2 font-mono text-xs uppercase tracking-[0.08em] text-[#525660]">
+        <ol className="flex flex-wrap items-center gap-2 text-xs text-[#525660]">
           <li>
             <Link href="/services" className="hover:text-[#3A57FC] transition-colors">
               Services
@@ -358,7 +358,7 @@ export default function SeoServicesPage() {
 
       <section className="mb-16" aria-labelledby="proof">
         <div className="rounded-2xl bg-[#0B0C0E] text-white border border-white/10 p-6 md:p-10 shadow-[0_24px_60px_-24px_rgba(11,12,14,0.45)]">
-          <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-[#FFB866] block mb-2">
+          <span className="text-xs font-semibold text-[#FFB866] block mb-2">
             Verified track record
           </span>
           <h2 id="proof" className="font-display text-2xl md:text-3xl font-bold text-white tracking-tight mb-6">
@@ -367,7 +367,7 @@ export default function SeoServicesPage() {
           <div className="space-y-6">
             <div className="rounded-xl border border-white/10 bg-white/[0.04] p-6">
               <h3 className="font-display font-bold text-white mb-1">Client results</h3>
-              <p className="text-xs font-mono uppercase tracking-wider text-white/60 mb-4">
+              <p className="text-xs text-white/60 mb-4">
                 I keep client names private to protect their data.
               </p>
               <ul className="space-y-4">

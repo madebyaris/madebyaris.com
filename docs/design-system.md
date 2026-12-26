@@ -37,7 +37,7 @@ Contrast rules that came out of measurement:
 
 - Sans: `--font-jakarta` (`--font-sans`). Body text and labels.
 - Display: `--font-space` (`--font-display`), used for headings through the `font-display` class.
-- Mono: `--font-jetbrains` (`--font-mono`), for code, commands, data, and file paths only. Labels and eyebrows are sentence-case sans. Uppercase letterspaced mono is not a label style here.
+- Mono: `--font-jetbrains` (`--font-mono`), for code, commands, data, and file paths only. Labels and eyebrows are sentence-case sans. Uppercase letterspaced labels are not used; write label text in sentence case in the source. The only `uppercase` class left is the EN / ID filter on the blog.
 
 Font loading: the `next/font` variable classes live on `<html>` through `documentFontClassName()` in `components/document-shell.tsx`. The tokens in `globals.css` resolve at `:root`, so the variables must be there, not on `<body>`. (When they were on `<body>`, every font fell back to the system stack, including in production.)
 
@@ -60,6 +60,11 @@ Wording (every button opens a form or a page; nothing on the site books a calend
 
 - `text-wrap: balance` is set on `h1`, `h2`, `h3`, and `.font-display` in `globals.css`.
 - A headline with forced line breaks must be sized so each line fits its column at 390, 1024, and 1440. Measure with the real fonts loaded.
+
+## Lead tracking
+
+- A successful contact form submit goes to `/contact/sent` (noindexed, not in the sitemap). Its page views in Vercel Web Analytics are the lead count. Vercel custom events need a Pro plan, so none are used.
+- The email to the owner carries "First page visited", kept in `sessionStorage` by `lib/first-page.ts`. Names and emails never go to analytics.
 
 ## Layout
 
@@ -130,7 +135,7 @@ Legal pages and blog post bodies stay as they are, apart from fonts, header, and
 
 `poster-card.tsx` plus one scene per file in `posters/`, composed by `service-posters.tsx` (`ServicePosters`).
 
-- Portrait card, about 4:5. Top: service name (mono, uppercase), two-tone headline, circular arrow chip. Bottom: one SVG scene that runs off an edge.
+- Portrait card, about 4:5. Top: service name (small bold sans), two-tone headline, circular arrow chip. Bottom: one SVG scene that runs off an edge.
 - One flat background per card from the palette or its tints. White text on cobalt and midnight, obsidian on orange and pale tints. Headline text must pass 4.5:1 contrast (second line uses the solid `muted` colours in `service-posters.tsx`).
 - Scenes use a few large repeated shapes, palette colours only, no gradients, no small UI text, no third-party logos, and no halftone inside. No halftone appears next to the poster row.
 - The whole card is one link with a visible focus ring. Headline and service name are real text. The scene is `aria-hidden` and carries `data-visual`.
