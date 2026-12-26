@@ -1,4 +1,4 @@
-import type { VisualLocale } from './artifact-frame'
+import type { VisualLocale } from './types'
 import { PosterCard } from './poster-card'
 import { AgentBudgetScene } from './posters/agent-budget'
 import { SketchProductScene } from './posters/sketch-product'

@@ -15,8 +15,6 @@ import { CtaBand } from '@/components/page/cta-band'
 import { buildPageGraph, buildPageMetadata, type FaqItem } from '@/lib/seo'
 import { JsonLd } from '@/components/seo/json-ld'
 import { contactHref } from '@/lib/contact-services'
-import { DetailByKind } from '@/components/visuals/hero-artifact'
-import { ArtifactPanel } from '@/components/visuals/artifact-panel'
 
 export const revalidate = 86400 // Revalidate daily
 
@@ -234,25 +232,13 @@ export default function JasaImplementasiAiPage() {
         </p>
       </PageHero>
 
-      <section className="w-full bg-white py-12 md:py-16" aria-label="Contoh">
-        <div className="mx-auto grid max-w-[1200px] items-center gap-8 px-5 sm:px-6 lg:grid-cols-2 lg:px-10">
-          <div>
-            <p className="section-index mb-2">Contoh</p>
-            <h2 className="font-display text-2xl md:text-3xl font-bold tracking-tight text-[#0B0C0E]">Diperiksa sebelum sampai ke pengguna Anda</h2>
-            <p className="mt-3 max-w-xl text-base leading-relaxed text-[#4B5563]">Tes eval emas berjalan di CI dan batas biaya keras menghentikan setiap run. Prompt buruk menggagalkan satu cek sebelum tagihan membengkak.</p>
-          </div>
-          <ArtifactPanel tone="midnight">
-            <DetailByKind kind="agent" locale="id" subject="Jasa AI & konsultan AI Indonesia" />
-          </ArtifactPanel>
-        </div>
-      </section>
-
+      
 
       {/* Band 1: White: Yang saya kerjakan */}
       <section className="w-full bg-white py-16 md:py-24" aria-labelledby="yang-saya-kerjakan">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <div className="max-w-2xl mb-10 md:mb-12">
-            <span className="section-index block mb-2">01 / Ruang lingkup</span>
+            <span className="section-index block mb-2">Ruang lingkup</span>
             <h2
               id="yang-saya-kerjakan"
               className="font-display text-3xl sm:text-4xl font-bold text-[#0B0C0E] tracking-tight mb-3"
@@ -341,7 +327,7 @@ export default function JasaImplementasiAiPage() {
       >
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <div className="max-w-2xl mb-10 md:mb-12">
-            <span className="section-index block mb-2">03 / IT dan pengadaan</span>
+            <span className="section-index block mb-2">IT dan pengadaan</span>
             <h2
               id="pertanyaan-pengadaan"
               className="font-display text-3xl sm:text-4xl font-bold text-[#0B0C0E] tracking-tight mb-3"
@@ -376,7 +362,7 @@ export default function JasaImplementasiAiPage() {
       <section className="w-full bg-white py-16 md:py-24" aria-labelledby="cocok">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <div className="max-w-2xl mb-10 md:mb-12">
-            <span className="section-index block mb-2">04 / Kecocokan proyek</span>
+            <span className="section-index block mb-2">Kecocokan proyek</span>
             <h2 id="cocok" className="font-display text-3xl sm:text-4xl font-bold text-[#0B0C0E] tracking-tight mb-3">
               Cocok dan kurang cocok
             </h2>

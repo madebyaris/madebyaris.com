@@ -147,7 +147,7 @@ export function Header() {
         </span>
         <span
           className={cn(
-            'font-mono text-[9.5px] uppercase tracking-[0.14em] mt-0.5 transition-colors',
+            'font-sans text-[11px] font-medium mt-0.5 transition-colors',
             useCobaltChrome ? 'text-white/75' : 'text-[#6B7280]'
           )}
         >

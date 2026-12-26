@@ -1,4 +1,4 @@
-import { ArtifactFrame, type VisualLocale } from '../artifact-frame'
+import type { VisualLocale } from '../types'
 type P = { locale?: VisualLocale; subject?: string }
 
 export function ApiExchangeHero({ locale = 'en' }: P) {
@@ -44,15 +44,3 @@ export function ApiExchangeHero({ locale = 'en' }: P) {
   )
 }
 
-export function ApiExchangeDetail({ locale = 'en', subject }: P) {
-  const id = locale === 'id'
-  return (
-    <ArtifactFrame title={subject ?? '422 validation'} locale={locale}>
-      <div className="font-mono text-[13px] leading-relaxed">
-        <p className="font-bold text-[#9A4A00]">422 Unprocessable Content</p>
-        <p className="mt-2 rounded-md bg-[#FFF3E0] border border-[#FFD9B3] px-3 py-2">{'errors.items[0].qty: '}{id ? 'harus bilangan bulat positif' : 'must be a positive integer'}</p>
-        <p className="mt-2 opacity-70">{id ? 'Response yang sama di semua endpoint.' : 'The same shape on every endpoint.'}</p>
-      </div>
-    </ArtifactFrame>
-  )
-}

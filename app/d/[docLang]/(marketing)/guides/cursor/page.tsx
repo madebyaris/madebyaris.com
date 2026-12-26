@@ -199,7 +199,7 @@ export default async function CursorGuidePage() {
       <section className="w-full bg-white py-16 md:py-24 scroll-mt-24" id="loop" aria-labelledby="loop-heading">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <div className="max-w-2xl mb-10 md:mb-12">
-            <span className="section-index block mb-2">01 / Daily workflow</span>
+            <span className="section-index block mb-2">Daily workflow</span>
             <h2
               id="loop-heading"
               className="font-display text-3xl sm:text-4xl font-bold text-[#0B0C0E] tracking-tight mb-3"
@@ -242,7 +242,7 @@ export default async function CursorGuidePage() {
       >
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <div className="max-w-2xl mb-10 md:mb-12">
-            <span className="section-index block mb-2">02 / Curated index</span>
+            <span className="section-index block mb-2">Curated index</span>
             <h2
               id="reading-order-heading"
               className="font-display text-3xl sm:text-4xl font-bold text-[#0B0C0E] tracking-tight mb-3"
@@ -295,7 +295,7 @@ export default async function CursorGuidePage() {
       <section id="rules" className="w-full bg-white py-16 md:py-24 scroll-mt-24" aria-labelledby="rules-heading">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <div className="max-w-2xl mb-10 md:mb-12">
-            <span className="section-index block mb-2">03 / Copy-paste rules</span>
+            <span className="section-index block mb-2">Copy-paste rules</span>
             <h2 id="rules-heading" className="font-display text-3xl sm:text-4xl font-bold text-[#0B0C0E] tracking-tight mb-3">
               Rules you can copy
             </h2>
@@ -354,7 +354,7 @@ export default async function CursorGuidePage() {
       >
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <div className="max-w-2xl mb-10 md:mb-12">
-            <span className="section-index block mb-2">04 / Tool split</span>
+            <span className="section-index block mb-2">Tool split</span>
             <div className="flex items-center gap-2.5 mb-3">
               <Scale className="w-6 h-6 text-[#3A57FC] shrink-0" />
               <h2
@@ -421,7 +421,7 @@ export default async function CursorGuidePage() {
       <section id="cost" className="w-full bg-white py-16 md:py-24 scroll-mt-24" aria-labelledby="cost-heading">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <div className="max-w-2xl mb-10 md:mb-12">
-            <span className="section-index block mb-2">05 / Pricing calculator</span>
+            <span className="section-index block mb-2">Pricing calculator</span>
             <h2 id="cost-heading" className="font-display text-3xl sm:text-4xl font-bold text-[#0B0C0E] tracking-tight mb-3">
               What Cursor will cost your team
             </h2>

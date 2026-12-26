@@ -279,13 +279,7 @@ export function GeoDiagnosticShowcase() {
       {/* Top App Window Bar */}
       <div className="relative z-10 flex flex-wrap items-center justify-between gap-4 px-5 sm:px-7 py-4 border-b border-white/10 bg-white/[0.025]">
         <div className="flex items-center gap-3">
-          <div className="flex items-center gap-1.5" aria-hidden="true">
-            <span className="h-2.5 w-2.5 rounded-full bg-white/20" />
-            <span className="h-2.5 w-2.5 rounded-full bg-white/20" />
-            <span className="h-2.5 w-2.5 rounded-full bg-[#FF8800]" />
-          </div>
           <span className="inline-flex items-center gap-2 font-mono text-xs text-zinc-200">
-            <span className="h-2 w-2 rounded-full bg-emerald-400 animate-pulse" />
             rankmyseo · ai-visibility &amp; agent-readiness monitor
           </span>
         </div>

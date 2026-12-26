@@ -18,8 +18,6 @@ import { OpenSourceProjects } from '@/components/page/open-source-projects'
 import { buildPageGraph, buildPageMetadata, type FaqItem } from '@/lib/seo'
 import { JsonLd } from '@/components/seo/json-ld'
 import { contactHref } from '@/lib/contact-services'
-import { DetailByKind } from '@/components/visuals/hero-artifact'
-import { ArtifactPanel } from '@/components/visuals/artifact-panel'
 
 export const revalidate = 86400 // Revalidate daily
 
@@ -216,25 +214,13 @@ export default function JasaPengembanganProdukPage() {
         </p>
       </PageHero>
 
-      <section className="w-full bg-white py-12 md:py-16" aria-label="Contoh">
-        <div className="mx-auto grid max-w-[1200px] items-center gap-8 px-5 sm:px-6 lg:grid-cols-2 lg:px-10">
-          <div>
-            <p className="section-index mb-2">Contoh</p>
-            <h2 className="font-display text-2xl md:text-3xl font-bold tracking-tight text-[#0B0C0E]">Produk Anda, di cloud Anda</h2>
-            <p className="mt-3 max-w-xl text-base leading-relaxed text-[#4B5563]">Tenant, paket, dan billing terhubung ke aplikasi sejak hari pertama, dan setiap event tercatat untuk dukungan.</p>
-          </div>
-          <ArtifactPanel tone="cobalt">
-            <DetailByKind kind="saas" locale="id" subject="Jasa pembuatan aplikasi · SaaS · AI · Rust" />
-          </ArtifactPanel>
-        </div>
-      </section>
-
+      
 
       {/* Band 1: White: Produk yang kami bangun */}
       <section className="w-full bg-white py-16 md:py-24" aria-labelledby="yang-kami-bangun">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <div className="max-w-2xl mb-10 md:mb-12">
-            <span className="section-index block mb-2">01 / Produk digital</span>
+            <span className="section-index block mb-2">Produk digital</span>
             <h2
               id="yang-kami-bangun"
               className="font-display text-3xl sm:text-4xl font-bold text-[#0B0C0E] tracking-tight mb-3"
@@ -346,7 +332,7 @@ export default function JasaPengembanganProdukPage() {
       <section className="w-full bg-[#F8FAFC] border-y border-[#E5E7EB] py-16 md:py-24" aria-labelledby="spesialisasi">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <div className="max-w-2xl mb-10 md:mb-12">
-            <span className="section-index block mb-2">03 / Layanan terpisah</span>
+            <span className="section-index block mb-2">Layanan terpisah</span>
             <h2
               id="spesialisasi"
               className="font-display text-3xl sm:text-4xl font-bold text-[#0B0C0E] tracking-tight mb-3"

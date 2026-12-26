@@ -157,9 +157,8 @@ async function renderSubject(source, maskBuffer, meta, subject) {
   return { name: subject.name, ext, width, height }
 }
 
-function kawungSvg() {
+function kawungSvg(ink = '#5B76FF') {
   // Kawung: four overlapping petal ellipses around a centre, drawn from geometry.
-  const ink = '#5B76FF'
   const petals = [0, 90, 180, 270]
     .map((deg) => `<ellipse cx="300" cy="168" rx="98" ry="168" transform="rotate(${deg} 300 300)"/>`)
     .join('')
@@ -191,6 +190,15 @@ async function main() {
   await rm(path.join(OUT_DIR, 'kawung.svg'), { force: true })
   console.log(`kawung: geometry, ${(kawungWebp.length / 1024).toFixed(1)}KB -> kept .webp`)
   results.push({ name: 'kawung', ext: 'webp', width: 1200, height: 1200 })
+
+  // Pale variant for cobalt hero backgrounds, where #5B76FF would disappear.
+  const kawungLight = await sharp(Buffer.from(kawungSvg('#B9C6FF')))
+    .resize(1200, 1200)
+    .webp({ lossless: true })
+    .toBuffer()
+  await writeFile(path.join(OUT_DIR, 'kawung-light.webp'), kawungLight)
+  console.log(`kawung-light: geometry, ${(kawungLight.length / 1024).toFixed(1)}KB -> kept .webp`)
+  results.push({ name: 'kawung-light', ext: 'webp', width: 1200, height: 1200 })
 
   console.log('\nAssets:')
   for (const r of results) console.log(`  public/halftone/${r.name}.${r.ext} (${r.width}x${r.height})`)

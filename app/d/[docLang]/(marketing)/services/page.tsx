@@ -252,7 +252,7 @@ export default function ServicesPage() {
           <Reveal>
             <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10 md:mb-12">
               <div className="max-w-2xl">
-                <span className="section-index block mb-2">01 / Build</span>
+                <span className="section-index block mb-2">Build</span>
                 <h2 className="font-display text-3xl md:text-4xl font-bold text-[#0B0C0E] tracking-tight mb-3">
                   Hire me to <span className="gradient-text">ship AI and software</span>
                 </h2>
@@ -400,7 +400,7 @@ export default function ServicesPage() {
           <Reveal>
             <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10 md:mb-12">
               <div className="max-w-2xl">
-                <span className="section-index block mb-2">03 / CMS &amp; Headless</span>
+                <span className="section-index block mb-2">CMS &amp; Headless</span>
                 <h2 className="font-display text-3xl md:text-4xl font-bold text-[#0B0C0E] tracking-tight mb-3">
                   WordPress <span className="gradient-text">specialties</span>
                 </h2>
@@ -459,7 +459,7 @@ export default function ServicesPage() {
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <Reveal>
             <div className="max-w-2xl mb-10 md:mb-12">
-              <span className="section-index block mb-2">04 / Process</span>
+              <span className="section-index block mb-2">Process</span>
               <h2 className="font-display text-3xl md:text-4xl font-bold text-[#0B0C0E] tracking-tight mb-3">
                 How I <span className="gradient-text">work</span>
               </h2>

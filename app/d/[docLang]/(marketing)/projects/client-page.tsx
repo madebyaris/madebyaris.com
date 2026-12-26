@@ -222,7 +222,7 @@ export default function ClientProjectsPage() {
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-8">
             <div className="max-w-2xl">
-              <span className="section-index block mb-2">03 / Production Web Archive</span>
+              <span className="section-index block mb-2">Production Web Archive</span>
               <h2 className="font-display text-3xl md:text-4xl font-bold text-[#0B0C0E] tracking-tight mb-2">
                 Live client <span className="gradient-text">web products</span>
               </h2>

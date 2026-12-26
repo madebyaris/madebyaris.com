@@ -352,10 +352,7 @@ export function ArchitectureTabs() {
             {/* Footer telemetry line */}
             <div className="flex flex-wrap items-center justify-between gap-2 pt-4 border-t border-white/10 font-mono text-[11px] text-zinc-400">
               <span>Written plan + architecture trade-offs before code</span>
-              <span className="text-emerald-400 inline-flex items-center gap-1.5">
-                <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" />
-                Direct senior ownership
-              </span>
+              <span className="text-emerald-400">Direct senior ownership</span>
             </div>
           </div>
         </SpotlightSurface>

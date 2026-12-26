@@ -322,7 +322,7 @@ export default function AiSearchGeoAeoPage() {
       <section className="w-full bg-white py-16 md:py-24" aria-labelledby="geo-aeo-seo">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <div className="max-w-2xl mb-10 md:mb-12">
-            <span className="section-index block mb-2">01 / Three layers</span>
+            <span className="section-index block mb-2">Three layers</span>
             <h2 id="geo-aeo-seo" className="font-display text-3xl sm:text-4xl font-bold text-[#0B0C0E] tracking-tight mb-3">
               GEO, AEO, and SEO <span className="gradient-text">in one engineering practice</span>
             </h2>
@@ -421,7 +421,7 @@ export default function AiSearchGeoAeoPage() {
       >
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <div className="max-w-2xl mb-10 md:mb-12">
-            <span className="section-index block mb-2">02 / Comparison</span>
+            <span className="section-index block mb-2">Comparison</span>
             <h2
               id="comparison-heading"
               className="font-display text-3xl sm:text-4xl font-bold text-[#0B0C0E] tracking-tight mb-3"
@@ -468,7 +468,7 @@ export default function AiSearchGeoAeoPage() {
       >
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <div className="max-w-2xl mb-10 md:mb-12">
-            <span className="section-index block mb-2">03 / Deliverables</span>
+            <span className="section-index block mb-2">Deliverables</span>
             <h2
               id="deliverables-heading"
               className="font-display text-3xl sm:text-4xl font-bold text-[#0B0C0E] tracking-tight mb-3"
@@ -500,7 +500,7 @@ export default function AiSearchGeoAeoPage() {
       <section className="w-full bg-white py-16 md:py-24" aria-labelledby="geo-proof">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <div className="max-w-2xl mb-10 md:mb-12">
-            <span className="section-index block mb-2">04 / Public proof</span>
+            <span className="section-index block mb-2">Public proof</span>
             <h2 id="geo-proof" className="font-display text-3xl sm:text-4xl font-bold text-[#0B0C0E] tracking-tight mb-3">
               Proof you can inspect before we talk
             </h2>
@@ -508,7 +508,6 @@ export default function AiSearchGeoAeoPage() {
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             <div className="scope-entry">
-              <span className="font-mono text-xs font-bold text-[#3A57FC] block mb-2.5">01</span>
               <h3 className="font-display text-lg font-bold text-[#0B0C0E] tracking-tight mb-2">
                 RankMySEO: the platform I built
               </h3>
@@ -531,7 +530,6 @@ export default function AiSearchGeoAeoPage() {
             </div>
 
             <div className="scope-entry">
-              <span className="font-mono text-xs font-bold text-[#3A57FC] block mb-2.5">02</span>
               <h3 className="font-display text-lg font-bold text-[#0B0C0E] tracking-tight mb-2">
                 Client search lift (anonymized under NDA)
               </h3>
@@ -543,7 +541,6 @@ export default function AiSearchGeoAeoPage() {
             </div>
 
             <div className="scope-entry">
-              <span className="font-mono text-xs font-bold text-[#3A57FC] block mb-2.5">03</span>
               <h3 className="font-display text-lg font-bold text-[#0B0C0E] tracking-tight mb-2">
                 View source on this site
               </h3>
@@ -575,7 +572,7 @@ export default function AiSearchGeoAeoPage() {
       <section className="w-full bg-[#F8FAFC] border-y border-[#E5E7EB] py-16 md:py-24" aria-labelledby="fit-heading">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <div className="max-w-2xl mb-10 md:mb-12">
-            <span className="section-index block mb-2">05 / Qualification</span>
+            <span className="section-index block mb-2">Qualification</span>
             <h2 id="fit-heading" className="font-display text-3xl sm:text-4xl font-bold text-[#0B0C0E] tracking-tight mb-3">
               Good fit and <span className="gradient-text">poor fit</span>
             </h2>

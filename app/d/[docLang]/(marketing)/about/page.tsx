@@ -513,7 +513,7 @@ export default function AboutPage() {
             <div className="grid items-start gap-10 lg:grid-cols-2 mb-10 md:mb-12">
             <Reveal>
               <div className="max-w-2xl">
-                <span className="section-index block mb-2">01 / Engineering Stack</span>
+                <span className="section-index block mb-2">Engineering Stack</span>
                 <h2
                   id="about-skills"
                   className="font-display text-3xl md:text-4xl font-bold text-[#0B0C0E] tracking-tight mb-3"
@@ -646,7 +646,7 @@ export default function AboutPage() {
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <Reveal>
             <div className="max-w-2xl mb-10">
-              <span className="section-index block mb-2">04 / Career History</span>
+              <span className="section-index block mb-2">Career History</span>
               <h2
                 id="about-history"
                 className="font-display text-3xl md:text-4xl font-bold text-[#0B0C0E] tracking-tight mb-3"

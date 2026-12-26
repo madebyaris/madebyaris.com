@@ -21,8 +21,6 @@ import { OpenSourceProjects } from '@/components/page/open-source-projects'
 import { buildPageGraph, buildPageMetadata, type FaqItem } from '@/lib/seo'
 import { JsonLd } from '@/components/seo/json-ld'
 import { contactHref } from '@/lib/contact-services'
-import { DetailByKind } from '@/components/visuals/hero-artifact'
-import { ArtifactPanel } from '@/components/visuals/artifact-panel'
 
 export const revalidate = 86400 // Revalidate daily
 
@@ -311,19 +309,7 @@ export default function AiImplementationPage() {
         </p>
       </PageHero>
 
-      <section className="w-full bg-white py-12 md:py-16" aria-label="Example">
-        <div className="mx-auto grid max-w-[1200px] items-center gap-8 px-5 sm:px-6 lg:grid-cols-2 lg:px-10">
-          <div>
-            <p className="section-index mb-2">Example</p>
-            <h2 className="font-display text-2xl md:text-3xl font-bold tracking-tight text-[#0B0C0E]">Checked before it reaches your users</h2>
-            <p className="mt-3 max-w-xl text-base leading-relaxed text-[#4B5563]">Golden evals run in CI and a hard spend cap stops each run, so a bad prompt fails a check instead of creating a surprise bill.</p>
-          </div>
-          <ArtifactPanel tone="midnight">
-            <DetailByKind kind="agent" locale="en" subject="AI development services · Build · Remote" />
-          </ArtifactPanel>
-        </div>
-      </section>
-
+      
 
       {/* Band 1: Dark Proof Band: Project notes */}
       <section className="w-full ahrefs-dark-band text-white py-16 md:py-24" aria-labelledby="project-notes">
@@ -376,7 +362,7 @@ export default function AiImplementationPage() {
       <section className="w-full bg-white py-16 md:py-24" aria-labelledby="why-pilots-stall">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <div className="max-w-3xl mb-10 md:mb-12">
-            <span className="section-index block mb-2">02 / The failure modes</span>
+            <span className="section-index block mb-2">The failure modes</span>
             <h2 id="why-pilots-stall" className="font-display text-3xl sm:text-4xl font-bold text-[#0B0C0E] tracking-tight mb-4">
               Why AI pilots stall before production
             </h2>
@@ -417,7 +403,7 @@ export default function AiImplementationPage() {
       <section className="w-full bg-[#F8FAFC] border-y border-[#E5E7EB] py-16 md:py-24" aria-labelledby="what-i-do">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <div className="max-w-2xl mb-10 md:mb-12">
-            <span className="section-index block mb-2">03 / Scope options</span>
+            <span className="section-index block mb-2">Scope options</span>
             <h2 id="what-i-do" className="font-display text-3xl sm:text-4xl font-bold text-[#0B0C0E] tracking-tight mb-3">
               What I build
             </h2>
@@ -458,7 +444,7 @@ export default function AiImplementationPage() {
       <section className="w-full bg-white py-16 md:py-24" aria-labelledby="stack-behind-ai">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <div className="max-w-2xl mb-10 md:mb-12">
-            <span className="section-index block mb-2">04 / Engineering stack</span>
+            <span className="section-index block mb-2">Engineering stack</span>
             <h2 id="stack-behind-ai" className="font-display text-3xl sm:text-4xl font-bold text-[#0B0C0E] tracking-tight mb-3">
               Full-stack skills behind every AI build
             </h2>
@@ -490,7 +476,7 @@ export default function AiImplementationPage() {
       <section className="w-full bg-[#F8FAFC] border-y border-[#E5E7EB] py-16 md:py-24" aria-labelledby="how-i-work">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <div className="max-w-2xl mb-10 md:mb-12">
-            <span className="section-index block mb-2">05 / Buyer answers</span>
+            <span className="section-index block mb-2">Buyer answers</span>
             <h2 id="how-i-work" className="font-display text-3xl sm:text-4xl font-bold text-[#0B0C0E] tracking-tight mb-3">
               How I work, in plain answers
             </h2>
@@ -529,7 +515,7 @@ export default function AiImplementationPage() {
       <section className="w-full bg-[#F8FAFC] border-y border-[#E5E7EB] py-16 md:py-24" aria-labelledby="fit">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <div className="max-w-2xl mb-10 md:mb-12">
-            <span className="section-index block mb-2">06 / Qualification</span>
+            <span className="section-index block mb-2">Qualification</span>
             <h2 id="fit" className="font-display text-3xl sm:text-4xl font-bold text-[#0B0C0E] tracking-tight mb-3">
               Good fit and poor fit
             </h2>

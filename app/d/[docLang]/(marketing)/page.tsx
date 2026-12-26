@@ -400,7 +400,7 @@ export default function HomePage() {
             <Reveal>
               <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 lg:mb-12 pb-6 lg:pb-8 border-b border-[#E5E7EB]">
                 <div className="max-w-2xl">
-                  <span className="section-index hidden lg:block mb-2">01 / Agency Capabilities</span>
+                  <span className="section-index hidden lg:block mb-2">Agency Capabilities</span>
                   <h2
                     id="home-capabilities"
                     className="font-display text-3xl sm:text-4xl md:text-[2.75rem] font-bold leading-[1.08] tracking-tight text-[#0B0C0E]"
@@ -552,7 +552,7 @@ export default function HomePage() {
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <Reveal>
             <div className="max-w-2xl mb-10 md:mb-12">
-              <span className="section-index block mb-2">03 / How We Engage</span>
+              <span className="section-index block mb-2">How We Engage</span>
               <h2
                 id="home-engagement"
                 className="font-display text-3xl sm:text-4xl md:text-5xl font-bold text-[#0B0C0E] tracking-tight mb-3"
@@ -705,7 +705,7 @@ export default function HomePage() {
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10 md:mb-12">
             <div className="max-w-2xl">
-              <span className="section-index block mb-2">06 / Engineering Journal</span>
+              <span className="section-index block mb-2">Engineering Journal</span>
               <h2 className="font-display md:text-4xl text-3xl font-bold text-[#0B0C0E] tracking-tight mb-3">
                 Latest <span className="gradient-text">engineering notes</span>
               </h2>
