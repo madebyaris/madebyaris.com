@@ -1,5 +1,7 @@
 import Link from 'next/link'
+import Image from 'next/image'
 import { ArrowRight, FileQuestion } from 'lucide-react'
+import eyesHalftone from '@/public/halftone/eyes.webp'
 import { getPosts, type ProcessedPost } from '@/lib/wordpress'
 import { NotFoundRunnerMount } from '@/components/not-found-runner-mount'
 
@@ -35,6 +37,17 @@ export function NotFoundPageContent({
             or read a recent post from the blog.
           </p>
         </div>
+      </div>
+
+      <div data-visual className="mb-10 overflow-hidden rounded-lg bg-[#FFF8EE]">
+        <Image
+          src={eyesHalftone}
+          alt=""
+          width={960}
+          height={600}
+          sizes="(min-width: 768px) 768px, 100vw"
+          className="h-44 w-full object-cover object-[50%_38%] sm:h-52"
+        />
       </div>
 
       <nav aria-label="Main sections" className="mb-10">

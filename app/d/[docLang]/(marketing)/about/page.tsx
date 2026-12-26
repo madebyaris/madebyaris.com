@@ -1,5 +1,4 @@
 import type { Metadata } from 'next'
-import { ArtifactPanel } from '@/components/visuals/artifact-panel'
 import Image from 'next/image'
 import Link from 'next/link'
 import {
@@ -20,6 +19,7 @@ import { UpworkIcon } from '@/components/icons/upwork'
 import { OpenSourceProjects } from '@/components/page/open-source-projects'
 import { CtaBand } from '@/components/page/cta-band'
 import arisPortrait from '@/public/aris.png'
+import faceHalftone from '@/public/halftone/face.webp'
 import { JsonLd } from '@/components/seo/json-ld'
 import { buildPageGraph, buildPageMetadata } from '@/lib/seo'
 import { contactHref } from '@/lib/contact-services'
@@ -453,10 +453,7 @@ export default function AboutPage() {
                         Founder · MadeByAris (since 2015)
                       </p>
                     </div>
-                    <span className="inline-flex items-center gap-1.5 rounded-md bg-white/10 border border-white/15 px-2.5 py-1 font-mono text-xs uppercase tracking-[0.1em] text-emerald-400 shrink-0">
-                      <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" />
-                      Available
-                    </span>
+                    
                   </div>
                   <div className="flex flex-wrap gap-1.5 font-mono text-xs text-zinc-200">
                     <span className="px-2.5 py-1 rounded bg-white/10">AI Agents</span>
@@ -529,29 +526,16 @@ export default function AboutPage() {
               </div>
             </Reveal>
             <Reveal delay={0.05}>
-              <ArtifactPanel tone="cobalt">
-                <div data-visual aria-hidden="true" className="overflow-hidden rounded-xl border border-[#E5E7EB] bg-white shadow-[0_24px_50px_-24px_rgba(11,12,14,0.35)]">
-                  <div className="flex items-center gap-2 border-b border-[#E5E7EB] bg-[#F8FAFC] px-4 py-2.5">
-                    <span className="size-2.5 rounded-full bg-[#FF8800]" /><span className="size-2.5 rounded-full bg-[#FFAC51]" /><span className="size-2.5 rounded-full bg-[#3A57FC]" />
-                    <span className="font-mono text-xs font-semibold text-[#374151]">my-production-stack</span>
-                  </div>
-                  <div className="space-y-3 p-4">
-                    {([
-                      ['Interface', ['Next.js', 'React', 'WordPress']],
-                      ['Backend', ['TypeScript', 'Fastify', 'PHP', 'Rust']],
-                      ['Data', ['PostgreSQL', 'MySQL']],
-                      ['AI', ['LLM APIs', 'MCP tools', 'Evals']],
-                    ] as [string, string[]][]).map(([layer, items]) => (
-                      <div key={layer} className="flex flex-wrap items-center gap-2">
-                        <span className="w-20 shrink-0 font-mono text-xs font-bold uppercase tracking-wide text-[#2944E0]">{layer}</span>
-                        {items.map((item) => (
-                          <span key={item} className="rounded-full border border-[#E5E7EB] bg-[#F8FAFC] px-2.5 py-1 text-xs font-semibold text-[#1F2937]">{item}</span>
-                        ))}
-                      </div>
-                    ))}
-                  </div>
-                </div>
-              </ArtifactPanel>
+              <div data-visual className="overflow-hidden rounded-lg bg-[#FFF8EE]">
+                <Image
+                  src={faceHalftone}
+                  alt="Aris Setiawan"
+                  width={480}
+                  height={570}
+                  sizes="(min-width: 1024px) 540px, 100vw"
+                  className="h-auto w-full"
+                />
+              </div>
             </Reveal>
             </div>
 

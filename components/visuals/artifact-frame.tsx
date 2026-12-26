@@ -9,17 +9,17 @@ export function ArtifactFrame({ title, tone = 'light', locale = 'en', children, 
 }) {
   const dark = tone === 'dark'
   return (
-    <div data-visual aria-hidden="true" className={cn('overflow-hidden rounded-xl border text-left shadow-[0_24px_50px_-24px_rgba(11,12,14,0.45)]',
-      dark ? 'border-white/15 bg-[#0B0C0E] text-white' : 'border-[#E5E7EB] bg-white text-[#0B0C0E]', className)}>
-      <div className={cn('flex items-center gap-2 border-b px-3.5 py-2.5', dark ? 'border-white/10 bg-white/[0.04]' : 'border-[#E5E7EB] bg-[#F8FAFC]')}>
-        <span className="flex gap-1.5" aria-hidden="true">
-          <span className="size-2.5 rounded-full bg-[#FF8800]" /><span className="size-2.5 rounded-full bg-[#FFAC51]" /><span className="size-2.5 rounded-full bg-[#3A57FC]" />
-        </span>
-        <span className={cn('min-w-0 flex-1 truncate font-mono text-xs font-semibold', dark ? 'text-zinc-200' : 'text-[#374151]')}>{title}</span>
-        <span className={cn('shrink-0 rounded-full border px-2 py-0.5 font-mono text-[11px] font-bold uppercase tracking-wide',
-          dark ? 'border-white/20 text-[#FFB866]' : 'border-[#FFD9B3] bg-[#FFF3E0] text-[#9A4A00]')}>{exampleLabel(locale)}</span>
+    <div data-visual aria-hidden="true" className={className}>
+      <div className={cn('overflow-hidden rounded-lg border text-left',
+        dark ? 'border-white/15 bg-[#0B0C0E] text-white' : 'border-[#E5E7EB] bg-white text-[#0B0C0E]')}>
+        <div className={cn('border-b px-3.5 py-2.5', dark ? 'border-white/10 bg-white/[0.04]' : 'border-[#E5E7EB] bg-[#F8FAFC]')}>
+          <span className={cn('block truncate font-mono text-xs font-semibold', dark ? 'text-zinc-200' : 'text-[#374151]')}>{title}</span>
+        </div>
+        <div className="p-4">{children}</div>
       </div>
-      <div className="p-4">{children}</div>
+      <p className={cn('mt-2 text-xs', dark ? 'text-white/70' : 'text-[#6B7280]')}>
+        {locale === 'id' ? 'Contoh keluaran' : 'Example output'}
+      </p>
     </div>
   )
 }

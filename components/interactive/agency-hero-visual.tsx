@@ -4,7 +4,6 @@ import { useEffect, useState, type ReactNode } from 'react'
 import Image from 'next/image'
 import { motion, AnimatePresence, useReducedMotion } from 'framer-motion'
 import { Check, Terminal } from 'lucide-react'
-import arisPortrait from '@/public/aris.png'
 import agencyHeroArt from '@/public/images/agency-hero-art.jpg'
 
 const EASE = [0.22, 1, 0.36, 1] as const
@@ -119,8 +118,7 @@ export function HeroStagger({
 
 /**
  * Ahrefs-inspired gradient-bezel interactive floating agency console.
- * Pairs a crisp white SaaS-grade interactive delivery blueprint with
- * the founder's featured editorial portrait and bespoke obsidian AI artwork.
+ * Pairs a crisp white interactive delivery blueprint with bespoke obsidian AI artwork.
  */
 export function AgencyHeroVisual() {
   const reduced = useReducedMotion()
@@ -146,14 +144,13 @@ export function AgencyHeroVisual() {
       onMouseLeave={() => setIsPaused(false)}
       className="w-full"
     >
-      {/* Signature Ahrefs Cobalt-to-Amber Gradient Outer Bezel */}
-      <div className="rounded-2xl p-2.5 sm:p-4 bg-gradient-to-br from-[#6278FF] via-[#7A5AF8] to-[#FF8800] shadow-[0_36px_90px_-24px_rgba(9,14,41,0.55)]">
+      {/* White inner canvas */}
+      <div className="rounded-lg">
         {/* Crisp White Product-Grade Inner Canvas */}
-        <div className="rounded-xl bg-white text-[#0B0C0E] border border-white/80 overflow-hidden shadow-inner">
+        <div className="rounded-lg bg-white text-[#0B0C0E] overflow-hidden">
           {/* Console Top Header + Ahrefs-style Segmented Pill Bar */}
           <div className="px-5 sm:px-8 pt-6 pb-5 border-b border-[#E5E7EB] bg-[#FAFBFF] text-center">
             <div className="flex items-center justify-center gap-2 mb-1.5">
-              <span className="inline-flex h-2 w-2 rounded-full bg-emerald-500 animate-pulse" />
               <p className="font-display text-base sm:text-lg font-bold tracking-tight text-[#0B0C0E]">
                 Agency Delivery Control Center
               </p>
@@ -201,52 +198,9 @@ export function AgencyHeroVisual() {
           </div>
 
           {/* Console Split Body: Left Featured Founder Portrait + Right Interactive Blueprint & Bespoke AI Art */}
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 p-5 sm:p-7 items-stretch">
-            {/* Left 5 cols: Featured Founder & Agency Owner Editorial Portrait */}
-            <div className="lg:col-span-5 flex flex-col lg:relative lg:min-h-[380px] rounded-xl overflow-hidden border border-[#E5E7EB] bg-[#12100E] group">
-              {/* Unobstructed portrait frame on mobile/tablet; full-bleed backdrop on desktop */}
-              <div className="relative w-full aspect-[4/4] sm:aspect-[5/4] lg:aspect-auto lg:absolute lg:inset-0 overflow-hidden">
-                <Image
-                  src={arisPortrait}
-                  alt="Aris Setiawan, Founder and Owner of MadeByAris AI Development Agency"
-                  fill
-                  priority
-                  placeholder="blur"
-                  sizes="(max-width: 1024px) 100vw, 440px"
-                  className="object-cover object-[50%_20%] lg:object-[50%_24%] transition-transform duration-700 ease-out group-hover:scale-[1.03]"
-                />
-                <div
-                  aria-hidden="true"
-                  className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#0B0C0E]/60 via-transparent to-transparent lg:from-[#0B0C0E] lg:via-[#0B0C0E]/20"
-                />
-
-                {/* Top Owner Badge */}
-                <div className="absolute top-3.5 left-3.5 inline-flex items-center gap-1.5 rounded-full bg-[#0B0C0E]/80 backdrop-blur-md border border-white/15 px-3 py-1">
-                  <span className="h-1.5 w-1.5 rounded-full bg-[#FF8800]" />
-                  <span className="font-mono text-[10px] uppercase tracking-[0.14em] text-white">
-                    Agency Owner &amp; Lead Architect
-                  </span>
-                </div>
-              </div>
-
-              {/* Owner Plate: Stacked cleanly below photo on mobile/tablet so face is never covered; floating glass plate on desktop */}
-              <div className="relative lg:absolute lg:inset-x-3.5 lg:bottom-3.5 lg:rounded-lg bg-[#0B0C0E] lg:bg-[#0B0C0E]/85 lg:backdrop-blur-md border-t border-white/10 lg:border lg:border-white/15 p-4 lg:p-3.5 text-white">
-                <div className="flex items-center justify-between gap-2 mb-1">
-                  <p className="font-display text-base font-bold tracking-tight">
-                    Aris Setiawan
-                  </p>
-                  <span className="rounded bg-[#3A57FC] px-2 py-0.5 font-mono text-[10px] font-semibold text-white">
-                    13+ YRS
-                  </span>
-                </div>
-                <p className="text-xs text-zinc-300 leading-snug">
-                  First Cursor Ambassador in Indonesia · Creator of RankMySEO. Founder-led architecture on every build.
-                </p>
-              </div>
-            </div>
-
-            {/* Right 7 cols: Interactive Pipeline Detail + Bespoke Obsidian AI Artwork Header */}
-            <div className="lg:col-span-7 flex flex-col justify-between gap-4">
+          <div className="p-5 sm:p-7">
+            {/* Interactive Pipeline Detail + Bespoke Obsidian AI Artwork Header */}
+            <div className="flex flex-col justify-between gap-4">
               {/* Compact Atmospheric Banner featuring Bespoke Obsidian AI Artwork + Live Stage Metrics */}
               <div className="relative rounded-xl overflow-hidden border border-[#1E2230] bg-[#0B0C0E] p-4 sm:p-5 text-white min-h-[126px] flex flex-col justify-between">
                 <motion.div

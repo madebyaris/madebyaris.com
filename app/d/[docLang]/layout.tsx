@@ -2,7 +2,7 @@ import type { Metadata, Viewport } from 'next'
 import { notFound } from 'next/navigation'
 import { productionUrl, siteConfig } from '@/lib/seo/config'
 import { isDocumentLang, type DocumentLang } from '@/lib/document-lang'
-import { SiteChrome, documentBodyClassName } from '@/components/document-shell'
+import { SiteChrome, documentBodyClassName, documentFontClassName } from '@/components/document-shell'
 import '../../globals.css'
 
 export const viewport: Viewport = {
@@ -81,7 +81,7 @@ export default async function DocumentLangLayout({
   }
 
   return (
-    <html lang={docLang} data-scroll-behavior="smooth" suppressHydrationWarning>
+    <html lang={docLang} data-scroll-behavior="smooth" suppressHydrationWarning className={documentFontClassName()}>
       <body suppressHydrationWarning className={documentBodyClassName()}>
         <SiteChrome>{children}</SiteChrome>
       </body>

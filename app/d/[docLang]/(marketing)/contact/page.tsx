@@ -3,6 +3,7 @@ import { Mail, MapPin, Clock, ArrowUpRight, Bot, Rocket, Sparkles, Check } from 
 import Link from 'next/link'
 import Image from 'next/image'
 import arisPortrait from '@/public/aris.png'
+import broochHalftone from '@/public/halftone/brooch.webp'
 import { Suspense } from 'react'
 import { contactServices, serviceAnchor } from '@/lib/contact-services'
 import { ContactForm } from '@/components/contact-form'
@@ -79,6 +80,16 @@ export default function ContactPage() {
             </div>
 
             <div className="lg:col-span-5 space-y-6">
+              <div data-visual className="overflow-hidden rounded-lg bg-[#FFAC51]">
+                <Image
+                  src={broochHalftone}
+                  alt=""
+                  width={1040}
+                  height={1040}
+                  sizes="(min-width: 1024px) 460px, 100vw"
+                  className="h-48 w-full object-cover object-[50%_32%] sm:h-56"
+                />
+              </div>
               <div className="flex items-center gap-4 rounded-2xl border border-[#E5E7EB] bg-[#F8FAFC] p-5">
                 <Image data-visual src={arisPortrait} alt="Aris Setiawan" width={72} height={72} className="size-[72px] shrink-0 rounded-xl object-cover object-[50%_20%]" />
                 <div className="min-w-0">

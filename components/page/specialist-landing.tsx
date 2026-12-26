@@ -9,7 +9,6 @@ import { JsonLd } from '@/components/seo/json-ld'
 import { buildPageGraph, type FaqItem } from '@/lib/seo'
 import { contactHref } from '@/lib/contact-services'
 import { visualsForPath } from '@/components/visuals/hero-artifact'
-import { ArtifactPanel } from '@/components/visuals/artifact-panel'
 
 export interface SpecialistOffer {
   title: string
@@ -50,7 +49,7 @@ export interface SpecialistLandingProps {
   ctaTitle: string
   ctaBody: string
   ctaLabel: string
-  visual?: { hero: ReactNode; detail: ReactNode; tone?: 'cobalt' | 'amber' | 'midnight' }
+  visual?: { hero: ReactNode }
 }
 
 const labels = {
@@ -90,8 +89,6 @@ export function SpecialistLanding(props: SpecialistLandingProps) {
   const t = labels[locale]
   const pathVisual = visualsForPath(props.path, locale, props.breadcrumbName)
   const heroVisual = props.visual?.hero ?? pathVisual.hero
-  const detailVisual = props.visual?.detail ?? pathVisual.detail
-  const panelTone = props.visual?.tone ?? pathVisual.tone
   const structuredData = buildPageGraph({
     inLanguage: locale,
     path: props.path,
@@ -131,6 +128,7 @@ export function SpecialistLanding(props: SpecialistLandingProps) {
 
       <PageHero
         visual={heroVisual}
+        artworkClassName={pathVisual.kind === 'api' ? 'lg:translate-y-24' : undefined}
         eyebrow={props.eyebrow}
         title={props.title}
         accent={props.accent}
@@ -151,7 +149,6 @@ export function SpecialistLanding(props: SpecialistLandingProps) {
       <section className="mb-16" aria-labelledby="signs">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
           <div className="lg:col-span-4">
-            <span className="section-index block mb-2">{t.diagnosisIndex}</span>
             <h2
               id="signs"
               className="font-display text-2xl md:text-3xl font-bold text-[#0B0C0E] tracking-tight"
@@ -179,10 +176,7 @@ export function SpecialistLanding(props: SpecialistLandingProps) {
 
       {/* Deliverables Grid */}
       <section className="mb-16" aria-labelledby="what-i-do">
-        <div className="grid gap-10 lg:grid-cols-12 items-start">
-        <div className="lg:col-span-7 min-w-0">
         <div className="mb-8 max-w-2xl">
-          <span className="section-index block mb-2">{t.scopeIndex}</span>
           <h2
             id="what-i-do"
             className="font-display text-2xl sm:text-3xl md:text-4xl font-bold text-[#0B0C0E] tracking-tight"
@@ -190,16 +184,13 @@ export function SpecialistLanding(props: SpecialistLandingProps) {
             {props.offersTitle}
           </h2>
         </div>
-        <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-          {props.offers.map((item, idx) => (
+        <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          {props.offers.map((item) => (
             <div
               key={item.title}
               className="scope-entry flex flex-col justify-between"
             >
               <div>
-                <span className="font-mono text-xs font-bold text-[#3A57FC] bg-[#EEF2FF] border border-[#DDE4FF] rounded-md px-2 py-0.5 inline-block mb-3">
-                  {String(idx + 1).padStart(2, '0')}
-                </span>
                 <h3 className="font-display text-lg sm:text-xl font-bold text-[#0B0C0E] mb-2">
                   {item.title}
                 </h3>
@@ -208,7 +199,7 @@ export function SpecialistLanding(props: SpecialistLandingProps) {
               {item.href && item.cta && (
                 <Link
                   href={item.href}
-                  className="mt-5 pt-4 border-t border-[#E5E7EB] inline-flex items-center gap-1.5 font-mono text-xs font-semibold text-[#3A57FC] hover:text-[#FF8800] transition-colors"
+                  className="mt-5 pt-4 border-t border-[#E5E7EB] inline-flex items-center gap-1.5 text-sm font-medium text-[#3A57FC] hover:text-[#FF8800] transition-colors"
                 >
                   {item.cta}
                   <ArrowUpRight className="w-3.5 h-3.5" />
@@ -218,13 +209,8 @@ export function SpecialistLanding(props: SpecialistLandingProps) {
           ))}
         </div>
         {props.sourceNote && (
-          <p className="font-mono text-xs text-[#6B7280] mt-4">{props.sourceNote}</p>
+          <p className="text-sm text-[#6B7280] mt-4">{props.sourceNote}</p>
         )}
-        </div>
-        <div className="lg:col-span-5 lg:sticky lg:top-24 min-w-0">
-          <ArtifactPanel tone={panelTone}>{detailVisual}</ArtifactPanel>
-        </div>
-        </div>
       </section>
 
       {props.proof && (
@@ -232,9 +218,6 @@ export function SpecialistLanding(props: SpecialistLandingProps) {
           className="mb-16 rounded-2xl border border-[#E5E7EB] bg-[#0B0C0E] text-white p-6 sm:p-8 md:p-10"
           aria-labelledby="proof"
         >
-          <span className="font-mono text-[11px] uppercase tracking-[0.14em] text-[#FFB866] block mb-2">
-            {t.proofEyebrow}
-          </span>
           <h2
             id="proof"
             className="font-display text-2xl md:text-3xl font-bold text-white tracking-tight mb-4"
@@ -250,7 +233,6 @@ export function SpecialistLanding(props: SpecialistLandingProps) {
       {/* Process */}
       <section className="mb-16" aria-labelledby="how-it-goes">
         <div className="mb-10 max-w-2xl">
-          <span className="section-index block mb-2">{t.processIndex}</span>
           <h2
             id="how-it-goes"
             className="font-display text-2xl sm:text-3xl md:text-4xl font-bold text-[#0B0C0E] tracking-tight"

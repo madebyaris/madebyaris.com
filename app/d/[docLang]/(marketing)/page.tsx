@@ -24,7 +24,7 @@ import {
 import { TimezoneOverlap } from '@/components/interactive/timezone-overlap'
 import { AgencyHeroVisual, HeroStagger } from '@/components/interactive/agency-hero-visual'
 import { AgencyCapabilityShowcase } from '@/components/interactive/agency-capability-showcase'
-import { AgentRunHero, AgentRunDetail } from '@/components/visuals/artifacts/agent-run'
+import portraitHalftone from '@/public/halftone/portrait.webp'
 import { ServicePosters } from '@/components/visuals/service-posters'
 
 export const revalidate = 86400 // 24 hours
@@ -63,7 +63,7 @@ const faqs: (FaqItem & { link?: { href: string; label: string } })[] = [
   {
     question: 'Can your agency work smoothly with European, UK, Singapore, and Indonesian teams?',
     answer:
-      'Yes. We operate from Indonesia (WIB / UTC+7), giving full-day overlap with Singapore and Indonesia plus direct morning overlap (08:00 to 12:00 CET / 07:00 to 11:00 UK) with European engineering teams. We join your Slack, Linear, and GitHub workflows directly in English or Bahasa Indonesia.',
+      'Yes. We operate from Indonesia (WIB / UTC+7), giving full-day overlap with Singapore and Indonesia. The shared window with Europe is 14:00 to 17:00 WIB, which is 08:00 to 11:00 CET in winter and 09:00 to 12:00 CEST in summer. We join your Slack, Linear, and GitHub workflows directly in English or Bahasa Indonesia.',
   },
 ]
 
@@ -261,7 +261,6 @@ export default function HomePage() {
           <div className="min-w-0">
             <HeroStagger delay={0}>
               <div className="inline-flex flex-wrap items-center gap-2 rounded-full bg-white/12 border border-white/20 px-3.5 py-1 mb-6">
-                <span className="h-2 w-2 rounded-full bg-[#FF8800] animate-pulse" />
                 <h1
                   style={{ fontFamily: 'var(--font-mono)' }}
                   className="font-mono text-[11px] font-medium uppercase tracking-[0.14em] text-white/95"
@@ -311,7 +310,7 @@ export default function HomePage() {
               <div className="flex flex-wrap items-center gap-3.5 mb-10 md:mb-12">
                 <Link
                   href={contactHref('ai-implementation')}
-                  className="inline-flex items-center justify-center gap-2 rounded-md bg-[#FF8800] hover:bg-[#E67600] text-white font-bold text-sm sm:text-[15px] px-5 sm:px-6 py-3.5 shadow-[0_12px_28px_-10px_rgba(0,0,0,0.35)] transition-all hover:-translate-y-0.5 group"
+                  className="inline-flex items-center justify-center gap-2 rounded-md bg-[#FF8800] hover:bg-[#FFAC51] text-[#0B0C0E] font-bold text-sm sm:text-[15px] px-5 sm:px-6 py-3.5 transition-all hover:-translate-y-0.5 group"
                 >
                   <span>Book a project scoping call</span>
                   <ArrowUpRight className="w-4 h-4 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
@@ -341,25 +340,37 @@ export default function HomePage() {
                 </div>
               </div>
             </HeroStagger>
-            <div className="max-w-sm lg:hidden">
-              <AgentRunDetail locale="en" subject="eval-gate.ts" />
+            <div className="mt-10 flex justify-end lg:hidden">
+              <Image
+                src={portraitHalftone}
+                alt="Aris Setiawan"
+                width={750}
+                height={1100}
+                sizes="60vw"
+                className="h-auto w-[60%]"
+              />
             </div>
           </div>
 
-          <aside className="relative hidden min-w-0 lg:block" aria-label="Example agent run">
-            <div aria-hidden="true" className="pointer-events-none absolute -left-14 top-16 h-px w-20 bg-white/30" />
-            <div aria-hidden="true" className="pointer-events-none absolute -left-10 top-40 h-px w-16 bg-white/20" />
-            <div className="relative translate-x-5 -rotate-2 opacity-95">
-              <AgentRunHero locale="en" subject="agent-run.ts" />
-            </div>
-            <div className="relative z-10 -mt-14 w-[88%] -rotate-1">
-              <AgentRunDetail locale="en" subject="eval-gate.ts" />
+          <aside className="relative hidden min-w-0 lg:block" aria-label="Aris Setiawan">
+            <div className="translate-y-16" data-visual>
+              <Image
+                src={portraitHalftone}
+                alt="Aris Setiawan"
+                width={750}
+                height={1100}
+                priority
+                sizes="(min-width: 1024px) 412px, 60vw"
+                className="h-auto w-full"
+              />
             </div>
           </aside>
           </div>
 
-          {/* Centered Floating Signature Gradient-Bezel Interactive Agency Control Center */}
-          <AgencyHeroVisual />
+          {/* Interactive Agency Control Center */}
+          <div className="mt-6 lg:mt-20">
+            <AgencyHeroVisual />
+          </div>
 
           {/* Bottom Monochrome Trust & Stack Strip Inside Cobalt Hero */}
           <div className="mt-10 md:mt-12 text-center">

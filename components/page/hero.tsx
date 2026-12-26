@@ -7,6 +7,7 @@ interface PageHeroProps {
   accent?: ReactNode
   children?: ReactNode
   visual?: ReactNode
+  artworkClassName?: string
   actions?: ReactNode
   variant?: 'card' | 'cobalt' | 'obsidian'
   breadcrumb?: ReactNode
@@ -19,6 +20,7 @@ export function PageHero({
   accent,
   children,
   visual,
+  artworkClassName,
   actions,
   variant = 'card',
   breadcrumb,
@@ -31,7 +33,7 @@ export function PageHero({
 
   return (
     <section
-      className={`page-hero-band relative overflow-hidden text-white ${
+      className={`page-hero-band relative ${artworkClassName ? 'overflow-visible' : 'overflow-hidden'} text-white ${
         isObsidian ? 'bg-[#07080C]' : 'bg-[#3A57FC]'
       } ${
         isRailBreakout
@@ -69,7 +71,7 @@ export function PageHero({
             )}
             {actions && <div className="mt-7 flex flex-wrap items-center gap-3">{actions}</div>}
           </div>
-          {artwork}
+          {artwork && <div className={`min-w-0 ${artworkClassName ?? ''}`}>{artwork}</div>}
         </div>
       </div>
 

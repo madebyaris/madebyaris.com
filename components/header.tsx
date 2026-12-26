@@ -183,7 +183,7 @@ export function Header() {
           </div>
           <Link
             href={contactHref('ai-implementation')}
-            className="inline-flex items-center gap-1.5 rounded bg-[#E6D97A] hover:bg-[#FF8800] text-[#0B0C0E] hover:text-white px-3 py-1 text-[11px] font-semibold transition-colors shrink-0"
+            className="inline-flex items-center gap-1 underline underline-offset-4 decoration-white/40 hover:decoration-white text-zinc-200 hover:text-white text-xs font-medium transition-colors shrink-0"
           >
             <span>Book a call</span>
             <ArrowUpRight className="w-3 h-3" />
@@ -261,26 +261,17 @@ export function Header() {
 
           {/* Right Action Area */}
           <div className="hidden lg:flex items-center gap-3.5 shrink-0">
-            <span
-              className={cn(
-                'hidden lg:inline-flex items-center gap-2 font-mono text-[11px]',
-                useCobaltChrome ? 'text-white/80' : 'text-[#6B7280]'
-              )}
-            >
-              <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" />
-              UTC+7 · EU/SG/ID
-            </span>
             <Link
               href={contactHref('ai-implementation')}
               className={cn(
-                'inline-flex items-center gap-1.5 rounded-md py-2 px-4 text-xs font-semibold tracking-tight transition-all group',
+                'inline-flex h-10 items-center gap-1.5 whitespace-nowrap rounded-md px-5 text-sm font-semibold tracking-tight text-[#0B0C0E] transition-colors group focus-visible:outline-2 focus-visible:outline-offset-2',
                 useCobaltChrome
-                  ? 'border border-white/45 bg-white/10 text-white hover:bg-[#FF8800] hover:border-[#FF8800]'
-                  : 'btn-primary'
+                  ? 'bg-[#FFAC51] hover:bg-[#FFC689] focus-visible:outline-white'
+                  : 'bg-[#FF8800] hover:bg-[#FFAC51] focus-visible:outline-[#3A57FC]'
               )}
             >
               <span>Start a project</span>
-              <ArrowUpRight className="w-3.5 h-3.5 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
+              <ArrowUpRight className="w-4 h-4 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
             </Link>
           </div>
 
