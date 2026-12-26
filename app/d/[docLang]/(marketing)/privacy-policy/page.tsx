@@ -89,7 +89,7 @@ export default function PrivacyPolicyPage() {
             <p>I may collect the following types of information:</p>
             <ul>
               <li>
-                <strong>Personal Information:</strong> When you contact me through my website, I collect information such as your name, email address, phone number, and any other information you provide in your message. The contact form also sends the page you arrived on, so I know which page brought you.
+                <strong>Personal Information:</strong> When you contact me through my website, I collect information such as your name, email address, phone number, and any other information you provide in your message. The contact form also sends the first page you opened here and the website that linked you to it, so I know what brought you.
               </li>
               <li>
                 <strong>Usage Data:</strong> I automatically collect information about how you interact with my website, including your IP address, browser type, pages visited, time spent on pages, and other browsing actions.
