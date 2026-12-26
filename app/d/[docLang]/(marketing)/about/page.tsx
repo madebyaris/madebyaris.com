@@ -603,9 +603,7 @@ export default function AboutPage() {
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <Reveal>
             <div className="max-w-2xl mb-10 md:mb-12">
-              <span className="font-mono text-xs uppercase tracking-[0.14em] text-[#FFB866] block mb-2.5">
-                03 / Operating Process
-              </span>
+              <span className="text-sm font-semibold text-[#FFB866] block mb-2.5">Operating Process</span>
               <h2
                 id="about-process"
                 className="font-display text-3xl md:text-4xl font-bold text-white tracking-tight mb-3"

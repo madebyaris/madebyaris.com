@@ -315,9 +315,7 @@ export default function AiImplementationPage() {
       <section className="w-full ahrefs-dark-band text-white py-16 md:py-24" aria-labelledby="project-notes">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <div className="max-w-2xl mb-10 md:mb-12">
-            <span className="font-mono text-[11px] uppercase tracking-[0.14em] text-[#FFB866] block mb-2">
-              01 / Production notes
-            </span>
+            
             <h2 id="project-notes" className="font-display text-3xl sm:text-4xl font-bold text-white tracking-tight mb-3">
               Project notes
             </h2>

@@ -449,9 +449,7 @@ export default async function CursorGuidePage() {
       >
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <div className="max-w-2xl mb-10 md:mb-12">
-            <span className="font-mono text-[11px] uppercase tracking-[0.14em] text-[#FFB866] block mb-2">
-              06 / Release log
-            </span>
+            <span className="text-sm font-semibold text-[#FFB866] block mb-2">Release log</span>
             <div className="flex items-center gap-2.5 mb-3">
               <History className="w-6 h-6 text-[#93A8FF] shrink-0" />
               <h2

@@ -442,9 +442,7 @@ export default function HomePage() {
           <Reveal>
             <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10 md:mb-12">
               <div className="max-w-2xl">
-                <span className="font-mono text-xs uppercase tracking-[0.14em] text-[#FFB866] block mb-2.5">
-                  02 / Proven Delivery
-                </span>
+                
                 <h2
                   id="home-outcomes"
                   className="font-display text-3xl sm:text-4xl md:text-5xl font-bold leading-[1.08] tracking-tight text-white mb-4"
@@ -631,9 +629,7 @@ export default function HomePage() {
                 className="pointer-events-none absolute -top-24 -right-24 h-72 w-72 rounded-full bg-[radial-gradient(circle,rgba(58,87,252,0.38)_0%,transparent_70%)] blur-2xl"
               />
               <div className="relative z-10 max-w-2xl">
-                <span className="font-mono text-xs uppercase tracking-[0.14em] text-[#FFB866] block mb-2.5">
-                  04 / Team Enablement
-                </span>
+                <span className="text-sm font-semibold text-[#FFB866] block mb-2.5">Team Enablement</span>
                 <h2 className="font-display text-2xl sm:text-3xl font-bold text-white tracking-tight mb-3">
                   Level up: Cursor mentoring{' '}
                   <span className="text-[#93A8FF]">for your engineering team</span>

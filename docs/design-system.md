@@ -8,7 +8,7 @@ Ahrefs-inspired, flat and editorial. Cobalt heroes, white body sections, one dar
 
 ## Colour tokens
 
-Defined as CSS variables in `app/globals.css` (`:root`) and used as arbitrary values in JSX.
+Defined as CSS variables in `app/globals.css` (`:root`) and used as arbitrary values in JSX. The halftone hexes further down (cream, kawung colours) are literal values in the generation script and JSX, not variables.
 
 | Token | Value | Job |
 |---|---|---|

@@ -274,9 +274,7 @@ export default function JasaImplementasiAiPage() {
       >
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
           <div className="max-w-2xl mb-10 md:mb-12">
-            <span className="font-mono text-[11px] uppercase tracking-[0.14em] text-[#FFB866] block mb-2">
-              02 / Catatan produksi
-            </span>
+            <span className="text-sm font-semibold text-[#FFB866] block mb-2">Catatan produksi</span>
             <h2
               id="catatan-proyek"
               className="font-display text-3xl sm:text-4xl font-bold text-white tracking-tight mb-3 scroll-mt-24"
