@@ -65,7 +65,6 @@ export function visualsForPath(path: string, locale: VisualLocale, subject?: str
  */
 const LABEL_KINDS: Record<string, VisualKind> = {
   'Level up · Cursor · Also known as Vibe Code Friend': 'rules',
-  'First Cursor Ambassador in Indonesia': 'rules',
   'Level up · Code fixing': 'diff',
   'Next.js developer, remote, taking projects': 'deploy',
   'Jasa Next.js developer Indonesia': 'deploy',

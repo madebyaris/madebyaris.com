@@ -269,14 +269,11 @@ export default function ProductEngineeringPage() {
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-            {speedPoints.map((item, idx) => (
+            {speedPoints.map((item) => (
               <div
                 key={item.title}
                 className="border-t border-white/40 py-6 transition-all"
               >
-                <span className="text-xs font-semibold text-[#FFB866] block mb-2.5">
-                  {String(idx + 1).padStart(2, '0')}
-                </span>
                 <h3 className="font-display text-lg font-bold text-white tracking-tight mb-2">
                   {item.title}
                 </h3>
@@ -288,7 +285,7 @@ export default function ProductEngineeringPage() {
           <div className="mt-12 pt-12 border-t border-white/10" aria-labelledby="stack">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
               <div className="lg:col-span-7">
-                <span className="text-xs text-[#93A8FF] block mb-2">
+                <span className="text-sm text-[#93A8FF] block mb-2">
                   Core stack
                 </span>
                 <h2 id="stack" className="font-display text-2xl sm:text-3xl font-bold text-white tracking-tight mb-3">

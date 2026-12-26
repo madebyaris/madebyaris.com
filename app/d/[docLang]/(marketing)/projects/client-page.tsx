@@ -276,7 +276,7 @@ export default function ClientProjectsPage() {
             {filteredProjects.map(project => (
               <li key={project.id} className="h-full">
                 <a href={project.link} aria-label={`Visit site: ${project.title} (opens in a new tab)`} target="_blank" rel="noopener noreferrer"
-                  className="group flex h-full flex-col overflow-hidden rounded-2xl border border-[#E5E7EB] bg-white transition-all duration-300 hover:-translate-y-1 hover:border-[#B9C6FF] hover:shadow-[0_24px_50px_-28px_rgba(11,12,14,0.35)] focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-[#FF8800]">
+                  className="group flex h-full flex-col overflow-hidden rounded-2xl border border-[#E5E7EB] bg-white transition-all duration-300 hover:-translate-y-1 hover:border-[#B9C6FF] hover:shadow-[0_24px_50px_-28px_rgba(11,12,14,0.35)] focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-[#3A57FC]">
                   <span data-visual className="flex h-36 items-center justify-center border-b border-[#E5E7EB] bg-[#F8FAFC] p-6">
                     {project.logo ? (
                       <Image src={project.logo} alt="" width={180} height={80} className="max-h-20 w-auto object-contain" />

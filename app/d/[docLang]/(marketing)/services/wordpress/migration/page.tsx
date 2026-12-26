@@ -13,7 +13,6 @@ import {
   XCircle,
 } from 'lucide-react'
 import { PageHero } from '@/components/page/hero'
-import { HeroImage } from '@/components/page/hero-image'
 import { Faq } from '@/components/page/faq'
 import { CtaBand } from '@/components/page/cta-band'
 import { buildPageGraph, buildPageMetadata, type FaqItem } from '@/lib/seo'

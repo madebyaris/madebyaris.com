@@ -10,7 +10,8 @@ export function KawungHero() {
         alt=""
         width={1200}
         height={1200}
-        sizes="(min-width: 1024px) 400px, 70vw"
+        priority
+        sizes="(min-width: 1024px) 400px, (min-width: 640px) 340px, 280px"
         className="h-auto w-full opacity-90"
       />
     </div>

@@ -447,7 +447,7 @@ export default async function BlogPost({ params }: BlogPostPageProps) {
                 <Link
                   key={c.id}
                   href={blogCategoryPath(c.slug)}
-                  className="px-3 py-1.5 rounded-md border border-[#DDE4FF] bg-[#F3F5FF] font-mono text-xs font-semibold text-[#2944E0] hover:border-[#3A57FC] hover:bg-[#3A57FC] hover:text-white transition-colors"
+                  className="px-3 py-1.5 rounded-md border border-[#DDE4FF] bg-[#F3F5FF] text-xs font-semibold text-[#2944E0] hover:border-[#3A57FC] hover:bg-[#3A57FC] hover:text-white transition-colors"
                 >
                   {c.name}
                 </Link>

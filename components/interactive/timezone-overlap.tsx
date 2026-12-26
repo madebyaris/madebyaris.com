@@ -32,6 +32,19 @@ function jakartaHour(date: Date): number {
   }
 }
 
+/** Weekday in Jakarta, 0 (Sunday) to 6 (Saturday). Desk hours run Monday to Saturday. */
+function jakartaWeekday(date: Date): number {
+  try {
+    const part = new Intl.DateTimeFormat('en-US', {
+      weekday: 'short',
+      timeZone: 'Asia/Jakarta',
+    }).format(date)
+    return ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'].indexOf(part)
+  } catch {
+    return 1
+  }
+}
+
 export function TimezoneOverlap({
   theme = 'light',
 }: {
@@ -51,7 +64,14 @@ export function TimezoneOverlap({
 
   const isDark = theme === 'dark'
   const hour = now ? jakartaHour(now) : null
-  const atDesk = hour !== null && hour >= DESK_START && hour < DESK_END
+  const weekday = now ? jakartaWeekday(now) : null
+  const atDesk =
+    hour !== null &&
+    weekday !== null &&
+    weekday >= 1 &&
+    weekday <= 6 &&
+    hour >= DESK_START &&
+    hour < DESK_END
   const localZone = now ? Intl.DateTimeFormat().resolvedOptions().timeZone : null
 
   return (

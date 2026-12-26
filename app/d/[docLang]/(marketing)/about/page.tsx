@@ -525,18 +525,15 @@ export default function AboutPage() {
                 </p>
               </div>
             </Reveal>
-            <Reveal delay={0.05}>
-              <div data-visual className="overflow-hidden rounded-lg bg-[#FFF8EE]">
-                <Image
-                  src={faceHalftone}
-                  alt="Aris Setiawan"
-                  width={480}
-                  height={570}
-                  sizes="(min-width: 1024px) 540px, 100vw"
-                  className="h-auto w-full"
-                />
-              </div>
-            </Reveal>
+            <Image
+              data-visual
+              src={faceHalftone}
+              alt="Aris Setiawan"
+              width={480}
+              height={570}
+              sizes="(min-width: 1024px) 540px, 100vw"
+              className="h-auto w-full"
+            />
             </div>
 
             <StaggerGroup className="grid grid-cols-1 md:grid-cols-2 gap-6">

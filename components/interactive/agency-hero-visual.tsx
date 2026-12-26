@@ -97,9 +97,9 @@ export function HeroStagger({
 export function AgencyHeroVisual() {
   return (
     <div className="w-full rounded-lg bg-white p-6 text-[#0B0C0E] sm:p-8">
-      <p className="font-display text-lg font-bold tracking-tight">
+      <h2 className="font-display text-lg font-bold tracking-tight">
         Agency Delivery Control Center
-      </p>
+      </h2>
       <p className="mt-1 max-w-2xl text-sm leading-relaxed text-[#4B5563]">
         Inspect how Aris Setiawan and MadeByAris take AI products from scoping call to production.
       </p>

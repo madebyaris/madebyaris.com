@@ -30,9 +30,9 @@ export function CtaBand({
       <div
         aria-hidden="true"
         data-visual
-        className="pointer-events-none absolute top-1/2 -right-16 hidden h-[430px] w-[430px] -translate-y-1/2 opacity-70 md:block"
+        className="pointer-events-none absolute top-1/2 -right-16 hidden h-[430px] w-[430px] -translate-y-1/2 opacity-70 lg:block"
       >
-        <Image src={kawungArt} alt="" width={1200} height={1200} className="h-full w-full" />
+        <Image src={kawungArt} alt="" width={1200} height={1200} sizes="430px" className="h-full w-full" />
       </div>
       <div className="relative z-10">
         <p className="text-sm font-semibold text-[#FFBC72] mb-4">{badge}</p>

@@ -7,7 +7,7 @@ export function DeployPipelineHero({ locale = 'en' }: P) {
     <div data-visual aria-hidden="true">
       <div className="rounded-lg bg-[#0B0C0E] p-5 font-mono text-[13px] leading-relaxed text-zinc-300 ring-1 ring-white/15">
         <p>
-          <span className="text-zinc-400">$</span> git push main → vercel
+          <span className="text-zinc-400">$</span> git push origin main
         </p>
         <p className="mt-2">
           <span className="text-emerald-300">✓</span>{' '}

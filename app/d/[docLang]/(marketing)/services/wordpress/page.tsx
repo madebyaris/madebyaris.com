@@ -38,7 +38,7 @@ export const metadata: Metadata = buildPageMetadata({
   title: pageTitle,
   description: pageDescription,
   path,
-  image: '/images/services/wordpress.jpg',
+  image: '/og.png',
   keywords: [
     'hire a WordPress developer',
     'WordPress developer for hire',

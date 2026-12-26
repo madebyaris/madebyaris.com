@@ -146,10 +146,11 @@ async function renderSubject(source, maskBuffer, meta, subject) {
     .webp({ lossless: true })
     .toBuffer()
 
-  const keepWebp = webp2x.length < svgBuffer.length
-  const ext = keepWebp ? 'webp' : 'svg'
-  await writeFile(path.join(OUT_DIR, `${subject.name}.${ext}`), keepWebp ? webp2x : svgBuffer)
-  await rm(path.join(OUT_DIR, `${subject.name}.${keepWebp ? 'svg' : 'webp'}`), { force: true })
+  // Always emit .webp: consumers import the .webp files, so an .svg
+  // winning on size must never change the extension out from under them.
+  const ext = 'webp'
+  await writeFile(path.join(OUT_DIR, `${subject.name}.${ext}`), webp2x)
+  await rm(path.join(OUT_DIR, `${subject.name}.svg`), { force: true })
   console.log(
     `${subject.name}: ${cols}x${rows} grid, ${circles.length} dots, ` +
       `svg ${(svgBuffer.length / 1024).toFixed(1)}KB vs webp2x ${(webp2x.length / 1024).toFixed(1)}KB -> kept .${ext}`,

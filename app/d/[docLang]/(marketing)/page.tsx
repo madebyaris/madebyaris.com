@@ -62,7 +62,7 @@ const faqs: (FaqItem & { link?: { href: string; label: string } })[] = [
   {
     question: 'Can your agency work smoothly with European, UK, Singapore, and Indonesian teams?',
     answer:
-      'Yes. We operate from Indonesia (WIB / UTC+7), giving full-day overlap with Singapore and Indonesia. The shared window with Europe is 14:00 to 17:00 WIB, which is 08:00 to 11:00 CET in winter and 09:00 to 12:00 CEST in summer. We join your Slack, Linear, and GitHub workflows directly in English or Bahasa Indonesia.',
+      'Yes. We operate from Indonesia (WIB / UTC+7), giving full-day overlap with Singapore and Indonesia. The shared window with Europe is 14:00 to 17:00 WIB, which is 08:00 to 11:00 CET in winter and 09:00 to 12:00 CEST in summer. For UK teams that is 07:00 to 10:00 GMT in winter and 08:00 to 11:00 BST in summer. We join your Slack, Linear, and GitHub workflows directly in English or Bahasa Indonesia.',
   },
 ]
 
@@ -482,7 +482,7 @@ export default function HomePage() {
           <div className="grid grid-cols-2 lg:grid-cols-4 rounded-2xl border border-white/12 bg-white/[0.04] divide-y lg:divide-y-0 divide-x divide-white/10 overflow-hidden mb-8">
             {proofMetrics.map((item) => (
               <div key={item.label} className="p-5 md:p-6">
-                <p className="font-display text-2xl md:text-3xl lg:text-2xl xl:text-3xl font-bold tracking-tight text-white mb-1 tabular-nums whitespace-nowrap">
+                <p className="font-display text-2xl md:text-3xl lg:text-2xl xl:text-3xl font-bold tracking-tight text-white mb-1 tabular-nums">
                   {item.value}
                 </p>
                 <p className="text-xs font-semibold text-[#93A8FF] mb-1">{item.label}</p>

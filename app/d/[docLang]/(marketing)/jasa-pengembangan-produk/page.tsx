@@ -271,14 +271,11 @@ export default function JasaPengembanganProdukPage() {
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-            {speedPoints.map((item, idx) => (
+            {speedPoints.map((item) => (
               <div
                 key={item.title}
                 className="border-t border-white/40 py-6 transition-all"
               >
-                <span className="text-xs font-semibold text-[#FFB866] block mb-2.5">
-                  {String(idx + 1).padStart(2, '0')}
-                </span>
                 <h3 className="font-display text-lg font-bold text-white tracking-tight mb-2">
                   {item.title}
                 </h3>

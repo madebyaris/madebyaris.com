@@ -10,9 +10,14 @@ export function QueryPlanHero({ locale = 'en', subject }: P) {
       <div className="rounded-lg bg-white p-5 ring-1 ring-black/10">
         <p className="font-mono text-[13px] font-bold text-[#374151]">EXPLAIN ANALYZE</p>
         {mysql ? (
-          <pre className="mt-3 whitespace-pre-wrap break-words font-mono text-[13px] leading-relaxed text-[#1F2937]">{`Seq Scan on users  (48,210 rows)
-  Filter: email = 'budi@contoh.id'
-  Rows Removed by Filter: 48,205
+          <pre className="mt-3 whitespace-pre-wrap break-words font-mono text-[13px] leading-relaxed text-[#1F2937]">{`EXPLAIN SELECT * FROM users
+WHERE email = 'budi@contoh.id'
+
++----+-------------+-------+------+---------------+------+---------+------+-------+------+-------------+
+| id | select_type | table | type | possible_keys | key  | key_len | ref  | rows  | Extra       |
++----+-------------+-------+------+---------------+------+---------+------+-------+------+-------------+
+|  1 | SIMPLE      | users | ALL  | NULL          | NULL | NULL    | NULL | 48210 | Using where |
++----+-------------+-------+------+---------------+------+---------+------+-------+------+-------------+
 
 Execution time: 0.412 s`}</pre>
         ) : (

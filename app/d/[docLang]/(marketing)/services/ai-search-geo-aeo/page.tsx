@@ -387,14 +387,11 @@ export default function AiSearchGeoAeoPage() {
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-10">
-            {snapshotIncludes.map((item, idx) => (
+            {snapshotIncludes.map((item) => (
               <div
                 key={item.title}
                 className="rounded-2xl border border-white/12 bg-white/[0.04] hover:border-[#3A57FC]/70 p-6 md:p-7 transition-all"
               >
-                <span className="text-xs font-semibold text-[#FFB866] block mb-2.5">
-                  {String(idx + 1).padStart(2, '0')}
-                </span>
                 <h3 className="font-display text-lg font-bold text-white tracking-tight mb-2">
                   {item.title}
                 </h3>

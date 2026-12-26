@@ -187,7 +187,7 @@ const serviceFaqs = [
   {
     question: 'Can you work with teams across Europe, Singapore, and Indonesia?',
     answer:
-      'Yes. I work from Indonesia (UTC+7), with full-day overlap for Singapore and Indonesia. The shared window with European and UK teams is 14:00 to 17:00 WIB, which is 08:00 to 11:00 CET in winter and 09:00 to 12:00 CEST in summer. Calls and mentoring run in English or Indonesian.',
+      'Yes. I work from Indonesia (UTC+7), with full-day overlap for Singapore and Indonesia. The shared window with European and UK teams is 14:00 to 17:00 WIB, which is 08:00 to 11:00 CET in winter and 09:00 to 12:00 CEST in summer, or 07:00 to 10:00 GMT in winter and 08:00 to 11:00 BST in summer for UK teams. Calls and mentoring run in English or Indonesian.',
   },
 ]
 

@@ -10,7 +10,7 @@ export function BuildLogHero({ locale = 'en' }: P) {
           <span className="text-zinc-400">$</span> npm run build{' '}
           <span className="text-zinc-400">· {id ? 'pengaturan lama' : 'old setup'}</span>
         </p>
-        <p className="mt-2 text-[#FFB866]">✗ {id ? 'selesai dalam' : 'built in'} 3m 12s</p>
+        <p className="mt-2 text-[#FFB866]">✗ {id ? 'gagal setelah' : 'failed after'} 3m 12s</p>
         <p className="mt-4">
           <span className="text-zinc-400">$</span> vite build
         </p>
