@@ -148,6 +148,27 @@ Legal pages and blog post bodies stay as they are, apart from fonts, header, and
 - No inserted "Example" section after the hero, and no artifact beside the offers grid: those repeated the page's own text on 35 pages and have been removed.
 - `SpecialistLanding` shows only the hero artwork; offers take the full width.
 
+## Delivery ledger (home hero)
+
+`AgencyHeroVisual` is a ruled list straight on the cobalt hero, not a card. A text-only group gets no background, border, radius or shadow, and the band below it already has its own white card.
+
+- Structure per step: plain step number (1 to 4, never `01`), short H3 title, one sentence, one mono proof tag (`48h`, `TS · Rust`, `CI evals`, `100% IP`). No bullet lists, no orange check icons, no metric sub-labels.
+- Rows: `border-t border-white/35`, list closed with `border-b border-white/35`. Type scales 22px (mobile) to 36px (`xl`) in Space Grotesk bold; the proof tag is JetBrains Mono and right-aligned.
+- Layout: three columns below `lg` (number, title and tag on row 1, sentence under the title on row 2), four columns from `lg` (number, 340px title column, sentence, tag on one baseline row). See `components/interactive/agency-hero-visual.tsx` for the exact classes.
+- All text is solid white (5.32:1 on cobalt). Never use `text-white/75` or lower for copy on cobalt; it falls under 4.5:1. Orange text on cobalt is 2.85:1 and is for decoration only, never for words.
+- The ledger adds no halftone: the home hero already uses the portrait, and the closing band uses the kawung.
+
+## Brand marks
+
+`components/icons/brand-marks.tsx` (`BrandMarks`) holds the ten standardized 64x64 monochrome marks: `nextjs`, `rust`, `tauri`, `fastify`, `postgresql`, `openai`, `anthropic`, `mcp`, `cursor`, plus `rankmyseo`. The RankMySEO mark redraws the real product logo (three rising bars with a chevron over the tallest bar) in `currentColor`; there was no vector in this repo to reuse.
+
+- Marks are inline SVG, `fill="currentColor"`, `aria-hidden="true"`, `focusable="false"`, with no `<title>`. The visible label beside each mark carries the name, and the list takes its accessible name from `label` or `labelledBy`.
+- Labels are always visible. Icon-only rows are not used, because several marks (MCP, Tauri, Fastify) are not recognisable on their own.
+- Tones: `cobalt` (white icon, white label, on `#3A57FC`), `dark` (white icon, `zinc-300` label, on `#111830`), `light` (obsidian icon, `#4B5563` label, on white). No opacity modifiers on text, no tiles, borders or hover states.
+- `layout="grid"` is the hero strip: 5 columns by 2 rows on mobile and tablet, 10 in one row from `lg`, 28px icons growing to 32px, caption "What I build with" above it. `layout="inline"` is the 20px icon plus 14px label row used in panels and cards.
+- Use marks only where every item in the list has one. Lists that mix marks with plain words (the `/about` skill phrases, the PHP technology grids, the Next.js stack with React and Prisma) stay as text until marks exist for the rest.
+- Do not place a logo row under copy that implies partnership with the brands shown. Stack rows say what the work is built with, nothing more.
+
 ## Removed patterns (do not reintroduce)
 
 - Fake window frames with coloured dots (was: 94 across 58 pages).
@@ -156,6 +177,10 @@ Legal pages and blog post bodies stay as they are, apart from fonts, header, and
 - Numbered `01 /` section labels and decorative number chips.
 - The same example body on two pages (was: 21 of 49 artifact bodies).
 - Uppercase mono eyebrows for ordinary labels.
+- The four-column white "console" card for delivery steps, with a paragraph, a bold metric and three checkmark bullets per column (replaced by the delivery ledger, 2026-12-27).
+- Plain-text engine and stack strips where every item has a brand mark, and the "Partnering with engineering leaders..." line under the home stack strip, which implied the brands in the strip were partners.
+- Nested cards: a white card inside a midnight panel inside a white card (the home capability showcase panel now sits directly on `#111830`).
+- Repeat proof bars that restate numbers already shown in the same band (the home `proofMetrics` strip and `engineeringStandards` bar, removed 2026-12-27).
 
 ## Copy and SEO guardrails
 
