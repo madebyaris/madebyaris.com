@@ -160,12 +160,12 @@ Legal pages and blog post bodies stay as they are, apart from fonts, header, and
 
 ## Brand marks
 
-`components/icons/brand-marks.tsx` (`BrandMarks`) holds the ten standardized 64x64 monochrome marks: `nextjs`, `rust`, `tauri`, `fastify`, `postgresql`, `openai`, `anthropic`, `mcp`, `cursor`, plus `rankmyseo`. The RankMySEO mark redraws the real product logo (three rising bars with a chevron over the tallest bar) in `currentColor`; there was no vector in this repo to reuse.
+`components/icons/brand-marks.tsx` (`BrandMarks`) holds the ten standardized 64x64 marks: `nextjs`, `rust`, `tauri`, `fastify`, `postgresql`, `openai`, `anthropic`, `mcp`, `cursor`, plus `rankmyseo`. Marks render in official brand colors, not monochrome: Next.js, Fastify and Cursor in black (`#000000`, Cursor with a subtle white facet at 28% opacity), Rust `#CE422B`, Tauri `#24C8DB` with `#FFC131` dots, OpenAI `#10A37F`, Anthropic `#D97757`, MCP `#4F46E5`, PostgreSQL `#336791`. The RankMySEO mark redraws the real product logo (three rising bars with a chevron over the tallest bar) with cobalt `#1D4ED8` bars and an emerald `#10B981` chevron; there was no vector in this repo to reuse.
 
-- Marks are inline SVG, `fill="currentColor"`, `aria-hidden="true"`, `focusable="false"`, with no `<title>`. The visible label beside each mark carries the name, and the list takes its accessible name from `label` or `labelledBy`.
+- Marks are inline SVG with per-mark fills, `aria-hidden="true"`, `focusable="false"`, with no `<title>`. The visible label beside each mark carries the name, and the list takes its accessible name from `label` or `labelledBy`.
 - Labels are always visible. Icon-only rows are not used, because several marks (MCP, Tauri, Fastify) are not recognisable on their own.
-- Tones: `cobalt` (white icon, white label, on `#3A57FC`), `dark` (white icon, `zinc-300` label, on `#111830`), `light` (obsidian icon, `#4B5563` label, on white). No opacity modifiers on text, no tiles, borders or hover states.
-- `layout="grid"` is the hero strip: 5 columns by 2 rows on mobile and tablet, 10 in one row from `lg`, 28px icons growing to 32px, caption "What I build with" above it. `layout="inline"` is the 20px icon plus 14px label row used in panels and cards.
+- Every mark sits in a white rounded tile so black and saturated marks stay crisp on any surface: `cobalt` and `dark` tones use `bg-white` with a subtle ring and shadow (labels white on cobalt, `zinc-300` on `#111830`); `light` uses `bg-white` with a hairline ring (labels `#4B5563`). No opacity modifiers on text and no hover states. Never set the marks back to `currentColor` white: black marks would vanish on the cobalt hero.
+- `layout="grid"` is the hero strip: 5 columns by 2 rows on mobile and tablet, 10 in one row from `lg`, in a 52px tile (64px from `md`) holding a 32px icon (40px from `md`), caption "What I build with" above it. `layout="inline"` is a 44px tile holding a 28px icon plus a 14px label, used in panels and cards.
 - Use marks only where every item in the list has one. Lists that mix marks with plain words (the `/about` skill phrases, the PHP technology grids, the Next.js stack with React and Prisma) stay as text until marks exist for the rest.
 - Do not place a logo row under copy that implies partnership with the brands shown. Stack rows say what the work is built with, nothing more.
 
@@ -179,6 +179,7 @@ Legal pages and blog post bodies stay as they are, apart from fonts, header, and
 - Uppercase mono eyebrows for ordinary labels.
 - The four-column white "console" card for delivery steps, with a paragraph, a bold metric and three checkmark bullets per column (replaced by the delivery ledger, 2026-12-27).
 - Plain-text engine and stack strips where every item has a brand mark, and the "Partnering with engineering leaders..." line under the home stack strip, which implied the brands in the strip were partners.
+- Monochrome `currentColor` brand marks: official-color marks on white tiles replaced them (2026-12-27), because black marks disappear and saturated marks lose their identity in one ink.
 - Nested cards: a white card inside a midnight panel inside a white card (the home capability showcase panel now sits directly on `#111830`).
 - Repeat proof bars that restate numbers already shown in the same band (the home `proofMetrics` strip and `engineeringStandards` bar, removed 2026-12-27).
 
