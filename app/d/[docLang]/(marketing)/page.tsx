@@ -481,7 +481,96 @@ export default function HomePage() {
       </section>
 
       {/* ================================================================
-          BAND 5: PUBLIC OPEN-SOURCE CODE & CURSOR TEAM ENABLEMENT
+          LEVEL UP: CURSOR MENTORING AND BOOTCAMP
+          ================================================================ */}
+      <section
+        className="relative w-full overflow-hidden bg-[#050608] text-white"
+        aria-labelledby="home-level-up"
+      >
+        <div
+          aria-hidden="true"
+          className="pointer-events-none relative h-64 overflow-hidden sm:h-80 lg:absolute lg:inset-y-0 lg:left-0 lg:right-[calc(50%+24px)] lg:h-auto"
+        >
+          <Image
+            src="/images/levelup/helmet.webp"
+            alt=""
+            fill
+            sizes="(min-width: 1024px) 820px, 100vw"
+            className="object-cover object-right-bottom mix-blend-lighten"
+          />
+        </div>
+        <div className="relative max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
+          <Reveal>
+            <div className="py-12 lg:ml-[50%] lg:py-24 lg:pl-10">
+              <span className="text-sm font-semibold text-[#FFB866] block mb-2.5">Level Up</span>
+              <h2
+                id="home-level-up"
+                className="font-display text-3xl sm:text-4xl font-bold leading-[1.08] tracking-tight text-white"
+              >
+                Cursor mentoring <span className="text-[#93A8FF]">and bootcamp</span>
+              </h2>
+              <p className="mt-4 max-w-lg text-base leading-relaxed text-zinc-300">
+                Want to build it yourself? Learn with Indonesia&apos;s first Cursor Ambassador.
+              </p>
+
+              <div className="mt-8 border-t border-white/15 py-7">
+                <h3 className="font-display text-xl font-bold text-white">Cursor mentoring</h3>
+                <p className="mt-2 max-w-lg text-base leading-relaxed text-zinc-300">
+                  One-on-one or with your whole team. I set up project rules and a review habit on one
+                  real repo, then help everyone adopt it.
+                </p>
+                <div className="mt-5 flex flex-wrap items-center gap-x-6 gap-y-3">
+                  <Link
+                    href="/services/vibe-code-friend"
+                    className="btn-primary rounded-md inline-flex items-center gap-3 px-5 py-3"
+                  >
+                    <span>See Cursor mentoring</span>
+                    <ArrowRight aria-hidden="true" className="size-4" />
+                  </Link>
+                  <a
+                    href="https://bootcamp.madebyaris.com/corporate-training"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="py-3 text-sm font-semibold text-white underline decoration-white/40 underline-offset-4 transition-colors duration-200 hover:text-[#FFB866]"
+                  >
+                    See corporate training
+                  </a>
+                </div>
+              </div>
+
+              <div className="border-t border-white/15 pt-7">
+                <h3 className="font-display text-xl font-bold text-white">Bootcamp</h3>
+                <p className="mt-2 max-w-lg text-base leading-relaxed text-zinc-300">
+                  Build and launch your own product over 8 weeks of live classes, with up to 4 people
+                  per class. The next class opens April to June 2027.
+                </p>
+                <div className="mt-5 flex flex-wrap items-center gap-x-6 gap-y-3">
+                  <a
+                    href="https://bootcamp.madebyaris.com/en/daftar"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="btn-primary rounded-md inline-flex items-center gap-3 px-5 py-3"
+                  >
+                    <span>Join the 2027 waitlist</span>
+                    <ArrowUpRight aria-hidden="true" className="size-4" />
+                  </a>
+                  <a
+                    href="https://bootcamp.madebyaris.com/en"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="py-3 text-sm font-semibold text-white underline decoration-white/40 underline-offset-4 transition-colors duration-200 hover:text-[#FFB866]"
+                  >
+                    See the bootcamp
+                  </a>
+                </div>
+              </div>
+            </div>
+          </Reveal>
+        </div>
+      </section>
+
+      {/* ================================================================
+          BAND 5: PUBLIC OPEN-SOURCE CODE
           ================================================================ */}
       <section className="w-full bg-[#F8FAFC] border-y border-[#E5E7EB] py-16 md:py-24">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
@@ -491,44 +580,6 @@ export default function HomePage() {
             intro="Client work stays under NDA, so our public proof is real production code you can audit on GitHub before booking a scoping call."
             className="mb-0"
           />
-
-          {/* Team Training Highlight Card */}
-          <Reveal className="mt-12 md:mt-16">
-            <div className="relative overflow-hidden rounded-2xl border border-white/10 bg-[#0B0C0E] text-white p-6 sm:p-8 md:p-10 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-8 shadow-[0_24px_60px_-24px_rgba(11,12,14,0.45)]">
-              <div
-                aria-hidden="true"
-                className="pointer-events-none absolute -top-24 -right-24 h-72 w-72 rounded-full bg-[radial-gradient(circle,rgba(58,87,252,0.38)_0%,transparent_70%)] blur-2xl"
-              />
-              <div className="relative z-10 max-w-2xl">
-                <span className="text-sm font-semibold text-[#FFB866] block mb-2.5">Team Enablement</span>
-                <h2 className="font-display text-2xl sm:text-3xl font-bold text-white tracking-tight mb-3">
-                  Level up: Cursor mentoring{' '}
-                  <span className="text-[#93A8FF]">for your engineering team</span>
-                </h2>
-                <p className="leading-relaxed text-sm sm:text-base text-zinc-300">
-                  Your team bought Cursor seats and the PRs got messier. We set up project rules and an AI review habit on one real repo, then help your engineers adopt it. English or Indonesian.
-                </p>
-              </div>
-              <div className="relative z-10 flex flex-col gap-3 items-start lg:items-end shrink-0">
-                <Link
-                  href="/services/vibe-code-friend"
-                  className="inline-flex items-center justify-center gap-2 rounded-md bg-[#FF8800] hover:bg-[#E67600] text-white font-semibold text-sm py-3 px-6 shadow-lg shadow-black/25 transition-all hover:-translate-y-0.5 group"
-                >
-                  <span>See how Cursor mentoring works</span>
-                  <ArrowUpRight className="w-4 h-4 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
-                </Link>
-                <Link
-                  href="https://bootcamp.madebyaris.com"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="group inline-flex items-center gap-1 font-mono text-xs text-zinc-400 hover:text-white transition-colors"
-                >
-                  Prefer a structured course? Try the bootcamp
-                  <ArrowUpRight className="w-3.5 h-3.5" />
-                </Link>
-              </div>
-            </div>
-          </Reveal>
         </div>
       </section>
 

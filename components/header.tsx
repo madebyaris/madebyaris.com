@@ -12,7 +12,7 @@ import dynamic from "next/dynamic"
 import { HeaderNavDropdown } from "@/components/header-nav-dropdown"
 import { getRouteChrome, normalizePathname } from "@/lib/chrome-routes"
 import arisPortrait from "@/public/aris.png"
-import logoMark from "@/public/images/logo-mark.png"
+import { LogoHelmet } from "@/components/logo-helmet"
 
 const MobileMenu = dynamic(() => import("./mobile-menu"), { ssr: false })
 
@@ -119,23 +119,16 @@ export function Header() {
 
   const brandMark = (
     <div className="flex items-center gap-2.5">
-      <div
+      <LogoHelmet
+        priority
+        sizes="36px"
         className={cn(
-          'relative h-9 w-9 rounded-lg bg-white overflow-hidden shrink-0 transition-all',
+          'h-9 w-9 transition-shadow',
           useCobaltChrome
             ? 'ring-1 ring-white/40 shadow-[0_4px_12px_rgba(11,12,14,0.22)]'
             : 'ring-1 ring-[#E5E7EB] shadow-xs'
         )}
-      >
-        <Image
-          src={logoMark}
-          alt="MadeByAris astronaut logo"
-          fill
-          priority
-          sizes="36px"
-          className="object-contain p-0.5"
-        />
-      </div>
+      />
       <div className="flex flex-col leading-none">
         <span
           className={cn(
