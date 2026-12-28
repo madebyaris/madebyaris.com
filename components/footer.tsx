@@ -1,8 +1,7 @@
 import Link from 'next/link'
-import Image from 'next/image'
 import { contactHref } from '@/lib/contact-services'
 import { ArrowUpRight } from 'lucide-react'
-import logoMark from '@/public/images/logo-mark.png'
+import { LogoHelmet } from '@/components/logo-helmet'
 
 const navigationLinks = [
   { name: 'Home', href: '/' },
@@ -69,15 +68,7 @@ export function Footer() {
         <div className="grid grid-cols-2 gap-x-8 gap-y-10 pb-12 lg:grid-cols-12">
           <div className="col-span-2 flex flex-col gap-4 lg:col-span-4">
             <div className="flex items-center gap-4">
-              <div className="relative h-12 w-12 shrink-0 overflow-hidden rounded-lg bg-white ring-1 ring-white/25 md:h-14 md:w-14">
-                <Image
-                  src={logoMark}
-                  alt="MadeByAris astronaut logo"
-                  fill
-                  sizes="56px"
-                  className="object-contain p-1"
-                />
-              </div>
+              <LogoHelmet sizes="56px" className="h-12 w-12 ring-1 ring-white/25 md:h-14 md:w-14" />
               <div>
                 <p className="font-display text-2xl font-bold tracking-tighter text-white sm:text-3xl">
                   madebyaris

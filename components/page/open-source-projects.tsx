@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import { ArrowUpRight, Star, GitBranch } from 'lucide-react'
 import { getOpenSourceProjects } from '@/lib/open-source'
+import { OSS_BAND, OssScene } from '@/components/visuals/oss-scenes'
 import {
   Reveal,
   StaggerGroup,
@@ -73,9 +74,12 @@ export function OpenSourceProjects({
                 href={project.repoUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="group relative flex flex-col justify-between h-full scope-entry"
+                className="oss-card group relative flex h-full flex-col overflow-hidden rounded-2xl border border-[#E5E7EB] bg-white shadow-xs transition-colors hover:border-[#3A57FC] focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-[#FF8800] focus-visible:ring-offset-2"
               >
-                <div>
+                <div aria-hidden="true" className={`relative block h-32 shrink-0 overflow-hidden sm:h-36 ${OSS_BAND[project.repo] ?? 'bg-[#E1E9FF]'}`}>
+                  <OssScene repo={project.repo} className="absolute inset-0 h-full w-full" />
+                </div>
+                <div className="flex-1 px-5 pt-5 sm:px-6 sm:pt-6">
                   <div className="flex items-start justify-between gap-4 mb-4">
                     <div className="min-w-0">
                       <div className="flex flex-wrap items-center gap-2 mb-1.5">
@@ -111,7 +115,7 @@ export function OpenSourceProjects({
                   </p>
                 </div>
 
-                <div className="flex items-center justify-between gap-3 pt-4 border-t border-[#E5E7EB] font-mono text-xs">
+                <div className="mx-5 mb-5 flex items-center justify-between gap-3 border-t border-[#E5E7EB] pt-4 font-mono text-xs sm:mx-6 sm:mb-6">
                   <span className="inline-flex items-center gap-2 px-2.5 py-1 rounded-md bg-white border border-[#E5E7EB] text-[#1F2937] font-medium">
                     <span
                       className={`h-2 w-2 rounded-full ${

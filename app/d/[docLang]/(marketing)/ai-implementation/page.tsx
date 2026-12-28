@@ -20,6 +20,7 @@ import { CtaBand } from '@/components/page/cta-band'
 import { OpenSourceProjects } from '@/components/page/open-source-projects'
 import { buildPageGraph, buildPageMetadata, type FaqItem } from '@/lib/seo'
 import { JsonLd } from '@/components/seo/json-ld'
+import { BrandMarks } from '@/components/icons/brand-marks'
 import { contactHref } from '@/lib/contact-services'
 
 export const revalidate = 86400 // Revalidate daily
@@ -113,17 +114,17 @@ const stackCapabilities = [
   {
     icon: Layers,
     title: 'Web apps and APIs',
-    body: 'Next.js App Router, React, Vite, Fastify, Node.js, TypeScript, and Vercel AI SDK. Streaming responses, server-side keys, and clean UI wired straight into your product.',
+    body: 'Next.js, React, Vite, and Node.js, with streaming responses and server-side keys.',
   },
   {
     icon: Cpu,
     title: 'Systems, databases, and infra',
-    body: 'Rust and Tauri for fast CLIs and local agent tooling, PostgreSQL and MySQL query tuning, plus VPS and network architecture built to handle high-volume AI workloads.',
+    body: 'Rust CLIs, PostgreSQL and MySQL tuning, and servers sized for AI load.',
   },
   {
     icon: Plug,
     title: 'Existing CMS and legacy stacks',
-    body: 'WordPress, headless WordPress, WooCommerce, and PHP/Laravel apps. I add AI capabilities through clean service layers so you keep the stack that already runs your business.',
+    body: 'WordPress, WooCommerce, PHP, and Laravel. I add AI through a service layer, so your stack stays.',
   },
 ]
 
@@ -450,6 +451,14 @@ export default function AiImplementationPage() {
               An LLM wrapper is easy. Shipping AI inside real auth, billing, databases, and legacy apps takes years of production engineering.
             </p>
           </div>
+
+          <BrandMarks
+            ids={['nextjs', 'fastify', 'rust', 'tauri', 'postgresql', 'openai', 'anthropic', 'mcp']}
+            layout="inline"
+            tone="light"
+            label="Core stack"
+            className="mb-8"
+          />
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {stackCapabilities.map((item) => (

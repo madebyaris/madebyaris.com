@@ -82,6 +82,10 @@ const heroProofStats = [
   },
 ]
 
+// Light tints from the poster palette, rotated across the logo tile so
+// transparent client logos stay readable and neighbouring cards differ.
+const projectTints = ['bg-[#E1E9FF]', 'bg-[#FFE3C2]', 'bg-[#DDE5FF]', 'bg-[#FFEFD8]']
+
 export default function ClientProjectsPage() {
   const [selectedCategory, setSelectedCategory] = useState<string | null>(null)
 
@@ -273,18 +277,21 @@ export default function ClientProjectsPage() {
           </div>
 
           <ul className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-            {filteredProjects.map(project => (
+            {filteredProjects.map((project, index) => (
               <li key={project.id} className="h-full">
                 <a href={project.link} aria-label={`Visit site: ${project.title} (opens in a new tab)`} target="_blank" rel="noopener noreferrer"
                   className="group flex h-full flex-col overflow-hidden rounded-2xl border border-[#E5E7EB] bg-white transition-all duration-300 hover:-translate-y-1 hover:border-[#B9C6FF] hover:shadow-[0_24px_50px_-28px_rgba(11,12,14,0.35)] focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-[#3A57FC]">
-                  <span data-visual className="flex h-36 items-center justify-center border-b border-[#E5E7EB] bg-[#F8FAFC] p-6">
+                  <span data-visual className={`relative flex h-40 items-center justify-center border-b border-[#E5E7EB] p-6 ${projectTints[index % projectTints.length]}`}>
                     {project.logo ? (
                       <Image src={project.logo} alt="" width={180} height={80} className="max-h-20 w-auto object-contain" />
                     ) : <Briefcase aria-hidden="true" />}
+                    <span aria-hidden="true" className="absolute right-3 top-3 inline-flex size-8 items-center justify-center rounded-full border border-[#0B0C0E]/25 bg-white/70 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5">
+                      <ArrowUpRight className="size-4" />
+                    </span>
                   </span>
-                  <span className="flex flex-1 flex-col p-5">
-                    <span className="text-xs font-semibold text-[#2944E0]">{project.category}</span>
-                    <span className="mt-1.5 font-display text-xl font-bold tracking-tight group-hover:underline underline-offset-4">{project.title}</span>
+                  <span className="flex flex-1 flex-col p-6">
+                    <span className="text-base font-bold text-[#2944E0]">{project.category}</span>
+                    <span className="mt-1.5 font-display text-2xl font-bold leading-tight tracking-tight group-hover:underline underline-offset-4">{project.title}</span>
                     <span className="mt-1.5 text-sm leading-relaxed text-[#41495B]">{project.description}</span>
                     <span className="mt-auto pt-4 font-mono text-xs text-slate-500">{project.tags.join(' · ')}</span>
                     <span className="inline-flex items-center gap-1 pt-3 text-sm font-semibold text-[#2944E0]">

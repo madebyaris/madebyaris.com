@@ -23,6 +23,7 @@ import {
 import { TimezoneOverlap } from '@/components/interactive/timezone-overlap'
 import { AgencyHeroVisual, HeroStagger } from '@/components/interactive/agency-hero-visual'
 import { AgencyCapabilityShowcase } from '@/components/interactive/agency-capability-showcase'
+import { BrandMarks, type BrandMarkId } from '@/components/icons/brand-marks'
 import portraitHalftone from '@/public/halftone/portrait.webp'
 import { ServicePosters } from '@/components/visuals/service-posters'
 
@@ -102,49 +103,24 @@ async function Posts() {
   return <HomeContent type="posts" initialData={posts} />
 }
 
-const heroTrustStack = [
-  'Next.js 16',
-  'Rust & Tauri',
-  'OpenAI & Anthropic',
-  'MCP Servers',
-  'Fastify & Postgres',
-  'RankMySEO',
-  'Cursor Rules',
-]
-
-const proofMetrics = [
-  {
-    value: '13+ yrs',
-    label: 'Production engineering',
-    note: 'Founder-led studio since 2015',
-  },
-  {
-    value: '515+ ★',
-    label: 'Public AI, Rust & SEO code',
-    note: 'nca, Spec Kit, rankmyseo/skills',
-  },
-  {
-    value: '700K → 1.8M',
-    label: 'Client search impressions',
-    note: 'Per 28 days + RankMySEO in-house',
-  },
-  {
-    value: '100% IP',
-    label: 'Client code ownership',
-    note: 'NDA, evals & spend caps built in',
-  },
-]
-
-const caseOutcomes = [
+const caseOutcomes: {
+  code: string
+  tag: string
+  metric: string
+  metricNote: string
+  title: string
+  summary: string
+  stack: BrandMarkId[]
+  href: string
+}[] = [
   {
     code: 'CASE 01',
     tag: 'SEO and GEO engineering',
     metric: '700K → 1.8M',
     metricNote: 'Google impressions / 28 days',
-    title: 'Technical SEO & AI Search Overhaul',
-    summary:
-      'Rebuilt site architecture, structured entity schema, and page performance directly in code, lifting organic search visibility by 2.5x and preparing pages for AI citation.',
-    stack: ['Next.js', 'JSON-LD', 'rankmyseo/skills'],
+    title: 'Technical SEO rebuild',
+    summary: 'I rebuilt the site structure, schema, and page speed in code.',
+    stack: ['nextjs', 'rankmyseo'],
     href: '/services/ai-search-geo-aeo',
   },
   {
@@ -152,10 +128,10 @@ const caseOutcomes = [
     tag: 'High-volume AI harness',
     metric: '1,000+ / run',
     metricNote: 'Parallel LLM records processed',
-    title: 'Production Batch AI Pipeline (NDA)',
+    title: 'Batch AI pipeline (NDA)',
     summary:
-      'Replaced a fragile prototype that stalled at 20 items with a resilient queue, retry harness, VPS topology, and per-run token ceilings built for real client load.',
-    stack: ['LLM Harness', 'Fastify', 'PostgreSQL'],
+      'The prototype stalled at 20 items. The rebuild has a queue, retries, and a cost limit per run.',
+    stack: ['fastify', 'postgresql'],
     href: '/ai-implementation',
   },
   {
@@ -163,10 +139,9 @@ const caseOutcomes = [
     tag: 'My own AI and Rust tools',
     metric: '515+ Stars',
     metricNote: 'Public GitHub repositories',
-    title: 'Open-Source AI Agents & RankMySEO',
-    summary:
-      'Because client builds sit under NDA, inspect our production engineering directly in our Rust agent CLI (nca), multi-agent MCP server, security scanner, and live SaaS.',
-    stack: ['Rust', 'MCP', 'TypeScript'],
+    title: 'Open-source agents and RankMySEO',
+    summary: 'Read the Rust agent CLI, the MCP server, and the security scanner on GitHub.',
+    stack: ['rust', 'mcp'],
     href: '/projects',
   },
 ]
@@ -174,74 +149,45 @@ const caseOutcomes = [
 const engagementModels = [
   {
     code: '01',
-    name: 'AI Production Sprint',
+    name: 'AI production sprint',
     price: 'From $2,000',
     timeline: '2 to 4 weeks · Fixed scope',
-    summary:
-      'Best for taking a stalled AI pilot live or shipping one high-impact AI agent, RAG search, or MCP integration into an existing product.',
+    summary: 'Take a stalled pilot live, or ship one agent, RAG search, or MCP integration.',
     deliverables: [
-      'Written architecture spec & model trade-offs in 48h',
-      'Production feature merged directly into your repo',
-      'Golden eval suite in CI + token spend caps',
-      'Full team handoff & runbook documentation',
+      'Written plan in 48 hours',
+      'Feature merged into your repo',
+      'Evals, spend caps, and a runbook',
     ],
     ctaLabel: 'Scope an AI sprint',
     href: contactHref('ai-implementation'),
   },
   {
     code: '02',
-    name: 'Dedicated AI & Product Build',
+    name: 'AI and product build',
     price: 'Custom milestone quote',
     timeline: '4 to 12 weeks · Founder-led',
-    summary:
-      'End-to-end engineering for AI SaaS platforms, custom web or Rust apps, and Next.js + GEO/SEO rebuilds led directly by Aris plus vetted specialists.',
+    summary: 'AI SaaS, web or Rust apps, and Next.js rebuilds, led by me with vetted specialists.',
     deliverables: [
-      'Complete system architecture, auth, billing & AI layer',
-      'Weekly production demos on live staging links',
-      'Technical SEO, JSON-LD schema & Core Web Vitals',
-      '100% client IP ownership & zero vendor lock-in',
+      'Auth, billing, and the AI layer',
+      'Weekly demos on a staging link',
+      'Technical SEO and Core Web Vitals',
     ],
     ctaLabel: 'Start a product build',
     href: contactHref('product'),
   },
   {
     code: '03',
-    name: 'Embedded Partner & Cursor Enablement',
+    name: 'Embedded partner and Cursor coaching',
     price: 'Monthly retainer',
     timeline: 'Ongoing · EU / UK / SG / ID',
-    summary:
-      'Add senior AI architecture capacity directly inside your Slack and GitHub, or level up your engineers with repo-specific Cursor rules and AI PR review.',
+    summary: 'Senior AI help inside your Slack and GitHub, or Cursor coaching for your team.',
     deliverables: [
-      'Direct senior engineering inside your weekly sprints',
-      'Custom .cursor/rules/*.mdc & Spec Kit setup',
-      'AI PR review standards that prevent regressions',
-      'Coaching available in English or Bahasa Indonesia',
+      'Work inside your weekly sprints',
+      'Cursor rules and Spec Kit setup',
+      'AI PR review standards',
     ],
     ctaLabel: 'Discuss a retainer',
     href: contactHref('cursor-mentoring'),
-  },
-]
-
-const engineeringStandards = [
-  {
-    code: '01',
-    title: 'Written spec before code',
-    detail: 'Milestones, risks, and expected cloud bills agreed upfront.',
-  },
-  {
-    code: '02',
-    title: 'Evals & spend caps built in',
-    detail: 'CI regression gates and hard token budgets on every LLM feature.',
-  },
-  {
-    code: '03',
-    title: '100% IP & NDA ready',
-    detail: 'Your repo, your cloud account, zero proprietary lock-in.',
-  },
-  {
-    code: '04',
-    title: 'Founder-led engineering',
-    detail: 'Direct architecture and code review from scoping call to production deploy.',
   },
 ]
 
@@ -263,7 +209,7 @@ export default function HomePage() {
                 <h1 className="text-sm font-semibold text-white">
                   AI Developer Agency Indonesia
                 </h1>
-                <span className="text-sm font-medium text-white/75">· EU · UK · SG</span>
+                <span className="text-sm font-medium text-white">· EU · UK · SG</span>
               </div>
             </HeroStagger>
 
@@ -303,7 +249,7 @@ export default function HomePage() {
 
                 <div className="text-sm leading-snug text-white/85">
                   <p className="font-semibold text-white">I reply within 24 hours</p>
-                  <p className="text-white/75">515+ GitHub stars · You own the code</p>
+                  <p className="text-white">515+ GitHub stars · You own the code</p>
                 </div>
               </div>
             </HeroStagger>
@@ -334,26 +280,22 @@ export default function HomePage() {
           </aside>
           </div>
 
-          {/* Interactive Agency Control Center */}
-          <div className="mt-6 lg:mt-20">
+          {/* Delivery ledger */}
+          <div className="mt-14 lg:mt-24">
             <AgencyHeroVisual />
           </div>
 
-          {/* Bottom Monochrome Trust & Stack Strip Inside Cobalt Hero */}
-          <div className="mt-10 md:mt-12 text-center">
-            <div className="flex flex-wrap items-center justify-center gap-x-7 gap-y-3 mb-3">
-              {heroTrustStack.map((item) => (
-                <span
-                  key={item}
-                  className="font-display text-sm sm:text-base font-bold tracking-tight text-white/85"
-                >
-                  {item}
-                </span>
-              ))}
-            </div>
-            <p className="text-xs sm:text-sm text-white/75">
-              Partnering with engineering leaders across Europe (EU &amp; UK), Singapore, and Indonesia.
+          {/* Brand-mark strip on cobalt */}
+          <div className="mt-12 lg:mt-16">
+            <p id="hero-brand-marks" className="mb-6 text-base font-semibold text-white">
+              What I build with
             </p>
+            <BrandMarks
+              ids={['nextjs', 'rust', 'tauri', 'fastify', 'postgresql', 'openai', 'anthropic', 'mcp', 'cursor', 'rankmyseo']}
+              layout="grid"
+              tone="cobalt"
+              labelledBy="hero-brand-marks"
+            />
           </div>
         </div>
       </section>
@@ -463,33 +405,13 @@ export default function HomePage() {
                     </p>
                   </div>
 
-                  <div className="flex flex-wrap gap-1.5 pt-4 border-t border-white/10">
-                    {item.stack.map((tech) => (
-                      <span
-                        key={tech}
-                        className="px-2.5 py-0.5 rounded bg-white/10 font-mono text-xs text-zinc-200"
-                      >
-                        {tech}
-                      </span>
-                    ))}
+                  <div className="pt-4 border-t border-white/10">
+                    <BrandMarks ids={item.stack} layout="inline" tone="dark" label={`${item.title} stack`} />
                   </div>
                 </Link>
               </StaggerItem>
             ))}
           </StaggerGroup>
-
-          {/* 4-Column Proof Strip */}
-          <div className="grid grid-cols-2 lg:grid-cols-4 rounded-2xl border border-white/12 bg-white/[0.04] divide-y lg:divide-y-0 divide-x divide-white/10 overflow-hidden mb-8">
-            {proofMetrics.map((item) => (
-              <div key={item.label} className="p-5 md:p-6">
-                <p className="font-display text-2xl md:text-3xl lg:text-2xl xl:text-3xl font-bold tracking-tight text-white mb-1 tabular-nums">
-                  {item.value}
-                </p>
-                <p className="text-xs font-semibold text-[#93A8FF] mb-1">{item.label}</p>
-                <p className="font-mono text-xs text-zinc-400">{item.note}</p>
-              </div>
-            ))}
-          </div>
 
           {/* Live Timezone Sync (Native dark glass card integrated into the dark gradient band) */}
           <Reveal delay={0.04}>
@@ -529,7 +451,7 @@ export default function HomePage() {
               </p>
             </div>
           </Reveal>
-          <div className="divide-y divide-slate-300 border-t-2 border-slate-900 mb-8">
+          <div className="divide-y divide-slate-300 border-t-2 border-slate-900">
             {engagementModels.map(model => (
               <section key={model.code} className="grid gap-6 lg:grid-cols-[1fr_1.2fr_1fr] lg:gap-12 py-9">
                 <div>
@@ -555,29 +477,100 @@ export default function HomePage() {
             ))}
           </div>
 
-          {/* 4-Pillar Engineering Standard Bar */}
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 rounded-2xl border border-[#E5E7EB] bg-[#F8FAFC] divide-y sm:divide-y-0 sm:divide-x divide-[#E5E7EB] overflow-hidden">
-            {engineeringStandards.map((item) => (
-              <div key={item.title} className="p-5 md:p-6 flex items-start gap-3.5">
-                <span className="font-mono text-xs font-bold text-[#3A57FC] bg-[#EEF2FF] border border-[#DDE4FF] rounded-md px-2 py-1 shrink-0">
-                  {item.code}
-                </span>
-                <div>
-                  <p className="font-display text-sm font-bold text-[#0B0C0E]">
-                    {item.title}
-                  </p>
-                  <p className="text-xs text-[#4B5563] leading-relaxed mt-0.5">
-                    {item.detail}
-                  </p>
-                </div>
-              </div>
-            ))}
-          </div>
         </div>
       </section>
 
       {/* ================================================================
-          BAND 5: PUBLIC OPEN-SOURCE CODE & CURSOR TEAM ENABLEMENT
+          LEVEL UP: CURSOR MENTORING AND BOOTCAMP
+          ================================================================ */}
+      <section
+        className="relative w-full overflow-hidden bg-[#050608] text-white"
+        aria-labelledby="home-level-up"
+      >
+        <div
+          aria-hidden="true"
+          className="pointer-events-none relative h-64 overflow-hidden sm:h-80 lg:absolute lg:inset-y-0 lg:left-0 lg:right-[calc(50%+24px)] lg:h-auto"
+        >
+          <Image
+            src="/images/levelup/helmet.webp"
+            alt=""
+            fill
+            sizes="(min-width: 1024px) 820px, 100vw"
+            className="object-cover object-right-bottom mix-blend-lighten"
+          />
+        </div>
+        <div className="relative max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
+          <Reveal>
+            <div className="py-12 lg:ml-[50%] lg:py-24 lg:pl-10">
+              <span className="text-sm font-semibold text-[#FFB866] block mb-2.5">Level Up</span>
+              <h2
+                id="home-level-up"
+                className="font-display text-3xl sm:text-4xl font-bold leading-[1.08] tracking-tight text-white"
+              >
+                Cursor mentoring <span className="text-[#93A8FF]">and bootcamp</span>
+              </h2>
+              <p className="mt-4 max-w-lg text-base leading-relaxed text-zinc-300">
+                Want to build it yourself? Learn with Indonesia&apos;s first Cursor Ambassador.
+              </p>
+
+              <div className="mt-8 border-t border-white/15 py-7">
+                <h3 className="font-display text-xl font-bold text-white">Cursor mentoring</h3>
+                <p className="mt-2 max-w-lg text-base leading-relaxed text-zinc-300">
+                  One-on-one or with your whole team. I set up project rules and a review habit on one
+                  real repo, then help everyone adopt it.
+                </p>
+                <div className="mt-5 flex flex-wrap items-center gap-x-6 gap-y-3">
+                  <Link
+                    href="/services/vibe-code-friend"
+                    className="btn-primary rounded-md inline-flex items-center gap-3 px-5 py-3"
+                  >
+                    <span>See Cursor mentoring</span>
+                    <ArrowRight aria-hidden="true" className="size-4" />
+                  </Link>
+                  <a
+                    href="https://bootcamp.madebyaris.com/corporate-training"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="py-3 text-sm font-semibold text-white underline decoration-white/40 underline-offset-4 transition-colors duration-200 hover:text-[#FFB866]"
+                  >
+                    See corporate training
+                  </a>
+                </div>
+              </div>
+
+              <div className="border-t border-white/15 pt-7">
+                <h3 className="font-display text-xl font-bold text-white">Bootcamp</h3>
+                <p className="mt-2 max-w-lg text-base leading-relaxed text-zinc-300">
+                  Build and launch your own product over 8 weeks of live classes, with up to 4 people
+                  per class. The next class opens April to June 2027.
+                </p>
+                <div className="mt-5 flex flex-wrap items-center gap-x-6 gap-y-3">
+                  <a
+                    href="https://bootcamp.madebyaris.com/en/daftar"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="btn-primary rounded-md inline-flex items-center gap-3 px-5 py-3"
+                  >
+                    <span>Join the 2027 waitlist</span>
+                    <ArrowUpRight aria-hidden="true" className="size-4" />
+                  </a>
+                  <a
+                    href="https://bootcamp.madebyaris.com/en"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="py-3 text-sm font-semibold text-white underline decoration-white/40 underline-offset-4 transition-colors duration-200 hover:text-[#FFB866]"
+                  >
+                    See the bootcamp
+                  </a>
+                </div>
+              </div>
+            </div>
+          </Reveal>
+        </div>
+      </section>
+
+      {/* ================================================================
+          BAND 5: PUBLIC OPEN-SOURCE CODE
           ================================================================ */}
       <section className="w-full bg-[#F8FAFC] border-y border-[#E5E7EB] py-16 md:py-24">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
@@ -587,44 +580,6 @@ export default function HomePage() {
             intro="Client work stays under NDA, so our public proof is real production code you can audit on GitHub before booking a scoping call."
             className="mb-0"
           />
-
-          {/* Team Training Highlight Card */}
-          <Reveal className="mt-12 md:mt-16">
-            <div className="relative overflow-hidden rounded-2xl border border-white/10 bg-[#0B0C0E] text-white p-6 sm:p-8 md:p-10 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-8 shadow-[0_24px_60px_-24px_rgba(11,12,14,0.45)]">
-              <div
-                aria-hidden="true"
-                className="pointer-events-none absolute -top-24 -right-24 h-72 w-72 rounded-full bg-[radial-gradient(circle,rgba(58,87,252,0.38)_0%,transparent_70%)] blur-2xl"
-              />
-              <div className="relative z-10 max-w-2xl">
-                <span className="text-sm font-semibold text-[#FFB866] block mb-2.5">Team Enablement</span>
-                <h2 className="font-display text-2xl sm:text-3xl font-bold text-white tracking-tight mb-3">
-                  Level up: Cursor mentoring{' '}
-                  <span className="text-[#93A8FF]">for your engineering team</span>
-                </h2>
-                <p className="leading-relaxed text-sm sm:text-base text-zinc-300">
-                  Your team bought Cursor seats and the PRs got messier. We set up project rules and an AI review habit on one real repo, then help your engineers adopt it. English or Indonesian.
-                </p>
-              </div>
-              <div className="relative z-10 flex flex-col gap-3 items-start lg:items-end shrink-0">
-                <Link
-                  href="/services/vibe-code-friend"
-                  className="inline-flex items-center justify-center gap-2 rounded-md bg-[#FF8800] hover:bg-[#E67600] text-white font-semibold text-sm py-3 px-6 shadow-lg shadow-black/25 transition-all hover:-translate-y-0.5 group"
-                >
-                  <span>See how Cursor mentoring works</span>
-                  <ArrowUpRight className="w-4 h-4 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
-                </Link>
-                <Link
-                  href="https://bootcamp.madebyaris.com"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="group inline-flex items-center gap-1 font-mono text-xs text-zinc-400 hover:text-white transition-colors"
-                >
-                  Prefer a structured course? Try the bootcamp
-                  <ArrowUpRight className="w-3.5 h-3.5" />
-                </Link>
-              </div>
-            </div>
-          </Reveal>
         </div>
       </section>
 

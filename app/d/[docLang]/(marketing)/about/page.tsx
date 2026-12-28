@@ -19,11 +19,11 @@ import { UpworkIcon } from '@/components/icons/upwork'
 import { OpenSourceProjects } from '@/components/page/open-source-projects'
 import { CtaBand } from '@/components/page/cta-band'
 import arisPortrait from '@/public/aris.png'
-import faceHalftone from '@/public/halftone/face.webp'
 import { JsonLd } from '@/components/seo/json-ld'
 import { buildPageGraph, buildPageMetadata } from '@/lib/seo'
 import { contactHref } from '@/lib/contact-services'
 import { Reveal, StaggerGroup, StaggerItem } from '@/components/motion/architectural-motion'
+import { StackLayersVisual } from '@/components/visuals/stack-layers-visual'
 
 const timelineCardClass =
   'rounded-2xl border border-[#E5E7EB] bg-white p-6 hover:border-[#3A57FC] transition-colors shadow-xs'
@@ -492,48 +492,30 @@ export default function AboutPage() {
       </section>
 
       {/* ================================================================
-          BAND 2: PULL QUOTE & ENGINEERING STACK (CRISP WHITE)
+          BAND 2: ENGINEERING STACK (CRISP WHITE)
           ================================================================ */}
       <section className="w-full bg-white py-16 md:py-24" aria-labelledby="about-skills">
         <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
-          {/* Founder Motto Banner */}
-          <Reveal className="mb-16 md:mb-20">
-            <div className="rounded-2xl border border-[#DDE4FF] bg-[#F3F5FF] px-6 py-10 md:px-12 md:py-12 text-center">
-              <blockquote className="font-display text-2xl md:text-3xl font-semibold text-[#0B0C0E] italic leading-relaxed tracking-tight mb-3">
-                &ldquo;The greatest purpose&rdquo;
-              </blockquote>
-              <p className="text-xs font-semibold text-[#3A57FC]">
-                The line I work by
-              </p>
-            </div>
-          </Reveal>
-
           {/* Engineering Stack */}
           <div id="stack" className="scroll-mt-24">
-            <div className="grid items-start gap-10 lg:grid-cols-2 mb-10 md:mb-12">
-            <Reveal>
-              <div className="max-w-2xl">
-                <span className="section-index block mb-2">Engineering Stack</span>
-                <h2
-                  id="about-skills"
-                  className="font-display text-3xl md:text-4xl font-bold text-[#0B0C0E] tracking-tight mb-3"
-                >
-                  The skills I <span className="gradient-text">ship with in production</span>
-                </h2>
-                <p className="text-base text-[#4B5563] leading-relaxed">
-                  Shipping AI features reliably requires understanding every layer around the model. These are the tools and systems I work in directly.
-                </p>
+            <div className="mb-10 grid items-center gap-10 md:mb-12 lg:grid-cols-[1.55fr_1fr] lg:gap-14">
+              <Reveal>
+                <div className="max-w-2xl">
+                  <span className="section-index block mb-2">Engineering Stack</span>
+                  <h2
+                    id="about-skills"
+                    className="font-display text-3xl md:text-4xl font-bold text-[#0B0C0E] tracking-tight mb-3"
+                  >
+                    The skills I <span className="gradient-text">ship with in production</span>
+                  </h2>
+                  <p className="text-base text-[#4B5563] leading-relaxed">
+                    Shipping AI features reliably requires understanding every layer around the model. These are the tools and systems I work in directly.
+                  </p>
+                </div>
+              </Reveal>
+              <div className="hidden lg:block">
+                <StackLayersVisual />
               </div>
-            </Reveal>
-            <Image
-              data-visual
-              src={faceHalftone}
-              alt="Aris Setiawan"
-              width={480}
-              height={570}
-              sizes="(min-width: 1024px) 540px, 100vw"
-              className="h-auto w-full"
-            />
             </div>
 
             <StaggerGroup className="grid grid-cols-1 md:grid-cols-2 gap-6">

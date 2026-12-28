@@ -2,17 +2,8 @@ import type { Metadata } from 'next'
 import {
   ArrowRight,
   ArrowUpRight,
-  Bot,
-  Briefcase,
-  Code2,
-  GraduationCap,
-  Layout,
-  Plug,
-  Rocket,
-  Search,
-  Server,
-  Sparkles,
 } from 'lucide-react'
+import Image from 'next/image'
 import Link from 'next/link'
 import { contactHref } from '@/lib/contact-services'
 import { buildPageGraph, buildPageMetadata } from '@/lib/seo'
@@ -30,82 +21,71 @@ const buildServices = [
     title: 'AI engineering and implementation',
     description:
       'Take an AI pilot to production, or ship agents, chatbots, and MCP tools in your repo, with evals, logging, and spend caps.',
-    icon: Sparkles,
+    icon: '/icons/3d/service-ai-engineering.webp',
     href: '/ai-implementation',
   },
   {
     title: 'AI integration services',
     description:
       'Add search over your own docs, reply drafts, document extraction, or an in-app assistant to the product you already run.',
-    icon: Plug,
+    icon: '/icons/3d/service-ai-integration.webp',
     href: '/services/ai-development/ai-integration',
   },
   {
     title: 'AI MVP development',
     description:
       'Turn an AI product idea into a launch-ready product with sign-up, payments, the core AI workflow tested on real inputs, and usage caps.',
-    icon: Rocket,
+    icon: '/icons/3d/service-ai-mvp.webp',
     href: '/services/ai-development/ai-mvp',
   },
   {
     title: 'Product engineering',
     description:
       'SaaS, mobile apps, Rust software, commerce, and go-to-market apps, led by me with AI agents and trusted partners on the build.',
-    icon: Briefcase,
+    icon: '/icons/3d/service-product-engineering.webp',
     href: '/product-engineering',
   },
   {
     title: 'Next.js development',
     description:
       'I build Next.js apps and move WordPress sites to Next.js, checking mobile speed, redirects, and search metadata.',
-    icon: Code2,
+    icon: '/icons/3d/service-nextjs.webp',
     href: '/services/nextjs-development',
   },
   {
     title: 'SaaS development',
     description:
       'A SaaS or web app built to cost little to run, starting on scale-from-zero hosting, with the expected monthly bill in the plan.',
-    icon: Server,
+    icon: '/icons/3d/service-saas.webp',
     href: '/services/saas-development',
   },
   {
     title: 'AI search (GEO & AEO)',
     description:
       'I check whether AI assistants cite your pages and fix problems that keep them from reading your content.',
-    icon: Sparkles,
+    icon: '/icons/3d/service-ai-search.webp',
     href: '/services/ai-search-geo-aeo',
   },
   {
     title: 'Technical SEO',
     description:
       'An SEO audit, keyword and competitor research, and the fixes made directly in your code. Monthly SEO comes with rank tracking.',
-    icon: Search,
+    icon: '/icons/3d/service-technical-seo.webp',
     href: '/services/seo',
   },
   {
     title: 'WordPress and headless WordPress',
     description:
       'Keep the WordPress editor your team knows, with custom themes, plugins, maintenance, or a headless Next.js front end.',
-    icon: Layout,
+    icon: '/icons/3d/service-wordpress.webp',
     href: '/services/wordpress',
   },
   {
     title: 'PHP and legacy modernization',
     description:
       'Keep a legacy PHP app running, add a clean API or AI layer to it, or plan its migration to a newer stack.',
-    icon: Server,
+    icon: '/icons/3d/service-php-legacy.webp',
     href: '/services/php-development',
-  },
-]
-
-const levelUpServices = [
-  {
-    title: 'Cursor & AI workflows',
-    description:
-      'Your team bought Cursor seats and the PRs got messier. I set up project rules and a review habit on one real repo, then help the rest of the team adopt it.',
-    icon: Bot,
-    href: '/services/vibe-code-friend',
-    features: ['Cursor mentoring', 'AI IDE tutoring', 'Workflow coaching', 'Code fixing'],
   },
 ]
 
@@ -276,16 +256,22 @@ export default function ServicesPage() {
             <ServicePosters ids={['agent', 'product', 'nextjs', 'wordpress', 'seo', 'cursor']} />
           </Reveal>
 
-          <ul className="divide-y divide-slate-300 border-y border-slate-300">
+          <ul className="grid grid-cols-1 gap-x-10 md:grid-cols-2">
             {buildServices.map(service => (
               <li key={service.href}>
-                <Link href={service.href} className="group grid grid-cols-[1fr_auto] md:grid-cols-[2fr_3fr_auto] gap-x-8 gap-y-3 py-6 md:py-8 items-start hover:text-[#2944E0]">
-                  <h3 className="flex gap-4 text-xl sm:text-2xl leading-tight tracking-tight font-semibold">
-                    <service.icon aria-hidden="true" className="mt-1 size-6 text-[#2944E0] shrink-0" />
-                    {service.title}
-                  </h3>
-                  <p className="col-span-2 md:col-span-1 text-[#41495B]">{service.description}</p>
-                  <ArrowUpRight aria-hidden="true" className="col-start-2 row-start-1 md:col-start-3 size-6 group-hover:text-[#2944E0]" />
+                <Link href={service.href} className="scope-entry group flex h-full flex-col">
+                  <div className="mb-3 flex items-start justify-between gap-3">
+                    <div className="flex items-center gap-3">
+                      <Image src={service.icon} alt="" width={112} height={112} className="size-14 shrink-0 rounded-xl border border-[#DDE4FF] object-cover" />
+                      <h3 className="font-display text-lg font-bold leading-snug tracking-tight text-[#0B0C0E] transition-colors group-hover:text-[#2944E0]">
+                        {service.title}
+                      </h3>
+                    </div>
+                    <ArrowUpRight aria-hidden="true" className="mt-1 size-5 shrink-0 text-[#6B7280] transition-colors group-hover:text-[#FF8800]" />
+                  </div>
+                  <p className="text-sm leading-relaxed text-[#41495B]">
+                    {service.description}
+                  </p>
                 </Link>
               </li>
             ))}
@@ -298,91 +284,115 @@ export default function ServicesPage() {
           ================================================================ */}
       <section
         id="level-up"
-        className="w-full ahrefs-dark-band text-white py-16 md:py-24 scroll-mt-24"
+        className="relative w-full overflow-hidden ahrefs-dark-band text-white pb-8 md:pb-14 scroll-mt-24"
       >
-        <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
-          <Reveal>
-            <div className="max-w-2xl mb-10 md:mb-12">
-              <span className="text-sm font-semibold text-[#FFB866] block mb-2.5">Level Up</span>
-              <h2 className="font-display text-3xl md:text-4xl font-bold text-white tracking-tight mb-3">
-                Cursor &amp; AI <span className="text-[#93A8FF]">workflow coaching</span>
-              </h2>
-              <p className="text-base text-zinc-300 leading-relaxed max-w-xl">
-                Coaching for developers who already ship. You keep writing the code; I help you and your
-                team get reliable results from Cursor. Taught by Indonesia&apos;s first Cursor Ambassador.
-              </p>
-            </div>
-          </Reveal>
-
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-6">
-            {levelUpServices.map((service) => (
-              <Link
-                key={service.href}
-                href={service.href}
-                className="lg:col-span-8 group rounded-2xl border border-white/15 bg-white/[0.05] hover:bg-white/[0.08] hover:border-[#3A57FC] p-7 md:p-8 flex flex-col justify-between transition-all"
-              >
-                <div>
-                  <div className="flex items-center justify-between mb-5">
-                    <div className="p-2.5 rounded-lg border border-[#3A57FC]/40 bg-[#3A57FC]/20 text-[#93A8FF]">
-                      <service.icon className="w-5 h-5" />
-                    </div>
-                    <ArrowUpRight className="w-5 h-5 text-zinc-400 group-hover:text-[#FF8800] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all" />
-                  </div>
-                  <h3 className="font-display text-2xl font-bold text-white mb-3 tracking-tight group-hover:text-[#93A8FF] transition-colors">
-                    {service.title}
-                  </h3>
-                  <p className="text-sm sm:text-base text-zinc-300 leading-relaxed mb-6 max-w-2xl">
-                    {service.description}
-                  </p>
-                </div>
-
-                <div className="flex flex-wrap items-center justify-between gap-4 pt-5 border-t border-white/10">
-                  <div className="flex flex-wrap gap-2">
-                    {service.features.map((feature) => (
-                      <span
-                        key={feature}
-                        className="px-2.5 py-1 rounded-md border border-white/12 bg-white/[0.06] font-mono text-xs text-zinc-200"
-                      >
-                        {feature}
-                      </span>
-                    ))}
-                  </div>
-                  <span className="inline-flex items-center gap-1.5 text-sm font-bold text-[#FFB866] group-hover:text-white transition-colors">
-                    <span>See what mentoring covers</span>
-                    <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
-                  </span>
-                </div>
-              </Link>
-            ))}
-
-            <a
-              href="https://bootcamp.madebyaris.com"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="lg:col-span-4 group rounded-2xl border border-dashed border-white/25 bg-[#0B0C0E]/70 hover:border-[#FF8800] hover:bg-[#0B0C0E] p-7 flex flex-col justify-between transition-all"
-            >
-              <div>
-                <div className="flex items-center justify-between mb-5">
-                  <div className="p-2.5 rounded-lg border border-white/15 bg-white/10 text-[#FFB866] group-hover:bg-[#FF8800] group-hover:text-white group-hover:border-[#FF8800] transition-colors">
-                    <GraduationCap className="w-5 h-5" />
-                  </div>
-                  <span className="text-xs text-zinc-400">
-                    External
-                  </span>
-                </div>
-                <h3 className="font-display text-xl font-bold text-white mb-2 group-hover:text-[#FFB866] transition-colors">
-                  Bootcamp
-                </h3>
-                <p className="text-sm text-zinc-300 leading-relaxed">
-                  Prefer a structured course? The bootcamp at bootcamp.madebyaris.com runs separately
-                  from 1:1 mentoring.
+        <div className="relative border-b border-white/15">
+          <div
+            aria-hidden="true"
+            className="pointer-events-none relative h-64 overflow-hidden sm:h-80 lg:absolute lg:inset-y-0 lg:left-0 lg:right-1/2 lg:h-auto"
+          >
+            <Image
+              src="/halftone/helmet.webp"
+              alt=""
+              width={1176}
+              height={1022}
+              sizes="(min-width: 1024px) 700px, 420px"
+              className="absolute -left-10 bottom-0 h-auto w-[420px] max-w-none sm:w-[520px] lg:left-auto lg:right-6 lg:w-[700px]"
+            />
+          </div>
+          <div className="relative max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
+            <Reveal>
+              <div className="py-10 lg:ml-[50%] lg:flex lg:min-h-[500px] lg:flex-col lg:justify-center lg:py-20 lg:pl-10">
+                <span className="text-sm font-semibold text-[#FFB866] block mb-2.5">Level Up</span>
+                <h2 className="font-display text-3xl md:text-4xl font-bold text-white tracking-tight">
+                  Cursor mentoring <span className="text-[#93A8FF]">and bootcamp</span>
+                </h2>
+                <p className="mt-5 max-w-lg text-base text-zinc-300 leading-relaxed">
+                  Two ways to level up with Cursor. Coaching for developers who already ship, one-on-one or as
+                  corporate training for your team: you keep writing the code, and I help you and your
+                  team get reliable results from it. Or join the bootcamp and build your own product
+                  from scratch. Taught by Indonesia&apos;s first Cursor Ambassador.
                 </p>
               </div>
-              <div className="mt-6 pt-4 border-t border-white/10 flex items-center justify-between text-xs font-semibold text-white">
-                <span className="group-hover:text-[#FFB866] transition-colors">Open bootcamp</span>
-                <ArrowUpRight className="w-4 h-4 text-zinc-400 group-hover:text-[#FF8800]" />
+            </Reveal>
+          </div>
+        </div>
+
+        <div className="relative max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10">
+          <div className="grid grid-cols-1 lg:grid-cols-2 lg:divide-x lg:divide-white/15">
+            <div className="flex flex-col py-8 lg:py-10 lg:pr-10">
+              <p className="text-sm font-semibold text-[#FFB866]">Cursor mentoring</p>
+              <h3 className="mt-4 font-display text-2xl font-bold tracking-tight text-white">
+                Cursor &amp; AI workflows
+              </h3>
+              <p className="mt-3 max-w-md text-base leading-relaxed text-zinc-300">
+                Your team bought Cursor seats and the PRs got messier. I set up project rules and a
+                review habit on one real repo, then help the rest of the team adopt it. Run it
+                one-on-one, or bring the same setup to your whole team.
+              </p>
+              <div className="mt-auto pt-8">
+                <Link
+                  href="/services/vibe-code-friend"
+                  className="group flex items-center justify-between gap-4 border-t border-white/15 py-4 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-[#FF8800]"
+                >
+                  <span>
+                    <span className="block font-semibold text-white transition-colors duration-200 group-hover:text-[#93A8FF]">One-on-one coaching</span>
+                    <span className="mt-1 block text-sm text-zinc-400">Set project rules and a review habit on one real repo.</span>
+                  </span>
+                  <ArrowRight aria-hidden="true" className="size-5 shrink-0 text-zinc-400 transition-[transform,color] duration-200 group-hover:translate-x-1 group-hover:text-[#FFB866]" />
+                </Link>
+                <a
+                  href="https://bootcamp.madebyaris.com/corporate-training"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="group flex items-center justify-between gap-4 border-t border-white/15 py-4 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-[#FF8800]"
+                >
+                  <span>
+                    <span className="block font-semibold text-white transition-colors duration-200 group-hover:text-[#93A8FF]">Corporate training</span>
+                    <span className="mt-1 block text-sm text-zinc-400">On-site in Jabodetabek or live online, tailored to your stack. From $20,000 per program.</span>
+                  </span>
+                  <ArrowUpRight aria-hidden="true" className="size-5 shrink-0 text-zinc-400 transition-[transform,color] duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-[#FFB866]" />
+                </a>
               </div>
-            </a>
+            </div>
+
+            <div className="flex flex-col border-t border-white/15 py-8 lg:border-t-0 lg:py-10 lg:pl-10">
+              <p className="text-sm font-semibold text-[#FFB866]">bootcamp.madebyaris.com</p>
+              <h3 className="mt-4 font-display text-2xl font-bold tracking-tight text-white">Bootcamp</h3>
+              <p className="mt-3 max-w-md text-base leading-relaxed text-zinc-300">
+                Learn AI coding live with me. Pick your own product, test the demand, then build and
+                launch it. The current class is full, and the next one opens April to June 2027.
+              </p>
+              <div className="mt-6 flex flex-wrap items-center gap-x-6 gap-y-4">
+                <a
+                  href="https://bootcamp.madebyaris.com/en/daftar"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn-primary rounded-md inline-flex items-center gap-3 px-5 py-3"
+                >
+                  <span>Join the 2027 waitlist</span>
+                  <ArrowUpRight aria-hidden="true" className="size-4" />
+                </a>
+                <a
+                  href="https://bootcamp.madebyaris.com/en"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="py-3 text-sm font-semibold text-white underline decoration-white/40 underline-offset-4 transition-colors duration-200 hover:text-[#FFB866]"
+                >
+                  See the bootcamp
+                </a>
+              </div>
+              <dl className="mt-auto pt-8">
+                <div className="border-t border-white/15 py-4">
+                  <dt className="font-semibold text-white">8 weeks, 48 live hours</dt>
+                  <dd className="mt-1 text-sm text-zinc-400">Online, every Tuesday and Saturday.</dd>
+                </div>
+                <div className="border-t border-white/15 py-4">
+                  <dt className="font-semibold text-white">Up to 4 people per class</dt>
+                  <dd className="mt-1 text-sm text-zinc-400">$2,500 per person.</dd>
+                </div>
+              </dl>
+            </div>
           </div>
         </div>
       </section>
